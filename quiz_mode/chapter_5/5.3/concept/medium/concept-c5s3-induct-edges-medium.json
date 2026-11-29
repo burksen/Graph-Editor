@@ -1,0 +1,30 @@
+{
+  "id": "concept-c5s3-induct-edges-medium",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Theorem 22.8",
+  "term": "Induction on edges",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Whitney's coefficient proof inducts on the ____, using deletion and contraction, both of which have ____.",
+  "blanks": [
+    "number of edges",
+    "fewer edges"
+  ],
+  "statement": "Whitney's coefficient proof inducts on the number of edges, using deletion and contraction, both of which have fewer edges.",
+  "choices": [
+    "digraph | matching",
+    "loop | fewer edges",
+    "number of edges | chord",
+    "number of edges | fewer edges"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Whitney's coefficient proof inducts on the ____, using deletion and contraction, both of which have ____.",
+  "response_answer": "Whitney's coefficient proof inducts on the number of edges, using deletion and contraction, both of which have fewer edges.",
+  "self_grade": true
+}

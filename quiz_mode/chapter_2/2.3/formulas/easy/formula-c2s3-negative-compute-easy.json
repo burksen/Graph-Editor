@@ -1,0 +1,32 @@
+{
+  "id": "formula-c2s3-negative-compute-easy",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Pitfall 2.5",
+  "term": "Negative weight",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "With those negative weights, the true distance from u to a is ____.",
+  "blanks": [
+    "1"
+  ],
+  "statement": "With those negative weights, the true distance from u to a is 1.",
+  "choices": [
+    "1",
+    "loop",
+    "digraph",
+    "chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "With those negative weights, the true distance from u to a is ____.",
+  "response_answer": "With those negative weights, the true distance from u to a is 1.",
+  "self_grade": true,
+  "definition_id": "def-c2s3-negative-easy",
+  "cited": "Nonnegative weights are required. The equality t(z) = d(u, z) can fail when a weight is negative.",
+  "compute": true
+}

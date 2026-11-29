@@ -1,0 +1,32 @@
+{
+  "id": "formula-c4s1-cube-hard",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Example 17.4",
+  "term": "Cube connectivity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The ____ has ____ for every k ____.",
+  "blanks": [
+    "k-dimensional cube",
+    "connectivity k",
+    "at least 0"
+  ],
+  "statement": "The k-dimensional cube has connectivity k for every k at least 0.",
+  "choices": [
+    "loop | connectivity k | at least 0",
+    "k-dimensional cube | connectivity k | chord",
+    "k-dimensional cube | connectivity k | at least 0",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 2,
+  "response_prompt": "The ____ has ____ for every k ____.",
+  "response_answer": "The k-dimensional cube has connectivity k for every k at least 0.",
+  "self_grade": true,
+  "definition_id": "def-c4s1-cube-hard"
+}

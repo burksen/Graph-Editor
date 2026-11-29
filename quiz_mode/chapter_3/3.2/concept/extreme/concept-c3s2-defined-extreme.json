@@ -1,0 +1,30 @@
+{
+  "id": "concept-c3s2-defined-extreme",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Lemma 15.18",
+  "term": "Proposal defined",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Proposal defined: ____.",
+  "blanks": [
+    "No man is rejected by every woman, so a proposal is always defined."
+  ],
+  "statement": "No man is rejected by every woman, so a proposal is always defined.",
+  "choices": [
+    "A path returned by the augmenting-path search is an augmenting path for the current matching.",
+    "Start from any matching and repeat the search. At most one more search than the matching number is used, and the final matching is maximum.",
+    "If the search returns no path, the set it returns is a vertex cover of the same size as the current matching.",
+    "No man is rejected by every woman, so a proposal is always defined."
+  ],
+  "choice_index": 3,
+  "response_prompt": "Explain: Proposal defined.",
+  "response_answer": "No man is rejected by every woman, so a proposal is always defined.",
+  "self_grade": true,
+  "cited": "West's proof of termination does not show this. The notes supply the argument."
+}

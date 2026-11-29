@@ -1,0 +1,85 @@
+{
+  "id": "ident-union-copy-medium",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Definition 1.3.17",
+  "term": "Disjoint union",
+  "prompt": "Copy of a.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 90,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 45,
+        "y": 80
+      },
+      {
+        "id": "d",
+        "x": 220,
+        "y": 0
+      },
+      {
+        "id": "e",
+        "x": 310,
+        "y": 0
+      },
+      {
+        "id": "f",
+        "x": 265,
+        "y": 80
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "a-c",
+        "u": "c",
+        "v": "a"
+      },
+      {
+        "id": "d-e",
+        "u": "d",
+        "v": "e"
+      },
+      {
+        "id": "e-f",
+        "u": "e",
+        "v": "f"
+      },
+      {
+        "id": "d-f",
+        "u": "f",
+        "v": "d"
+      }
+    ]
+  },
+  "correct": [
+    "a-b",
+    "a-c",
+    "b-c"
+  ],
+  "count": 3,
+  "found_limit": 1,
+  "reason": "The copy containing a is one triangle. The other triangle is the other copy."
+}

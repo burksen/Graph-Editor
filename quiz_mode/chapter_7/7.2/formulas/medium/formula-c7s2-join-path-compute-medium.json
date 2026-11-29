@@ -1,0 +1,32 @@
+{
+  "id": "formula-c7s2-join-path-compute-medium",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Remark 27.15",
+  "term": "Paths and a new vertex",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____, joined to a new vertex adjacent to both ends, becomes ____.",
+  "blanks": [
+    "single edge",
+    "a triangle"
+  ],
+  "statement": "A single edge, joined to a new vertex adjacent to both ends, becomes a triangle.",
+  "choices": [
+    "single edge | a triangle",
+    "loop | a triangle",
+    "digraph | matching",
+    "single edge | chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "A ____, joined to a new vertex adjacent to both ends, becomes ____.",
+  "response_answer": "A single edge, joined to a new vertex adjacent to both ends, becomes a triangle.",
+  "self_grade": true,
+  "definition_id": "def-c7s2-join-path-medium",
+  "compute": true
+}

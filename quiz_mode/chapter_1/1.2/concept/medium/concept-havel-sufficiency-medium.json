@@ -1,0 +1,30 @@
+{
+  "id": "concept-havel-sufficiency-medium",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Theorem 1.3.31",
+  "term": "Havel sufficiency",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Delete d_1 and subtract 1 from the next Delta largest entries, then join a new vertex to those ____. The length-1 list that is graphic is ____.",
+  "blanks": [
+    "entries",
+    "(0)"
+  ],
+  "statement": "For n > 1, delete d_1 = Delta and subtract 1 from the next Delta largest entries. A realization of the new list, plus a vertex joined to the vertices that came from those entries, realizes the old list. The only graphic list of length 1 is (0).",
+  "choices": [
+    "entries | (1)",
+    "neighbors | (0, 0)",
+    "entries | (0)",
+    "vertices | (0)"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Delete d_1 and subtract 1 from the next Delta largest entries, then join a new vertex to those ____. The length-1 list that is graphic is ____.",
+  "response_answer": "For n > 1, delete d_1 = Delta and subtract 1 from the next Delta largest entries. A realization of the new list, plus a vertex joined to the vertices that came from those entries, realizes the old list. The only graphic list of length 1 is (0).",
+  "self_grade": true
+}

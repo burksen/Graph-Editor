@@ -1,0 +1,31 @@
+{
+  "id": "def-c7s2-simple-hard",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 27.1",
+  "term": "Simple graphs in this section",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "Hamiltonian",
+    "simple graph",
+    "deleting loops"
+  ],
+  "statement": "In this section a graph is Hamiltonian exactly when the simple graph obtained by deleting loops and extra copies of edges is Hamiltonian.",
+  "choices": [
+    "Hamiltonian | simple graph | chord",
+    "loop | simple graph | deleting loops",
+    "Hamiltonian | simple graph | deleting loops",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "In this section a graph is Hamiltonian exactly when the simple graph obtained by deleting loops and extra copies of edges is Hamiltonian.",
+  "self_grade": true
+}

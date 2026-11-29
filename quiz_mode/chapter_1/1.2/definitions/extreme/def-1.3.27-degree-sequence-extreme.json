@@ -1,0 +1,29 @@
+{
+  "id": "def-1.3.27-degree-sequence-extreme",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 1.3.27",
+  "term": "Degree sequence",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Degree sequence: ____.",
+  "blanks": [
+    "The degree sequence of a graph is the list of its vertex degrees, usually written in nonincreasing order d_1 >= ... >= d_n."
+  ],
+  "statement": "The degree sequence of a graph is the list of its vertex degrees, usually written in nonincreasing order d_1 >= ... >= d_n.",
+  "choices": [
+    "A graphic sequence is a list of nonnegative integers that is the degree sequence of some simple graph.",
+    "The degree sequence of a graph is the list of its vertex degrees, usually written in nonincreasing order d_1 >= ... >= d_n.",
+    "A 2-switch in a simple graph replaces the edges xy and zw by the edges yz and wx, and it is available only when yz and wx are absent. The result stays simple.",
+    "A simple graph with degree sequence d realizes d."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Degree sequence.",
+  "response_answer": "The degree sequence of a graph is the list of its vertex degrees, usually written in nonincreasing order d_1 >= ... >= d_n.",
+  "self_grade": true
+}

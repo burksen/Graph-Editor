@@ -1,0 +1,30 @@
+{
+  "id": "formula-c6s1-not-outer-easy",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Proposition 23.14",
+  "term": "Planar but not outerplanar",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "K4 and K2,3 are planar, and ____.",
+  "blanks": [
+    "neither is outerplanar"
+  ],
+  "statement": "K4 and K2,3 are planar, and neither is outerplanar.",
+  "choices": [
+    "chord",
+    "neither is outerplanar",
+    "digraph",
+    "loop"
+  ],
+  "choice_index": 1,
+  "response_prompt": "K4 and K2,3 are planar, and ____.",
+  "response_answer": "K4 and K2,3 are planar, and neither is outerplanar.",
+  "self_grade": true,
+  "definition_id": "def-c6s1-not-outer-easy"
+}

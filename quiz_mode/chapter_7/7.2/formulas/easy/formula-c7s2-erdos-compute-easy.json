@@ -1,0 +1,31 @@
+{
+  "id": "formula-c7s2-erdos-compute-easy",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Theorem 27.17",
+  "term": "Chvátal–Erdős",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "K3 has connectivity 2 and ____, so the theorem applies.",
+  "blanks": [
+    "independence number 1"
+  ],
+  "statement": "K3 has connectivity 2 and independence number 1, so the theorem applies.",
+  "choices": [
+    "chord",
+    "loop",
+    "digraph",
+    "independence number 1"
+  ],
+  "choice_index": 3,
+  "response_prompt": "K3 has connectivity 2 and ____, so the theorem applies.",
+  "response_answer": "K3 has connectivity 2 and independence number 1, so the theorem applies.",
+  "self_grade": true,
+  "definition_id": "def-c7s2-erdos-easy",
+  "compute": true
+}

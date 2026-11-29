@@ -1,0 +1,30 @@
+{
+  "id": "def-c7s2-dirac-extreme",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Theorem 27.6",
+  "term": "Dirac's theorem",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A simple graph on at least 3 vertices with minimum degree at least n over 2 is Hamiltonian."
+  ],
+  "statement": "A simple graph on at least 3 vertices with minimum degree at least n over 2 is Hamiltonian.",
+  "choices": [
+    "The closure C(G) is obtained by repeatedly adding an edge between nonadjacent vertices whose current degrees sum to at least n, until no such pair remains.",
+    "A simple graph on at least 3 vertices with minimum degree at least n over 2 is Hamiltonian.",
+    "A Hamiltonian cycle is a spanning cycle, and a graph that has one is Hamiltonian.",
+    "A Hamiltonian path is a spanning path through every vertex."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Dirac's theorem.",
+  "response_answer": "A simple graph on at least 3 vertices with minimum degree at least n over 2 is Hamiltonian.",
+  "self_grade": true,
+  "formula_id": "formula-c7s2-dirac-extreme"
+}

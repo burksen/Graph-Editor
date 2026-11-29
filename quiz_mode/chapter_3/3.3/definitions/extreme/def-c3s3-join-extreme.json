@@ -1,0 +1,29 @@
+{
+  "id": "def-c3s3-join-extreme",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 16.8",
+  "term": "Join",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Join: ____.",
+  "blanks": [
+    "The join of two simple graphs is formed from their disjoint union by adding every edge with one end in each graph."
+  ],
+  "statement": "The join of two simple graphs is formed from their disjoint union by adding every edge with one end in each graph.",
+  "choices": [
+    "A 1-factor is a spanning 1-regular subgraph, and a perfect matching is its set of edges. A loop contributes 2 to the degree, so a 1-factor contains no loop.",
+    "A factor of a graph is a spanning subgraph. A k-factor is a spanning k-regular subgraph.",
+    "An odd component is a component of odd order, and o(H) is the number of odd components of H.",
+    "The join of two simple graphs is formed from their disjoint union by adding every edge with one end in each graph."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: Join.",
+  "response_answer": "The join of two simple graphs is formed from their disjoint union by adding every edge with one end in each graph.",
+  "self_grade": true
+}

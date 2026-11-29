@@ -1,0 +1,30 @@
+{
+  "id": "def-c2s2-record-medium",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 1.1",
+  "term": "Recorded neighbor",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The code records the ____ of the deleted ____, not the leaf itself.",
+  "blanks": [
+    "neighbor",
+    "leaf"
+  ],
+  "statement": "The code records the neighbor of the deleted leaf, not the leaf itself.",
+  "choices": [
+    "neighbor | chord",
+    "digraph | matching",
+    "loop | leaf",
+    "neighbor | leaf"
+  ],
+  "choice_index": 3,
+  "response_prompt": "The code records the ____ of the deleted ____, not the leaf itself.",
+  "response_answer": "The code records the neighbor of the deleted leaf, not the leaf itself.",
+  "self_grade": true
+}

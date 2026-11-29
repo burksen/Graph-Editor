@@ -1,0 +1,33 @@
+{
+  "id": "formula-c7s1-konig-compute-hard",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Theorem 26.7",
+  "term": "König's theorem",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "even cycle",
+    "maximum degree 2",
+    "chromatic index is 2"
+  ],
+  "statement": "An even cycle is bipartite of maximum degree 2, so its chromatic index is 2.",
+  "choices": [
+    "even cycle | maximum degree 2 | chord",
+    "digraph | matching | cover",
+    "loop | maximum degree 2 | chromatic index is 2",
+    "even cycle | maximum degree 2 | chromatic index is 2"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "An even cycle is bipartite of maximum degree 2, so its chromatic index is 2.",
+  "self_grade": true,
+  "definition_id": "def-c7s1-konig-hard",
+  "compute": true
+}

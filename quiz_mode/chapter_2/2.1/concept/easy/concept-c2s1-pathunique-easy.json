@@ -1,0 +1,29 @@
+{
+  "id": "concept-c2s1-pathunique-easy",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Theorem 10.3",
+  "term": "Unique path",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The ____ is the only tree on n vertices that maximizes the Wiener index.",
+  "blanks": [
+    "path"
+  ],
+  "statement": "The path is the only tree on n vertices that maximizes the Wiener index.",
+  "choices": [
+    "path",
+    "loop",
+    "digraph",
+    "chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "The ____ is the only tree on n vertices that maximizes the Wiener index.",
+  "response_answer": "The path is the only tree on n vertices that maximizes the Wiener index.",
+  "self_grade": true
+}

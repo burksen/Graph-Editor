@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s3-no-simplicial-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Definition 22.17",
+  "term": "Cycles are not simplicial",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A cycle of length at least 4 has no simplicial vertex, because every neighborhood on the cycle is a pair of nonadjacent vertices."
+  ],
+  "statement": "A cycle of length at least 4 has no simplicial vertex, because every neighborhood on the cycle is a pair of nonadjacent vertices.",
+  "choices": [
+    "Two proper colorings that use different names for the same partition are counted as distinct values of chi(G; k).",
+    "The chromatic number is the least k for which chi(G; k) is positive.",
+    "A cycle of length at least 4 has no simplicial vertex, because every neighborhood on the cycle is a pair of nonadjacent vertices.",
+    "A polynomial is determined by its values at infinitely many integers, so the chromatic polynomial is well defined."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Cycles are not simplicial.",
+  "response_answer": "A cycle of length at least 4 has no simplicial vertex, because every neighborhood on the cycle is a pair of nonadjacent vertices.",
+  "self_grade": true
+}

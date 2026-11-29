@@ -1,0 +1,29 @@
+{
+  "id": "def-c4s1-disconnecting-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 17.14",
+  "term": "Disconnecting set",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Disconnecting set: ____.",
+  "blanks": [
+    "A disconnecting set of edges is a set F of edges such that G - F has more than one component."
+  ],
+  "statement": "A disconnecting set of edges is a set F of edges such that G - F has more than one component.",
+  "choices": [
+    "A separating set, or vertex cut, is a set of vertices whose deletion leaves more than one component.",
+    "A disconnecting set of edges is a set F of edges such that G - F has more than one component.",
+    "For a set S of vertices, G - S is the subgraph induced by the vertices that remain, and a cut-vertex is a vertex whose deletion increases the number of components.",
+    "The connectivity kappa(G) is the minimum size of a vertex set S such that G - S is disconnected or has only one vertex, and G is k-connected when that number is at least k."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Disconnecting set.",
+  "response_answer": "A disconnecting set of edges is a set F of edges such that G - F has more than one component.",
+  "self_grade": true
+}

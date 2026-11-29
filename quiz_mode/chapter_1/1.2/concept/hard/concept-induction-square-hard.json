@@ -1,0 +1,31 @@
+{
+  "id": "concept-induction-square-hard",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Remark 1.3.25",
+  "term": "Induction square",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "From arbitrary G down to ____. Hypothesis is the ____ step. The work is the ____ implications.",
+  "blanks": [
+    "G'",
+    "horizontal",
+    "vertical"
+  ],
+  "statement": "For an implication proved by induction on n, pass from an arbitrary graph G satisfying the hypothesis down to a smaller graph G'. The induction hypothesis is the horizontal step, and the two vertical implications are the work. With more than one object at each n, building upward from a smaller object can miss an object.",
+  "choices": [
+    "G' | horizontal | vertical",
+    "G' | vertical | diagonal",
+    "n | horizontal | first",
+    "G | vertical | horizontal"
+  ],
+  "choice_index": 0,
+  "response_prompt": "From arbitrary G down to ____. Hypothesis is the ____ step. The work is the ____ implications.",
+  "response_answer": "For an implication proved by induction on n, pass from an arbitrary graph G satisfying the hypothesis down to a smaller graph G'. The induction hypothesis is the horizontal step, and the two vertical implications are the work. With more than one object at each n, building upward from a smaller object can miss an object.",
+  "self_grade": true
+}

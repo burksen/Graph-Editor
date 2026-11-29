@@ -1,0 +1,87 @@
+{
+  "id": "ident-eulerian-bowtie-medium",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Theorem 8.5",
+  "term": "Eulerian circuit",
+  "prompt": "Eulerian circuit vertex.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 80,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 40,
+        "y": 70
+      },
+      {
+        "id": "d",
+        "x": 0,
+        "y": 140
+      },
+      {
+        "id": "e",
+        "x": 80,
+        "y": 140
+      },
+      {
+        "id": "z",
+        "x": 180,
+        "y": 70
+      }
+    ],
+    "edges": [
+      {
+        "id": "ab",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "bc",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "ac",
+        "u": "a",
+        "v": "c"
+      },
+      {
+        "id": "cd",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "de",
+        "u": "d",
+        "v": "e"
+      },
+      {
+        "id": "ce",
+        "u": "c",
+        "v": "e"
+      }
+    ]
+  },
+  "correct": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+  ],
+  "count": 5,
+  "found_limit": 1,
+  "reason": "The bowtie has one nontrivial component and every degree even, including degree 4 at c. The isolated vertex z is off the circuit."
+}

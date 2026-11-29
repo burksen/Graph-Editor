@@ -1,0 +1,29 @@
+{
+  "id": "def-c5s3-perfect-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 22.22",
+  "term": "Perfect graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A graph is perfect when every induced subgraph has chromatic number equal to its clique number."
+  ],
+  "statement": "A graph is perfect when every induced subgraph has chromatic number equal to its clique number.",
+  "choices": [
+    "The falling factorial k_(r) is the product k(k - 1) through (k - r + 1), and k_(0) equals 1.",
+    "A graph is perfect when every induced subgraph has chromatic number equal to its clique number.",
+    "p_r(G) is the number of partitions of the vertex set into r nonempty independent sets.",
+    "For a positive integer k, chi(G; k) is the number of proper colorings of the vertices with colors from 1 through k."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Perfect graph.",
+  "response_answer": "A graph is perfect when every induced subgraph has chromatic number equal to its clique number.",
+  "self_grade": true
+}

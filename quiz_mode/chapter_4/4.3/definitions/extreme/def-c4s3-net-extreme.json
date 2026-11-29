@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s3-net-extreme",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Lemma 19.6",
+  "term": "Net flow",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Net flow: ____.",
+  "blanks": [
+    "For a feasible flow and a source/sink cut, the net flow out of the source side equals the value of the flow."
+  ],
+  "statement": "For a feasible flow and a source/sink cut, the net flow out of the source side equals the value of the flow.",
+  "choices": [
+    "A flow assigns a real number to each edge of the network.",
+    "A network is a loopless digraph with a nonnegative capacity on each edge, a source s, and a sink t distinct from s.",
+    "For a feasible flow and a source/sink cut, the net flow out of the source side equals the value of the flow.",
+    "For a vertex v, f+(v) is the total flow on edges leaving v and f-(v) is the total flow on edges entering v."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Net flow.",
+  "response_answer": "For a feasible flow and a source/sink cut, the net flow out of the source side equals the value of the flow.",
+  "self_grade": true,
+  "formula_id": "formula-c4s3-net-extreme"
+}

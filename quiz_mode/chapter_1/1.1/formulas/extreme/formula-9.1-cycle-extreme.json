@@ -1,0 +1,30 @@
+{
+  "id": "formula-9.1-cycle-extreme",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Proposition 9.1",
+  "term": "Cycle length bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Cycle length bound: ____.",
+  "blanks": [
+    "If k is at least 2, a simple graph with minimum degree at least k has a cycle of length at least k+1."
+  ],
+  "statement": "If k is at least 2, a simple graph with minimum degree at least k has a cycle of length at least k+1.",
+  "choices": [
+    "A simple graph with minimum degree at least 4 has a path of length at least 4.",
+    "If k is at least 2, a simple graph with minimum degree at least k has a cycle of length at least k+1.",
+    "A connected nontrivial graph with 4 odd vertices needs at least 2 trails.",
+    "A graph with 6 vertices and 4 edges has at least 2 components."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the result: Cycle length bound.",
+  "response_answer": "If k is at least 2, a simple graph with minimum degree at least k has a cycle of length at least k+1.",
+  "self_grade": true,
+  "definition_id": "def-9.1-cycle-extreme"
+}

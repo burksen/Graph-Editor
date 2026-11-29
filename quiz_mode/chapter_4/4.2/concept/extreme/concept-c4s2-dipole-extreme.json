@@ -1,0 +1,29 @@
+{
+  "id": "concept-c4s2-dipole-extreme",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Pitfall 18.26",
+  "term": "Dipole local gap",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Dipole local gap: ____.",
+  "blanks": [
+    "Equating connectivity with the minimum of lambda fails for the 3-dipole: lambda(x, y) is 3 while the connectivity is 1."
+  ],
+  "statement": "Equating connectivity with the minimum of lambda fails for the 3-dipole: lambda(x, y) is 3 while the connectivity is 1.",
+  "choices": [
+    "Equating connectivity with the minimum of lambda fails for the 3-dipole: lambda(x, y) is 3 while the connectivity is 1.",
+    "A graph on at least 3 vertices is 2-connected exactly when every two vertices are joined by two internally disjoint paths.",
+    "If the new vertex lies in a separating set, the rest of that set separates the old graph, and if the new vertex keeps a neighbor outside the set, the set has at least k vertices.",
+    "For a graph on at least 3 vertices, being 2-connected, having two internally disjoint paths between every pair, having a cycle through every pair of vertices, and having a cycle through every pair of edges are equivalent."
+  ],
+  "choice_index": 0,
+  "response_prompt": "Explain: Dipole local gap.",
+  "response_answer": "Equating connectivity with the minimum of lambda fails for the 3-dipole: lambda(x, y) is 3 while the connectivity is 1.",
+  "self_grade": true
+}

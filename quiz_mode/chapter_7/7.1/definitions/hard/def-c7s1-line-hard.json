@@ -1,0 +1,31 @@
+{
+  "id": "def-c7s1-line-hard",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 26.1",
+  "term": "Line graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "line graph",
+    "vertex for each edge",
+    "share an endpoint"
+  ],
+  "statement": "The line graph L(G) has a vertex for each edge of G, and two of those vertices are adjacent when the edges share an endpoint.",
+  "choices": [
+    "loop | vertex for each edge | share an endpoint",
+    "line graph | vertex for each edge | share an endpoint",
+    "line graph | vertex for each edge | chord",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "The line graph L(G) has a vertex for each edge of G, and two of those vertices are adjacent when the edges share an endpoint.",
+  "self_grade": true
+}

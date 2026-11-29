@@ -1,0 +1,30 @@
+{
+  "id": "def-1.3.29-graphic-medium",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 1.3.29",
+  "term": "Graphic sequence",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A graphic sequence is a list of ____ integers that is the degree sequence of some ____ graph.",
+  "blanks": [
+    "nonnegative",
+    "simple"
+  ],
+  "statement": "A graphic sequence is a list of nonnegative integers that is the degree sequence of some simple graph.",
+  "choices": [
+    "nonnegative | connected",
+    "even | regular",
+    "nonnegative | simple",
+    "positive | complete"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A graphic sequence is a list of ____ integers that is the degree sequence of some ____ graph.",
+  "response_answer": "A graphic sequence is a list of nonnegative integers that is the degree sequence of some simple graph.",
+  "self_grade": true
+}

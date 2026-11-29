@@ -1,0 +1,29 @@
+{
+  "id": "concept-edge-used-once-extreme",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Remark 6.2",
+  "term": "Edge used once",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Edge used once: ____.",
+  "blanks": [
+    "If an edge appears exactly once in a closed walk, the walk contains a cycle through that edge: delete that use, apply Lemma 3.1 to the remaining walk between its endpoints, and put the edge back. A closed even walk need not contain a cycle."
+  ],
+  "statement": "If an edge appears exactly once in a closed walk, the walk contains a cycle through that edge: delete that use, apply Lemma 3.1 to the remaining walk between its endpoints, and put the edge back. A closed even walk need not contain a cycle.",
+  "choices": [
+    "Adjacent vertices are joined by an edge. Connected vertices are joined by a path. Adjacent vertices are connected, and connected vertices need not be adjacent.",
+    "A walk contains a path when the vertices and edges of the path occur in the walk in order, not necessarily as consecutive steps. A u,v-path followed by a v,w-path is a u,w-walk, and that walk need not be a path.",
+    "Adding an edge changes the number of components by 0 or by 1. Deleting an edge changes that number by 0 or by 1 as well.",
+    "If an edge appears exactly once in a closed walk, the walk contains a cycle through that edge: delete that use, apply Lemma 3.1 to the remaining walk between its endpoints, and put the edge back. A closed even walk need not contain a cycle."
+  ],
+  "choice_index": 3,
+  "response_prompt": "Explain: Edge used once.",
+  "response_answer": "If an edge appears exactly once in a closed walk, the walk contains a cycle through that edge: delete that use, apply Lemma 3.1 to the remaining walk between its endpoints, and put the edge back. A closed even walk need not contain a cycle.",
+  "self_grade": true
+}

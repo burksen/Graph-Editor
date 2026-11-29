@@ -1,0 +1,32 @@
+{
+  "id": "def-c6s1-bonds-hard",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Theorem 23.9",
+  "term": "Cycles and bonds",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "a cycle",
+    "a bond of the dual",
+    "number of components of H"
+  ],
+  "statement": "An edge set D of a plane graph is a cycle if and only if the corresponding dual edges form a bond of the dual. With H the spanning subgraph of those edges, the number of components of the dual minus those dual edges is 1 plus the size of D, minus n, plus the number of components of H.",
+  "choices": [
+    "a cycle | a bond of the dual | number of components of H",
+    "digraph | matching | cover",
+    "loop | a bond of the dual | number of components of H",
+    "a cycle | a bond of the dual | chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "An edge set D of a plane graph is a cycle if and only if the corresponding dual edges form a bond of the dual. With H the spanning subgraph of those edges, the number of components of the dual minus those dual edges is 1 plus the size of D, minus n, plus the number of components of H.",
+  "self_grade": true,
+  "formula_id": "formula-c6s1-bonds-hard"
+}

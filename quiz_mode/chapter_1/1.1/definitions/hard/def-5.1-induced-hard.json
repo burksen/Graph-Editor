@@ -1,0 +1,31 @@
+{
+  "id": "def-5.1-induced-hard",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 5.1",
+  "term": "Induced subgraph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "G[____]: the vertices ____, and an edge is kept when both ends lie in ____.",
+  "blanks": [
+    "T",
+    "T",
+    "T"
+  ],
+  "statement": "The subgraph induced by a vertex set T, written G[T], consists of T together with every edge of G that has both endpoints in T.",
+  "choices": [
+    "T | T | T",
+    "e | of e | one component",
+    "V(G) | outside T | T",
+    "S | deleted | G-S"
+  ],
+  "choice_index": 0,
+  "response_prompt": "G[____]: the vertices ____, and an edge is kept when both ends lie in ____.",
+  "response_answer": "The subgraph induced by a vertex set T, written G[T], consists of T together with every edge of G that has both endpoints in T.",
+  "self_grade": true
+}

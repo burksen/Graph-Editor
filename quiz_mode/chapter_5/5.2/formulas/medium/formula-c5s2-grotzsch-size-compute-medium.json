@@ -1,0 +1,32 @@
+{
+  "id": "formula-c5s2-grotzsch-size-compute-medium",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Theorem 21.2",
+  "term": "Grotzsch order",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The Mycielski graph of K2 is the ____, which has 5 vertices and ____.",
+  "blanks": [
+    "5-cycle",
+    "5 edges"
+  ],
+  "statement": "The Mycielski graph of K2 is the 5-cycle, which has 5 vertices and 5 edges.",
+  "choices": [
+    "5-cycle | 5 edges",
+    "loop | 5 edges",
+    "5-cycle | chord",
+    "digraph | matching"
+  ],
+  "choice_index": 0,
+  "response_prompt": "The Mycielski graph of K2 is the ____, which has 5 vertices and ____.",
+  "response_answer": "The Mycielski graph of K2 is the 5-cycle, which has 5 vertices and 5 edges.",
+  "self_grade": true,
+  "definition_id": "def-c5s2-grotzsch-size-medium",
+  "compute": true
+}

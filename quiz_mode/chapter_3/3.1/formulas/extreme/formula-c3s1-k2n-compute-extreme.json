@@ -1,0 +1,31 @@
+{
+  "id": "formula-c3s1-k2n-compute-extreme",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Example 13.3",
+  "term": "Complete matchings",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Complete matchings: ____.",
+  "blanks": [
+    "The complete graph on 4 vertices has 3 perfect matchings."
+  ],
+  "statement": "The complete graph on 4 vertices has 3 perfect matchings.",
+  "choices": [
+    "The complete bipartite graph with 4 vertices in each part has 24 perfect matchings.",
+    "On the 5-cycle the two optimal sizes are 2 and 3.",
+    "The complete graph on 4 vertices has 3 perfect matchings.",
+    "The complete graph on 5 vertices has 0 perfect matchings."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Complete matchings.",
+  "response_answer": "The complete graph on 4 vertices has 3 perfect matchings.",
+  "self_grade": true,
+  "definition_id": "def-c3s1-k2n-extreme",
+  "compute": true
+}

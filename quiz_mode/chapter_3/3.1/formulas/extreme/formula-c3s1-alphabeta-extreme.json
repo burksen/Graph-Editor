@@ -1,0 +1,30 @@
+{
+  "id": "formula-c3s1-alphabeta-extreme",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Lemma 13.31",
+  "term": "Cover complement",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Cover complement: ____.",
+  "blanks": [
+    "The independence number and the vertex-cover number add to the number of vertices."
+  ],
+  "statement": "The independence number and the vertex-cover number add to the number of vertices.",
+  "choices": [
+    "The complete bipartite graph with n vertices in each part has n! perfect matchings.",
+    "The complete graph on 2n vertices has (2n)! / (2^n n!) perfect matchings.",
+    "The independence number and the vertex-cover number add to the number of vertices.",
+    "A complete graph of odd order has no perfect matching, because a matching meets an even number of vertices."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Cover complement.",
+  "response_answer": "The independence number and the vertex-cover number add to the number of vertices.",
+  "self_grade": true,
+  "definition_id": "def-c3s1-alphabeta-extreme"
+}

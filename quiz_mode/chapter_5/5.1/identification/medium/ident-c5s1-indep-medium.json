@@ -1,0 +1,124 @@
+{
+  "id": "ident-c5s1-indep-medium",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Definition 20.1",
+  "term": "Maximum independent set",
+  "prompt": "Find the vertices of the unique maximum independent set.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 0,
+        "y": 200
+      },
+      {
+        "id": "k0",
+        "x": 240,
+        "y": 0
+      },
+      {
+        "id": "k1",
+        "x": 240,
+        "y": 90
+      },
+      {
+        "id": "k2",
+        "x": 240,
+        "y": 180
+      },
+      {
+        "id": "k3",
+        "x": 240,
+        "y": 270
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-k0",
+        "u": "a",
+        "v": "k0"
+      },
+      {
+        "id": "b-k0",
+        "u": "b",
+        "v": "k0"
+      },
+      {
+        "id": "a-k1",
+        "u": "a",
+        "v": "k1"
+      },
+      {
+        "id": "b-k1",
+        "u": "b",
+        "v": "k1"
+      },
+      {
+        "id": "a-k2",
+        "u": "a",
+        "v": "k2"
+      },
+      {
+        "id": "b-k2",
+        "u": "b",
+        "v": "k2"
+      },
+      {
+        "id": "a-k3",
+        "u": "a",
+        "v": "k3"
+      },
+      {
+        "id": "b-k3",
+        "u": "b",
+        "v": "k3"
+      },
+      {
+        "id": "k0-k1",
+        "u": "k0",
+        "v": "k1"
+      },
+      {
+        "id": "k0-k2",
+        "u": "k0",
+        "v": "k2"
+      },
+      {
+        "id": "k0-k3",
+        "u": "k0",
+        "v": "k3"
+      },
+      {
+        "id": "k1-k2",
+        "u": "k1",
+        "v": "k2"
+      },
+      {
+        "id": "k1-k3",
+        "u": "k1",
+        "v": "k3"
+      },
+      {
+        "id": "k2-k3",
+        "u": "k2",
+        "v": "k3"
+      }
+    ]
+  },
+  "correct": [
+    "a",
+    "b"
+  ],
+  "count": 2,
+  "found_limit": 1,
+  "reason": "The two vertices outside the clique are nonadjacent and are adjacent to every clique vertex, so they are the unique maximum independent set."
+}

@@ -1,0 +1,29 @@
+{
+  "id": "concept-bipartite-move-easy",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Theorem 1.3.19",
+  "term": "Bipartite local move",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Each move of a vertex raises the number of ____ edges.",
+  "blanks": [
+    "cross"
+  ],
+  "statement": "From any bipartition, keep the cross edges. If a vertex has fewer than half its edges in that bipartite subgraph, move it to the other part. Each move raises the number of cross edges, so the process stops, and the degree sum then gives at least half the edges. Looplessness gives every edge a second endpoint.",
+  "choices": [
+    "loop",
+    "odd",
+    "cross",
+    "cut"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Each move of a vertex raises the number of ____ edges.",
+  "response_answer": "From any bipartition, keep the cross edges. If a vertex has fewer than half its edges in that bipartite subgraph, move it to the other part. Each move raises the number of cross edges, so the process stops, and the degree sum then gives at least half the edges. Looplessness gives every edge a second endpoint.",
+  "self_grade": true
+}

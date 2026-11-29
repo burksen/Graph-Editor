@@ -1,0 +1,31 @@
+{
+  "id": "formula-c5s3-example-compute-easy",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Example 22.16",
+  "term": "A six-vertex elimination",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Substituting k = 3 into that polynomial ____.",
+  "blanks": [
+    "gives 0"
+  ],
+  "statement": "Substituting k = 3 into that polynomial gives 0.",
+  "choices": [
+    "digraph",
+    "gives 0",
+    "chord",
+    "loop"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Substituting k = 3 into that polynomial ____.",
+  "response_answer": "Substituting k = 3 into that polynomial gives 0.",
+  "self_grade": true,
+  "definition_id": "def-c5s3-example-easy",
+  "compute": true
+}

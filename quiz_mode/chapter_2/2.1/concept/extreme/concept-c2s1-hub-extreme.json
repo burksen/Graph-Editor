@@ -1,0 +1,29 @@
+{
+  "id": "concept-c2s1-hub-extreme",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 8.1",
+  "term": "Complement hub",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Complement hub: ____.",
+  "blanks": [
+    "If the diameter is at least 3, some nonadjacent pair has no common neighbor, and in the complement that pair keeps every distance at most 3."
+  ],
+  "statement": "If the diameter is at least 3, some nonadjacent pair has no common neighbor, and in the complement that pair keeps every distance at most 3.",
+  "choices": [
+    "If the diameter is at least 3, some nonadjacent pair has no common neighbor, and in the complement that pair keeps every distance at most 3.",
+    "Deleting a leaf from an n-vertex tree produces a tree with n - 1 vertices.",
+    "For an n-vertex graph, any two of the properties connected, acyclic, and n - 1 edges imply the third.",
+    "In an acyclic graph, the two endpoints of a maximal nontrivial path are leaves."
+  ],
+  "choice_index": 0,
+  "response_prompt": "Explain: Complement hub.",
+  "response_answer": "If the diameter is at least 3, some nonadjacent pair has no common neighbor, and in the complement that pair keeps every distance at most 3.",
+  "self_grade": true
+}

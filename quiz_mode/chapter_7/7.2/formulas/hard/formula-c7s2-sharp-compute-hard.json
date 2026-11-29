@@ -1,0 +1,33 @@
+{
+  "id": "formula-c7s2-sharp-compute-hard",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Example 27.5",
+  "term": "Sharpness of the degree bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "odd n",
+    "complete bipartite graph",
+    "non-Hamiltonian example"
+  ],
+  "statement": "For odd n, the complete bipartite graph with parts (n minus 1) over 2 and (n plus 1) over 2 is another non-Hamiltonian example.",
+  "choices": [
+    "odd n | complete bipartite graph | chord",
+    "loop | complete bipartite graph | non-Hamiltonian example",
+    "digraph | matching | cover",
+    "odd n | complete bipartite graph | non-Hamiltonian example"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "For odd n, the complete bipartite graph with parts (n minus 1) over 2 and (n plus 1) over 2 is another non-Hamiltonian example.",
+  "self_grade": true,
+  "definition_id": "def-c7s2-sharp-hard",
+  "compute": true
+}

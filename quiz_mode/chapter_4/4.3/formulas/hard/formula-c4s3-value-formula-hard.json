@@ -1,0 +1,32 @@
+{
+  "id": "formula-c4s3-value-formula-hard",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Definition 19.1",
+  "term": "Value formula",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Count flow ____ minus flow ____ at the ____.",
+  "blanks": [
+    "entering the sink",
+    "leaving the sink",
+    "sink"
+  ],
+  "statement": "The value of a flow equals the flow entering the sink minus the flow leaving the sink.",
+  "choices": [
+    "digraph | matching | cover",
+    "loop | leaving the sink | sink",
+    "entering the sink | leaving the sink | sink",
+    "entering the sink | leaving the sink | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Count flow ____ minus flow ____ at the ____.",
+  "response_answer": "The value of a flow equals the flow entering the sink minus the flow leaving the sink.",
+  "self_grade": true,
+  "definition_id": "def-c4s3-value-formula-hard"
+}

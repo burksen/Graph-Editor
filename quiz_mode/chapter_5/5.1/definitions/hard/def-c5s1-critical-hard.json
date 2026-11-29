@@ -1,0 +1,31 @@
+{
+  "id": "def-c5s1-critical-hard",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 20.2",
+  "term": "k-critical",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "k-critical",
+    "chromatic number is k",
+    "proper subgraph"
+  ],
+  "statement": "A graph is k-critical when its chromatic number is k and every proper subgraph has a strictly smaller chromatic number.",
+  "choices": [
+    "k-critical | chromatic number is k | proper subgraph",
+    "digraph | matching | cover",
+    "loop | chromatic number is k | proper subgraph",
+    "k-critical | chromatic number is k | chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "A graph is k-critical when its chromatic number is k and every proper subgraph has a strictly smaller chromatic number.",
+  "self_grade": true
+}

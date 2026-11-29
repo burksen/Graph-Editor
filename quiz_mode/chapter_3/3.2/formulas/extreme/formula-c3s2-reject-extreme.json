@@ -1,0 +1,30 @@
+{
+  "id": "formula-c3s2-reject-extreme",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Lemma 15.18",
+  "term": "Rejections",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Rejections: ____.",
+  "blanks": [
+    "At most n(n - 1) rejections occur in the Gale-Shapley algorithm."
+  ],
+  "statement": "At most n(n - 1) rejections occur in the Gale-Shapley algorithm.",
+  "choices": [
+    "At most n(n - 1) rejections occur in the Gale-Shapley algorithm.",
+    "The Gale-Shapley algorithm stops after at most n^2 - n + 1 rounds.",
+    "For every perfect matching and every weighted cover, the cost of the cover is at least the weight of the matching.",
+    "For an X, Y-bigraph with at least one vertex and at least one edge, repeated augmenting-path search from the empty matching runs in time O(nm)."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the result: Rejections.",
+  "response_answer": "At most n(n - 1) rejections occur in the Gale-Shapley algorithm.",
+  "self_grade": true,
+  "definition_id": "def-c3s2-reject-extreme"
+}

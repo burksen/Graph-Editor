@@ -1,0 +1,31 @@
+{
+  "id": "concept-c4s3-from-menger-hard",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Proposition 19.16",
+  "term": "Flows from Menger",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "For ____, use ____ of each ____.",
+  "blanks": [
+    "rational capacities",
+    "parallel copies",
+    "capacity"
+  ],
+  "statement": "The digraph edge form of Menger's theorem implies the max-flow min-cut theorem for rational capacities, by replacing each edge with as many parallel copies as its capacity.",
+  "choices": [
+    "rational capacities | parallel copies | chord",
+    "rational capacities | parallel copies | capacity",
+    "loop | parallel copies | capacity",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 1,
+  "response_prompt": "For ____, use ____ of each ____.",
+  "response_answer": "The digraph edge form of Menger's theorem implies the max-flow min-cut theorem for rational capacities, by replacing each edge with as many parallel copies as its capacity.",
+  "self_grade": true
+}

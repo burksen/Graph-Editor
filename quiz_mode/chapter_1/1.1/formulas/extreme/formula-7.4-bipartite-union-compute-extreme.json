@@ -1,0 +1,31 @@
+{
+  "id": "formula-7.4-bipartite-union-compute-extreme",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 7.4",
+  "term": "Bipartite union bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Bipartite union bound: ____.",
+  "blanks": [
+    "For k=3, the largest n such that K_n is a union of k bipartite graphs is 8."
+  ],
+  "statement": "For k=3, the largest n such that K_n is a union of k bipartite graphs is 8.",
+  "choices": [
+    "A connected nontrivial graph with 4 odd vertices needs at least 2 trails.",
+    "For a connected nontrivial graph with exactly 2k odd vertices, the minimum number of trails in a decomposition is max{k, 1}.",
+    "For k=3, the largest n such that K_n is a union of k bipartite graphs is 8.",
+    "If k is at least 2, a simple graph with minimum degree at least k has a cycle of length at least k+1."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Bipartite union bound.",
+  "response_answer": "For k=3, the largest n such that K_n is a union of k bipartite graphs is 8.",
+  "self_grade": true,
+  "definition_id": "def-7.4-bipartite-union-extreme",
+  "compute": true
+}

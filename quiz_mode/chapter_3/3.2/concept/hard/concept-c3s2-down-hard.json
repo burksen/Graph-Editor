@@ -1,0 +1,30 @@
+{
+  "id": "concept-c3s2-down-hard",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Lemma 15.18",
+  "term": "Lists move down",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "His proposal moves ____ the list. She is proposed to in every ____ round.",
+  "blanks": [
+    "down",
+    "later"
+  ],
+  "statement": "The woman a man proposes to moves down his list or stays. A woman who receives a proposal receives one in every later round.",
+  "choices": [
+    "loop | later",
+    "digraph | matching",
+    "down | chord",
+    "down | later"
+  ],
+  "choice_index": 3,
+  "response_prompt": "His proposal moves ____ the list. She is proposed to in every ____ round.",
+  "response_answer": "The woman a man proposes to moves down his list or stays. A woman who receives a proposal receives one in every later round.",
+  "self_grade": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "concept-c2s1-exchange-hard",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Proposition 5.5",
+  "term": "Spanning exchange",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Both exchanges of ____ are ____ trees.",
+  "blanks": [
+    "T'",
+    "spanning"
+  ],
+  "statement": "If e lies in spanning tree T but not in spanning tree T', then some edge e' lies in T' but not in T, and both T - e + e' and T' + e - e' are spanning trees.",
+  "choices": [
+    "T' | chord",
+    "digraph | matching",
+    "T' | spanning",
+    "loop | spanning"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Both exchanges of ____ are ____ trees.",
+  "response_answer": "If e lies in spanning tree T but not in spanning tree T', then some edge e' lies in T' but not in T, and both T - e + e' and T' + e - e' are spanning trees.",
+  "self_grade": true
+}

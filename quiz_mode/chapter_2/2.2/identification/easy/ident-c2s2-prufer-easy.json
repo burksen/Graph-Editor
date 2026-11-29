@@ -1,0 +1,59 @@
+{
+  "id": "ident-c2s2-prufer-easy",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Lemma 1.4",
+  "term": "Prufer leaf",
+  "prompt": "Identify a vertex absent from the Prufer code.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 80,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 160,
+        "y": 0
+      },
+      {
+        "id": "d",
+        "x": 240,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "c-d",
+        "u": "c",
+        "v": "d"
+      }
+    ]
+  },
+  "correct": [
+    "a",
+    "d"
+  ],
+  "count": 2,
+  "found_limit": 1,
+  "reason": "The leaves are the vertices that do not appear in the Prufer code. On a path they are the two ends."
+}

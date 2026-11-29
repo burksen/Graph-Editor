@@ -1,0 +1,29 @@
+{
+  "id": "concept-cube-regular-easy",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Example 1.3.8",
+  "term": "Hypercube degree",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Changing one coordinate of a vertex of Q_k produces a ____.",
+  "blanks": [
+    "neighbor"
+  ],
+  "statement": "A neighbor in Q_k is obtained by changing one of the k coordinates, and different coordinates give different neighbors, so Q_k is k-regular.",
+  "choices": [
+    "component",
+    "loop",
+    "neighbor",
+    "copy"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Changing one coordinate of a vertex of Q_k produces a ____.",
+  "response_answer": "A neighbor in Q_k is obtained by changing one of the k coordinates, and different coordinates give different neighbors, so Q_k is k-regular.",
+  "self_grade": true
+}

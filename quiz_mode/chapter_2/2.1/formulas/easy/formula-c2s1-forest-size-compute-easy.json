@@ -1,0 +1,31 @@
+{
+  "id": "formula-c2s1-forest-size-compute-easy",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Theorem 3.1",
+  "term": "Forest size",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A forest on 8 vertices with 3 components has ____ edges.",
+  "blanks": [
+    "5"
+  ],
+  "statement": "A forest on 8 vertices with 3 components has 5 edges.",
+  "choices": [
+    "loop",
+    "5",
+    "digraph",
+    "chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A forest on 8 vertices with 3 components has ____ edges.",
+  "response_answer": "A forest on 8 vertices with 3 components has 5 edges.",
+  "self_grade": true,
+  "definition_id": "def-c2s1-forest-size-easy",
+  "compute": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "formula-c6s1-sum-medium",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Proposition 23.8",
+  "term": "Sum of face lengths",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "In every plane graph the ____ sum to ____.",
+  "blanks": [
+    "face lengths",
+    "twice the number of edges"
+  ],
+  "statement": "In every plane graph the face lengths sum to twice the number of edges.",
+  "choices": [
+    "face lengths | twice the number of edges",
+    "loop | twice the number of edges",
+    "digraph | matching",
+    "face lengths | chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "In every plane graph the ____ sum to ____.",
+  "response_answer": "In every plane graph the face lengths sum to twice the number of edges.",
+  "self_grade": true,
+  "definition_id": "def-c6s1-sum-medium"
+}

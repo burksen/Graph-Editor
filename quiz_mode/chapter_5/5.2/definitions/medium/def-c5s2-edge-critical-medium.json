@@ -1,0 +1,30 @@
+{
+  "id": "def-c5s2-edge-critical-medium",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Remark 21.9",
+  "term": "Critical by edges",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If a graph has ____, then it is ____ exactly when deleting any one edge lowers the chromatic number.",
+  "blanks": [
+    "no isolated vertex",
+    "color-critical"
+  ],
+  "statement": "If a graph has no isolated vertex, then it is color-critical exactly when deleting any one edge lowers the chromatic number.",
+  "choices": [
+    "no isolated vertex | color-critical",
+    "digraph | matching",
+    "no isolated vertex | chord",
+    "loop | color-critical"
+  ],
+  "choice_index": 0,
+  "response_prompt": "If a graph has ____, then it is ____ exactly when deleting any one edge lowers the chromatic number.",
+  "response_answer": "If a graph has no isolated vertex, then it is color-critical exactly when deleting any one edge lowers the chromatic number.",
+  "self_grade": true
+}

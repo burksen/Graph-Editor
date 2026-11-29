@@ -1,0 +1,29 @@
+{
+  "id": "def-c3s2-transversal-extreme",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 15.8",
+  "term": "Transversal",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Transversal: ____.",
+  "blanks": [
+    "A transversal of an n by n matrix is n positions with one in each row and each column."
+  ],
+  "statement": "A transversal of an n by n matrix is n positions with one in each row and each column.",
+  "choices": [
+    "The running time of an algorithm is the greatest number of steps it uses, as a function of the input size. A good algorithm has running time bounded by a polynomial.",
+    "In an X, Y-bigraph the augmenting-path search starts from every unsaturated vertex of X at once and grows a set S in X and a set T in Y.",
+    "A transversal of an n by n matrix is n positions with one in each row and each column.",
+    "The assignment problem asks for a transversal of maximum sum, which is a perfect matching of maximum weight in the complete bipartite graph."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Transversal.",
+  "response_answer": "A transversal of an n by n matrix is n positions with one in each row and each column.",
+  "self_grade": true
+}

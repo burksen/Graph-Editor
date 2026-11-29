@@ -1,0 +1,29 @@
+{
+  "id": "concept-c3s1-weak-easy",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Lemma 13.23",
+  "term": "Weak duality",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If M is a matching and ____ is a vertex cover, then the size of M is at most the size of Q. Equal sizes mean both are optimal.",
+  "blanks": [
+    "Q"
+  ],
+  "statement": "If M is a matching and Q is a vertex cover, then the size of M is at most the size of Q. Equal sizes mean both are optimal.",
+  "choices": [
+    "Q",
+    "chord",
+    "loop",
+    "digraph"
+  ],
+  "choice_index": 0,
+  "response_prompt": "If M is a matching and ____ is a vertex cover, then the size of M is at most the size of Q. Equal sizes mean both are optimal.",
+  "response_answer": "If M is a matching and Q is a vertex cover, then the size of M is at most the size of Q. Equal sizes mean both are optimal.",
+  "self_grade": true
+}

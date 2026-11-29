@@ -1,0 +1,30 @@
+{
+  "id": "def-c2s2-graceful-hard",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 5.4",
+  "term": "Graceful labeling",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Labels are ____ integers, using each difference once up to the ____.",
+  "blanks": [
+    "distinct",
+    "m edges"
+  ],
+  "statement": "A graceful labeling of a graph with m edges gives the vertices distinct integers from 0 through m so that the absolute edge differences are exactly the integers from 1 through m.",
+  "choices": [
+    "distinct | m edges",
+    "distinct | chord",
+    "digraph | matching",
+    "loop | m edges"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Labels are ____ integers, using each difference once up to the ____.",
+  "response_answer": "A graceful labeling of a graph with m edges gives the vertices distinct integers from 0 through m so that the absolute edge differences are exactly the integers from 1 through m.",
+  "self_grade": true
+}

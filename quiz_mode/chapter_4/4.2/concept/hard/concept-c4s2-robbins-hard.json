@@ -1,0 +1,31 @@
+{
+  "id": "concept-c4s2-robbins-hard",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Theorem 18.15",
+  "term": "Robbins",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ exists exactly for a ____ graph, by directing a ____.",
+  "blanks": [
+    "strong orientation",
+    "2-edge-connected",
+    "closed-ear decomposition"
+  ],
+  "statement": "A graph has a strong orientation exactly when it is 2-edge-connected, and the orientation algorithm directs a closed-ear decomposition.",
+  "choices": [
+    "strong orientation | 2-edge-connected | chord",
+    "strong orientation | 2-edge-connected | closed-ear decomposition",
+    "loop | 2-edge-connected | closed-ear decomposition",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A ____ exists exactly for a ____ graph, by directing a ____.",
+  "response_answer": "A graph has a strong orientation exactly when it is 2-edge-connected, and the orientation algorithm directs a closed-ear decomposition.",
+  "self_grade": true
+}

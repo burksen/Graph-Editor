@@ -1,0 +1,30 @@
+{
+  "id": "concept-c2s2-rotate-hard",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Theorem 5.7",
+  "term": "Rosa rotation",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Rotate a ____ tree through a group of order ____.",
+  "blanks": [
+    "graceful",
+    "2m + 1"
+  ],
+  "statement": "Rosa's proof places the complete graph on the cyclic group of order 2m + 1 and rotates the graceful tree through every group element.",
+  "choices": [
+    "graceful | 2m + 1",
+    "digraph | matching",
+    "graceful | chord",
+    "loop | 2m + 1"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Rotate a ____ tree through a group of order ____.",
+  "response_answer": "Rosa's proof places the complete graph on the cyclic group of order 2m + 1 and rotates the graceful tree through every group element.",
+  "self_grade": true
+}

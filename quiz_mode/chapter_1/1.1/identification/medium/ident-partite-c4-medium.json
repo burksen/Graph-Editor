@@ -1,0 +1,64 @@
+{
+  "id": "ident-partite-c4-medium",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Definition 6.3",
+  "term": "Partite set",
+  "prompt": "Partite set of a.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 80,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 80,
+        "y": 80
+      },
+      {
+        "id": "d",
+        "x": 0,
+        "y": 80
+      }
+    ],
+    "edges": [
+      {
+        "id": "ab",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "bc",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "cd",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "da",
+        "u": "d",
+        "v": "a"
+      }
+    ]
+  },
+  "correct": [
+    "a",
+    "c"
+  ],
+  "count": 2,
+  "found_limit": 1,
+  "reason": "The 4-cycle is bipartite. The partite set of a is {a,c}; b and d form the other set."
+}

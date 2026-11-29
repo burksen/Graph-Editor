@@ -1,0 +1,29 @@
+{
+  "id": "def-c7s2-cycle-extreme",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 27.1",
+  "term": "Hamiltonian cycle",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A Hamiltonian cycle is a spanning cycle, and a graph that has one is Hamiltonian."
+  ],
+  "statement": "A Hamiltonian cycle is a spanning cycle, and a graph that has one is Hamiltonian.",
+  "choices": [
+    "A graph is closed when it equals its Hamiltonian closure.",
+    "A Hamiltonian cycle is a spanning cycle, and a graph that has one is Hamiltonian.",
+    "A Hamiltonian path is a spanning path through every vertex.",
+    "The closure C(G) is obtained by repeatedly adding an edge between nonadjacent vertices whose current degrees sum to at least n, until no such pair remains."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Hamiltonian cycle.",
+  "response_answer": "A Hamiltonian cycle is a spanning cycle, and a graph that has one is Hamiltonian.",
+  "self_grade": true
+}

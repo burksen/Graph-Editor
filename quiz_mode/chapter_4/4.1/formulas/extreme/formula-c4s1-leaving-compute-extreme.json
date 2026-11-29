@@ -1,0 +1,31 @@
+{
+  "id": "formula-c4s1-leaving-compute-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Proposition 17.22",
+  "term": "Edges leaving a set",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Edges leaving a set: ____.",
+  "blanks": [
+    "If a set S has degree sum 10 and contains 3 edges, then 4 edges leave S."
+  ],
+  "statement": "If a set S has degree sum 10 and contains 3 edges, then 4 edges leave S.",
+  "choices": [
+    "The complete graph on 5 vertices has connectivity 4.",
+    "If a set S has degree sum 10 and contains 3 edges, then 4 edges leave S.",
+    "A graph on 6 vertices has connectivity at most 5, and if it has two nonadjacent vertices then its connectivity is at most 4.",
+    "The complete bipartite graph K3,3 has connectivity 3, so it is 3-connected and not 4-connected."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the result: Edges leaving a set.",
+  "response_answer": "If a set S has degree sum 10 and contains 3 edges, then 4 edges leave S.",
+  "self_grade": true,
+  "definition_id": "def-c4s1-leaving-extreme",
+  "compute": true
+}

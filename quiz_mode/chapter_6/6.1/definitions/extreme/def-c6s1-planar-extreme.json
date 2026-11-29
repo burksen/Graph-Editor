@@ -1,0 +1,29 @@
+{
+  "id": "def-c6s1-planar-extreme",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 23.1",
+  "term": "Planar graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A graph is planar when it has a drawing without crossings, and that drawing is a planar embedding."
+  ],
+  "statement": "A graph is planar when it has a drawing without crossings, and that drawing is a planar embedding.",
+  "choices": [
+    "A graph is planar when it has a drawing without crossings, and that drawing is a planar embedding.",
+    "A drawing assigns distinct points to the vertices and a polygonal curve to each edge.",
+    "A crossing is a point common to two edges that is not a common endpoint.",
+    "A curve is the image of a continuous map from the unit interval into the plane. A polygonal curve is made of finitely many line segments."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Planar graph.",
+  "response_answer": "A graph is planar when it has a drawing without crossings, and that drawing is a planar embedding.",
+  "self_grade": true
+}

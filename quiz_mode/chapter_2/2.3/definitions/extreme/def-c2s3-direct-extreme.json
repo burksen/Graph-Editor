@@ -1,0 +1,29 @@
+{
+  "id": "def-c2s3-direct-extreme",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 2.1",
+  "term": "S-direct path",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "S-direct path: ____.",
+  "blanks": [
+    "An S-direct path meets S in every vertex except its end."
+  ],
+  "statement": "An S-direct path meets S in every vertex except its end.",
+  "choices": [
+    "From the shortest-path section on, every weight is nonnegative. The distance is the least length of a path, or infinite if none exists, and the distance from a vertex to itself is 0.",
+    "A minimum spanning tree of a connected weighted graph is a spanning tree whose total weight is least.",
+    "Kruskal's algorithm sorts edges into nondecreasing order of weight and accepts the next edge exactly when its endpoints lie in different components.",
+    "An S-direct path meets S in every vertex except its end."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: S-direct path.",
+  "response_answer": "An S-direct path meets S in every vertex except its end.",
+  "self_grade": true
+}

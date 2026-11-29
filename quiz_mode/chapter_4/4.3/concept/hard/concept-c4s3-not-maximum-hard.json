@@ -1,0 +1,31 @@
+{
+  "id": "concept-c4s3-not-maximum-hard",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Example 19.2",
+  "term": "Maximal is not maximum",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "It is ____, yet another flow has ____, so compare each ____.",
+  "blanks": [
+    "maximal",
+    "value 2",
+    "feasible flow"
+  ],
+  "statement": "A feasible flow can be maximal without being a maximum flow: the lecture flow of value 1 has that property, and another feasible flow has value 2.",
+  "choices": [
+    "digraph | matching | cover",
+    "maximal | value 2 | chord",
+    "loop | value 2 | feasible flow",
+    "maximal | value 2 | feasible flow"
+  ],
+  "choice_index": 3,
+  "response_prompt": "It is ____, yet another flow has ____, so compare each ____.",
+  "response_answer": "A feasible flow can be maximal without being a maximum flow: the lecture flow of value 1 has that property, and another feasible flow has value 2.",
+  "self_grade": true
+}

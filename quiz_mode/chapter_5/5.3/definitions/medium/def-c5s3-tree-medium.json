@@ -1,0 +1,31 @@
+{
+  "id": "def-c5s3-tree-medium",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Proposition 22.3",
+  "term": "Trees",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ on n vertices, with n at least 1, has chi(T; k) = k(k - 1) to the power ____.",
+  "blanks": [
+    "tree",
+    "n - 1"
+  ],
+  "statement": "A tree on n vertices, with n at least 1, has chi(T; k) = k(k - 1) to the power n - 1.",
+  "choices": [
+    "digraph | matching",
+    "tree | n - 1",
+    "loop | n - 1",
+    "tree | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A ____ on n vertices, with n at least 1, has chi(T; k) = k(k - 1) to the power ____.",
+  "response_answer": "A tree on n vertices, with n at least 1, has chi(T; k) = k(k - 1) to the power n - 1.",
+  "self_grade": true,
+  "formula_id": "formula-c5s3-tree-medium"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "concept-c5s1-multi-hard",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Pitfall 20.23",
+  "term": "Brooks for multigraphs",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "simple graphs",
+    "chromatic number",
+    "underlying simple graph"
+  ],
+  "statement": "Brooks' theorem is stated for simple graphs, and the loopless multigraph case follows because the chromatic number equals that of the underlying simple graph while the maximum degree does not fall.",
+  "choices": [
+    "simple graphs | chromatic number | chord",
+    "simple graphs | chromatic number | underlying simple graph",
+    "digraph | matching | cover",
+    "loop | chromatic number | underlying simple graph"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "Brooks' theorem is stated for simple graphs, and the loopless multigraph case follows because the chromatic number equals that of the underlying simple graph while the maximum degree does not fall.",
+  "self_grade": true
+}

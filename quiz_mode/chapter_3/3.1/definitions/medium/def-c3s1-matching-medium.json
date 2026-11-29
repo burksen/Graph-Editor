@@ -1,0 +1,30 @@
+{
+  "id": "def-c3s1-matching-medium",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 13.1",
+  "term": "Matching",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A matching is a set of ____ edges, no two of which share an ____.",
+  "blanks": [
+    "non-loop",
+    "endpoint"
+  ],
+  "statement": "A matching is a set of non-loop edges, no two of which share an endpoint.",
+  "choices": [
+    "loop | endpoint",
+    "digraph | matching",
+    "non-loop | chord",
+    "non-loop | endpoint"
+  ],
+  "choice_index": 3,
+  "response_prompt": "A matching is a set of ____ edges, no two of which share an ____.",
+  "response_answer": "A matching is a set of non-loop edges, no two of which share an endpoint.",
+  "self_grade": true
+}

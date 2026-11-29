@@ -1,0 +1,30 @@
+{
+  "id": "def-c5s1-grv-extreme",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Theorem 20.19",
+  "term": "Gallai-Roy-Vitaver",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "If D is an orientation of a loopless graph G, then the chromatic number of G is at most 1 plus ell(D), and some orientation attains equality."
+  ],
+  "statement": "If D is an orientation of a loopless graph G, then the chromatic number of G is at most 1 plus ell(D), and some orientation attains equality.",
+  "choices": [
+    "If D is an orientation of a loopless graph G, then the chromatic number of G is at most 1 plus ell(D), and some orientation attains equality.",
+    "A graph is k-colorable when it has a proper k-coloring, and the chromatic number chi(G) is the least such k.",
+    "A coloring is proper when adjacent vertices receive different colors.",
+    "A k-coloring is a map from the vertices to a set of k colors, and the vertices of one color form a color class."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Gallai-Roy-Vitaver.",
+  "response_answer": "If D is an orientation of a loopless graph G, then the chromatic number of G is at most 1 plus ell(D), and some orientation attains equality.",
+  "self_grade": true,
+  "formula_id": "formula-c5s1-grv-extreme"
+}

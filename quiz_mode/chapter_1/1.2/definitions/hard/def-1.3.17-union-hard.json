@@ -1,0 +1,31 @@
+{
+  "id": "def-1.3.17-union-hard",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 1.3.17",
+  "term": "Disjoint union",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ union of graphs with disjoint ____ sets is written ____.",
+  "blanks": [
+    "disjoint",
+    "vertex",
+    "G+H"
+  ],
+  "statement": "The disjoint union of graphs G and H with disjoint vertex sets is written G+H.",
+  "choices": [
+    "disjoint | edge | G join H",
+    "ordinary | edge | mG",
+    "connected | vertex | G-H",
+    "disjoint | vertex | G+H"
+  ],
+  "choice_index": 3,
+  "response_prompt": "____ union of graphs with disjoint ____ sets is written ____.",
+  "response_answer": "The disjoint union of graphs G and H with disjoint vertex sets is written G+H.",
+  "self_grade": true
+}

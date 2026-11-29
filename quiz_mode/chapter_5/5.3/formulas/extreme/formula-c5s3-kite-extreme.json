@@ -1,0 +1,30 @@
+{
+  "id": "formula-c5s3-kite-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Example 22.13",
+  "term": "The kite",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The graph K4 minus one edge has chromatic polynomial k(k - 1)(k - 2) squared."
+  ],
+  "statement": "The graph K4 minus one edge has chromatic polynomial k(k - 1)(k - 2) squared.",
+  "choices": [
+    "chi(G; k) equals the sum over r of p_r(G) times the falling factorial k_(r).",
+    "The graph K4 minus one edge has chromatic polynomial k(k - 1)(k - 2) squared.",
+    "A tree on n vertices, with n at least 1, has chi(T; k) = k(k - 1) to the power n - 1.",
+    "The edgeless graph on n vertices has chi(G; k) = k to the n, and the complete graph on n vertices has chi(G; k) = k_(n)."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the result: The kite.",
+  "response_answer": "The graph K4 minus one edge has chromatic polynomial k(k - 1)(k - 2) squared.",
+  "self_grade": true,
+  "definition_id": "def-c5s3-kite-extreme"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "def-1.3.21-gap-extreme",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Remark 1.3.21",
+  "term": "Odd-cycle gap",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Odd-cycle gap: ____.",
+  "blanks": [
+    "In a graph G, the maximum number of edges in a bipartite subgraph is e(G) minus the minimum number of edges that meet every odd cycle."
+  ],
+  "statement": "In a graph G, the maximum number of edges in a bipartite subgraph is e(G) minus the minimum number of edges that meet every odd cycle.",
+  "choices": [
+    "The minimum number of edges in a connected graph with n vertices is n-1.",
+    "Nonnegative integers are the degrees of some graph if and only if their sum is even. Loops are allowed.",
+    "In a graph G, the maximum number of edges in a bipartite subgraph is e(G) minus the minimum number of edges that meet every odd cycle.",
+    "The maximum number of edges in an n-vertex triangle-free simple graph is floor(n^2/4)."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Odd-cycle gap.",
+  "response_answer": "In a graph G, the maximum number of edges in a bipartite subgraph is e(G) minus the minimum number of edges that meet every odd cycle.",
+  "self_grade": true,
+  "formula_id": "formula-1.3.21-gap-extreme"
+}

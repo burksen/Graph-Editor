@@ -1,0 +1,29 @@
+{
+  "id": "concept-c3s2-coverback-easy",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Lemma 15.1",
+  "term": "Returned cover",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If the search returns no path, the set it returns is a vertex ____ of the same size as the current matching.",
+  "blanks": [
+    "cover"
+  ],
+  "statement": "If the search returns no path, the set it returns is a vertex cover of the same size as the current matching.",
+  "choices": [
+    "loop",
+    "digraph",
+    "cover",
+    "chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "If the search returns no path, the set it returns is a vertex ____ of the same size as the current matching.",
+  "response_answer": "If the search returns no path, the set it returns is a vertex cover of the same size as the current matching.",
+  "self_grade": true
+}

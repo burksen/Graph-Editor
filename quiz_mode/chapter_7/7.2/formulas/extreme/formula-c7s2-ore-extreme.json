@@ -1,0 +1,30 @@
+{
+  "id": "formula-c7s2-ore-extreme",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Lemma 27.7",
+  "term": "Ore's lemma",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "If u and v are nonadjacent and the sum of their degrees is at least n, then G is Hamiltonian if and only if G plus the edge uv is Hamiltonian. The sets S and T of path indices then meet."
+  ],
+  "statement": "If u and v are nonadjacent and the sum of their degrees is at least n, then G is Hamiltonian if and only if G plus the edge uv is Hamiltonian. The sets S and T of path indices then meet.",
+  "choices": [
+    "A Hamiltonian graph on at least 3 vertices is 2-connected. A Hamiltonian bipartite graph has its two parts of equal size.",
+    "If G is Hamiltonian, then for every nonempty set S of vertices the graph G minus S has at most as many components as the size of S.",
+    "If u and v are nonadjacent and the sum of their degrees is at least n, then G is Hamiltonian if and only if G plus the edge uv is Hamiltonian. The sets S and T of path indices then meet.",
+    "A bipartite graph with two parts of size 10 can fail the component condition at a set of two vertices and therefore is not Hamiltonian. The Petersen graph meets the condition and is non-Hamiltonian as well."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Ore's lemma.",
+  "response_answer": "If u and v are nonadjacent and the sum of their degrees is at least n, then G is Hamiltonian if and only if G plus the edge uv is Hamiltonian. The sets S and T of path indices then meet.",
+  "self_grade": true,
+  "definition_id": "def-c7s2-ore-extreme"
+}

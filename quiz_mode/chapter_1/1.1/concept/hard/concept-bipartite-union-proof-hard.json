@@ -1,0 +1,31 @@
+{
+  "id": "concept-bipartite-union-proof-hard",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Theorem 7.4",
+  "term": "Bipartite union proof",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Induction on ____. Each part has at most ____ vertices. Crossing edges form one ____.",
+  "blanks": [
+    "k",
+    "2^(k-1)",
+    "biclique"
+  ],
+  "statement": "Both directions of Theorem 7.4 are proved by induction on k. A bipartition X,Y of the last bipartite graph makes each of X and Y induce a union of k-1 bipartite graphs, so each has at most 2^(k-1) vertices. In the other direction the edges inside two such sets are covered by k-1 bipartite graphs, and the edges between the sets form one biclique.",
+  "choices": [
+    "k | 2^(k-1) | biclique",
+    "m | 2^k | component",
+    "k | k-1 | path",
+    "n | 2^k | cycle"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Induction on ____. Each part has at most ____ vertices. Crossing edges form one ____.",
+  "response_answer": "Both directions of Theorem 7.4 are proved by induction on k. A bipartition X,Y of the last bipartite graph makes each of X and Y induce a union of k-1 bipartite graphs, so each has at most 2^(k-1) vertices. In the other direction the edges inside two such sets are covered by k-1 bipartite graphs, and the edges between the sets form one biclique.",
+  "self_grade": true
+}

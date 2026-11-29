@@ -1,0 +1,29 @@
+{
+  "id": "def-c2s3-direct-easy",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 2.1",
+  "term": "S-direct path",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "An S-direct path meets S in every vertex except its ____.",
+  "blanks": [
+    "end"
+  ],
+  "statement": "An S-direct path meets S in every vertex except its end.",
+  "choices": [
+    "digraph",
+    "end",
+    "chord",
+    "loop"
+  ],
+  "choice_index": 1,
+  "response_prompt": "An S-direct path meets S in every vertex except its ____.",
+  "response_answer": "An S-direct path meets S in every vertex except its end.",
+  "self_grade": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "formula-c3s2-runtime-extreme",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Proposition 15.5",
+  "term": "Bipartite time",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Bipartite time: ____.",
+  "blanks": [
+    "For an X, Y-bigraph with at least one vertex and at least one edge, repeated augmenting-path search from the empty matching runs in time O(nm)."
+  ],
+  "statement": "For an X, Y-bigraph with at least one vertex and at least one edge, repeated augmenting-path search from the empty matching runs in time O(nm).",
+  "choices": [
+    "The Gale-Shapley algorithm stops after at most n^2 - n + 1 rounds.",
+    "At most n(n - 1) rejections occur in the Gale-Shapley algorithm.",
+    "For an X, Y-bigraph with at least one vertex and at least one edge, repeated augmenting-path search from the empty matching runs in time O(nm).",
+    "For every perfect matching and every weighted cover, the cost of the cover is at least the weight of the matching."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Bipartite time.",
+  "response_answer": "For an X, Y-bigraph with at least one vertex and at least one edge, repeated augmenting-path search from the empty matching runs in time O(nm).",
+  "self_grade": true,
+  "definition_id": "def-c3s2-runtime-extreme",
+  "cited": "The count asks for at least one edge. A faster algorithm is left in an omitted section."
+}

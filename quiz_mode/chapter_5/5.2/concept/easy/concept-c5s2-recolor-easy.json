@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s2-recolor-easy",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Pitfall 21.3",
+  "term": "Mycielski recoloring",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If a k-coloring of the Mycielski graph uses color k only at the apex, those original vertices are recolored with the color of their copies, and no triangle contains the apex because its ____.",
+  "blanks": [
+    "neighborhood is independent"
+  ],
+  "statement": "If a k-coloring of the Mycielski graph uses color k only at the apex, those original vertices are recolored with the color of their copies, and no triangle contains the apex because its neighborhood is independent.",
+  "choices": [
+    "loop",
+    "neighborhood is independent",
+    "digraph",
+    "chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "If a k-coloring of the Mycielski graph uses color k only at the apex, those original vertices are recolored with the color of their copies, and no triangle contains the apex because its ____.",
+  "response_answer": "If a k-coloring of the Mycielski graph uses color k only at the apex, those original vertices are recolored with the color of their copies, and no triangle contains the apex because its neighborhood is independent.",
+  "self_grade": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "concept-c6s1-induction-hard",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Proposition 23.15",
+  "term": "Outerplanar induction",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "cut-vertex",
+    "a chord",
+    "two smaller outerplanar graphs"
+  ],
+  "statement": "The outerplanar degree proof splits a cut-vertex into lobes, and in the 2-connected case a chord splits the outer cycle into two smaller outerplanar graphs.",
+  "choices": [
+    "cut-vertex | a chord | chord",
+    "digraph | matching | cover",
+    "loop | a chord | two smaller outerplanar graphs",
+    "cut-vertex | a chord | two smaller outerplanar graphs"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "The outerplanar degree proof splits a cut-vertex into lobes, and in the 2-connected case a chord splits the outer cycle into two smaller outerplanar graphs.",
+  "self_grade": true
+}

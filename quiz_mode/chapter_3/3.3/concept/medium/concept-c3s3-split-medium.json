@@ -1,0 +1,30 @@
+{
+  "id": "concept-c3s3-split-medium",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Theorem 16.13",
+  "term": "Split vertices",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Replacing each vertex by an in-copy and an out-copy turns the oriented graph into a k-regular ____ graph, whose 1-factor returns a ____ of the original graph.",
+  "blanks": [
+    "bipartite",
+    "2-factor"
+  ],
+  "statement": "Replacing each vertex by an in-copy and an out-copy turns the oriented graph into a k-regular bipartite graph, whose 1-factor returns a 2-factor of the original graph.",
+  "choices": [
+    "bipartite | chord",
+    "bipartite | 2-factor",
+    "digraph | matching",
+    "loop | 2-factor"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Replacing each vertex by an in-copy and an out-copy turns the oriented graph into a k-regular ____ graph, whose 1-factor returns a ____ of the original graph.",
+  "response_answer": "Replacing each vertex by an in-copy and an out-copy turns the oriented graph into a k-regular bipartite graph, whose 1-factor returns a 2-factor of the original graph.",
+  "self_grade": true
+}

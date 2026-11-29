@@ -1,0 +1,31 @@
+{
+  "id": "formula-c2s3-ecc-compute-extreme",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 2.10",
+  "term": "Search eccentricity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Search eccentricity: ____.",
+  "blanks": [
+    "On the path of 5 vertices, breadth-first search from an endpoint records eccentricity 4."
+  ],
+  "statement": "On the path of 5 vertices, breadth-first search from an endpoint records eccentricity 4.",
+  "choices": [
+    "On the path of 5 vertices, breadth-first search from an endpoint records eccentricity 4.",
+    "Total weight 10 and two odd vertices at distance 4 give a shortest postman tour of length 14.",
+    "On 6 vertices, Kruskal's algorithm returns a tree with 5 edges.",
+    "With those negative weights, the true distance from u to a is 1."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the result: Search eccentricity.",
+  "response_answer": "On the path of 5 vertices, breadth-first search from an endpoint records eccentricity 4.",
+  "self_grade": true,
+  "definition_id": "def-c2s3-ecc-extreme",
+  "compute": true
+}

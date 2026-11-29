@@ -1,0 +1,30 @@
+{
+  "id": "concept-c2s2-gracecon-easy",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Conjecture 5.5",
+  "term": "Graceful Tree Conjecture",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The Graceful Tree Conjecture says that every tree has a graceful labeling. These notes state it as a ____.",
+  "blanks": [
+    "conjecture"
+  ],
+  "statement": "The Graceful Tree Conjecture says that every tree has a graceful labeling. These notes state it as a conjecture.",
+  "choices": [
+    "digraph",
+    "loop",
+    "conjecture",
+    "chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "The Graceful Tree Conjecture says that every tree has a graceful labeling. These notes state it as a ____.",
+  "response_answer": "The Graceful Tree Conjecture says that every tree has a graceful labeling. These notes state it as a conjecture.",
+  "self_grade": true,
+  "cited": "Graceful Tree Conjecture of Kotzig and Ringel. Not proved in these notes."
+}

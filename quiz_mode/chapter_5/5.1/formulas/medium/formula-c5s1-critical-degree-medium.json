@@ -1,0 +1,31 @@
+{
+  "id": "formula-c5s1-critical-degree-medium",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Lemma 20.17",
+  "term": "Critical minimum degree",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Every ____ graph has minimum degree at least ____.",
+  "blanks": [
+    "k-critical",
+    "k - 1"
+  ],
+  "statement": "Every k-critical graph has minimum degree at least k - 1.",
+  "choices": [
+    "k-critical | k - 1",
+    "digraph | matching",
+    "loop | k - 1",
+    "k-critical | chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Every ____ graph has minimum degree at least ____.",
+  "response_answer": "Every k-critical graph has minimum degree at least k - 1.",
+  "self_grade": true,
+  "definition_id": "def-c5s1-critical-degree-medium"
+}

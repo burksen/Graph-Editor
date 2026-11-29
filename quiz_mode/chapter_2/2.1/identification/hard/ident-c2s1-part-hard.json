@@ -1,0 +1,101 @@
+{
+  "id": "ident-c2s1-part-hard",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "identification",
+  "difficulty": "hard",
+  "source": "Example 1.2",
+  "term": "Partite set",
+  "prompt": "Partite set.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "o",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "a",
+        "x": -240,
+        "y": 140
+      },
+      {
+        "id": "b",
+        "x": -160,
+        "y": 140
+      },
+      {
+        "id": "c",
+        "x": -80,
+        "y": 140
+      },
+      {
+        "id": "d",
+        "x": 0,
+        "y": 140
+      },
+      {
+        "id": "e",
+        "x": 80,
+        "y": 140
+      },
+      {
+        "id": "f",
+        "x": 160,
+        "y": 140
+      },
+      {
+        "id": "g",
+        "x": 240,
+        "y": 140
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-o",
+        "u": "o",
+        "v": "a"
+      },
+      {
+        "id": "b-o",
+        "u": "o",
+        "v": "b"
+      },
+      {
+        "id": "c-o",
+        "u": "o",
+        "v": "c"
+      },
+      {
+        "id": "d-o",
+        "u": "o",
+        "v": "d"
+      },
+      {
+        "id": "e-o",
+        "u": "o",
+        "v": "e"
+      },
+      {
+        "id": "f-o",
+        "u": "o",
+        "v": "f"
+      },
+      {
+        "id": "g-o",
+        "u": "o",
+        "v": "g"
+      }
+    ]
+  },
+  "correct": [
+    "o"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "A star is bipartite. The marked centre is a part by itself.",
+  "marked": [
+    "o"
+  ]
+}

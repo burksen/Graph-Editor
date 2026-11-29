@@ -1,0 +1,30 @@
+{
+  "id": "concept-extremal-path-medium",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Proposition 9.1",
+  "term": "Extremal path",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "An endpoint of a ____ path has all its neighbors on the path, so minimum degree k forces length at least ____.",
+  "blanks": [
+    "maximal",
+    "k"
+  ],
+  "statement": "Because a maximal path does not extend, every neighbor of an endpoint lies on the path. Minimum degree at least k therefore forces a path of length at least k, and when k is at least 2 the farthest neighbor closes a cycle of length at least k+1.",
+  "choices": [
+    "shortest | 2",
+    "maximum | k+1",
+    "maximal | k",
+    "closed | k-1"
+  ],
+  "choice_index": 2,
+  "response_prompt": "An endpoint of a ____ path has all its neighbors on the path, so minimum degree k forces length at least ____.",
+  "response_answer": "Because a maximal path does not extend, every neighbor of an endpoint lies on the path. Minimum degree at least k therefore forces a path of length at least k, and when k is at least 2 the farthest neighbor closes a cycle of length at least k+1.",
+  "self_grade": true
+}

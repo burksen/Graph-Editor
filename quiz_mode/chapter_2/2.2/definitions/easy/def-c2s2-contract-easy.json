@@ -1,0 +1,29 @@
+{
+  "id": "def-c2s2-contract-easy",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 3.2",
+  "term": "Contraction",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Contracting an edge that joins two distinct vertices deletes that edge and replaces its ends by one new vertex. An edge parallel to the contracted edge becomes a ____.",
+  "blanks": [
+    "loop"
+  ],
+  "statement": "Contracting an edge that joins two distinct vertices deletes that edge and replaces its ends by one new vertex. An edge parallel to the contracted edge becomes a loop.",
+  "choices": [
+    "matching",
+    "chord",
+    "loop",
+    "digraph"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Contracting an edge that joins two distinct vertices deletes that edge and replaces its ends by one new vertex. An edge parallel to the contracted edge becomes a ____.",
+  "response_answer": "Contracting an edge that joins two distinct vertices deletes that edge and replaces its ends by one new vertex. An edge parallel to the contracted edge becomes a loop.",
+  "self_grade": true
+}

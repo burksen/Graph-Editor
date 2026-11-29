@@ -1,0 +1,30 @@
+{
+  "id": "formula-c5s2-grotzsch-size-extreme",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 21.2",
+  "term": "Grotzsch order",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The Grotzsch graph has 11 vertices and 20 edges."
+  ],
+  "statement": "The Grotzsch graph has 11 vertices and 20 edges.",
+  "choices": [
+    "Every k-chromatic graph has at least k(k - 1)/2 edges, with equality for Kk plus isolated vertices.",
+    "Among r-colorable simple graphs on n vertices, the Turan graph is the unique graph with the most edges.",
+    "The Grotzsch graph has 11 vertices and 20 edges.",
+    "If G is a k-chromatic triangle-free simple graph, then the Mycielski graph G' is (k + 1)-chromatic, still has no triangle, and has 2n(G) + 1 vertices."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Grotzsch order.",
+  "response_answer": "The Grotzsch graph has 11 vertices and 20 edges.",
+  "self_grade": true,
+  "definition_id": "def-c5s2-grotzsch-size-extreme"
+}

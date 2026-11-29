@@ -1,0 +1,29 @@
+{
+  "id": "concept-union-components-extreme",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Example 1.3.18",
+  "term": "Disjoint union components",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Disjoint union components: ____.",
+  "blanks": [
+    "If G and H are connected, the components of G+H are G and H. The graph of Example 1.3.16 is K_floor(n/2)+K_ceil(n/2). The graph mK_2 is m pairwise disjoint edges."
+  ],
+  "statement": "If G and H are connected, the components of G+H are G and H. The graph of Example 1.3.16 is K_floor(n/2)+K_ceil(n/2). The graph mK_2 is m pairwise disjoint edges.",
+  "choices": [
+    "If G and H are connected, the components of G+H are G and H. The graph of Example 1.3.16 is K_floor(n/2)+K_ceil(n/2). The graph mK_2 is m pairwise disjoint edges.",
+    "The average of a nonempty finite list lies between its minimum and its maximum. The degrees form such a list, so delta(G) is at most the average degree and the average degree is at most Delta(G).",
+    "The degree sum is even, even degrees contribute even amounts, and the number of odd summands is even. An odd regular degree on every vertex forces even order.",
+    "Each edge contributes 2 to the degree sum. A non-loop contributes 1 at each end. A loop contributes 2 at its one vertex."
+  ],
+  "choice_index": 0,
+  "response_prompt": "Explain: Disjoint union components.",
+  "response_answer": "If G and H are connected, the components of G+H are G and H. The graph of Example 1.3.16 is K_floor(n/2)+K_ceil(n/2). The graph mK_2 is m pairwise disjoint edges.",
+  "self_grade": true
+}

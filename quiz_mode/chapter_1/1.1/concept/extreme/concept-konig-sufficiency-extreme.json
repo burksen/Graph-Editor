@@ -1,0 +1,29 @@
+{
+  "id": "concept-konig-sufficiency-extreme",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 6.4",
+  "term": "König sufficiency",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "König sufficiency: ____.",
+  "blanks": [
+    "If a component has no odd cycle, fix u and let f(v) be the length of a shortest u,v-path. The even values of f and the odd values of f form independent sets. An edge inside one of them would give an odd closed walk, and Lemma 6.1 would turn that walk into an odd cycle."
+  ],
+  "statement": "If a component has no odd cycle, fix u and let f(v) be the length of a shortest u,v-path. The even values of f and the odd values of f form independent sets. An edge inside one of them would give an odd closed walk, and Lemma 6.1 would turn that walk into an odd cycle.",
+  "choices": [
+    "If a component has no odd cycle, fix u and let f(v) be the length of a shortest u,v-path. The even values of f and the odd values of f form independent sets. An edge inside one of them would give an odd closed walk, and Lemma 6.1 would turn that walk into an odd cycle.",
+    "Lemma 3.1 inducts on the length of the walk. The length-0 walk is a path. If a vertex repeats, the edges and vertices strictly between two appearances are deleted, leaving a shorter u,v-walk, and the induction hypothesis supplies a u,v-path inside it.",
+    "If a graph has bipartition X, Y, every edge joins X to Y, so every walk alternates between the two sets. A closed walk then has even length, and every cycle is even.",
+    "These notes do not prove that strong induction and ordinary induction are equivalent. Ordinary induction uses only P(n-1). Strong induction may use several earlier cases."
+  ],
+  "choice_index": 0,
+  "response_prompt": "Explain: König sufficiency.",
+  "response_answer": "If a component has no odd cycle, fix u and let f(v) be the length of a shortest u,v-path. The even values of f and the odd values of f form independent sets. An edge inside one of them would give an odd closed walk, and Lemma 6.1 would turn that walk into an odd cycle.",
+  "self_grade": true
+}

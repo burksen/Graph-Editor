@@ -1,0 +1,31 @@
+{
+  "id": "def-c4s3-flow-hard",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 19.1",
+  "term": "Flow",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ assigns a ____ to ____.",
+  "blanks": [
+    "flow",
+    "real number",
+    "each edge"
+  ],
+  "statement": "A flow assigns a real number to each edge of the network.",
+  "choices": [
+    "flow | real number | chord",
+    "flow | real number | each edge",
+    "digraph | matching | cover",
+    "loop | real number | each edge"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A ____ assigns a ____ to ____.",
+  "response_answer": "A flow assigns a real number to each edge of the network.",
+  "self_grade": true
+}

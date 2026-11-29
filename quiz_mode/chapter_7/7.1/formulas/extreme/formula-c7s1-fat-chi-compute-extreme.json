@@ -1,0 +1,31 @@
+{
+  "id": "formula-c7s1-fat-chi-compute-extreme",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Example 26.3",
+  "term": "Chromatic index of a fat triangle",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "F_1 is a triangle, with chromatic index 3 and maximum degree 2."
+  ],
+  "statement": "F_1 is a triangle, with chromatic index 3 and maximum degree 2.",
+  "choices": [
+    "F_1 is a triangle, with chromatic index 3 and maximum degree 2.",
+    "A matching of two edges gives an independent set of two vertices in the line graph.",
+    "K4 has chromatic index 3, and 2 times 2 minus 1 is 3.",
+    "A star with three edges has chromatic index 3, equal to its maximum degree."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the result: Chromatic index of a fat triangle.",
+  "response_answer": "F_1 is a triangle, with chromatic index 3 and maximum degree 2.",
+  "self_grade": true,
+  "definition_id": "def-c7s1-fat-chi-extreme",
+  "compute": true
+}

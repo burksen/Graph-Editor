@@ -1,0 +1,29 @@
+{
+  "id": "def-c4s1-harary-even-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 17.7",
+  "term": "Even Harary graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Even Harary graph: ____.",
+  "blanks": [
+    "When k = 2r is even, the Harary graph joins i and j exactly when the circular distance is an integer from 1 through r."
+  ],
+  "statement": "When k = 2r is even, the Harary graph joins i and j exactly when the circular distance is an integer from 1 through r.",
+  "choices": [
+    "For a set S of vertices, G - S is the subgraph induced by the vertices that remain, and a cut-vertex is a vertex whose deletion increases the number of components.",
+    "The connectivity kappa(G) is the minimum size of a vertex set S such that G - S is disconnected or has only one vertex, and G is k-connected when that number is at least k.",
+    "When k = 2r is even, the Harary graph joins i and j exactly when the circular distance is an integer from 1 through r.",
+    "A separating set, or vertex cut, is a set of vertices whose deletion leaves more than one component."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Even Harary graph.",
+  "response_answer": "When k = 2r is even, the Harary graph joins i and j exactly when the circular distance is an integer from 1 through r.",
+  "self_grade": true
+}

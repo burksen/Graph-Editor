@@ -1,0 +1,134 @@
+{
+  "id": "ident-c4s1-mincut-easy",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Proposition 17.15",
+  "term": "Minimum edge cut",
+  "prompt": "Identify the edges of the unique minimum edge cut.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "L0",
+        "x": -360,
+        "y": -110
+      },
+      {
+        "id": "L1",
+        "x": -250,
+        "y": 0
+      },
+      {
+        "id": "L2",
+        "x": -360,
+        "y": 110
+      },
+      {
+        "id": "L3",
+        "x": -470,
+        "y": 0
+      },
+      {
+        "id": "R0",
+        "x": 360,
+        "y": -110
+      },
+      {
+        "id": "R1",
+        "x": 470,
+        "y": 0
+      },
+      {
+        "id": "R2",
+        "x": 360,
+        "y": 110
+      },
+      {
+        "id": "R3",
+        "x": 250,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "L0-L1",
+        "u": "L0",
+        "v": "L1"
+      },
+      {
+        "id": "L0-L2",
+        "u": "L0",
+        "v": "L2"
+      },
+      {
+        "id": "L0-L3",
+        "u": "L0",
+        "v": "L3"
+      },
+      {
+        "id": "L1-L2",
+        "u": "L1",
+        "v": "L2"
+      },
+      {
+        "id": "L1-L3",
+        "u": "L1",
+        "v": "L3"
+      },
+      {
+        "id": "L2-L3",
+        "u": "L2",
+        "v": "L3"
+      },
+      {
+        "id": "R0-R1",
+        "u": "R0",
+        "v": "R1"
+      },
+      {
+        "id": "R0-R2",
+        "u": "R0",
+        "v": "R2"
+      },
+      {
+        "id": "R0-R3",
+        "u": "R0",
+        "v": "R3"
+      },
+      {
+        "id": "R1-R2",
+        "u": "R1",
+        "v": "R2"
+      },
+      {
+        "id": "R1-R3",
+        "u": "R1",
+        "v": "R3"
+      },
+      {
+        "id": "R2-R3",
+        "u": "R2",
+        "v": "R3"
+      },
+      {
+        "id": "L0~R0",
+        "u": "L0",
+        "v": "R0"
+      },
+      {
+        "id": "L1~R1",
+        "u": "L1",
+        "v": "R1"
+      }
+    ]
+  },
+  "correct": [
+    "L0~R0",
+    "L1~R1"
+  ],
+  "count": 2,
+  "found_limit": 1,
+  "reason": "Two copies of K4 joined by two edges have those two edges as the unique minimum edge cut."
+}

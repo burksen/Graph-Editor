@@ -1,0 +1,53 @@
+{
+  "id": "ident-c6s1-odd-easy",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Theorem 23.11",
+  "term": "Odd face",
+  "prompt": "Identify the unique bounded face of odd length.",
+  "target": "face",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 360,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 180,
+        "y": 320
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "a-c",
+        "u": "c",
+        "v": "a"
+      }
+    ]
+  },
+  "correct": [
+    "F:a-b:a>b|b-c:b>c|a-c:c>a"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "An odd bounded face shows that the plane graph is not bipartite. The other bounded faces in these drawings are even."
+}

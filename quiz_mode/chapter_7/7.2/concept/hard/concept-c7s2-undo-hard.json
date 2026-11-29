@@ -1,0 +1,31 @@
+{
+  "id": "concept-c7s2-undo-hard",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Algorithm 27.2",
+  "term": "Undoing the closure",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "closure is complete",
+    "reverse order",
+    "crossover"
+  ],
+  "statement": "If the closure is complete, any cyclic order is a Hamiltonian cycle of that complete graph. Deleting the added edges in reverse order and applying the crossover produces a Hamiltonian cycle of the original graph.",
+  "choices": [
+    "closure is complete | reverse order | chord",
+    "digraph | matching | cover",
+    "loop | reverse order | crossover",
+    "closure is complete | reverse order | crossover"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "If the closure is complete, any cyclic order is a Hamiltonian cycle of that complete graph. Deleting the added edges in reverse order and applying the crossover produces a Hamiltonian cycle of the original graph.",
+  "self_grade": true
+}

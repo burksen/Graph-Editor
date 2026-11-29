@@ -1,0 +1,30 @@
+{
+  "id": "concept-c3s1-c5gap-hard",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Theorem 13.25",
+  "term": "Nonbipartite gap",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "On the ____ the two numbers ____.",
+  "blanks": [
+    "5-cycle",
+    "differ"
+  ],
+  "statement": "On the 5-cycle the maximum matching and the minimum vertex cover differ. The equality needs a bipartite graph.",
+  "choices": [
+    "5-cycle | chord",
+    "loop | differ",
+    "5-cycle | differ",
+    "digraph | matching"
+  ],
+  "choice_index": 2,
+  "response_prompt": "On the ____ the two numbers ____.",
+  "response_answer": "On the 5-cycle the maximum matching and the minimum vertex cover differ. The equality needs a bipartite graph.",
+  "self_grade": true
+}

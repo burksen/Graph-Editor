@@ -1,0 +1,32 @@
+{
+  "id": "formula-c5s1-grv-compute-medium",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Theorem 20.19",
+  "term": "Gallai-Roy-Vitaver",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Orienting every edge of a ____ that has an edge from one part toward the other gives ____.",
+  "blanks": [
+    "bipartite graph",
+    "ell(D) = 1"
+  ],
+  "statement": "Orienting every edge of a bipartite graph that has an edge from one part toward the other gives ell(D) = 1.",
+  "choices": [
+    "bipartite graph | chord",
+    "digraph | matching",
+    "bipartite graph | ell(D) = 1",
+    "loop | ell(D) = 1"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Orienting every edge of a ____ that has an edge from one part toward the other gives ____.",
+  "response_answer": "Orienting every edge of a bipartite graph that has an edge from one part toward the other gives ell(D) = 1.",
+  "self_grade": true,
+  "definition_id": "def-c5s1-grv-medium",
+  "compute": true
+}

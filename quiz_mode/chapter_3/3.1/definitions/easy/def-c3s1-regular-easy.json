@@ -1,0 +1,30 @@
+{
+  "id": "def-c3s1-regular-easy",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Corollary 13.21",
+  "term": "Regular parts",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "For every positive integer k, a k-regular bipartite graph has a ____ matching, so the two parts have the same size.",
+  "blanks": [
+    "perfect"
+  ],
+  "statement": "For every positive integer k, a k-regular bipartite graph has a perfect matching, so the two parts have the same size.",
+  "choices": [
+    "loop",
+    "chord",
+    "digraph",
+    "perfect"
+  ],
+  "choice_index": 3,
+  "response_prompt": "For every positive integer k, a k-regular bipartite graph has a ____ matching, so the two parts have the same size.",
+  "response_answer": "For every positive integer k, a k-regular bipartite graph has a perfect matching, so the two parts have the same size.",
+  "self_grade": true,
+  "formula_id": "formula-c3s1-regular-easy"
+}

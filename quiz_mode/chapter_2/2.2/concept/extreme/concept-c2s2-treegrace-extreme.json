@@ -1,0 +1,29 @@
+{
+  "id": "concept-c2s2-treegrace-extreme",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Definition 5.4",
+  "term": "Tree labels",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Tree labels: ____.",
+  "blanks": [
+    "A tree has one more vertex than edges, so a graceful labeling of a tree uses each of 0 through m once."
+  ],
+  "statement": "A tree has one more vertex than edges, so a graceful labeling of a tree uses each of 0 through m once.",
+  "choices": [
+    "In the inductive step for Cayley's formula, the least vertex missing from the code is a leaf, and it is joined to the first code entry.",
+    "On two vertices the only tree is a single edge, and the only Prufer code is the empty list.",
+    "A tree has one more vertex than edges, so a graceful labeling of a tree uses each of 0 through m once.",
+    "For one vertex there is one tree, and Cayley's count is taken to be 1."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Tree labels.",
+  "response_answer": "A tree has one more vertex than edges, so a graceful labeling of a tree uses each of 0 through m once.",
+  "self_grade": true
+}

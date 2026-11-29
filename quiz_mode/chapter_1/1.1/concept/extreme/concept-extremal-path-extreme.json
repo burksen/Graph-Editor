@@ -1,0 +1,29 @@
+{
+  "id": "concept-extremal-path-extreme",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Proposition 9.1",
+  "term": "Extremal path",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Extremal path: ____.",
+  "blanks": [
+    "Because a maximal path does not extend, every neighbor of an endpoint lies on the path. Minimum degree at least k therefore forces a path of length at least k, and when k is at least 2 the farthest neighbor closes a cycle of length at least k+1."
+  ],
+  "statement": "Because a maximal path does not extend, every neighbor of an endpoint lies on the path. Minimum degree at least k therefore forces a path of length at least k, and when k is at least 2 the farthest neighbor closes a cycle of length at least k+1.",
+  "choices": [
+    "Maximum means of largest size. Maximal means contained in no larger object of that kind. Every maximum path is maximal, and a maximal path need not have maximum length. For numbers the two words agree.",
+    "In an even graph every maximal trail is closed. Arriving at a vertex other than the start uses an odd number of incident edges, so even degree leaves an unused edge and the trail continues until it returns to the start.",
+    "Because a maximal path does not extend, every neighbor of an endpoint lies on the path. Minimum degree at least k therefore forces a path of length at least k, and when k is at least 2 the farthest neighbor closes a cycle of length at least k+1.",
+    "A graph with a nonloop edge has a maximal path with two distinct endpoints, and neither endpoint is a cut-vertex. The neighbors of an endpoint lie on the path, so they stay in one component after that endpoint is deleted."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Extremal path.",
+  "response_answer": "Because a maximal path does not extend, every neighbor of an endpoint lies on the path. Minimum degree at least k therefore forces a path of length at least k, and when k is at least 2 the farthest neighbor closes a cycle of length at least k+1.",
+  "self_grade": true
+}

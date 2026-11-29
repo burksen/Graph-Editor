@@ -1,0 +1,32 @@
+{
+  "id": "formula-c4s1-shore-compute-medium",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Corollary 17.23",
+  "term": "Shore size",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If a simple graph of ____ has a nonempty proper set with fewer than 3 edges leaving it, then that set has ____ vertices.",
+  "blanks": [
+    "minimum degree 3",
+    "more than 3"
+  ],
+  "statement": "If a simple graph of minimum degree 3 has a nonempty proper set with fewer than 3 edges leaving it, then that set has more than 3 vertices.",
+  "choices": [
+    "minimum degree 3 | more than 3",
+    "minimum degree 3 | chord",
+    "digraph | matching",
+    "loop | more than 3"
+  ],
+  "choice_index": 0,
+  "response_prompt": "If a simple graph of ____ has a nonempty proper set with fewer than 3 edges leaving it, then that set has ____ vertices.",
+  "response_answer": "If a simple graph of minimum degree 3 has a nonempty proper set with fewer than 3 edges leaving it, then that set has more than 3 vertices.",
+  "self_grade": true,
+  "definition_id": "def-c4s1-shore-medium",
+  "compute": true
+}

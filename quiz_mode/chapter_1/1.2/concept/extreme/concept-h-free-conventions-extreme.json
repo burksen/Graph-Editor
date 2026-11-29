@@ -1,0 +1,29 @@
+{
+  "id": "concept-h-free-conventions-extreme",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Remark S2.2",
+  "term": "H-free conventions",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "H-free conventions: ____.",
+  "blanks": [
+    "One reading of H-free forbids an induced copy of H. Another forbids any subgraph isomorphic to H. The two readings agree when H is complete, because a complete subgraph is induced. Triangle-free does not depend on the choice, so Theorem 1.3.23 does not use the induced convention."
+  ],
+  "statement": "One reading of H-free forbids an induced copy of H. Another forbids any subgraph isomorphic to H. The two readings agree when H is complete, because a complete subgraph is induced. Triangle-free does not depend on the choice, so Theorem 1.3.23 does not use the induced convention.",
+  "choices": [
+    "For an integer k, k(n-k) equals (n^2 - (n-2k)^2)/4, and that quantity is at most floor(n^2/4). This is another route to the Mantel bound. The switching computation is used again for Turan's theorem on graphs forbidding K_{r+1}.",
+    "One reading of H-free forbids an induced copy of H. Another forbids any subgraph isomorphic to H. The two readings agree when H is complete, because a complete subgraph is induced. Triangle-free does not depend on the choice, so Theorem 1.3.23 does not use the induced convention.",
+    "In a triangle-free simple graph, no two neighbors of a maximum-degree vertex x are adjacent, so every edge meets the n-k vertices outside N(x), where k = d(x). The size is at most (n-k)k. Moving one vertex from the part of size k to the other part changes the biclique size by 2k-1-n. The maximum is floor(n^2/4), at k = floor(n/2) or k = ceil(n/2).",
+    "The complete bipartite graph K_floor(n/2),ceil(n/2) is bipartite, hence triangle-free, and it has floor(n/2)*ceil(n/2) = floor(n^2/4) edges."
+  ],
+  "choice_index": 1,
+  "response_prompt": "Explain: H-free conventions.",
+  "response_answer": "One reading of H-free forbids an induced copy of H. Another forbids any subgraph isomorphic to H. The two readings agree when H is complete, because a complete subgraph is induced. Triangle-free does not depend on the choice, so Theorem 1.3.23 does not use the induced convention.",
+  "self_grade": true
+}

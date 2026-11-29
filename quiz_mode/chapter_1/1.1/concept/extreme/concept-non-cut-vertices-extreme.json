@@ -1,0 +1,29 @@
+{
+  "id": "concept-non-cut-vertices-extreme",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Proposition 9.2",
+  "term": "Non-cut-vertices",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Non-cut-vertices: ____.",
+  "blanks": [
+    "A graph with a nonloop edge has a maximal path with two distinct endpoints, and neither endpoint is a cut-vertex. The neighbors of an endpoint lie on the path, so they stay in one component after that endpoint is deleted."
+  ],
+  "statement": "A graph with a nonloop edge has a maximal path with two distinct endpoints, and neither endpoint is a cut-vertex. The neighbors of an endpoint lie on the path, so they stay in one component after that endpoint is deleted.",
+  "choices": [
+    "A graph with a nonloop edge has a maximal path with two distinct endpoints, and neither endpoint is a cut-vertex. The neighbors of an endpoint lie on the path, so they stay in one component after that endpoint is deleted.",
+    "In the second proof of Theorem 8.5 a longest trail is closed by Lemma 10.1. If it omitted an edge, a shortest path from that edge to the trail would end on an unused edge incident to the trail, and extending the closed trail along that edge would be longer.",
+    "Maximum means of largest size. Maximal means contained in no larger object of that kind. Every maximum path is maximal, and a maximal path need not have maximum length. For numbers the two words agree.",
+    "In an even graph every maximal trail is closed. Arriving at a vertex other than the start uses an odd number of incident edges, so even degree leaves an unused edge and the trail continues until it returns to the start."
+  ],
+  "choice_index": 0,
+  "response_prompt": "Explain: Non-cut-vertices.",
+  "response_answer": "A graph with a nonloop edge has a maximal path with two distinct endpoints, and neither endpoint is a cut-vertex. The neighbors of an endpoint lie on the path, so they stay in one component after that endpoint is deleted.",
+  "self_grade": true
+}

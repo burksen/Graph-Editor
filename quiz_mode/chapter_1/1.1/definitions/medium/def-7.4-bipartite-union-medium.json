@@ -1,0 +1,32 @@
+{
+  "id": "def-7.4-bipartite-union-medium",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Theorem 7.4",
+  "term": "Bipartite union bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "K_n is the union of ____ bipartite graphs if and only if ____ is at most ____.",
+  "blanks": [
+    "k",
+    "n",
+    "2^k"
+  ],
+  "statement": "The complete graph K_n is the union of k bipartite graphs if and only if n is at most 2^k.",
+  "choices": [
+    "n | k | 2k",
+    "k | n | k",
+    "k | n | 2^k",
+    "2 | n | k^2"
+  ],
+  "choice_index": 2,
+  "response_prompt": "K_n is the union of ____ bipartite graphs if and only if ____ is at most ____.",
+  "response_answer": "The complete graph K_n is the union of k bipartite graphs if and only if n is at most 2^k.",
+  "self_grade": true,
+  "formula_id": "formula-7.4-bipartite-union-medium"
+}

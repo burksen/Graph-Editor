@@ -1,0 +1,29 @@
+{
+  "id": "concept-lemma-3-1-proof-easy",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Lemma 3.1",
+  "term": "Walk-to-path proof",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The proof of Lemma 3.1 inducts on the ____ of the walk.",
+  "blanks": [
+    "length"
+  ],
+  "statement": "Lemma 3.1 inducts on the length of the walk. The length-0 walk is a path. If a vertex repeats, the edges and vertices strictly between two appearances are deleted, leaving a shorter u,v-walk, and the induction hypothesis supplies a u,v-path inside it.",
+  "choices": [
+    "minimum degree",
+    "number of components",
+    "length",
+    "number of odd cycles"
+  ],
+  "choice_index": 2,
+  "response_prompt": "The proof of Lemma 3.1 inducts on the ____ of the walk.",
+  "response_answer": "Lemma 3.1 inducts on the length of the walk. The length-0 walk is a path. If a vertex repeats, the edges and vertices strictly between two appearances are deleted, leaving a shorter u,v-walk, and the induction hypothesis supplies a u,v-path inside it.",
+  "self_grade": true
+}

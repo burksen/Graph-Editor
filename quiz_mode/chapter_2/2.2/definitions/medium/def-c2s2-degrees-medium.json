@@ -1,0 +1,31 @@
+{
+  "id": "def-c2s2-degrees-medium",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Corollary 2.4",
+  "term": "Degree count",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If positive integers d1 through dn add to ____, the number of trees on vertices 1 through n with those degrees is ____ divided by the product of all (di - 1)!.",
+  "blanks": [
+    "2n - 2",
+    "(n - 2)!"
+  ],
+  "statement": "If positive integers d1 through dn add to 2n - 2, the number of trees on vertices 1 through n with those degrees is (n - 2)! divided by the product of all (di - 1)!.",
+  "choices": [
+    "2n - 2 | (n - 2)!",
+    "2n - 2 | chord",
+    "loop | (n - 2)!",
+    "digraph | matching"
+  ],
+  "choice_index": 0,
+  "response_prompt": "If positive integers d1 through dn add to ____, the number of trees on vertices 1 through n with those degrees is ____ divided by the product of all (di - 1)!.",
+  "response_answer": "If positive integers d1 through dn add to 2n - 2, the number of trees on vertices 1 through n with those degrees is (n - 2)! divided by the product of all (di - 1)!.",
+  "self_grade": true,
+  "formula_id": "formula-c2s2-degrees-medium"
+}

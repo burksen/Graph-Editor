@@ -1,0 +1,124 @@
+{
+  "id": "ident-c3s1-odd-extreme",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "identification",
+  "difficulty": "extreme",
+  "source": "Example 13.3",
+  "term": "Odd degree",
+  "prompt": ".",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 80,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 160,
+        "y": 0
+      },
+      {
+        "id": "d",
+        "x": 240,
+        "y": 0
+      },
+      {
+        "id": "e",
+        "x": 320,
+        "y": 0
+      },
+      {
+        "id": "f",
+        "x": 400,
+        "y": 0
+      },
+      {
+        "id": "g",
+        "x": 480,
+        "y": 0
+      },
+      {
+        "id": "h",
+        "x": 560,
+        "y": 0
+      },
+      {
+        "id": "i",
+        "x": 640,
+        "y": 0
+      },
+      {
+        "id": "j",
+        "x": 720,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "a-c",
+        "u": "c",
+        "v": "a"
+      },
+      {
+        "id": "c-d",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "d-e",
+        "u": "d",
+        "v": "e"
+      },
+      {
+        "id": "e-f",
+        "u": "e",
+        "v": "f"
+      },
+      {
+        "id": "f-g",
+        "u": "f",
+        "v": "g"
+      },
+      {
+        "id": "g-h",
+        "u": "g",
+        "v": "h"
+      },
+      {
+        "id": "h-i",
+        "u": "h",
+        "v": "i"
+      },
+      {
+        "id": "i-j",
+        "u": "i",
+        "v": "j"
+      }
+    ]
+  },
+  "correct": [
+    "c",
+    "j"
+  ],
+  "count": 2,
+  "found_limit": 1,
+  "reason": "The triangle vertices off the tail have degree 2. The attachment has odd degree, the internal tail vertices have degree 2, and the far end has degree 1."
+}

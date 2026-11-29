@@ -1,0 +1,30 @@
+{
+  "id": "def-c3s3-join-hard",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 16.8",
+  "term": "Join",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The ____ starts from the ____ union and adds every cross edge.",
+  "blanks": [
+    "join",
+    "disjoint"
+  ],
+  "statement": "The join of two simple graphs is formed from their disjoint union by adding every edge with one end in each graph.",
+  "choices": [
+    "digraph | matching",
+    "join | chord",
+    "join | disjoint",
+    "loop | disjoint"
+  ],
+  "choice_index": 2,
+  "response_prompt": "The ____ starts from the ____ union and adds every cross edge.",
+  "response_answer": "The join of two simple graphs is formed from their disjoint union by adding every edge with one end in each graph.",
+  "self_grade": true
+}

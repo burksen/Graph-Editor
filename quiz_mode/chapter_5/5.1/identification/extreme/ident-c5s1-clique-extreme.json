@@ -1,0 +1,166 @@
+{
+  "id": "ident-c5s1-clique-extreme",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "identification",
+  "difficulty": "extreme",
+  "source": "Definition 20.5",
+  "term": "Maximum clique",
+  "prompt": ".",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "k0",
+        "x": 0,
+        "y": -110
+      },
+      {
+        "id": "k1",
+        "x": 110,
+        "y": 0
+      },
+      {
+        "id": "k2",
+        "x": 0,
+        "y": 110
+      },
+      {
+        "id": "k3",
+        "x": -110,
+        "y": 0
+      },
+      {
+        "id": "t0",
+        "x": -280,
+        "y": 0
+      },
+      {
+        "id": "t1",
+        "x": -380,
+        "y": 0
+      },
+      {
+        "id": "t2",
+        "x": -480,
+        "y": 0
+      },
+      {
+        "id": "t3",
+        "x": -580,
+        "y": 0
+      },
+      {
+        "id": "t4",
+        "x": -680,
+        "y": 0
+      },
+      {
+        "id": "t5",
+        "x": -780,
+        "y": 0
+      },
+      {
+        "id": "t6",
+        "x": -880,
+        "y": 0
+      },
+      {
+        "id": "t7",
+        "x": -980,
+        "y": 0
+      },
+      {
+        "id": "t8",
+        "x": -1080,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "k0-k1",
+        "u": "k0",
+        "v": "k1"
+      },
+      {
+        "id": "k0-k2",
+        "u": "k0",
+        "v": "k2"
+      },
+      {
+        "id": "k0-k3",
+        "u": "k0",
+        "v": "k3"
+      },
+      {
+        "id": "k1-k2",
+        "u": "k1",
+        "v": "k2"
+      },
+      {
+        "id": "k1-k3",
+        "u": "k1",
+        "v": "k3"
+      },
+      {
+        "id": "k2-k3",
+        "u": "k2",
+        "v": "k3"
+      },
+      {
+        "id": "k0-t0",
+        "u": "k0",
+        "v": "t0"
+      },
+      {
+        "id": "t0-t1",
+        "u": "t0",
+        "v": "t1"
+      },
+      {
+        "id": "t1-t2",
+        "u": "t1",
+        "v": "t2"
+      },
+      {
+        "id": "t2-t3",
+        "u": "t2",
+        "v": "t3"
+      },
+      {
+        "id": "t3-t4",
+        "u": "t3",
+        "v": "t4"
+      },
+      {
+        "id": "t4-t5",
+        "u": "t4",
+        "v": "t5"
+      },
+      {
+        "id": "t5-t6",
+        "u": "t5",
+        "v": "t6"
+      },
+      {
+        "id": "t6-t7",
+        "u": "t6",
+        "v": "t7"
+      },
+      {
+        "id": "t7-t8",
+        "u": "t7",
+        "v": "t8"
+      }
+    ]
+  },
+  "correct": [
+    "k0",
+    "k1",
+    "k2",
+    "k3"
+  ],
+  "count": 4,
+  "found_limit": 1,
+  "reason": "The unique maximum clique is the complete block. The tail vertices lie outside it."
+}

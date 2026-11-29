@@ -1,0 +1,31 @@
+{
+  "id": "def-5.1-independent-hard",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 5.1",
+  "term": "Independent set",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "S is ____ when G[____] has ____ edges.",
+  "blanks": [
+    "independent",
+    "S",
+    "no"
+  ],
+  "statement": "A set S of vertices is independent if and only if G[S] has no edges.",
+  "choices": [
+    "connected | S | two",
+    "independent | S | no",
+    "a cut-set | V(G) | all",
+    "independent | V(G) | two"
+  ],
+  "choice_index": 1,
+  "response_prompt": "S is ____ when G[____] has ____ edges.",
+  "response_answer": "A set S of vertices is independent if and only if G[S] has no edges.",
+  "self_grade": true
+}

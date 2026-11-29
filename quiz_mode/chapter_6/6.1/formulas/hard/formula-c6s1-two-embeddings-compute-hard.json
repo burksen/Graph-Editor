@@ -1,0 +1,33 @@
+{
+  "id": "formula-c6s1-two-embeddings-compute-hard",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Example 23.7",
+  "term": "Nonisomorphic duals",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "8 edges",
+    "twice the number of edges",
+    "16"
+  ],
+  "statement": "Those two embeddings have 8 edges, so twice the number of edges is 16.",
+  "choices": [
+    "8 edges | twice the number of edges | chord",
+    "8 edges | twice the number of edges | 16",
+    "loop | twice the number of edges | 16",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "Those two embeddings have 8 edges, so twice the number of edges is 16.",
+  "self_grade": true,
+  "definition_id": "def-c6s1-two-embeddings-hard",
+  "compute": true
+}

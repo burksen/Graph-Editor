@@ -1,0 +1,30 @@
+{
+  "id": "formula-c4s1-harary-kappa-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 17.10",
+  "term": "Harary connectivity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Harary connectivity: ____.",
+  "blanks": [
+    "If 2 is at most k and k is less than n, then the Harary graph has connectivity k and it has the fewest edges among k-connected graphs on n vertices."
+  ],
+  "statement": "If 2 is at most k and k is less than n, then the Harary graph has connectivity k and it has the fewest edges among k-connected graphs on n vertices.",
+  "choices": [
+    "The complete bipartite graph with part sizes m and n has connectivity equal to the minimum of m and n.",
+    "If 2 is at most k and k is less than n, then the Harary graph has connectivity k and it has the fewest edges among k-connected graphs on n vertices.",
+    "The complete graph on n vertices has connectivity n - 1.",
+    "The connectivity kappa(G) is at most n(G) - 1, and if two vertices are nonadjacent then kappa(G) is at most n(G) - 2."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the result: Harary connectivity.",
+  "response_answer": "If 2 is at most k and k is less than n, then the Harary graph has connectivity k and it has the fewest edges among k-connected graphs on n vertices.",
+  "self_grade": true,
+  "definition_id": "def-c4s1-harary-kappa-extreme"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "formula-c5s3-sum-compute-medium",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Proposition 22.4",
+  "term": "Partition expansion",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The partition of all vertices into ____ is the unique partition into n(G) blocks, so the ____.",
+  "blanks": [
+    "singletons",
+    "leading coefficient is 1"
+  ],
+  "statement": "The partition of all vertices into singletons is the unique partition into n(G) blocks, so the leading coefficient is 1.",
+  "choices": [
+    "singletons | chord",
+    "singletons | leading coefficient is 1",
+    "loop | leading coefficient is 1",
+    "digraph | matching"
+  ],
+  "choice_index": 1,
+  "response_prompt": "The partition of all vertices into ____ is the unique partition into n(G) blocks, so the ____.",
+  "response_answer": "The partition of all vertices into singletons is the unique partition into n(G) blocks, so the leading coefficient is 1.",
+  "self_grade": true,
+  "definition_id": "def-c5s3-sum-medium",
+  "compute": true
+}

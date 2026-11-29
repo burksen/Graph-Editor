@@ -1,0 +1,29 @@
+{
+  "id": "def-2.1-walk-extreme",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 2.1",
+  "term": "Walk",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Walk: ____.",
+  "blanks": [
+    "A walk is a list v0, e1, v1, ..., ek, vk of vertices and edges such that, for each i, the edge ei has endpoints v(i-1) and vi."
+  ],
+  "statement": "A walk is a list v0, e1, v1, ..., ek, vk of vertices and edges such that, for each i, the edge ei has endpoints v(i-1) and vi.",
+  "choices": [
+    "An X,Y-bigraph is a bipartite graph with bipartition X, Y. The sets of a bipartition are the partite sets.",
+    "A component is trivial if it has no edges, and nontrivial otherwise.",
+    "The connection relation on V(G) consists of the ordered pairs (u, v) such that u is connected to v, that is, such that G has a u,v-path.",
+    "A walk is a list v0, e1, v1, ..., ek, vk of vertices and edges such that, for each i, the edge ei has endpoints v(i-1) and vi."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: Walk.",
+  "response_answer": "A walk is a list v0, e1, v1, ..., ek, vk of vertices and edges such that, for each i, the edge ei has endpoints v(i-1) and vi.",
+  "self_grade": true
+}

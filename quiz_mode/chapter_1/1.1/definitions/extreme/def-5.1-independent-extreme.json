@@ -1,0 +1,29 @@
+{
+  "id": "def-5.1-independent-extreme",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 5.1",
+  "term": "Independent set",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Independent set: ____.",
+  "blanks": [
+    "A set S of vertices is independent if and only if G[S] has no edges."
+  ],
+  "statement": "A set S of vertices is independent if and only if G[S] has no edges.",
+  "choices": [
+    "The components of a graph G are its maximal connected subgraphs. Maximal means contained in no larger connected subgraph of G.",
+    "A set S of vertices is independent if and only if G[S] has no edges.",
+    "The subgraph induced by a vertex set T, written G[T], consists of T together with every edge of G that has both endpoints in T.",
+    "G-e is G with the edge e deleted. G-M deletes a set M of edges. G-v deletes the vertex v. G-S deletes a set S of vertices."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Independent set.",
+  "response_answer": "A set S of vertices is independent if and only if G[S] has no edges.",
+  "self_grade": true
+}

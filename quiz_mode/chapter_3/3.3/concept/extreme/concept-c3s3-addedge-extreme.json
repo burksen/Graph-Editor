@@ -1,0 +1,29 @@
+{
+  "id": "concept-c3s3-addedge-extreme",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Lemma 16.3",
+  "term": "Adding an edge",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Adding an edge: ____.",
+  "blanks": [
+    "Adding an edge does not increase o(G - S). The maximal simple graph with no 1-factor still satisfies Tutte's condition."
+  ],
+  "statement": "Adding an edge does not increase o(G - S). The maximal simple graph with no 1-factor still satisfies Tutte's condition.",
+  "choices": [
+    "Adding an edge does not increase o(G - S). The maximal simple graph with no 1-factor still satisfies Tutte's condition.",
+    "Deleting loops, and all but one edge from each parallel class, changes neither the odd components of G - S nor the existence of a 1-factor.",
+    "A 1-factor certifies that one exists. A set S with more odd components in G - S than vertices certifies that none exists.",
+    "If every component of G minus the universal vertices is complete, the Tutte condition builds a 1-factor by pairing inside those components and matching the leftovers into the universal set."
+  ],
+  "choice_index": 0,
+  "response_prompt": "Explain: Adding an edge.",
+  "response_answer": "Adding an edge does not increase o(G - S). The maximal simple graph with no 1-factor still satisfies Tutte's condition.",
+  "self_grade": true
+}

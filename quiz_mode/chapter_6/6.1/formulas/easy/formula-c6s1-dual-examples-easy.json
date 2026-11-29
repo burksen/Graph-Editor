@@ -1,0 +1,30 @@
+{
+  "id": "formula-c6s1-dual-examples-easy",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Example 23.5",
+  "term": "Duals of small graphs",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Every embedding of K4 has dual isomorphic to K4, the dual of the cube is K2,2,2, and the dual of the paw has ____.",
+  "blanks": [
+    "2 vertices and 4 edges"
+  ],
+  "statement": "Every embedding of K4 has dual isomorphic to K4, the dual of the cube is K2,2,2, and the dual of the paw has 2 vertices and 4 edges.",
+  "choices": [
+    "chord",
+    "2 vertices and 4 edges",
+    "digraph",
+    "loop"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Every embedding of K4 has dual isomorphic to K4, the dual of the cube is K2,2,2, and the dual of the paw has ____.",
+  "response_answer": "Every embedding of K4 has dual isomorphic to K4, the dual of the cube is K2,2,2, and the dual of the paw has 2 vertices and 4 edges.",
+  "self_grade": true,
+  "definition_id": "def-c6s1-dual-examples-easy"
+}

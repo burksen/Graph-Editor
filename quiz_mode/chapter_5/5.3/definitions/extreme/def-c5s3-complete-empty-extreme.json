@@ -1,0 +1,30 @@
+{
+  "id": "def-c5s3-complete-empty-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Example 22.2",
+  "term": "Empty and complete counts",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The edgeless graph on n vertices has chi(G; k) = k to the n, and the complete graph on n vertices has chi(G; k) = k_(n)."
+  ],
+  "statement": "The edgeless graph on n vertices has chi(G; k) = k to the n, and the complete graph on n vertices has chi(G; k) = k_(n).",
+  "choices": [
+    "The edgeless graph on n vertices has chi(G; k) = k to the n, and the complete graph on n vertices has chi(G; k) = k_(n).",
+    "p_r(G) is the number of partitions of the vertex set into r nonempty independent sets.",
+    "For a positive integer k, chi(G; k) is the number of proper colorings of the vertices with colors from 1 through k.",
+    "The falling factorial k_(r) is the product k(k - 1) through (k - r + 1), and k_(0) equals 1."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Empty and complete counts.",
+  "response_answer": "The edgeless graph on n vertices has chi(G; k) = k to the n, and the complete graph on n vertices has chi(G; k) = k_(n).",
+  "self_grade": true,
+  "formula_id": "formula-c5s3-complete-empty-extreme"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "concept-c4s3-backward-easy",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Example 19.2",
+  "term": "Backward edge",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "An augmenting path may traverse an edge backward, and the update then ____ on that edge.",
+  "blanks": [
+    "decreases the flow"
+  ],
+  "statement": "An augmenting path may traverse an edge backward, and the update then decreases the flow on that edge.",
+  "choices": [
+    "decreases the flow",
+    "chord",
+    "digraph",
+    "loop"
+  ],
+  "choice_index": 0,
+  "response_prompt": "An augmenting path may traverse an edge backward, and the update then ____ on that edge.",
+  "response_answer": "An augmenting path may traverse an edge backward, and the update then decreases the flow on that edge.",
+  "self_grade": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "def-c7s1-missing-hard",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Theorem 26.10",
+  "term": "Missing colors",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "partial edge coloring",
+    "no edge at x",
+    "M(x)"
+  ],
+  "statement": "In a partial edge coloring, M(x) is the set of colors that appear on no edge at x.",
+  "choices": [
+    "digraph | matching | cover",
+    "partial edge coloring | no edge at x | M(x)",
+    "partial edge coloring | no edge at x | chord",
+    "loop | no edge at x | M(x)"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "In a partial edge coloring, M(x) is the set of colors that appear on no edge at x.",
+  "self_grade": true
+}

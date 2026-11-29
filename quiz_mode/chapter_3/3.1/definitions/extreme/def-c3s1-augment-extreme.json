@@ -1,0 +1,29 @@
+{
+  "id": "def-c3s1-augment-extreme",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 13.8",
+  "term": "Augmenting path",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Augmenting path: ____.",
+  "blanks": [
+    "An augmenting path is an alternating path of at least one edge whose two ends are both unsaturated."
+  ],
+  "statement": "An augmenting path is an alternating path of at least one edge whose two ends are both unsaturated.",
+  "choices": [
+    "The vertices on the edges of a matching are saturated, and the other vertices are unsaturated.",
+    "A matching is a set of non-loop edges, no two of which share an endpoint.",
+    "An augmenting path is an alternating path of at least one edge whose two ends are both unsaturated.",
+    "A perfect matching saturates every vertex."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Augmenting path.",
+  "response_answer": "An augmenting path is an alternating path of at least one edge whose two ends are both unsaturated.",
+  "self_grade": true
+}

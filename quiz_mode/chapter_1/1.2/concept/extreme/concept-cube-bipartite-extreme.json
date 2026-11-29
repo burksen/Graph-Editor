@@ -1,0 +1,29 @@
+{
+  "id": "concept-cube-bipartite-extreme",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Example 1.3.8",
+  "term": "Hypercube bipartition",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Hypercube bipartition: ____.",
+  "blanks": [
+    "Every edge of Q_k changes one coordinate and changes the parity of the number of 1s. The even vertices and the odd vertices are independent sets, so Q_k is bipartite."
+  ],
+  "statement": "Every edge of Q_k changes one coordinate and changes the parity of the number of 1s. The even vertices and the odd vertices are independent sets, so Q_k is bipartite.",
+  "choices": [
+    "The subgraph induced by fixing some coordinates of Q_k is a subcube, because two of its vertices are adjacent exactly when the free coordinates differ in one position.",
+    "Q_k is two copies of Q_{k-1}, with 0 appended to one copy and 1 appended to the other, and with an edge between the copies when the first k-1 coordinates agree. Q_0 is the one-vertex graph. The inductive write-up of the size formula is Exercise 1.3.23 and is not given here.",
+    "A neighbor in Q_k is obtained by changing one of the k coordinates, and different coordinates give different neighbors, so Q_k is k-regular.",
+    "Every edge of Q_k changes one coordinate and changes the parity of the number of 1s. The even vertices and the odd vertices are independent sets, so Q_k is bipartite."
+  ],
+  "choice_index": 3,
+  "response_prompt": "Explain: Hypercube bipartition.",
+  "response_answer": "Every edge of Q_k changes one coordinate and changes the parity of the number of 1s. The even vertices and the odd vertices are independent sets, so Q_k is bipartite.",
+  "self_grade": true
+}

@@ -1,0 +1,138 @@
+{
+  "id": "ident-min-degree-extreme",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "identification",
+  "difficulty": "extreme",
+  "source": "Definition 1.3.1",
+  "term": "Minimum degree",
+  "prompt": ".",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "o",
+        "x": 200,
+        "y": 200
+      },
+      {
+        "id": "a",
+        "x": 0,
+        "y": 200
+      },
+      {
+        "id": "b",
+        "x": 80,
+        "y": 60
+      },
+      {
+        "id": "c",
+        "x": 320,
+        "y": 60
+      },
+      {
+        "id": "d",
+        "x": 420,
+        "y": 200
+      },
+      {
+        "id": "e",
+        "x": 200,
+        "y": 40
+      },
+      {
+        "id": "f",
+        "x": 0,
+        "y": 360
+      },
+      {
+        "id": "g",
+        "x": 140,
+        "y": 360
+      },
+      {
+        "id": "h",
+        "x": 280,
+        "y": 360
+      },
+      {
+        "id": "i",
+        "x": 420,
+        "y": 360
+      },
+      {
+        "id": "k",
+        "x": 560,
+        "y": 360
+      },
+      {
+        "id": "j",
+        "x": 200,
+        "y": 500
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-o",
+        "u": "o",
+        "v": "a"
+      },
+      {
+        "id": "b-o",
+        "u": "o",
+        "v": "b"
+      },
+      {
+        "id": "c-o",
+        "u": "o",
+        "v": "c"
+      },
+      {
+        "id": "d-o",
+        "u": "o",
+        "v": "d"
+      },
+      {
+        "id": "e-o",
+        "u": "o",
+        "v": "e"
+      },
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "c-d",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "f-g",
+        "u": "f",
+        "v": "g"
+      },
+      {
+        "id": "g-h",
+        "u": "g",
+        "v": "h"
+      },
+      {
+        "id": "h-i",
+        "u": "h",
+        "v": "i"
+      },
+      {
+        "id": "i-k",
+        "u": "i",
+        "v": "k"
+      }
+    ]
+  },
+  "correct": [
+    "j"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "The degrees run from 5 down to 0, so the unique minimum is the isolated vertex j."
+}

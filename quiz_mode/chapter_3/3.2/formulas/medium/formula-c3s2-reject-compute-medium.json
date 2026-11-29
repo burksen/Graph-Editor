@@ -1,0 +1,32 @@
+{
+  "id": "formula-c3s2-reject-compute-medium",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Lemma 15.18",
+  "term": "Rejections",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "With ____ men, at most ____ rejections occur.",
+  "blanks": [
+    "3",
+    "6"
+  ],
+  "statement": "With 3 men, at most 6 rejections occur.",
+  "choices": [
+    "digraph | matching",
+    "3 | chord",
+    "loop | 6",
+    "3 | 6"
+  ],
+  "choice_index": 3,
+  "response_prompt": "With ____ men, at most ____ rejections occur.",
+  "response_answer": "With 3 men, at most 6 rejections occur.",
+  "self_grade": true,
+  "definition_id": "def-c3s2-reject-medium",
+  "compute": true
+}

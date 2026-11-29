@@ -1,0 +1,71 @@
+{
+  "id": "ident-cycle-chord-easy",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Remark S2.2",
+  "term": "Cycle edge",
+  "prompt": "Identify an edge of the 4-cycle.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 90,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "id": "d",
+        "x": 0,
+        "y": 90
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "c-d",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "a-d",
+        "u": "d",
+        "v": "a"
+      },
+      {
+        "id": "a-c",
+        "u": "a",
+        "v": "c"
+      }
+    ]
+  },
+  "correct": [
+    "a-b",
+    "a-d",
+    "b-c",
+    "c-d"
+  ],
+  "count": 4,
+  "found_limit": 1,
+  "reason": "The cycle edges are ab, bc, cd, and da. The chord ac is not a cycle edge."
+}

@@ -1,0 +1,30 @@
+{
+  "id": "def-c3s1-symdiff-hard",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 13.11",
+  "term": "Symmetric difference",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Keep an edge that lies in ____ ____ of the two graphs.",
+  "blanks": [
+    "exactly",
+    "one"
+  ],
+  "statement": "The symmetric difference of two graphs on the same vertices keeps every edge that lies in exactly one of them.",
+  "choices": [
+    "exactly | one",
+    "exactly | chord",
+    "loop | one",
+    "digraph | matching"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Keep an edge that lies in ____ ____ of the two graphs.",
+  "response_answer": "The symmetric difference of two graphs on the same vertices keeps every edge that lies in exactly one of them.",
+  "self_grade": true
+}

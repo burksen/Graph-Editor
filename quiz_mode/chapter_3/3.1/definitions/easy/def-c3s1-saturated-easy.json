@@ -1,0 +1,29 @@
+{
+  "id": "def-c3s1-saturated-easy",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 13.1",
+  "term": "Saturated",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The vertices on the edges of a matching are saturated, and the other vertices are ____.",
+  "blanks": [
+    "unsaturated"
+  ],
+  "statement": "The vertices on the edges of a matching are saturated, and the other vertices are unsaturated.",
+  "choices": [
+    "unsaturated",
+    "chord",
+    "loop",
+    "digraph"
+  ],
+  "choice_index": 0,
+  "response_prompt": "The vertices on the edges of a matching are saturated, and the other vertices are ____.",
+  "response_answer": "The vertices on the edges of a matching are saturated, and the other vertices are unsaturated.",
+  "self_grade": true
+}

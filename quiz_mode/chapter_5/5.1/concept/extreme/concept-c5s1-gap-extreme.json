@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s1-gap-extreme",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Example 20.7",
+  "term": "Chromatic number above the clique",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "For r at least 2 the join of a cycle of length 2r + 1 with a clique has chromatic number one larger than its clique number."
+  ],
+  "statement": "For r at least 2 the join of a cycle of length 2r + 1 with a clique has chromatic number one larger than its clique number.",
+  "choices": [
+    "Breadth-first search 2-colors a component by the parity of distance from a root, and equal parity on an edge produces an odd cycle.",
+    "The product coloring g(u) + h(v) modulo k is proper because the two relevant colors differ by an integer from 1 to k - 1, not by k.",
+    "For r at least 2 the join of a cycle of length 2r + 1 with a clique has chromatic number one larger than its clique number.",
+    "The 3-critical graphs are exactly the odd cycles, and a pair of parallel edges is not critical."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Chromatic number above the clique.",
+  "response_answer": "For r at least 2 the join of a cycle of length 2r + 1 with a clique has chromatic number one larger than its clique number.",
+  "self_grade": true
+}

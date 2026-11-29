@@ -1,0 +1,31 @@
+{
+  "id": "def-c5s2-k4-sub-medium",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Theorem 21.16",
+  "term": "Forced K4-subdivision",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Every graph of ____ has a ____ inside it.",
+  "blanks": [
+    "chromatic number at least 4",
+    "K4-subdivision"
+  ],
+  "statement": "Every graph of chromatic number at least 4 has a K4-subdivision inside it.",
+  "choices": [
+    "digraph | matching",
+    "chromatic number at least 4 | K4-subdivision",
+    "chromatic number at least 4 | chord",
+    "loop | K4-subdivision"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Every graph of ____ has a ____ inside it.",
+  "response_answer": "Every graph of chromatic number at least 4 has a K4-subdivision inside it.",
+  "self_grade": true,
+  "formula_id": "formula-c5s2-k4-sub-medium"
+}

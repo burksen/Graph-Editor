@@ -1,0 +1,29 @@
+{
+  "id": "def-c5s2-mycielski-extreme",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 21.1",
+  "term": "Mycielski construction",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Mycielski's construction adds a copy ui of each vertex vi and one further vertex w, joins ui to the neighbors of vi and to w, and produces a graph on 2n + 1 vertices."
+  ],
+  "statement": "Mycielski's construction adds a copy ui of each vertex vi and one further vertex w, joins ui to the neighbors of vi and to w, and produces a graph on 2n + 1 vertices.",
+  "choices": [
+    "Mycielski's construction adds a copy ui of each vertex vi and one further vertex w, joins ui to the neighbors of vi and to w, and produces a graph on 2n + 1 vertices.",
+    "A complete multipartite graph joins two vertices exactly when they lie in different parts of a vertex partition.",
+    "A graph is triangle-free when it contains no clique of three vertices.",
+    "The Grotzsch graph is the Mycielski graph of the 5-cycle."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Mycielski construction.",
+  "response_answer": "Mycielski's construction adds a copy ui of each vertex vi and one further vertex w, joins ui to the neighbors of vi and to w, and produces a graph on 2n + 1 vertices.",
+  "self_grade": true
+}

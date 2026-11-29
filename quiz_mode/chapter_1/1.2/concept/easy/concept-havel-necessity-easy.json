@@ -1,0 +1,29 @@
+{
+  "id": "concept-havel-necessity-easy",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Theorem 1.3.31",
+  "term": "Havel necessity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The adjustment is a ____ supplied by Lemma S2.5.",
+  "blanks": [
+    "2-switch"
+  ],
+  "statement": "Start from a vertex w of degree Delta and a set S of Delta other vertices carrying the next degrees. While a neighbor of w lies outside S, Lemma S2.5 supplies a 2-switch that puts one more vertex of S into the neighborhood and preserves every degree. Deleting w then realizes the reduced list.",
+  "choices": [
+    "path",
+    "deletion",
+    "2-switch",
+    "loop"
+  ],
+  "choice_index": 2,
+  "response_prompt": "The adjustment is a ____ supplied by Lemma S2.5.",
+  "response_answer": "Start from a vertex w of degree Delta and a set S of Delta other vertices carrying the next degrees. While a neighbor of w lies outside S, Lemma S2.5 supplies a 2-switch that puts one more vertex of S into the neighborhood and preserves every degree. Deleting w then realizes the reduced list.",
+  "self_grade": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "formula-c4s1-cubic-compute-medium",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Theorem 17.20",
+  "term": "Cubic connectivity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The complete graph ____ is simple and 3-regular, so its connectivity and its edge-connectivity are equal and ____.",
+  "blanks": [
+    "K4",
+    "both equal 3"
+  ],
+  "statement": "The complete graph K4 is simple and 3-regular, so its connectivity and its edge-connectivity are equal and both equal 3.",
+  "choices": [
+    "K4 | chord",
+    "K4 | both equal 3",
+    "loop | both equal 3",
+    "digraph | matching"
+  ],
+  "choice_index": 1,
+  "response_prompt": "The complete graph ____ is simple and 3-regular, so its connectivity and its edge-connectivity are equal and ____.",
+  "response_answer": "The complete graph K4 is simple and 3-regular, so its connectivity and its edge-connectivity are equal and both equal 3.",
+  "self_grade": true,
+  "definition_id": "def-c4s1-cubic-medium",
+  "compute": true
+}

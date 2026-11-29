@@ -1,0 +1,32 @@
+{
+  "id": "def-c7s1-petersen-hard",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Example 26.9",
+  "term": "The Petersen graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "Petersen graph",
+    "chromatic index 4",
+    "two 5-cycles"
+  ],
+  "statement": "The Petersen graph has chromatic index 4, and every 2-factor is two 5-cycles.",
+  "choices": [
+    "Petersen graph | chromatic index 4 | chord",
+    "Petersen graph | chromatic index 4 | two 5-cycles",
+    "digraph | matching | cover",
+    "loop | chromatic index 4 | two 5-cycles"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "The Petersen graph has chromatic index 4, and every 2-factor is two 5-cycles.",
+  "self_grade": true,
+  "formula_id": "formula-c7s1-petersen-hard"
+}

@@ -1,0 +1,70 @@
+{
+  "id": "ident-c2s1-cutvertex-easy",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Theorem 3.1",
+  "term": "Cut-vertex",
+  "prompt": "Identify a cut-vertex.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 80,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 160,
+        "y": 0
+      },
+      {
+        "id": "d",
+        "x": 240,
+        "y": 0
+      },
+      {
+        "id": "e",
+        "x": 320,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "c-d",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "d-e",
+        "u": "d",
+        "v": "e"
+      }
+    ]
+  },
+  "correct": [
+    "b",
+    "c",
+    "d"
+  ],
+  "count": 3,
+  "found_limit": 1,
+  "reason": "On the path of five vertices the three internal vertices are cut-vertices and the leaves are not."
+}

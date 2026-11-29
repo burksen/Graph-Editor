@@ -1,0 +1,118 @@
+{
+  "id": "ident-c2s2-maxdeg-extreme",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "identification",
+  "difficulty": "extreme",
+  "source": "Lemma 1.4",
+  "term": "Maximum degree",
+  "prompt": ".",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 80,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 160,
+        "y": 0
+      },
+      {
+        "id": "d",
+        "x": 240,
+        "y": 0
+      },
+      {
+        "id": "e",
+        "x": 320,
+        "y": 0
+      },
+      {
+        "id": "f",
+        "x": 400,
+        "y": 0
+      },
+      {
+        "id": "g",
+        "x": 480,
+        "y": 0
+      },
+      {
+        "id": "h",
+        "x": 80,
+        "y": -120
+      },
+      {
+        "id": "i",
+        "x": 160,
+        "y": -120
+      },
+      {
+        "id": "j",
+        "x": 240,
+        "y": -120
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "c-d",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "d-e",
+        "u": "d",
+        "v": "e"
+      },
+      {
+        "id": "e-f",
+        "u": "e",
+        "v": "f"
+      },
+      {
+        "id": "f-g",
+        "u": "f",
+        "v": "g"
+      },
+      {
+        "id": "b-h",
+        "u": "b",
+        "v": "h"
+      },
+      {
+        "id": "b-i",
+        "u": "b",
+        "v": "i"
+      },
+      {
+        "id": "b-j",
+        "u": "b",
+        "v": "j"
+      }
+    ]
+  },
+  "correct": [
+    "b"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "Vertex b has degree 5. The path vertices and the three extra leaves have smaller degree."
+}

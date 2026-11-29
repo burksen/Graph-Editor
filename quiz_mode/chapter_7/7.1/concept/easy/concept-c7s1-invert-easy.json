@@ -1,0 +1,29 @@
+{
+  "id": "concept-c7s1-invert-easy",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Proposition 26.5",
+  "term": "Why 2 is invertible",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The round-robin proof uses that 2 has an inverse modulo 2n minus 1, because that ____.",
+  "blanks": [
+    "modulus is odd"
+  ],
+  "statement": "The round-robin proof uses that 2 has an inverse modulo 2n minus 1, because that modulus is odd.",
+  "choices": [
+    "loop",
+    "modulus is odd",
+    "chord",
+    "digraph"
+  ],
+  "choice_index": 1,
+  "response_prompt": "The round-robin proof uses that 2 has an inverse modulo 2n minus 1, because that ____.",
+  "response_answer": "The round-robin proof uses that 2 has an inverse modulo 2n minus 1, because that modulus is odd.",
+  "self_grade": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "def-2.1-path-medium",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 2.1",
+  "term": "u,v-path",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A u,v-path is a path whose vertices of degree 1 are ____. The other vertices are ____.",
+  "blanks": [
+    "u and v",
+    "internal"
+  ],
+  "statement": "A u,v-path is a path whose vertices of degree 1, its endpoints, are u and v. The other vertices are internal.",
+  "choices": [
+    "u and v | internal",
+    "the cut-vertices | endpoints",
+    "all of V(G) | isolated",
+    "internal | u and v"
+  ],
+  "choice_index": 0,
+  "response_prompt": "A u,v-path is a path whose vertices of degree 1 are ____. The other vertices are ____.",
+  "response_answer": "A u,v-path is a path whose vertices of degree 1, its endpoints, are u and v. The other vertices are internal.",
+  "self_grade": true
+}

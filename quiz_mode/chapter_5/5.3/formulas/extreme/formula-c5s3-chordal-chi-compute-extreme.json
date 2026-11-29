@@ -1,0 +1,31 @@
+{
+  "id": "formula-c5s3-chordal-chi-compute-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 22.26",
+  "term": "Chordal coloring",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A chordal graph with a triangle and no larger clique therefore has chromatic number 3."
+  ],
+  "statement": "A chordal graph with a triangle and no larger clique therefore has chromatic number 3.",
+  "choices": [
+    "Counting K3 gives chi(K3; 3) = 6 and also chi(K3; 4) = 24.",
+    "The partition of all vertices into singletons is the unique partition into n(G) blocks, so the leading coefficient is 1.",
+    "A tree on 4 vertices has k(k - 1) cubed proper k-colorings, which equals 2 when k = 2.",
+    "A chordal graph with a triangle and no larger clique therefore has chromatic number 3."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the result: Chordal coloring.",
+  "response_answer": "A chordal graph with a triangle and no larger clique therefore has chromatic number 3.",
+  "self_grade": true,
+  "definition_id": "def-c5s3-chordal-chi-extreme",
+  "compute": true
+}

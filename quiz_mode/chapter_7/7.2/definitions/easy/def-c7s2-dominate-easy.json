@@ -1,0 +1,29 @@
+{
+  "id": "def-c7s2-dominate-easy",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Example 27.13",
+  "term": "Termwise domination",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A degree sequence dominates another ____ when its entries, written in nondecreasing order, are at least as large in every position.",
+  "blanks": [
+    "termwise"
+  ],
+  "statement": "A degree sequence dominates another termwise when its entries, written in nondecreasing order, are at least as large in every position.",
+  "choices": [
+    "digraph",
+    "loop",
+    "chord",
+    "termwise"
+  ],
+  "choice_index": 3,
+  "response_prompt": "A degree sequence dominates another ____ when its entries, written in nondecreasing order, are at least as large in every position.",
+  "response_answer": "A degree sequence dominates another termwise when its entries, written in nondecreasing order, are at least as large in every position.",
+  "self_grade": true
+}

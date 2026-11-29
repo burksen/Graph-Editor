@@ -1,0 +1,30 @@
+{
+  "id": "def-c2s1-spanning-hard",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 1.1",
+  "term": "Spanning subgraph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ subgraph: vertex set ____.",
+  "blanks": [
+    "spanning",
+    "V(G)"
+  ],
+  "statement": "A spanning subgraph of G is a subgraph with vertex set V(G).",
+  "choices": [
+    "spanning | chord",
+    "loop | V(G)",
+    "digraph | matching",
+    "spanning | V(G)"
+  ],
+  "choice_index": 3,
+  "response_prompt": "____ subgraph: vertex set ____.",
+  "response_answer": "A spanning subgraph of G is a subgraph with vertex set V(G).",
+  "self_grade": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "formula-c5s2-delete-edge-easy",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Proposition 21.10",
+  "term": "Deleting an edge",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Deleting one edge lowers the chromatic number by ____.",
+  "blanks": [
+    "at most 1"
+  ],
+  "statement": "Deleting one edge lowers the chromatic number by at most 1.",
+  "choices": [
+    "digraph",
+    "chord",
+    "at most 1",
+    "loop"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Deleting one edge lowers the chromatic number by ____.",
+  "response_answer": "Deleting one edge lowers the chromatic number by at most 1.",
+  "self_grade": true,
+  "definition_id": "def-c5s2-delete-edge-easy"
+}

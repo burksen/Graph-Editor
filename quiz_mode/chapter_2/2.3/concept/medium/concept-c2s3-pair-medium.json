@@ -1,0 +1,30 @@
+{
+  "id": "concept-c2s3-pair-medium",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Lemma 3.3",
+  "term": "Odd pairing",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A multigraph with ____ odd vertices contains ____ pairwise edge-disjoint paths that pair those vertices.",
+  "blanks": [
+    "2k",
+    "k"
+  ],
+  "statement": "A multigraph with 2k odd vertices contains k pairwise edge-disjoint paths that pair those vertices.",
+  "choices": [
+    "digraph | matching",
+    "loop | k",
+    "2k | k",
+    "2k | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A multigraph with ____ odd vertices contains ____ pairwise edge-disjoint paths that pair those vertices.",
+  "response_answer": "A multigraph with 2k odd vertices contains k pairwise edge-disjoint paths that pair those vertices.",
+  "self_grade": true
+}

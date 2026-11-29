@@ -1,0 +1,118 @@
+{
+  "id": "ident-c4s2-ear-hard",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "identification",
+  "difficulty": "hard",
+  "source": "Definition 18.6",
+  "term": "Ear edge",
+  "prompt": "Ear edge.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "c0",
+        "x": 0,
+        "y": -160
+      },
+      {
+        "id": "c1",
+        "x": 113,
+        "y": -113
+      },
+      {
+        "id": "c2",
+        "x": 160,
+        "y": 0
+      },
+      {
+        "id": "c3",
+        "x": 113,
+        "y": 113
+      },
+      {
+        "id": "c4",
+        "x": 0,
+        "y": 160
+      },
+      {
+        "id": "c5",
+        "x": -113,
+        "y": 113
+      },
+      {
+        "id": "c6",
+        "x": -160,
+        "y": 0
+      },
+      {
+        "id": "c7",
+        "x": -113,
+        "y": -113
+      }
+    ],
+    "edges": [
+      {
+        "id": "c0-c1",
+        "u": "c0",
+        "v": "c1"
+      },
+      {
+        "id": "c1-c2",
+        "u": "c1",
+        "v": "c2"
+      },
+      {
+        "id": "c2-c3",
+        "u": "c2",
+        "v": "c3"
+      },
+      {
+        "id": "c3-c4",
+        "u": "c3",
+        "v": "c4"
+      },
+      {
+        "id": "c4-c5",
+        "u": "c4",
+        "v": "c5"
+      },
+      {
+        "id": "c5-c6",
+        "u": "c5",
+        "v": "c6"
+      },
+      {
+        "id": "c6-c7",
+        "u": "c6",
+        "v": "c7"
+      },
+      {
+        "id": "c0-c7",
+        "u": "c7",
+        "v": "c0"
+      },
+      {
+        "id": "c0-c3",
+        "u": "c0",
+        "v": "c3"
+      }
+    ]
+  },
+  "correct": [
+    "c0-c3"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "The single new chord is the unique shortest ear off the built 8-cycle.",
+  "built": [
+    "c0-c1",
+    "c1-c2",
+    "c2-c3",
+    "c3-c4",
+    "c4-c5",
+    "c5-c6",
+    "c6-c7",
+    "c0-c7"
+  ]
+}

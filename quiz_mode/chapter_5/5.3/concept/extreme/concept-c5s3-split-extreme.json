@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s3-split-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 22.6",
+  "term": "Equal colors on an edge",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The proper colorings of G - e split into those with different colors on the ends of e, which color G, and those with equal colors on the ends, which color the contraction."
+  ],
+  "statement": "The proper colorings of G - e split into those with different colors on the ends of e, which color G, and those with equal colors on the ends, which color the contraction.",
+  "choices": [
+    "A polynomial is determined by its values at infinitely many integers, so the chromatic polynomial is well defined.",
+    "The proper colorings of G - e split into those with different colors on the ends of e, which color G, and those with equal colors on the ends, which color the contraction.",
+    "Two proper colorings that use different names for the same partition are counted as distinct values of chi(G; k).",
+    "The chromatic number is the least k for which chi(G; k) is positive."
+  ],
+  "choice_index": 1,
+  "response_prompt": "Explain: Equal colors on an edge.",
+  "response_answer": "The proper colorings of G - e split into those with different colors on the ends of e, which color G, and those with equal colors on the ends, which color the contraction.",
+  "self_grade": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "concept-c7s1-underlying-hard",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Theorem 26.7",
+  "term": "Matchings in a multigraph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "matching",
+    "bipartite multigraph",
+    "underlying simple graph"
+  ],
+  "statement": "A matching in a bipartite multigraph is a matching of the underlying simple graph after extra copies of an edge are deleted, and the index is still the maximum degree.",
+  "choices": [
+    "matching | bipartite multigraph | chord",
+    "loop | bipartite multigraph | underlying simple graph",
+    "digraph | cover | flow",
+    "matching | bipartite multigraph | underlying simple graph"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "A matching in a bipartite multigraph is a matching of the underlying simple graph after extra copies of an edge are deleted, and the index is still the maximum degree.",
+  "self_grade": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "concept-zero-regular-extreme",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Remark S1.2",
+  "term": "Zero-regular bipartite",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Zero-regular bipartite: ____.",
+  "blanks": [
+    "The hypothesis k > 0 cannot be dropped. The edgeless graph is 0-regular and bipartite under every partition, including unbalanced ones. A bipartite graph has no loop."
+  ],
+  "statement": "The hypothesis k > 0 cannot be dropped. The edgeless graph is 0-regular and bipartite under every partition, including unbalanced ones. A bipartite graph has no loop.",
+  "choices": [
+    "A minimum has two parts: the value is at least the claimed number for every object in the class, and some one object attains it. A maximum reverses the inequality. One example does not prove the bound. A bound with no example may fail to be sharp.",
+    "The tenth vertex is where the order 10 enters the direction from a 6-cycle to a claw. The six edges leaving a claw reach distinct vertices, because a repeated neighbor would make a 4-cycle or a multiple edge.",
+    "The hypothesis k > 0 cannot be dropped. The edgeless graph is 0-regular and bipartite under every partition, including unbalanced ones. A bipartite graph has no loop.",
+    "Claws and 6-cycles of the Petersen graph are in bijection. A 6-cycle is induced because the girth is 5. Each cycle vertex has one neighbor off the cycle. The three opposite pairs give three distinct common neighbors, and the tenth vertex is adjacent to all three of those. Deleting a claw leaves a 2-regular graph on six vertices, which the girth forces to be one 6-cycle. The common-neighbor fact and the girth are Proposition 1.1.38 and are not proved in these notes."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Zero-regular bipartite.",
+  "response_answer": "The hypothesis k > 0 cannot be dropped. The edgeless graph is 0-regular and bipartite under every partition, including unbalanced ones. A bipartite graph has no loop.",
+  "self_grade": true
+}

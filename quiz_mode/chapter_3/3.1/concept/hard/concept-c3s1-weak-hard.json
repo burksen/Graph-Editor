@@ -1,0 +1,30 @@
+{
+  "id": "concept-c3s1-weak-hard",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Lemma 13.23",
+  "term": "Weak duality",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ is no larger than a cover ____.",
+  "blanks": [
+    "matching",
+    "Q"
+  ],
+  "statement": "If M is a matching and Q is a vertex cover, then the size of M is at most the size of Q. Equal sizes mean both are optimal.",
+  "choices": [
+    "loop | Q",
+    "matching | Q",
+    "digraph | cover",
+    "matching | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A ____ is no larger than a cover ____.",
+  "response_answer": "If M is a matching and Q is a vertex cover, then the size of M is at most the size of Q. Equal sizes mean both are optimal.",
+  "self_grade": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "concept-c5s1-greedy-count-medium",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Algorithm 20.2",
+  "term": "Earlier neighbors",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "When a vertex has d ____, greedy coloring uses a color at most ____.",
+  "blanks": [
+    "earlier neighbors",
+    "d + 1"
+  ],
+  "statement": "When a vertex has d earlier neighbors, greedy coloring uses a color at most d + 1.",
+  "choices": [
+    "digraph | matching",
+    "earlier neighbors | d + 1",
+    "earlier neighbors | chord",
+    "loop | d + 1"
+  ],
+  "choice_index": 1,
+  "response_prompt": "When a vertex has d ____, greedy coloring uses a color at most ____.",
+  "response_answer": "When a vertex has d earlier neighbors, greedy coloring uses a color at most d + 1.",
+  "self_grade": true
+}

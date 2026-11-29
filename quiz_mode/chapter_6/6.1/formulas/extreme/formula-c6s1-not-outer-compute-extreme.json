@@ -1,0 +1,31 @@
+{
+  "id": "formula-c6s1-not-outer-compute-extreme",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Proposition 23.14",
+  "term": "Planar but not outerplanar",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "K2,3 has 5 vertices, so a spanning cycle would have odd length."
+  ],
+  "statement": "K2,3 has 5 vertices, so a spanning cycle would have odd length.",
+  "choices": [
+    "K2,3 has 5 vertices, so a spanning cycle would have odd length.",
+    "Those two embeddings have 8 edges, so twice the number of edges is 16.",
+    "The pendant edge of the paw is a cut-edge, so the corresponding dual edge is a loop.",
+    "At most two of the five chords of K5 can lie inside a spanning cycle, and at most two can lie outside."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the result: Planar but not outerplanar.",
+  "response_answer": "K2,3 has 5 vertices, so a spanning cycle would have odd length.",
+  "self_grade": true,
+  "definition_id": "def-c6s1-not-outer-extreme",
+  "compute": true
+}

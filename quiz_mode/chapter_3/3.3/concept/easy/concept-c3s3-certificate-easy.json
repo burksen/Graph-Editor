@@ -1,0 +1,29 @@
+{
+  "id": "concept-c3s3-certificate-easy",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Remark 16.6",
+  "term": "Tutte certificates",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A 1-factor ____ that one exists. A set S with more odd components in G - S than vertices certifies that none exists.",
+  "blanks": [
+    "certifies"
+  ],
+  "statement": "A 1-factor certifies that one exists. A set S with more odd components in G - S than vertices certifies that none exists.",
+  "choices": [
+    "certifies",
+    "loop",
+    "digraph",
+    "chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "A 1-factor ____ that one exists. A set S with more odd components in G - S than vertices certifies that none exists.",
+  "response_answer": "A 1-factor certifies that one exists. A set S with more odd components in G - S than vertices certifies that none exists.",
+  "self_grade": true
+}

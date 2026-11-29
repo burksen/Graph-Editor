@@ -1,0 +1,30 @@
+{
+  "id": "concept-c3s2-coverback-hard",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Lemma 15.1",
+  "term": "Returned cover",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The returned set is a ____ as large as the ____.",
+  "blanks": [
+    "cover",
+    "matching"
+  ],
+  "statement": "If the search returns no path, the set it returns is a vertex cover of the same size as the current matching.",
+  "choices": [
+    "cover | matching",
+    "digraph | flow",
+    "loop | matching",
+    "cover | chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "The returned set is a ____ as large as the ____.",
+  "response_answer": "If the search returns no path, the set it returns is a vertex cover of the same size as the current matching.",
+  "self_grade": true
+}

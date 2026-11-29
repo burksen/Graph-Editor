@@ -1,0 +1,31 @@
+{
+  "id": "def-c4s2-lambda-hard",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 18.17",
+  "term": "Path packing",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ counts pairwise ____ ____.",
+  "blanks": [
+    "lambda(x, y)",
+    "internally disjoint",
+    "x,y-paths"
+  ],
+  "statement": "The path number lambda(x, y) is the maximum number of pairwise internally disjoint x,y-paths.",
+  "choices": [
+    "digraph | matching | cover",
+    "loop | internally disjoint | x,y-paths",
+    "lambda(x, y) | internally disjoint | chord",
+    "lambda(x, y) | internally disjoint | x,y-paths"
+  ],
+  "choice_index": 3,
+  "response_prompt": "____ counts pairwise ____ ____.",
+  "response_answer": "The path number lambda(x, y) is the maximum number of pairwise internally disjoint x,y-paths.",
+  "self_grade": true
+}

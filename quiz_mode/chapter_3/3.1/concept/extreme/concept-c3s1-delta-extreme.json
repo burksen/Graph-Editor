@@ -1,0 +1,29 @@
+{
+  "id": "concept-c3s1-delta-extreme",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Lemma 13.13",
+  "term": "Symmetric components",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Symmetric components: ____.",
+  "blanks": [
+    "The symmetric difference of two matchings has components that are paths or cycles of even length, and the edges alternate between the two matchings."
+  ],
+  "statement": "The symmetric difference of two matchings has components that are paths or cycles of even length, and the edges alternate between the two matchings.",
+  "choices": [
+    "A single unsaturated vertex is not an augmenting path. An augmenting path has at least one edge.",
+    "The path on four vertices is the smallest graph with a maximal matching that is not maximum. Its middle edge is maximal of size 1, and the two end edges form a matching of size 2.",
+    "Switching along an augmenting path deletes the matching edges on the path, adds the other edges, and raises the matching size by 1.",
+    "The symmetric difference of two matchings has components that are paths or cycles of even length, and the edges alternate between the two matchings."
+  ],
+  "choice_index": 3,
+  "response_prompt": "Explain: Symmetric components.",
+  "response_answer": "The symmetric difference of two matchings has components that are paths or cycles of even length, and the edges alternate between the two matchings.",
+  "self_grade": true
+}

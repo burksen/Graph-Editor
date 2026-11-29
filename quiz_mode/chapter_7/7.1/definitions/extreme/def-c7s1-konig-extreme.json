@@ -1,0 +1,30 @@
+{
+  "id": "def-c7s1-konig-extreme",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Theorem 26.7",
+  "term": "König's theorem",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Every bipartite graph, with multiple edges allowed, has chromatic index equal to its maximum degree."
+  ],
+  "statement": "Every bipartite graph, with multiple edges allowed, has chromatic index equal to its maximum degree.",
+  "choices": [
+    "The line graph L(G) has a vertex for each edge of G, and two of those vertices are adjacent when the edges share an endpoint.",
+    "An edge coloring is proper when edges that share a vertex receive different colors.",
+    "A k-edge-coloring assigns each edge a color from a set of k colors.",
+    "Every bipartite graph, with multiple edges allowed, has chromatic index equal to its maximum degree."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: König's theorem.",
+  "response_answer": "Every bipartite graph, with multiple edges allowed, has chromatic index equal to its maximum degree.",
+  "self_grade": true,
+  "formula_id": "formula-c7s1-konig-extreme"
+}

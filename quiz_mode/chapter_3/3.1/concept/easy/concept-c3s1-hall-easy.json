@@ -1,0 +1,29 @@
+{
+  "id": "concept-c3s1-hall-easy",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Theorem 13.17",
+  "term": "Hall",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "An X, Y-bigraph has a matching that saturates X if and only if every set of vertices in X has at least as many ____ as it has vertices.",
+  "blanks": [
+    "neighbors"
+  ],
+  "statement": "An X, Y-bigraph has a matching that saturates X if and only if every set of vertices in X has at least as many neighbors as it has vertices.",
+  "choices": [
+    "neighbors",
+    "loop",
+    "chord",
+    "digraph"
+  ],
+  "choice_index": 0,
+  "response_prompt": "An X, Y-bigraph has a matching that saturates X if and only if every set of vertices in X has at least as many ____ as it has vertices.",
+  "response_answer": "An X, Y-bigraph has a matching that saturates X if and only if every set of vertices in X has at least as many neighbors as it has vertices.",
+  "self_grade": true
+}

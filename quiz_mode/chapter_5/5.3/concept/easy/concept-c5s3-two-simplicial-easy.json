@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s3-two-simplicial-easy",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Lemma 22.18",
+  "term": "Two simplicial vertices",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A chordal graph is complete or has ____.",
+  "blanks": [
+    "two nonadjacent simplicial vertices"
+  ],
+  "statement": "A chordal graph is complete or has two nonadjacent simplicial vertices.",
+  "choices": [
+    "two nonadjacent simplicial vertices",
+    "chord",
+    "loop",
+    "digraph"
+  ],
+  "choice_index": 0,
+  "response_prompt": "A chordal graph is complete or has ____.",
+  "response_answer": "A chordal graph is complete or has two nonadjacent simplicial vertices.",
+  "self_grade": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "formula-c4s1-harary-size-compute-medium",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Lemma 17.8",
+  "term": "Harary degree",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The Harary graph H5,9 has ____ and ____, and its vertex h has degree 6.",
+  "blanks": [
+    "minimum degree 5",
+    "23 edges"
+  ],
+  "statement": "The Harary graph H5,9 has minimum degree 5 and 23 edges, and its vertex h has degree 6.",
+  "choices": [
+    "minimum degree 5 | chord",
+    "minimum degree 5 | 23 edges",
+    "loop | 23 edges",
+    "digraph | matching"
+  ],
+  "choice_index": 1,
+  "response_prompt": "The Harary graph H5,9 has ____ and ____, and its vertex h has degree 6.",
+  "response_answer": "The Harary graph H5,9 has minimum degree 5 and 23 edges, and its vertex h has degree 6.",
+  "self_grade": true,
+  "definition_id": "def-c4s1-harary-size-medium",
+  "compute": true
+}

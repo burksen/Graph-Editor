@@ -1,0 +1,65 @@
+{
+  "id": "ident-maximal-endpoint-pendant-medium",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Proposition 9.2",
+  "term": "Maximal-path endpoint",
+  "prompt": "Maximal-path endpoint.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 80,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 40,
+        "y": 70
+      },
+      {
+        "id": "d",
+        "x": 40,
+        "y": 150
+      }
+    ],
+    "edges": [
+      {
+        "id": "ab",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "bc",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "ac",
+        "u": "a",
+        "v": "c"
+      },
+      {
+        "id": "cd",
+        "u": "c",
+        "v": "d"
+      }
+    ]
+  },
+  "correct": [
+    "a",
+    "b",
+    "d"
+  ],
+  "count": 3,
+  "found_limit": 1,
+  "reason": "The endpoints of the maximal paths are a, b, and d. The attachment c is a cut-vertex and is not such an endpoint."
+}

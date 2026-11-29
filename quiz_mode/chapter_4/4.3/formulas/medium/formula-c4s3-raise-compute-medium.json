@@ -1,0 +1,32 @@
+{
+  "id": "formula-c4s3-raise-compute-medium",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Lemma 19.4",
+  "term": "Augmentation",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Augmenting the lecture flow of ____ along a path of tolerance 1 produces a flow of ____.",
+  "blanks": [
+    "value 1",
+    "value 2"
+  ],
+  "statement": "Augmenting the lecture flow of value 1 along a path of tolerance 1 produces a flow of value 2.",
+  "choices": [
+    "value 1 | value 2",
+    "loop | value 2",
+    "digraph | matching",
+    "value 1 | chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Augmenting the lecture flow of ____ along a path of tolerance 1 produces a flow of ____.",
+  "response_answer": "Augmenting the lecture flow of value 1 along a path of tolerance 1 produces a flow of value 2.",
+  "self_grade": true,
+  "definition_id": "def-c4s3-raise-medium",
+  "compute": true
+}

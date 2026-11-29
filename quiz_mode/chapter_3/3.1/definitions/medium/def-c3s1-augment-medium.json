@@ -1,0 +1,30 @@
+{
+  "id": "def-c3s1-augment-medium",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 13.8",
+  "term": "Augmenting path",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "An augmenting path is an ____ path of at least one edge whose two ends are both ____.",
+  "blanks": [
+    "alternating",
+    "unsaturated"
+  ],
+  "statement": "An augmenting path is an alternating path of at least one edge whose two ends are both unsaturated.",
+  "choices": [
+    "loop | unsaturated",
+    "alternating | chord",
+    "digraph | matching",
+    "alternating | unsaturated"
+  ],
+  "choice_index": 3,
+  "response_prompt": "An augmenting path is an ____ path of at least one edge whose two ends are both ____.",
+  "response_answer": "An augmenting path is an alternating path of at least one edge whose two ends are both unsaturated.",
+  "self_grade": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s3-contention-medium",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 19.18",
+  "term": "In contention",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Team X is ____ when the remaining games among the other teams can be decided so that every other team finishes with ____ wins.",
+  "blanks": [
+    "in contention",
+    "at most W"
+  ],
+  "statement": "Team X is in contention when the remaining games among the other teams can be decided so that every other team finishes with at most W wins.",
+  "choices": [
+    "in contention | at most W",
+    "in contention | chord",
+    "loop | at most W",
+    "digraph | matching"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Team X is ____ when the remaining games among the other teams can be decided so that every other team finishes with ____ wins.",
+  "response_answer": "Team X is in contention when the remaining games among the other teams can be decided so that every other team finishes with at most W wins.",
+  "self_grade": true
+}

@@ -1,0 +1,75 @@
+{
+  "id": "ident-c6s1-marked-medium",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Definition 23.1",
+  "term": "Marked face",
+  "prompt": "Find the face that contains the marked point.",
+  "target": "face",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 320,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 320,
+        "y": 320
+      },
+      {
+        "id": "d",
+        "x": 0,
+        "y": 320
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "c-d",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "a-d",
+        "u": "d",
+        "v": "a"
+      },
+      {
+        "id": "a-c",
+        "u": "a",
+        "v": "c"
+      }
+    ]
+  },
+  "correct": [
+    "F:a-c:a>c|c-d:c>d|a-d:d>a"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "The marked point lies off the drawing, so it belongs to exactly one face.",
+  "points": [
+    {
+      "id": "p",
+      "x": 80,
+      "y": 240
+    }
+  ]
+}

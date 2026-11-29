@@ -1,0 +1,31 @@
+{
+  "id": "def-8.1-eulerian-hard",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 8.1",
+  "term": "Eulerian graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____: a ____ ____ containing every edge.",
+  "blanks": [
+    "Eulerian",
+    "closed",
+    "trail"
+  ],
+  "statement": "A graph is Eulerian if it has a closed trail containing all its edges.",
+  "choices": [
+    "Connected | shortest | walk",
+    "Eulerian | closed | trail",
+    "Even | open | path",
+    "Eulerian | open | path"
+  ],
+  "choice_index": 1,
+  "response_prompt": "____: a ____ ____ containing every edge.",
+  "response_answer": "A graph is Eulerian if it has a closed trail containing all its edges.",
+  "self_grade": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "def-c5s2-grotzsch-easy",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Theorem 21.2",
+  "term": "Grotzsch graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The Grotzsch graph is the Mycielski graph of the ____.",
+  "blanks": [
+    "5-cycle"
+  ],
+  "statement": "The Grotzsch graph is the Mycielski graph of the 5-cycle.",
+  "choices": [
+    "loop",
+    "chord",
+    "digraph",
+    "5-cycle"
+  ],
+  "choice_index": 3,
+  "response_prompt": "The Grotzsch graph is the Mycielski graph of the ____.",
+  "response_answer": "The Grotzsch graph is the Mycielski graph of the 5-cycle.",
+  "self_grade": true
+}

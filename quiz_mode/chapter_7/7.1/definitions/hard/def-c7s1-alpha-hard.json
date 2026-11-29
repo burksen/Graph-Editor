@@ -1,0 +1,32 @@
+{
+  "id": "def-c7s1-alpha-hard",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 26.1",
+  "term": "Matching number of the line graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "matching number",
+    "L(G)",
+    "independence number of L(G)"
+  ],
+  "statement": "The matching number of G equals the independence number of L(G).",
+  "choices": [
+    "digraph | matching | cover",
+    "matching number | L(G) | independence number of L(G)",
+    "matching number | L(G) | chord",
+    "loop | L(G) | independence number of L(G)"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "The matching number of G equals the independence number of L(G).",
+  "self_grade": true,
+  "formula_id": "formula-c7s1-alpha-hard"
+}

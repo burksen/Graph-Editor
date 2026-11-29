@@ -1,0 +1,30 @@
+{
+  "id": "def-c7s1-overfull-medium",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 26.14",
+  "term": "Overfull subgraph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A subgraph H of a simple graph G is ____ when H has an ____ and twice its number of edges exceeds Delta(G) times n(H) minus 1.",
+  "blanks": [
+    "overfull",
+    "odd number of vertices"
+  ],
+  "statement": "A subgraph H of a simple graph G is overfull when H has an odd number of vertices and twice its number of edges exceeds Delta(G) times n(H) minus 1.",
+  "choices": [
+    "loop | odd number of vertices",
+    "overfull | odd number of vertices",
+    "overfull | chord",
+    "digraph | matching"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A subgraph H of a simple graph G is ____ when H has an ____ and twice its number of edges exceeds Delta(G) times n(H) minus 1.",
+  "response_answer": "A subgraph H of a simple graph G is overfull when H has an odd number of vertices and twice its number of edges exceeds Delta(G) times n(H) minus 1.",
+  "self_grade": true
+}

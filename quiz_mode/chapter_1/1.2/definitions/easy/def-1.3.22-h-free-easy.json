@@ -1,0 +1,29 @@
+{
+  "id": "def-1.3.22-h-free-easy",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 1.3.22",
+  "term": "H-free",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A graph G is H-free if G has no induced subgraph isomorphic to ____.",
+  "blanks": [
+    "H"
+  ],
+  "statement": "A graph G is H-free if G has no induced subgraph isomorphic to H.",
+  "choices": [
+    "a cycle",
+    "H",
+    "G",
+    "a component"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A graph G is H-free if G has no induced subgraph isomorphic to ____.",
+  "response_answer": "A graph G is H-free if G has no induced subgraph isomorphic to H.",
+  "self_grade": true
+}

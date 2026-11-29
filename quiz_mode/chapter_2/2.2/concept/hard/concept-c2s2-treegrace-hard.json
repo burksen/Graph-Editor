@@ -1,0 +1,30 @@
+{
+  "id": "concept-c2s2-treegrace-hard",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Definition 5.4",
+  "term": "Tree labels",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "On a ____ the labels 0 through m are used ____.",
+  "blanks": [
+    "tree",
+    "once"
+  ],
+  "statement": "A tree has one more vertex than edges, so a graceful labeling of a tree uses each of 0 through m once.",
+  "choices": [
+    "loop | once",
+    "digraph | matching",
+    "tree | once",
+    "tree | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "On a ____ the labels 0 through m are used ____.",
+  "response_answer": "A tree has one more vertex than edges, so a graceful labeling of a tree uses each of 0 through m once.",
+  "self_grade": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "formula-c7s2-path-cond-hard",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Theorem 27.16",
+  "term": "A degree condition for paths",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "ith degree",
+    "(n plus 1) over 2",
+    "Hamiltonian path"
+  ],
+  "statement": "If for every i with 1 at most i and i less than (n plus 1) over 2, the ith degree is at least i or the degree in position n plus 1 minus i is at least n minus i, then G has a Hamiltonian path.",
+  "choices": [
+    "ith degree | (n plus 1) over 2 | Hamiltonian path",
+    "ith degree | (n plus 1) over 2 | chord",
+    "digraph | matching | cover",
+    "loop | (n plus 1) over 2 | Hamiltonian path"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "If for every i with 1 at most i and i less than (n plus 1) over 2, the ith degree is at least i or the degree in position n plus 1 minus i is at least n minus i, then G has a Hamiltonian path.",
+  "self_grade": true,
+  "definition_id": "def-c7s2-path-cond-hard"
+}

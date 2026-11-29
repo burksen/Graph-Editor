@@ -1,0 +1,31 @@
+{
+  "id": "formula-c3s1-oddorder-hard",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Example 13.3",
+  "term": "Odd order",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ order gives ____ perfect matching.",
+  "blanks": [
+    "odd",
+    "no"
+  ],
+  "statement": "A complete graph of odd order has no perfect matching, because a matching meets an even number of vertices.",
+  "choices": [
+    "loop | no",
+    "odd | chord",
+    "odd | no",
+    "digraph | matching"
+  ],
+  "choice_index": 2,
+  "response_prompt": "____ order gives ____ perfect matching.",
+  "response_answer": "A complete graph of odd order has no perfect matching, because a matching meets an even number of vertices.",
+  "self_grade": true,
+  "definition_id": "def-c3s1-oddorder-hard"
+}

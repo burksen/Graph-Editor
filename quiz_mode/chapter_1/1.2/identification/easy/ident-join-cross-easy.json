@@ -1,0 +1,71 @@
+{
+  "id": "ident-join-cross-easy",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Example 1.3.20",
+  "term": "Cross edge",
+  "prompt": "Identify a cross edge of the parts {a,b} and {c,d}.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 0,
+        "y": 80
+      },
+      {
+        "id": "c",
+        "x": 100,
+        "y": 0
+      },
+      {
+        "id": "d",
+        "x": 100,
+        "y": 80
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-c",
+        "u": "a",
+        "v": "c"
+      },
+      {
+        "id": "a-d",
+        "u": "a",
+        "v": "d"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "b-d",
+        "u": "b",
+        "v": "d"
+      },
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      }
+    ]
+  },
+  "correct": [
+    "a-c",
+    "a-d",
+    "b-c",
+    "b-d"
+  ],
+  "count": 4,
+  "found_limit": 1,
+  "reason": "The four edges between the parts are the cross edges. The edge ab lies inside a part."
+}

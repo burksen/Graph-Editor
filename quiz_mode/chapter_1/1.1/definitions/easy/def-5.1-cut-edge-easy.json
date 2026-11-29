@@ -1,0 +1,29 @@
+{
+  "id": "def-5.1-cut-edge-easy",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 5.1",
+  "term": "Cut-edge",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A cut-edge is an edge whose deletion increases the number of ____.",
+  "blanks": [
+    "components"
+  ],
+  "statement": "A cut-edge is an edge whose deletion increases the number of components.",
+  "choices": [
+    "cycles",
+    "vertices",
+    "odd degrees",
+    "components"
+  ],
+  "choice_index": 3,
+  "response_prompt": "A cut-edge is an edge whose deletion increases the number of ____.",
+  "response_answer": "A cut-edge is an edge whose deletion increases the number of components.",
+  "self_grade": true
+}

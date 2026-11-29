@@ -1,0 +1,31 @@
+{
+  "id": "formula-1.3.9-parts-compute-extreme",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Proposition 1.3.9",
+  "term": "Equal parts",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Equal parts: ____.",
+  "blanks": [
+    "A 3-regular bipartite graph with 4 vertices in one part has 4 vertices in the other part."
+  ],
+  "statement": "A 3-regular bipartite graph with 4 vertices in one part has 4 vertices in the other part.",
+  "choices": [
+    "The sum of all vertex degrees of a graph G equals 2e(G).",
+    "In a graph G with at least one vertex, the average degree is 2e(G)/n(G), and delta(G) is at most that average, which is at most Delta(G).",
+    "The Petersen graph has 10 claws and 10 six-cycles.",
+    "A 3-regular bipartite graph with 4 vertices in one part has 4 vertices in the other part."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the result: Equal parts.",
+  "response_answer": "A 3-regular bipartite graph with 4 vertices in one part has 4 vertices in the other part.",
+  "self_grade": true,
+  "definition_id": "def-1.3.9-parts-extreme",
+  "compute": true
+}

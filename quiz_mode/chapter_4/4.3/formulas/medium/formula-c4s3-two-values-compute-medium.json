@@ -1,0 +1,32 @@
+{
+  "id": "formula-c4s3-two-values-compute-medium",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Example 19.2",
+  "term": "Two flow values",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "On that network the zero flow has ____, and the two displayed flows have ____.",
+  "blanks": [
+    "value 0",
+    "values 1 and 2"
+  ],
+  "statement": "On that network the zero flow has value 0, and the two displayed flows have values 1 and 2.",
+  "choices": [
+    "loop | values 1 and 2",
+    "value 0 | chord",
+    "value 0 | values 1 and 2",
+    "digraph | matching"
+  ],
+  "choice_index": 2,
+  "response_prompt": "On that network the zero flow has ____, and the two displayed flows have ____.",
+  "response_answer": "On that network the zero flow has value 0, and the two displayed flows have values 1 and 2.",
+  "self_grade": true,
+  "definition_id": "def-c4s3-two-values-medium",
+  "compute": true
+}

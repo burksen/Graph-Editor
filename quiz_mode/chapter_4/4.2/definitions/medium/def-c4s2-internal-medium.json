@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s2-internal-medium",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 18.17",
+  "term": "Internally disjoint",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Two paths are ____ when they share no ____.",
+  "blanks": [
+    "internally disjoint",
+    "internal vertex"
+  ],
+  "statement": "Two paths are internally disjoint when they share no internal vertex.",
+  "choices": [
+    "loop | internal vertex",
+    "digraph | matching",
+    "internally disjoint | chord",
+    "internally disjoint | internal vertex"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Two paths are ____ when they share no ____.",
+  "response_answer": "Two paths are internally disjoint when they share no internal vertex.",
+  "self_grade": true
+}

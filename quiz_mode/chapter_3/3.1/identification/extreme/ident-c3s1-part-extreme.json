@@ -1,0 +1,157 @@
+{
+  "id": "ident-c3s1-part-extreme",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "identification",
+  "difficulty": "extreme",
+  "source": "Theorem 13.17",
+  "term": "Partite set",
+  "prompt": ".",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 0,
+        "y": 100
+      },
+      {
+        "id": "y0",
+        "x": 180,
+        "y": -280.0
+      },
+      {
+        "id": "y1",
+        "x": 180,
+        "y": -210.0
+      },
+      {
+        "id": "y2",
+        "x": 180,
+        "y": -140.0
+      },
+      {
+        "id": "y3",
+        "x": 180,
+        "y": -70.0
+      },
+      {
+        "id": "y4",
+        "x": 180,
+        "y": 0.0
+      },
+      {
+        "id": "y5",
+        "x": 180,
+        "y": 70.0
+      },
+      {
+        "id": "y6",
+        "x": 180,
+        "y": 140.0
+      },
+      {
+        "id": "y7",
+        "x": 180,
+        "y": 210.0
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-y0",
+        "u": "a",
+        "v": "y0"
+      },
+      {
+        "id": "a-y1",
+        "u": "a",
+        "v": "y1"
+      },
+      {
+        "id": "a-y2",
+        "u": "a",
+        "v": "y2"
+      },
+      {
+        "id": "a-y3",
+        "u": "a",
+        "v": "y3"
+      },
+      {
+        "id": "a-y4",
+        "u": "a",
+        "v": "y4"
+      },
+      {
+        "id": "a-y5",
+        "u": "a",
+        "v": "y5"
+      },
+      {
+        "id": "a-y6",
+        "u": "a",
+        "v": "y6"
+      },
+      {
+        "id": "a-y7",
+        "u": "a",
+        "v": "y7"
+      },
+      {
+        "id": "b-y0",
+        "u": "b",
+        "v": "y0"
+      },
+      {
+        "id": "b-y1",
+        "u": "b",
+        "v": "y1"
+      },
+      {
+        "id": "b-y2",
+        "u": "b",
+        "v": "y2"
+      },
+      {
+        "id": "b-y3",
+        "u": "b",
+        "v": "y3"
+      },
+      {
+        "id": "b-y4",
+        "u": "b",
+        "v": "y4"
+      },
+      {
+        "id": "b-y5",
+        "u": "b",
+        "v": "y5"
+      },
+      {
+        "id": "b-y6",
+        "u": "b",
+        "v": "y6"
+      },
+      {
+        "id": "b-y7",
+        "u": "b",
+        "v": "y7"
+      }
+    ]
+  },
+  "correct": [
+    "a",
+    "b"
+  ],
+  "count": 2,
+  "found_limit": 1,
+  "reason": "The marked vertex lies in the part of size 2. Its mate in that part is the other vertex on the left.",
+  "marked": [
+    "a"
+  ]
+}

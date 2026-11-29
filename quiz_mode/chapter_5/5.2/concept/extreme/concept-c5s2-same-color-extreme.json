@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s2-same-color-extreme",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Proposition 21.10",
+  "term": "Endpoints share a color",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "In a k-critical graph, every proper coloring of G minus an edge gives the two ends of that edge the same color."
+  ],
+  "statement": "In a k-critical graph, every proper coloring of G minus an edge gives the two ends of that edge the same color.",
+  "choices": [
+    "If a k-coloring of the Mycielski graph uses color k only at the apex, those original vertices are recolored with the color of their copies, and no triangle contains the apex because its neighborhood is independent.",
+    "In a k-critical graph, every proper coloring of G minus an edge gives the two ends of that edge the same color.",
+    "In a complete multipartite graph, moving a vertex from a part of size at least two larger than another part to the smaller part increases the number of edges.",
+    "In an optimal coloring of a k-chromatic graph, every pair of color classes has an edge between them, since otherwise the two classes could be merged."
+  ],
+  "choice_index": 1,
+  "response_prompt": "Explain: Endpoints share a color.",
+  "response_answer": "In a k-critical graph, every proper coloring of G minus an edge gives the two ends of that edge the same color.",
+  "self_grade": true
+}

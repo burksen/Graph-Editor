@@ -1,0 +1,31 @@
+{
+  "id": "formula-c2s1-forest-size-hard",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Theorem 3.1",
+  "term": "Forest size",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ has ____ edges.",
+  "blanks": [
+    "forest",
+    "n - k"
+  ],
+  "statement": "A forest on n vertices with k components has n - k edges.",
+  "choices": [
+    "forest | n - k",
+    "forest | chord",
+    "digraph | matching",
+    "loop | n - k"
+  ],
+  "choice_index": 0,
+  "response_prompt": "A ____ has ____ edges.",
+  "response_answer": "A forest on n vertices with k components has n - k edges.",
+  "self_grade": true,
+  "definition_id": "def-c2s1-forest-size-hard"
+}

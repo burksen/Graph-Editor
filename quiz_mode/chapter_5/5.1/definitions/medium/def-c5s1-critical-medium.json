@@ -1,0 +1,30 @@
+{
+  "id": "def-c5s1-critical-medium",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 20.2",
+  "term": "k-critical",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A graph is ____ when its chromatic number is k and every ____ has a strictly smaller chromatic number.",
+  "blanks": [
+    "k-critical",
+    "proper subgraph"
+  ],
+  "statement": "A graph is k-critical when its chromatic number is k and every proper subgraph has a strictly smaller chromatic number.",
+  "choices": [
+    "digraph | matching",
+    "k-critical | proper subgraph",
+    "loop | proper subgraph",
+    "k-critical | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A graph is ____ when its chromatic number is k and every ____ has a strictly smaller chromatic number.",
+  "response_answer": "A graph is k-critical when its chromatic number is k and every proper subgraph has a strictly smaller chromatic number.",
+  "self_grade": true
+}

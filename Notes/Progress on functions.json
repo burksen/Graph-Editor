@@ -1,0 +1,374 @@
+{
+  "vertices": [
+    {
+      "id": 2,
+      "x": 136.0,
+      "y": 116.0,
+      "label": "1",
+      "kind": "integer",
+      "sig": "1"
+    },
+    {
+      "id": 3,
+      "x": 132.338,
+      "y": 236.02100000000004,
+      "label": "2",
+      "kind": "integer",
+      "sig": "2"
+    },
+    {
+      "id": 4,
+      "x": 46.936999999999976,
+      "y": 44.71100000000003,
+      "label": "3",
+      "kind": "integer",
+      "sig": "3"
+    },
+    {
+      "id": 5,
+      "x": 254.66199999999998,
+      "y": 112.23999999999995,
+      "label": "4",
+      "kind": "integer",
+      "sig": "4"
+    },
+    {
+      "id": 6,
+      "x": 503.1019999999994,
+      "y": 250.5059833583239,
+      "label": "5",
+      "kind": "integer",
+      "sig": "5"
+    },
+    {
+      "id": 7,
+      "x": 503.1019999999994,
+      "y": 88.12398335832401,
+      "label": "6",
+      "kind": "integer",
+      "sig": "6"
+    },
+    {
+      "id": 8,
+      "x": 507.09499999999935,
+      "y": -60.94801664167588,
+      "label": "7",
+      "kind": "integer",
+      "sig": "7"
+    },
+    {
+      "id": 9,
+      "x": 511.08799999999934,
+      "y": -233.97801664167574,
+      "label": "8",
+      "kind": "integer",
+      "sig": "8"
+    },
+    {
+      "id": 10,
+      "x": 187.65499999999972,
+      "y": -428.3040166416756,
+      "label": "9",
+      "kind": "integer",
+      "sig": "9"
+    },
+    {
+      "id": 11,
+      "x": 184.99299999999974,
+      "y": -308.5140166416757,
+      "label": "10",
+      "kind": "integer",
+      "sig": "10"
+    },
+    {
+      "id": 12,
+      "x": 307.4449999999996,
+      "y": -430.9660166416756,
+      "label": "11",
+      "kind": "integer",
+      "sig": "11"
+    },
+    {
+      "id": 13,
+      "x": 247.54999999999964,
+      "y": -532.1220166416755,
+      "label": "12",
+      "kind": "integer",
+      "sig": "12"
+    },
+    {
+      "id": 14,
+      "x": 86.4989999999998,
+      "y": -493.5230166416756,
+      "label": "13",
+      "kind": "integer",
+      "sig": "13"
+    }
+  ],
+  "edges": [
+    {
+      "id": 1,
+      "u": 2,
+      "v": 4,
+      "directed": false,
+      "user_weight": null,
+      "loop_hx": 138.0,
+      "loop_hy": 168.0
+    },
+    {
+      "id": 2,
+      "u": 2,
+      "v": 3,
+      "directed": false,
+      "user_weight": null,
+      "loop_hx": 138.0,
+      "loop_hy": 168.0
+    },
+    {
+      "id": 3,
+      "u": 2,
+      "v": 5,
+      "directed": false,
+      "user_weight": null,
+      "loop_hx": 138.0,
+      "loop_hy": 168.0
+    },
+    {
+      "id": 4,
+      "u": 6,
+      "v": 7,
+      "directed": false,
+      "user_weight": null,
+      "loop_hx": 487.1299999999994,
+      "loop_hy": 303.1679833583239
+    },
+    {
+      "id": 5,
+      "u": 7,
+      "v": 8,
+      "directed": false,
+      "user_weight": null,
+      "loop_hx": 503.1019999999994,
+      "loop_hy": 122.15198335832403
+    },
+    {
+      "id": 6,
+      "u": 8,
+      "v": 9,
+      "directed": false,
+      "user_weight": null,
+      "loop_hx": 524.3979999999993,
+      "loop_hy": -69.51201664167583
+    },
+    {
+      "id": 7,
+      "u": 13,
+      "v": 10,
+      "directed": false,
+      "user_weight": null,
+      "loop_hx": 7.969999999999853,
+      "loop_hy": -374.3110166416756
+    },
+    {
+      "id": 8,
+      "u": 12,
+      "v": 10,
+      "directed": false,
+      "user_weight": null,
+      "loop_hx": 327.4099999999996,
+      "loop_hy": -370.3180166416756
+    },
+    {
+      "id": 9,
+      "u": 11,
+      "v": 10,
+      "directed": false,
+      "user_weight": null,
+      "loop_hx": 187.65499999999972,
+      "loop_hy": -250.52801664167566
+    },
+    {
+      "id": 10,
+      "u": 10,
+      "v": 14,
+      "directed": false,
+      "user_weight": null,
+      "loop_hx": 187.65499999999972,
+      "loop_hy": -378.3040166416756
+    }
+  ],
+  "texts": [
+    {
+      "id": 2,
+      "x": -320.0,
+      "y": 206.0,
+      "text": "in in in",
+      "size": 12.0,
+      "font": "Helvetica",
+      "fill": "black",
+      "w": 72.0,
+      "h": 26.0,
+      "lock_w": false
+    },
+    {
+      "id": 3,
+      "x": -316.0,
+      "y": 142.0,
+      "text": "in in out",
+      "size": 12.0,
+      "font": "Helvetica",
+      "fill": "black",
+      "w": 72.0,
+      "h": 26.0,
+      "lock_w": false
+    },
+    {
+      "id": 4,
+      "x": -311.0,
+      "y": 80.0,
+      "text": "in out in",
+      "size": 12.0,
+      "font": "Helvetica",
+      "fill": "black",
+      "w": 72.0,
+      "h": 26.0,
+      "lock_w": false
+    },
+    {
+      "id": 5,
+      "x": -310.0,
+      "y": 10.0,
+      "text": "out in in",
+      "size": 12.0,
+      "font": "Helvetica",
+      "fill": "black",
+      "w": 72.0,
+      "h": 26.0,
+      "lock_w": false
+    },
+    {
+      "id": 6,
+      "x": -172.0,
+      "y": 13.0,
+      "text": "in out out",
+      "size": 12.0,
+      "font": "Helvetica",
+      "fill": "black",
+      "w": 72.0,
+      "h": 26.0,
+      "lock_w": false
+    },
+    {
+      "id": 7,
+      "x": -179.0,
+      "y": 148.0,
+      "text": "out out in",
+      "size": 12.0,
+      "font": "Helvetica",
+      "fill": "black",
+      "w": 72.0,
+      "h": 26.0,
+      "lock_w": false
+    },
+    {
+      "id": 9,
+      "x": -172.0,
+      "y": 79.0,
+      "text": "out in out",
+      "size": 12.0,
+      "font": "Helvetica",
+      "fill": "black",
+      "w": 72.0,
+      "h": 26.0,
+      "lock_w": false
+    },
+    {
+      "id": 10,
+      "x": -182.0,
+      "y": 209.0,
+      "text": "out out out",
+      "size": 12.0,
+      "font": "Helvetica",
+      "fill": "black",
+      "w": 72.0,
+      "h": 26.0,
+      "lock_w": false
+    },
+    {
+      "id": 11,
+      "x": -247.3559999999997,
+      "y": -187.19799999999995,
+      "text": "Gate when:\n\n2 in - 3\n1 in - 3\n\n75% options make gates\n for star",
+      "size": 12.0,
+      "font": "Helvetica",
+      "fill": "black",
+      "w": 94.0,
+      "h": 152.0,
+      "lock_w": true,
+      "min_h": 152.0
+    },
+    {
+      "id": 13,
+      "x": -99.5,
+      "y": -213.5,
+      "text": "f(m,w)= w/(2^m)\n2^m = # of options\nw = options that work",
+      "size": 12.0,
+      "font": "Helvetica",
+      "fill": "black",
+      "w": 159.0,
+      "h": 99.0,
+      "lock_w": true,
+      "min_h": 99.0
+    },
+    {
+      "id": 15,
+      "x": -402.6434999999999,
+      "y": -536.1150166416758,
+      "text": "total is always given as 2^m\n\n\nalways have (2^m)-2 options that make the center of star a gate (work)\n\nwhen you get ((2^m)-2 ) / (2^m) \n\nworks/what doesnt\n\ninputs yield to the function when converted to parametric.\n\ny(t)=1-2^(-t)",
+      "size": 15.971999999999989,
+      "font": "Helvetica",
+      "fill": "black",
+      "w": 288.82699999999994,
+      "h": 276.8479999999998,
+      "lock_w": true,
+      "min_h": 276.8479999999995
+    },
+    {
+      "id": 16,
+      "x": -114.91550000000012,
+      "y": -541.4390166416754,
+      "text": "total is always given as 2^m\n\n\nalways have (2^m)-2 options that make the center of star a gate. \n\nwhen you get (2^m) / ((2^m)-2 )\ninputs yield to the function when converted to parametric.\n\ny(t)=(1)/(1-(2^-t))",
+      "size": 15.971999999999989,
+      "font": "Helvetica",
+      "fill": "black",
+      "w": 285.70099999999996,
+      "h": 279.5099999999998,
+      "lock_w": true,
+      "min_h": 279.5099999999998
+    },
+    {
+      "id": 17,
+      "x": -262.8884999999998,
+      "y": -361.75401664167566,
+      "text": "x(t)=2^(t+1)-2\nalways",
+      "size": 15.971999999999989,
+      "font": "Helvetica",
+      "fill": "black",
+      "w": 110.47299999999991,
+      "h": 47.91599999999996,
+      "lock_w": true,
+      "min_h": 47.91599999999996
+    }
+  ],
+  "drawings": [],
+  "next_vid": 15,
+  "next_eid": 11,
+  "next_tid": 18,
+  "next_did": 1,
+  "labels_wiped": false,
+  "grid_on": false,
+  "zoom": 0.7513148009015783,
+  "pan_x": 320.01202103681453,
+  "pan_y": 59.20885301151321,
+  "version": 2
+}

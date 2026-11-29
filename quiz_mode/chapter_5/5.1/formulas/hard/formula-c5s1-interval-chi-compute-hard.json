@@ -1,0 +1,33 @@
+{
+  "id": "formula-c5s1-interval-chi-compute-hard",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Proposition 20.15",
+  "term": "Interval chromatic number",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "register intervals",
+    "clique number",
+    "chromatic number 3"
+  ],
+  "statement": "The register intervals a through h have chromatic number 3, equal to the clique number, because b, c, and d form a triangle.",
+  "choices": [
+    "loop | clique number | chromatic number 3",
+    "register intervals | clique number | chromatic number 3",
+    "digraph | matching | cover",
+    "register intervals | clique number | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "The register intervals a through h have chromatic number 3, equal to the clique number, because b, c, and d form a triangle.",
+  "self_grade": true,
+  "definition_id": "def-c5s1-interval-chi-hard",
+  "compute": true
+}

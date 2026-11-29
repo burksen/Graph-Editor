@@ -1,0 +1,30 @@
+{
+  "id": "concept-c3s1-multi-medium",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Theorem 13.17",
+  "term": "Multiple edges",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Hall's argument allows ____ edges. The neighbor count still uses the ____ reached, not the number of parallel edges.",
+  "blanks": [
+    "multiple",
+    "vertices"
+  ],
+  "statement": "Hall's argument allows multiple edges. The neighbor count still uses the vertices reached, not the number of parallel edges.",
+  "choices": [
+    "multiple | chord",
+    "multiple | vertices",
+    "loop | vertices",
+    "digraph | matching"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Hall's argument allows ____ edges. The neighbor count still uses the ____ reached, not the number of parallel edges.",
+  "response_answer": "Hall's argument allows multiple edges. The neighbor count still uses the vertices reached, not the number of parallel edges.",
+  "self_grade": true
+}

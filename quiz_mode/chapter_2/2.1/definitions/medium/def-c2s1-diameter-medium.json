@@ -1,0 +1,30 @@
+{
+  "id": "def-c2s1-diameter-medium",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 7.1",
+  "term": "Diameter",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The ____ is the ____ eccentricity.",
+  "blanks": [
+    "diameter",
+    "greatest"
+  ],
+  "statement": "The diameter is the greatest eccentricity.",
+  "choices": [
+    "diameter | greatest",
+    "digraph | matching",
+    "diameter | chord",
+    "loop | greatest"
+  ],
+  "choice_index": 0,
+  "response_prompt": "The ____ is the ____ eccentricity.",
+  "response_answer": "The diameter is the greatest eccentricity.",
+  "self_grade": true
+}

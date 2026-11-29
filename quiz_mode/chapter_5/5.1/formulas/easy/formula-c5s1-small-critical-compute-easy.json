@@ -1,0 +1,31 @@
+{
+  "id": "formula-c5s1-small-critical-compute-easy",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Example 20.4",
+  "term": "Small critical graphs",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A second edge parallel to the single edge of K2 keeps the chromatic number at 2, so that multigraph is ____.",
+  "blanks": [
+    "not 2-critical"
+  ],
+  "statement": "A second edge parallel to the single edge of K2 keeps the chromatic number at 2, so that multigraph is not 2-critical.",
+  "choices": [
+    "loop",
+    "digraph",
+    "not 2-critical",
+    "chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A second edge parallel to the single edge of K2 keeps the chromatic number at 2, so that multigraph is ____.",
+  "response_answer": "A second edge parallel to the single edge of K2 keeps the chromatic number at 2, so that multigraph is not 2-critical.",
+  "self_grade": true,
+  "definition_id": "def-c5s1-small-critical-easy",
+  "compute": true
+}

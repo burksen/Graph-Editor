@@ -1,0 +1,31 @@
+{
+  "id": "formula-c3s1-gallai-hard",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Theorem 13.34",
+  "term": "Gallai sum",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "With no ____ vertex, the two numbers add to the number of ____.",
+  "blanks": [
+    "isolated",
+    "vertices"
+  ],
+  "statement": "If G has no isolated vertex, then the matching number and the edge-cover number add to the number of vertices.",
+  "choices": [
+    "isolated | vertices",
+    "digraph | matching",
+    "isolated | chord",
+    "loop | vertices"
+  ],
+  "choice_index": 0,
+  "response_prompt": "With no ____ vertex, the two numbers add to the number of ____.",
+  "response_answer": "If G has no isolated vertex, then the matching number and the edge-cover number add to the number of vertices.",
+  "self_grade": true,
+  "definition_id": "def-c3s1-gallai-hard"
+}

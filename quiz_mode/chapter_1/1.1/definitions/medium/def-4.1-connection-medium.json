@@ -1,0 +1,30 @@
+{
+  "id": "def-4.1-connection-medium",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 4.1",
+  "term": "Connection relation",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The connection relation consists of the ordered pairs ____ such that G has a ____.",
+  "blanks": [
+    "(u, v)",
+    "u,v-path"
+  ],
+  "statement": "The connection relation on V(G) consists of the ordered pairs (u, v) such that u is connected to v, that is, such that G has a u,v-path.",
+  "choices": [
+    "of components | cut-edge",
+    "{u, v} | u,v-edge",
+    "(u, v) | common neighbor",
+    "(u, v) | u,v-path"
+  ],
+  "choice_index": 3,
+  "response_prompt": "The connection relation consists of the ordered pairs ____ such that G has a ____.",
+  "response_answer": "The connection relation on V(G) consists of the ordered pairs (u, v) such that u is connected to v, that is, such that G has a u,v-path.",
+  "self_grade": true
+}

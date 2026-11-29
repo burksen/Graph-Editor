@@ -1,0 +1,31 @@
+{
+  "id": "concept-c5s3-bipartite-perfect-hard",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Example 22.25",
+  "term": "Bipartite graphs are perfect",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "Bipartite graphs",
+    "chromatic number",
+    "perfect"
+  ],
+  "statement": "Bipartite graphs form a hereditary family in which the chromatic number equals the clique number, so every bipartite graph is perfect.",
+  "choices": [
+    "digraph | matching | cover",
+    "Bipartite graphs | chromatic number | chord",
+    "loop | chromatic number | perfect",
+    "Bipartite graphs | chromatic number | perfect"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "Bipartite graphs form a hereditary family in which the chromatic number equals the clique number, so every bipartite graph is perfect.",
+  "self_grade": true
+}

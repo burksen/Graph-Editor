@@ -1,0 +1,32 @@
+{
+  "id": "formula-c3s2-rounds-compute-medium",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Lemma 15.18",
+  "term": "Proposal rounds",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "With ____ men, the Gale-Shapley algorithm stops after at most ____ rounds.",
+  "blanks": [
+    "3",
+    "7"
+  ],
+  "statement": "With 3 men, the Gale-Shapley algorithm stops after at most 7 rounds.",
+  "choices": [
+    "3 | chord",
+    "loop | 7",
+    "3 | 7",
+    "digraph | matching"
+  ],
+  "choice_index": 2,
+  "response_prompt": "With ____ men, the Gale-Shapley algorithm stops after at most ____ rounds.",
+  "response_answer": "With 3 men, the Gale-Shapley algorithm stops after at most 7 rounds.",
+  "self_grade": true,
+  "definition_id": "def-c3s2-rounds-medium",
+  "compute": true
+}

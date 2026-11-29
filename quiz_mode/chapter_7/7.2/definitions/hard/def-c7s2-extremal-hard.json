@@ -1,0 +1,31 @@
+{
+  "id": "def-c7s2-extremal-hard",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Example 27.13",
+  "term": "The extremal graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "extremal graph",
+    "join",
+    "G_{n,i}"
+  ],
+  "statement": "The extremal graph G_{n,i} is the join of K_i with the disjoint union of K_i and K_{n minus 2i}.",
+  "choices": [
+    "extremal graph | join | chord",
+    "extremal graph | join | G_{n,i}",
+    "digraph | matching | cover",
+    "loop | join | G_{n,i}"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "The extremal graph G_{n,i} is the join of K_i with the disjoint union of K_i and K_{n minus 2i}.",
+  "self_grade": true
+}

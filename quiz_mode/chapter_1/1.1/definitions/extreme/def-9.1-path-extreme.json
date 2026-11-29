@@ -1,0 +1,30 @@
+{
+  "id": "def-9.1-path-extreme",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Proposition 9.1",
+  "term": "Path length bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Path length bound: ____.",
+  "blanks": [
+    "A simple graph with minimum degree at least k has a path of length at least k."
+  ],
+  "statement": "A simple graph with minimum degree at least k has a path of length at least k.",
+  "choices": [
+    "The complete graph K_n is the union of k bipartite graphs if and only if n is at most 2^k.",
+    "For k=3, the largest n such that K_n is a union of k bipartite graphs is 8.",
+    "A simple graph with minimum degree at least k has a path of length at least k.",
+    "A graph with 6 vertices and 4 edges has at least 2 components."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Path length bound.",
+  "response_answer": "A simple graph with minimum degree at least k has a path of length at least k.",
+  "self_grade": true,
+  "formula_id": "formula-9.1-path-extreme"
+}

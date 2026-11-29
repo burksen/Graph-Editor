@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s1-multi-extreme",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Pitfall 20.23",
+  "term": "Brooks for multigraphs",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Brooks' theorem is stated for simple graphs, and the loopless multigraph case follows because the chromatic number equals that of the underlying simple graph while the maximum degree does not fall."
+  ],
+  "statement": "Brooks' theorem is stated for simple graphs, and the loopless multigraph case follows because the chromatic number equals that of the underlying simple graph while the maximum degree does not fall.",
+  "choices": [
+    "Breadth-first search 2-colors a component by the parity of distance from a root, and equal parity on an edge produces an odd cycle.",
+    "The 3-critical graphs are exactly the odd cycles, and a pair of parallel edges is not critical.",
+    "For r at least 2 the join of a cycle of length 2r + 1 with a clique has chromatic number one larger than its clique number.",
+    "Brooks' theorem is stated for simple graphs, and the loopless multigraph case follows because the chromatic number equals that of the underlying simple graph while the maximum degree does not fall."
+  ],
+  "choice_index": 3,
+  "response_prompt": "Explain: Brooks for multigraphs.",
+  "response_answer": "Brooks' theorem is stated for simple graphs, and the loopless multigraph case follows because the chromatic number equals that of the underlying simple graph while the maximum degree does not fall.",
+  "self_grade": true
+}

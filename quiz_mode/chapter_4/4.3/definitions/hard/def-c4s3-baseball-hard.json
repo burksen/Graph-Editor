@@ -1,0 +1,32 @@
+{
+  "id": "def-c4s3-baseball-hard",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Theorem 19.19",
+  "term": "Elimination inequality",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "X is ____ when slack beats the ____, using ____.",
+  "blanks": [
+    "in contention",
+    "remaining games",
+    "W minus wi"
+  ],
+  "statement": "Team X is in contention exactly when every nonempty set of the other teams has the sum of W minus wi at least the sum of the remaining games inside that set.",
+  "choices": [
+    "digraph | matching | cover",
+    "in contention | remaining games | W minus wi",
+    "in contention | remaining games | chord",
+    "loop | remaining games | W minus wi"
+  ],
+  "choice_index": 1,
+  "response_prompt": "X is ____ when slack beats the ____, using ____.",
+  "response_answer": "Team X is in contention exactly when every nonempty set of the other teams has the sum of W minus wi at least the sum of the remaining games inside that set.",
+  "self_grade": true,
+  "formula_id": "formula-c4s3-baseball-hard"
+}

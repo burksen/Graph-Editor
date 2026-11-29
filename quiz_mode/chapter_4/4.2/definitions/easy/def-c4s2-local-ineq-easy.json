@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s2-local-ineq-easy",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 18.17",
+  "term": "Local inequality",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "When x and y are ____, the local connectivity kappa(x, y) is at least the path number lambda(x, y).",
+  "blanks": [
+    "nonadjacent"
+  ],
+  "statement": "When x and y are nonadjacent, the local connectivity kappa(x, y) is at least the path number lambda(x, y).",
+  "choices": [
+    "digraph",
+    "loop",
+    "chord",
+    "nonadjacent"
+  ],
+  "choice_index": 3,
+  "response_prompt": "When x and y are ____, the local connectivity kappa(x, y) is at least the path number lambda(x, y).",
+  "response_answer": "When x and y are nonadjacent, the local connectivity kappa(x, y) is at least the path number lambda(x, y).",
+  "self_grade": true,
+  "formula_id": "formula-c4s2-local-ineq-easy"
+}

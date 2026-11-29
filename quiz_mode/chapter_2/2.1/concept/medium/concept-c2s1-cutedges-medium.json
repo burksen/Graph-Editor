@@ -1,0 +1,31 @@
+{
+  "id": "concept-c2s1-cutedges-medium",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Corollary 4.1",
+  "term": "Tree edges",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Every ____ of a tree is a ____.",
+  "blanks": [
+    "edge",
+    "cut-edge"
+  ],
+  "statement": "Every edge of a tree is a cut-edge.",
+  "choices": [
+    "edge | cut-edge",
+    "loop | cut-edge",
+    "digraph | matching",
+    "edge | chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Every ____ of a tree is a ____.",
+  "response_answer": "Every edge of a tree is a cut-edge.",
+  "self_grade": true,
+  "cited": "This uses the section 1.1 fact that an edge is a cut-edge exactly when it lies on no cycle."
+}

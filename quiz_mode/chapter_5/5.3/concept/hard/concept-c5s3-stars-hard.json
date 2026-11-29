@@ -1,0 +1,31 @@
+{
+  "id": "concept-c5s3-stars-hard",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Example 22.25",
+  "term": "Cliques in a line graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "bipartite graph",
+    "line graph",
+    "maximum degree"
+  ],
+  "statement": "Because a bipartite graph is triangle-free, every clique of its line graph is the set of edges at one vertex, so the clique number of the line graph is the maximum degree.",
+  "choices": [
+    "bipartite graph | line graph | chord",
+    "digraph | matching | cover",
+    "bipartite graph | line graph | maximum degree",
+    "loop | line graph | maximum degree"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "Because a bipartite graph is triangle-free, every clique of its line graph is the set of edges at one vertex, so the clique number of the line graph is the maximum degree.",
+  "self_grade": true
+}

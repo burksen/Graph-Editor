@@ -1,0 +1,29 @@
+{
+  "id": "concept-c7s1-cases-easy",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Example 26.9",
+  "term": "The three spoke counts",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Zero spokes leaves the outer and inner 5-cycles. Two spokes force a vertex of degree 3 in the 2-factor. Four spokes also close into ____.",
+  "blanks": [
+    "two 5-cycles"
+  ],
+  "statement": "Zero spokes leaves the outer and inner 5-cycles. Two spokes force a vertex of degree 3 in the 2-factor. Four spokes also close into two 5-cycles.",
+  "choices": [
+    "two 5-cycles",
+    "chord",
+    "loop",
+    "digraph"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Zero spokes leaves the outer and inner 5-cycles. Two spokes force a vertex of degree 3 in the 2-factor. Four spokes also close into ____.",
+  "response_answer": "Zero spokes leaves the outer and inner 5-cycles. Two spokes force a vertex of degree 3 in the 2-factor. Four spokes also close into two 5-cycles.",
+  "self_grade": true
+}

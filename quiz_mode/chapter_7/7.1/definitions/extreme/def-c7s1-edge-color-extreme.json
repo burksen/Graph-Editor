@@ -1,0 +1,29 @@
+{
+  "id": "def-c7s1-edge-color-extreme",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 26.2",
+  "term": "Edge coloring",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A k-edge-coloring assigns each edge a color from a set of k colors."
+  ],
+  "statement": "A k-edge-coloring assigns each edge a color from a set of k colors.",
+  "choices": [
+    "A k-edge-coloring assigns each edge a color from a set of k colors.",
+    "The chromatic index chi'(G) is the least k such that G has a proper k-edge-coloring.",
+    "The line graph L(G) has a vertex for each edge of G, and two of those vertices are adjacent when the edges share an endpoint.",
+    "An edge coloring is proper when edges that share a vertex receive different colors."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Edge coloring.",
+  "response_answer": "A k-edge-coloring assigns each edge a color from a set of k colors.",
+  "self_grade": true
+}

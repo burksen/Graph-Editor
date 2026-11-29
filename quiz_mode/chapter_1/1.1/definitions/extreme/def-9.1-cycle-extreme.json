@@ -1,0 +1,30 @@
+{
+  "id": "def-9.1-cycle-extreme",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Proposition 9.1",
+  "term": "Cycle length bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Cycle length bound: ____.",
+  "blanks": [
+    "If k is at least 2, a simple graph with minimum degree at least k has a cycle of length at least k+1."
+  ],
+  "statement": "If k is at least 2, a simple graph with minimum degree at least k has a cycle of length at least k+1.",
+  "choices": [
+    "The complete graph K_n is the union of k bipartite graphs if and only if n is at most 2^k.",
+    "If k is at least 2, a simple graph with minimum degree at least k has a cycle of length at least k+1.",
+    "Every graph with n vertices and k edges has at least n-k components.",
+    "A simple graph with minimum degree at least 3 has a cycle of length at least 4."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the result: Cycle length bound.",
+  "response_answer": "If k is at least 2, a simple graph with minimum degree at least k has a cycle of length at least k+1.",
+  "self_grade": true,
+  "formula_id": "formula-9.1-cycle-extreme"
+}

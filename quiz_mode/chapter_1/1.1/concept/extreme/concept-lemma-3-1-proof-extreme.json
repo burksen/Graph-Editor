@@ -1,0 +1,29 @@
+{
+  "id": "concept-lemma-3-1-proof-extreme",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Lemma 3.1",
+  "term": "Walk-to-path proof",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Walk-to-path proof: ____.",
+  "blanks": [
+    "Lemma 3.1 inducts on the length of the walk. The length-0 walk is a path. If a vertex repeats, the edges and vertices strictly between two appearances are deleted, leaving a shorter u,v-walk, and the induction hypothesis supplies a u,v-path inside it."
+  ],
+  "statement": "Lemma 3.1 inducts on the length of the walk. The length-0 walk is a path. If a vertex repeats, the edges and vertices strictly between two appearances are deleted, leaving a shorter u,v-walk, and the induction hypothesis supplies a u,v-path inside it.",
+  "choices": [
+    "Adding an edge changes the number of components by 0 or by 1. Deleting an edge changes that number by 0 or by 1 as well.",
+    "These notes do not prove that strong induction and ordinary induction are equivalent. Ordinary induction uses only P(n-1). Strong induction may use several earlier cases.",
+    "If a graph has bipartition X, Y, every edge joins X to Y, so every walk alternates between the two sets. A closed walk then has even length, and every cycle is even.",
+    "Lemma 3.1 inducts on the length of the walk. The length-0 walk is a path. If a vertex repeats, the edges and vertices strictly between two appearances are deleted, leaving a shorter u,v-walk, and the induction hypothesis supplies a u,v-path inside it."
+  ],
+  "choice_index": 3,
+  "response_prompt": "Explain: Walk-to-path proof.",
+  "response_answer": "Lemma 3.1 inducts on the length of the walk. The length-0 walk is a path. If a vertex repeats, the edges and vertices strictly between two appearances are deleted, leaving a shorter u,v-walk, and the induction hypothesis supplies a u,v-path inside it.",
+  "self_grade": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "def-c4s2-fan-extreme",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 18.27",
+  "term": "Fan",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Fan: ____.",
+  "blanks": [
+    "An x,U-fan is a set of paths that start at x and end in U, that meet U only at the last vertex, and any two of which share only x."
+  ],
+  "statement": "An x,U-fan is a set of paths that start at x and end in U, that meet U only at the last vertex, and any two of which share only x.",
+  "choices": [
+    "An ear is a maximal path whose internal vertices have degree 2 in the graph.",
+    "Two paths are internally disjoint when they share no internal vertex.",
+    "Subdividing an edge uv replaces that edge by a path through a new vertex w from u to v.",
+    "An x,U-fan is a set of paths that start at x and end in U, that meet U only at the last vertex, and any two of which share only x."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: Fan.",
+  "response_answer": "An x,U-fan is a set of paths that start at x and end in U, that meet U only at the last vertex, and any two of which share only x.",
+  "self_grade": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "formula-c6s1-sum-compute-easy",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Proposition 23.8",
+  "term": "Sum of face lengths",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The paw has face lengths 3 and 5, and those lengths ____.",
+  "blanks": [
+    "sum to 8"
+  ],
+  "statement": "The paw has face lengths 3 and 5, and those lengths sum to 8.",
+  "choices": [
+    "loop",
+    "sum to 8",
+    "digraph",
+    "chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "The paw has face lengths 3 and 5, and those lengths ____.",
+  "response_answer": "The paw has face lengths 3 and 5, and those lengths sum to 8.",
+  "self_grade": true,
+  "definition_id": "def-c6s1-sum-easy",
+  "compute": true
+}

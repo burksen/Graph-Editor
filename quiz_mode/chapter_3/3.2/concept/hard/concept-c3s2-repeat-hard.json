@@ -1,0 +1,30 @@
+{
+  "id": "concept-c3s2-repeat-hard",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Theorem 15.2",
+  "term": "Repeated search",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Start from ____ matching. The final matching is ____.",
+  "blanks": [
+    "any",
+    "maximum"
+  ],
+  "statement": "Start from any matching and repeat the search. At most one more search than the matching number is used, and the final matching is maximum.",
+  "choices": [
+    "any | maximum",
+    "loop | maximum",
+    "any | chord",
+    "digraph | matching"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Start from ____ matching. The final matching is ____.",
+  "response_answer": "Start from any matching and repeat the search. At most one more search than the matching number is used, and the final matching is maximum.",
+  "self_grade": true
+}

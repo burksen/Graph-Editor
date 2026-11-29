@@ -1,0 +1,32 @@
+{
+  "id": "formula-c3s1-regular-compute-medium",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Corollary 13.21",
+  "term": "Regular parts",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A 3-regular bipartite graph with ____ vertices in one part has ____ vertices in the other part.",
+  "blanks": [
+    "4",
+    "4"
+  ],
+  "statement": "A 3-regular bipartite graph with 4 vertices in one part has 4 vertices in the other part.",
+  "choices": [
+    "4 | 4",
+    "4 | chord",
+    "loop | 4",
+    "digraph | matching"
+  ],
+  "choice_index": 0,
+  "response_prompt": "A 3-regular bipartite graph with ____ vertices in one part has ____ vertices in the other part.",
+  "response_answer": "A 3-regular bipartite graph with 4 vertices in one part has 4 vertices in the other part.",
+  "self_grade": true,
+  "definition_id": "def-c3s1-regular-medium",
+  "compute": true
+}

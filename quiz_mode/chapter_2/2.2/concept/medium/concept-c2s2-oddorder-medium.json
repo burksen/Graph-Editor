@@ -1,0 +1,30 @@
+{
+  "id": "concept-c2s2-oddorder-medium",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Theorem 5.7",
+  "term": "Odd order",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The rotates of one difference are pairwise ____ because 2m + 1 is ____.",
+  "blanks": [
+    "distinct",
+    "odd"
+  ],
+  "statement": "The rotates of one difference are pairwise distinct because 2m + 1 is odd.",
+  "choices": [
+    "loop | odd",
+    "distinct | odd",
+    "digraph | matching",
+    "distinct | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "The rotates of one difference are pairwise ____ because 2m + 1 is ____.",
+  "response_answer": "The rotates of one difference are pairwise distinct because 2m + 1 is odd.",
+  "self_grade": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s2-local-cut-medium",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 18.17",
+  "term": "Local cut",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "An ____ is a set of vertices, containing ____, whose deletion leaves no x,y-path, and the local connectivity is the minimum size of such a set.",
+  "blanks": [
+    "x,y-cut",
+    "neither x nor y"
+  ],
+  "statement": "An x,y-cut is a set of vertices, containing neither x nor y, whose deletion leaves no x,y-path, and the local connectivity is the minimum size of such a set.",
+  "choices": [
+    "x,y-cut | neither x nor y",
+    "x,y-cut | chord",
+    "digraph | matching",
+    "loop | neither x nor y"
+  ],
+  "choice_index": 0,
+  "response_prompt": "An ____ is a set of vertices, containing ____, whose deletion leaves no x,y-path, and the local connectivity is the minimum size of such a set.",
+  "response_answer": "An x,y-cut is a set of vertices, containing neither x nor y, whose deletion leaves no x,y-path, and the local connectivity is the minimum size of such a set.",
+  "self_grade": true
+}

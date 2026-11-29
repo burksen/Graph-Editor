@@ -1,0 +1,31 @@
+{
+  "id": "formula-c2s1-leaves-compute-extreme",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Lemma 2.1",
+  "term": "Two leaves",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Two leaves: ____.",
+  "blanks": [
+    "A tree on 7 vertices has at least 2 leaves."
+  ],
+  "statement": "A tree on 7 vertices has at least 2 leaves.",
+  "choices": [
+    "A tree with 3 edges is a subgraph of every simple graph of minimum degree at least 3.",
+    "A tree on 6 vertices has 5 edges.",
+    "A forest on 8 vertices with 3 components has 5 edges.",
+    "A tree on 7 vertices has at least 2 leaves."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the result: Two leaves.",
+  "response_answer": "A tree on 7 vertices has at least 2 leaves.",
+  "self_grade": true,
+  "definition_id": "def-c2s1-leaves-extreme",
+  "compute": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "def-1.3.29-realize-medium",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 1.3.29",
+  "term": "Realize",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ graph with ____ sequence d realizes d.",
+  "blanks": [
+    "simple",
+    "degree"
+  ],
+  "statement": "A simple graph with degree sequence d realizes d.",
+  "choices": [
+    "regular | edge",
+    "simple | vertex",
+    "connected | graphic",
+    "simple | degree"
+  ],
+  "choice_index": 3,
+  "response_prompt": "A ____ graph with ____ sequence d realizes d.",
+  "response_answer": "A simple graph with degree sequence d realizes d.",
+  "self_grade": true
+}

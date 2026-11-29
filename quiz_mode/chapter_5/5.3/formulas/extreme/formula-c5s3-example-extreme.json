@@ -1,0 +1,30 @@
+{
+  "id": "formula-c5s3-example-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Example 22.16",
+  "term": "A six-vertex elimination",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The six-vertex elimination example has d values 0, 1, 1, 2, 3, 2 and chromatic polynomial k(k - 1) squared (k - 2) squared (k - 3)."
+  ],
+  "statement": "The six-vertex elimination example has d values 0, 1, 1, 2, 3, 2 and chromatic polynomial k(k - 1) squared (k - 2) squared (k - 3).",
+  "choices": [
+    "The six-vertex elimination example has d values 0, 1, 1, 2, 3, 2 and chromatic polynomial k(k - 1) squared (k - 2) squared (k - 3).",
+    "A tree on n vertices, with n at least 1, has chi(T; k) = k(k - 1) to the power n - 1.",
+    "chi(G; k) equals the sum over r of p_r(G) times the falling factorial k_(r).",
+    "The edgeless graph on n vertices has chi(G; k) = k to the n, and the complete graph on n vertices has chi(G; k) = k_(n)."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the result: A six-vertex elimination.",
+  "response_answer": "The six-vertex elimination example has d values 0, 1, 1, 2, 3, 2 and chromatic polynomial k(k - 1) squared (k - 2) squared (k - 3).",
+  "self_grade": true,
+  "definition_id": "def-c5s3-example-extreme"
+}

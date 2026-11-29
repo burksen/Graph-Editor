@@ -1,0 +1,33 @@
+{
+  "id": "formula-c5s3-whitney-compute-hard",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Theorem 22.8",
+  "term": "Whitney coefficients",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "simple graph",
+    "5 edges",
+    "-5"
+  ],
+  "statement": "A simple graph with 5 edges has -5 as the coefficient of k to the n - 1.",
+  "choices": [
+    "loop | 5 edges | -5",
+    "digraph | matching | cover",
+    "simple graph | 5 edges | -5",
+    "simple graph | 5 edges | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "A simple graph with 5 edges has -5 as the coefficient of k to the n - 1.",
+  "self_grade": true,
+  "definition_id": "def-c5s3-whitney-hard",
+  "compute": true
+}

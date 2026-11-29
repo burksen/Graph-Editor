@@ -1,0 +1,30 @@
+{
+  "id": "formula-c4s3-baseball-easy",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Theorem 19.19",
+  "term": "Elimination inequality",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Team X is in contention exactly when every nonempty set of the other teams has the sum of W minus wi at least the sum of the ____ inside that set.",
+  "blanks": [
+    "remaining games"
+  ],
+  "statement": "Team X is in contention exactly when every nonempty set of the other teams has the sum of W minus wi at least the sum of the remaining games inside that set.",
+  "choices": [
+    "remaining games",
+    "loop",
+    "chord",
+    "digraph"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Team X is in contention exactly when every nonempty set of the other teams has the sum of W minus wi at least the sum of the ____ inside that set.",
+  "response_answer": "Team X is in contention exactly when every nonempty set of the other teams has the sum of W minus wi at least the sum of the remaining games inside that set.",
+  "self_grade": true,
+  "definition_id": "def-c4s3-baseball-easy"
+}

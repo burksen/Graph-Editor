@@ -1,0 +1,93 @@
+{
+  "id": "ident-c6s1-outer-extreme",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "identification",
+  "difficulty": "extreme",
+  "source": "Definition 23.1",
+  "term": "Outer face",
+  "prompt": ".",
+  "target": "face",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 360,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 180,
+        "y": 340
+      },
+      {
+        "id": "d",
+        "x": 180,
+        "y": 120
+      },
+      {
+        "id": "e",
+        "x": 180,
+        "y": 40
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "a-c",
+        "u": "a",
+        "v": "c"
+      },
+      {
+        "id": "a-d",
+        "u": "a",
+        "v": "d"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "b-d",
+        "u": "b",
+        "v": "d"
+      },
+      {
+        "id": "c-d",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "a-e",
+        "u": "e",
+        "v": "a"
+      },
+      {
+        "id": "b-e",
+        "u": "e",
+        "v": "b"
+      },
+      {
+        "id": "d-e",
+        "u": "e",
+        "v": "d"
+      }
+    ]
+  },
+  "correct": [
+    "F:a-b:b>a|a-c:a>c|b-c:c>b"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "The outer face is the unique unbounded face. Its boundary walk is the clockwise one."
+}

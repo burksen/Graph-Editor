@@ -1,0 +1,105 @@
+{
+  "id": "ident-c4s1-block-hard",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "identification",
+  "difficulty": "hard",
+  "source": "Example 17.28",
+  "term": "Block vertex",
+  "prompt": "Block vertex.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 120,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 60,
+        "y": 110
+      },
+      {
+        "id": "d",
+        "x": 220,
+        "y": 0
+      },
+      {
+        "id": "e",
+        "x": 300,
+        "y": 0
+      },
+      {
+        "id": "f",
+        "x": 380,
+        "y": 0
+      },
+      {
+        "id": "g",
+        "x": 460,
+        "y": 0
+      },
+      {
+        "id": "h",
+        "x": 540,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "a-c",
+        "u": "c",
+        "v": "a"
+      },
+      {
+        "id": "c-d",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "d-e",
+        "u": "d",
+        "v": "e"
+      },
+      {
+        "id": "e-f",
+        "u": "e",
+        "v": "f"
+      },
+      {
+        "id": "f-g",
+        "u": "f",
+        "v": "g"
+      },
+      {
+        "id": "g-h",
+        "u": "g",
+        "v": "h"
+      }
+    ]
+  },
+  "correct": [
+    "a",
+    "b",
+    "c"
+  ],
+  "count": 3,
+  "found_limit": 1,
+  "reason": "The tail is longer still, so the triangle is a smaller share of the vertices."
+}

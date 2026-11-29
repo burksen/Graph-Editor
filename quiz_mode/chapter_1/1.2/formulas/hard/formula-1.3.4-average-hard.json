@@ -1,0 +1,32 @@
+{
+  "id": "formula-1.3.4-average-hard",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Corollary 1.3.4",
+  "term": "Average degree",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Average ____; ____ at most that average; that average at most ____.",
+  "blanks": [
+    "2e(G)/n(G)",
+    "delta(G)",
+    "Delta(G)"
+  ],
+  "statement": "In a graph G with at least one vertex, the average degree is 2e(G)/n(G), and delta(G) is at most that average, which is at most Delta(G).",
+  "choices": [
+    "2e(G)/n(G) | delta(G) | Delta(G)",
+    "e(G) | Delta(G) | delta(G)",
+    "2e(G)/n(G) | Delta(G) | delta(G)",
+    "n(G) | delta(G) | 2e(G)"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Average ____; ____ at most that average; that average at most ____.",
+  "response_answer": "In a graph G with at least one vertex, the average degree is 2e(G)/n(G), and delta(G) is at most that average, which is at most Delta(G).",
+  "self_grade": true,
+  "definition_id": "def-1.3.4-average-hard"
+}

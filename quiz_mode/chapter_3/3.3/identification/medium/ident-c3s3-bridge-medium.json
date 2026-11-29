@@ -1,0 +1,178 @@
+{
+  "id": "ident-c3s3-bridge-medium",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Corollary 16.11",
+  "term": "Cut-edge",
+  "prompt": "Find a cut-edge.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "L0",
+        "x": 0,
+        "y": -120
+      },
+      {
+        "id": "L1",
+        "x": 114,
+        "y": -37
+      },
+      {
+        "id": "L2",
+        "x": 71,
+        "y": 97
+      },
+      {
+        "id": "L3",
+        "x": -71,
+        "y": 97
+      },
+      {
+        "id": "L4",
+        "x": -114,
+        "y": -37
+      },
+      {
+        "id": "R0",
+        "x": 380,
+        "y": -120
+      },
+      {
+        "id": "R1",
+        "x": 494,
+        "y": -37
+      },
+      {
+        "id": "R2",
+        "x": 451,
+        "y": 97
+      },
+      {
+        "id": "R3",
+        "x": 309,
+        "y": 97
+      },
+      {
+        "id": "R4",
+        "x": 266,
+        "y": -37
+      }
+    ],
+    "edges": [
+      {
+        "id": "L0-L1",
+        "u": "L0",
+        "v": "L1"
+      },
+      {
+        "id": "L0-L2",
+        "u": "L0",
+        "v": "L2"
+      },
+      {
+        "id": "L0-L3",
+        "u": "L0",
+        "v": "L3"
+      },
+      {
+        "id": "L0-L4",
+        "u": "L0",
+        "v": "L4"
+      },
+      {
+        "id": "L1-L2",
+        "u": "L1",
+        "v": "L2"
+      },
+      {
+        "id": "L1-L3",
+        "u": "L1",
+        "v": "L3"
+      },
+      {
+        "id": "L1-L4",
+        "u": "L1",
+        "v": "L4"
+      },
+      {
+        "id": "L2-L3",
+        "u": "L2",
+        "v": "L3"
+      },
+      {
+        "id": "L2-L4",
+        "u": "L2",
+        "v": "L4"
+      },
+      {
+        "id": "L3-L4",
+        "u": "L3",
+        "v": "L4"
+      },
+      {
+        "id": "R0-R1",
+        "u": "R0",
+        "v": "R1"
+      },
+      {
+        "id": "R0-R2",
+        "u": "R0",
+        "v": "R2"
+      },
+      {
+        "id": "R0-R3",
+        "u": "R0",
+        "v": "R3"
+      },
+      {
+        "id": "R0-R4",
+        "u": "R0",
+        "v": "R4"
+      },
+      {
+        "id": "R1-R2",
+        "u": "R1",
+        "v": "R2"
+      },
+      {
+        "id": "R1-R3",
+        "u": "R1",
+        "v": "R3"
+      },
+      {
+        "id": "R1-R4",
+        "u": "R1",
+        "v": "R4"
+      },
+      {
+        "id": "R2-R3",
+        "u": "R2",
+        "v": "R3"
+      },
+      {
+        "id": "R2-R4",
+        "u": "R2",
+        "v": "R4"
+      },
+      {
+        "id": "R3-R4",
+        "u": "R3",
+        "v": "R4"
+      },
+      {
+        "id": "bridge",
+        "u": "L0",
+        "v": "R0"
+      }
+    ]
+  },
+  "correct": [
+    "bridge"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "Petersen's 1-factor theorem needs the absence of a cut-edge. This bridge is the unique cut-edge."
+}

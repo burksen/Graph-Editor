@@ -1,0 +1,59 @@
+{
+  "id": "ident-star-trail-easy",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Theorem 11.1",
+  "term": "Trail decomposition",
+  "prompt": "Identify an edge of the trail a-o-b.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "o",
+        "x": 40,
+        "y": 40
+      },
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 80,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 40,
+        "y": 110
+      }
+    ],
+    "edges": [
+      {
+        "id": "oa",
+        "u": "o",
+        "v": "a"
+      },
+      {
+        "id": "ob",
+        "u": "o",
+        "v": "b"
+      },
+      {
+        "id": "oc",
+        "u": "o",
+        "v": "c"
+      }
+    ]
+  },
+  "correct": [
+    "oa",
+    "ob"
+  ],
+  "count": 2,
+  "found_limit": 1,
+  "reason": "The star has four odd vertices, so a minimum decomposition uses two trails. One trail is a-o-b. The remaining trail is the edge oc."
+}

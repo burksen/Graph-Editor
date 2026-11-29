@@ -1,0 +1,31 @@
+{
+  "id": "def-4.1-connection-hard",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 4.1",
+  "term": "Connection relation",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ relation: pairs ____ for which a ____ exists.",
+  "blanks": [
+    "Connection",
+    "(u, v)",
+    "u,v-path"
+  ],
+  "statement": "The connection relation on V(G) consists of the ordered pairs (u, v) such that u is connected to v, that is, such that G has a u,v-path.",
+  "choices": [
+    "Connection | (u, v) | u,v-path",
+    "Adjacency | {u, v} | single edge",
+    "Connection | of edges | u,v-edge",
+    "Component | of vertices | closed walk"
+  ],
+  "choice_index": 0,
+  "response_prompt": "____ relation: pairs ____ for which a ____ exists.",
+  "response_answer": "The connection relation on V(G) consists of the ordered pairs (u, v) such that u is connected to v, that is, such that G has a u,v-path.",
+  "self_grade": true
+}

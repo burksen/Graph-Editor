@@ -1,0 +1,31 @@
+{
+  "id": "concept-unique-bipartition-medium",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Exercise 6.4",
+  "term": "Unique bipartition",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "One bipartition, up to order, is claimed when the bipartite graph is ____. The proof in these notes is an ____.",
+  "blanks": [
+    "connected",
+    "exercise"
+  ],
+  "statement": "The notes state that a connected bipartite graph has only one bipartition, up to swapping the two sets. The proof is Exercise 6.4 and is not written in the section.",
+  "choices": [
+    "even | application of Theorem 5.3",
+    "complete | omitted remark",
+    "connected | exercise",
+    "Eulerian | example"
+  ],
+  "choice_index": 2,
+  "response_prompt": "One bipartition, up to order, is claimed when the bipartite graph is ____. The proof in these notes is an ____.",
+  "response_answer": "The notes state that a connected bipartite graph has only one bipartition, up to swapping the two sets. The proof is Exercise 6.4 and is not written in the section.",
+  "self_grade": true,
+  "cited": "The notes state that a connected bipartite graph has one bipartition up to swapping the sets. The proof is Exercise 6.4 and is not given in the section."
+}

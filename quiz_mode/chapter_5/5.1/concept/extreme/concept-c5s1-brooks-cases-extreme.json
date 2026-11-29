@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s1-brooks-cases-extreme",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 20.22",
+  "term": "Brooks cases",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Brooks' proof treats a nonregular graph by rooting at a low-degree vertex, a cut-vertex by coloring the blocks through that vertex, and the 2-connected regular case by a triple v1, v2, vn."
+  ],
+  "statement": "Brooks' proof treats a nonregular graph by rooting at a low-degree vertex, a cut-vertex by coloring the blocks through that vertex, and the 2-connected regular case by a triple v1, v2, vn.",
+  "choices": [
+    "For r at least 2 the join of a cycle of length 2r + 1 with a clique has chromatic number one larger than its clique number.",
+    "Brooks' proof treats a nonregular graph by rooting at a low-degree vertex, a cut-vertex by coloring the blocks through that vertex, and the 2-connected regular case by a triple v1, v2, vn.",
+    "The 3-critical graphs are exactly the odd cycles, and a pair of parallel edges is not critical.",
+    "Breadth-first search 2-colors a component by the parity of distance from a root, and equal parity on an edge produces an odd cycle."
+  ],
+  "choice_index": 1,
+  "response_prompt": "Explain: Brooks cases.",
+  "response_answer": "Brooks' proof treats a nonregular graph by rooting at a low-degree vertex, a cut-vertex by coloring the blocks through that vertex, and the 2-connected regular case by a triple v1, v2, vn.",
+  "self_grade": true
+}

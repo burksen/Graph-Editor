@@ -1,0 +1,30 @@
+{
+  "id": "def-c3s3-barrier-hard",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Theorem 16.4",
+  "term": "Tutte condition",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ exists exactly when o(G - S) is at most the size of ____.",
+  "blanks": [
+    "1-factor",
+    "S"
+  ],
+  "statement": "A graph has a 1-factor if and only if o(G - S) is at most the size of S for every set S of vertices.",
+  "choices": [
+    "1-factor | chord",
+    "1-factor | S",
+    "digraph | matching",
+    "loop | S"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A ____ exists exactly when o(G - S) is at most the size of ____.",
+  "response_answer": "A graph has a 1-factor if and only if o(G - S) is at most the size of S for every set S of vertices.",
+  "self_grade": true
+}

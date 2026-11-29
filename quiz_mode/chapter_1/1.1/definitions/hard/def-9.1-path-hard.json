@@ -1,0 +1,32 @@
+{
+  "id": "def-9.1-path-hard",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Proposition 9.1",
+  "term": "Path length bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ graph, min degree at least ____: path length at least ____.",
+  "blanks": [
+    "Simple",
+    "k",
+    "k"
+  ],
+  "statement": "A simple graph with minimum degree at least k has a path of length at least k.",
+  "choices": [
+    "Bipartite | k | 2k",
+    "Even | 2 | k+1",
+    "Simple | k | k-1",
+    "Simple | k | k"
+  ],
+  "choice_index": 3,
+  "response_prompt": "____ graph, min degree at least ____: path length at least ____.",
+  "response_answer": "A simple graph with minimum degree at least k has a path of length at least k.",
+  "self_grade": true,
+  "formula_id": "formula-9.1-path-hard"
+}

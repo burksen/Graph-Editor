@@ -1,0 +1,31 @@
+{
+  "id": "def-c7s1-round-hard",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Example 26.4",
+  "term": "Round-robin matching",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "round-robin coloring",
+    "2 inverse",
+    "modulo 2n minus 1"
+  ],
+  "statement": "In the round-robin coloring of K_{2n}, the color of the edge joining two finite vertices is 2 inverse times their sum, modulo 2n minus 1.",
+  "choices": [
+    "digraph | matching | cover",
+    "round-robin coloring | 2 inverse | modulo 2n minus 1",
+    "round-robin coloring | 2 inverse | chord",
+    "loop | 2 inverse | modulo 2n minus 1"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "In the round-robin coloring of K_{2n}, the color of the edge joining two finite vertices is 2 inverse times their sum, modulo 2n minus 1.",
+  "self_grade": true
+}

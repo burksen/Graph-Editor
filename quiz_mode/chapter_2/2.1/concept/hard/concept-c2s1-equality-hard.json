@@ -1,0 +1,30 @@
+{
+  "id": "concept-c2s1-equality-hard",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Corollary 10.6",
+  "term": "Complete equality",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Index ____ holds exactly for a ____ graph.",
+  "blanks": [
+    "n(n - 1)/2",
+    "complete"
+  ],
+  "statement": "A connected graph has Wiener index n(n - 1)/2 exactly when it is complete.",
+  "choices": [
+    "n(n - 1)/2 | complete",
+    "n(n - 1)/2 | chord",
+    "loop | complete",
+    "digraph | matching"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Index ____ holds exactly for a ____ graph.",
+  "response_answer": "A connected graph has Wiener index n(n - 1)/2 exactly when it is complete.",
+  "self_grade": true
+}

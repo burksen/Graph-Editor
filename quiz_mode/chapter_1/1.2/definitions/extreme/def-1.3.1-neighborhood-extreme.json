@@ -1,0 +1,29 @@
+{
+  "id": "def-1.3.1-neighborhood-extreme",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 1.3.1",
+  "term": "Neighborhood",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Neighborhood: ____.",
+  "blanks": [
+    "The neighborhood of a vertex v, written N(v), is the set of vertices adjacent to v. The vertex v is not a member of N(v)."
+  ],
+  "statement": "The neighborhood of a vertex v, written N(v), is the set of vertices adjacent to v. The vertex v is not a member of N(v).",
+  "choices": [
+    "The k-dimensional cube Q_k is the simple graph whose vertices are the k-tuples with entries in {0, 1}, two tuples being adjacent when they differ in exactly one coordinate.",
+    "The size of a graph G, written e(G), is the number of edges of G.",
+    "The order of a graph G, written n(G), is the number of vertices of G. An n-vertex graph is a graph of order n.",
+    "The neighborhood of a vertex v, written N(v), is the set of vertices adjacent to v. The vertex v is not a member of N(v)."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: Neighborhood.",
+  "response_answer": "The neighborhood of a vertex v, written N(v), is the set of vertices adjacent to v. The vertex v is not a member of N(v).",
+  "self_grade": true
+}

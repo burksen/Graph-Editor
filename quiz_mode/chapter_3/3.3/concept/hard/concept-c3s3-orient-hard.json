@@ -1,0 +1,31 @@
+{
+  "id": "concept-c3s3-orient-hard",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Theorem 16.13",
+  "term": "Eulerian orientation",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "An ____ circuit orients the graph so each in-degree is ____ to k.",
+  "blanks": [
+    "Eulerian",
+    "equal"
+  ],
+  "statement": "A connected 2k-regular graph has an Eulerian circuit. Orienting the circuit makes every in-degree and every out-degree equal to k.",
+  "choices": [
+    "Eulerian | chord",
+    "loop | equal",
+    "Eulerian | equal",
+    "digraph | matching"
+  ],
+  "choice_index": 2,
+  "response_prompt": "An ____ circuit orients the graph so each in-degree is ____ to k.",
+  "response_answer": "A connected 2k-regular graph has an Eulerian circuit. Orienting the circuit makes every in-degree and every out-degree equal to k.",
+  "self_grade": true,
+  "cited": "The Eulerian circuit is cited from section 1.1."
+}

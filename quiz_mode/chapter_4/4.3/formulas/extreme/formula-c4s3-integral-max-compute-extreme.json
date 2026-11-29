@@ -1,0 +1,31 @@
+{
+  "id": "formula-c4s3-integral-max-compute-extreme",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Proposition 19.11",
+  "term": "Integral maximum",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The lecture capacities are integers, and the flow of value 2 is an integral maximum flow."
+  ],
+  "statement": "The lecture capacities are integers, and the flow of value 2 is an integral maximum flow.",
+  "choices": [
+    "The lecture capacities are integers, and the flow of value 2 is an integral maximum flow.",
+    "In the lecture flow of value 1, the sink has 1 unit entering and 0 units leaving.",
+    "On the lecture flow of value 1, the net flow out of the source side of a minimum cut equals 1.",
+    "Augmenting the lecture flow of value 1 along a path of tolerance 1 produces a flow of value 2."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the result: Integral maximum.",
+  "response_answer": "The lecture capacities are integers, and the flow of value 2 is an integral maximum flow.",
+  "self_grade": true,
+  "definition_id": "def-c4s3-integral-max-extreme",
+  "compute": true
+}

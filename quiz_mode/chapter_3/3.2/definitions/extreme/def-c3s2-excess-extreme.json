@@ -1,0 +1,29 @@
+{
+  "id": "def-c3s2-excess-extreme",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 15.10",
+  "term": "Equality subgraph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Equality subgraph: ____.",
+  "blanks": [
+    "For a weighted cover the excess of a position is the label sum minus the weight, and the equality subgraph keeps the edges of excess 0."
+  ],
+  "statement": "For a weighted cover the excess of a position is the label sum minus the weight, and the equality subgraph keeps the edges of excess 0.",
+  "choices": [
+    "A transversal of an n by n matrix is n positions with one in each row and each column.",
+    "In an X, Y-bigraph the augmenting-path search starts from every unsaturated vertex of X at once and grows a set S in X and a set T in Y.",
+    "The running time of an algorithm is the greatest number of steps it uses, as a function of the input size. A good algorithm has running time bounded by a polynomial.",
+    "For a weighted cover the excess of a position is the label sum minus the weight, and the equality subgraph keeps the edges of excess 0."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: Equality subgraph.",
+  "response_answer": "For a weighted cover the excess of a position is the label sum minus the weight, and the equality subgraph keeps the edges of excess 0.",
+  "self_grade": true
+}

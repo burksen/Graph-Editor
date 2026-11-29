@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s3-integral-medium",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Theorem 19.13",
+  "term": "Integral flow",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "An ____ assigns an ____ to every edge.",
+  "blanks": [
+    "integral flow",
+    "integer"
+  ],
+  "statement": "An integral flow assigns an integer to every edge.",
+  "choices": [
+    "integral flow | integer",
+    "integral flow | chord",
+    "digraph | matching",
+    "loop | integer"
+  ],
+  "choice_index": 0,
+  "response_prompt": "An ____ assigns an ____ to every edge.",
+  "response_answer": "An integral flow assigns an integer to every edge.",
+  "self_grade": true
+}

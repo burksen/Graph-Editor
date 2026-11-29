@@ -1,0 +1,29 @@
+{
+  "id": "def-c2s2-record-easy",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 1.1",
+  "term": "Recorded neighbor",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The code records the ____ of the deleted leaf, not the leaf itself.",
+  "blanks": [
+    "neighbor"
+  ],
+  "statement": "The code records the neighbor of the deleted leaf, not the leaf itself.",
+  "choices": [
+    "loop",
+    "digraph",
+    "chord",
+    "neighbor"
+  ],
+  "choice_index": 3,
+  "response_prompt": "The code records the ____ of the deleted leaf, not the leaf itself.",
+  "response_answer": "The code records the neighbor of the deleted leaf, not the leaf itself.",
+  "self_grade": true
+}

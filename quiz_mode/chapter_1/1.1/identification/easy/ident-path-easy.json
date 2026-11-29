@@ -1,0 +1,91 @@
+{
+  "id": "ident-path-easy",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Definition 2.1",
+  "term": "Path",
+  "prompt": "Identify a path.",
+  "target": "route",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 80,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 160,
+        "y": 0
+      },
+      {
+        "id": "d",
+        "x": 80,
+        "y": 80
+      }
+    ],
+    "edges": [
+      {
+        "id": "ab",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "bc",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "cd",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "db",
+        "u": "d",
+        "v": "b"
+      }
+    ],
+    "routes": [
+      {
+        "id": "repeat-edge",
+        "vertices": [
+          "a",
+          "b",
+          "a"
+        ]
+      },
+      {
+        "id": "repeat-vertex",
+        "vertices": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "b"
+        ]
+      },
+      {
+        "id": "path",
+        "vertices": [
+          "a",
+          "b",
+          "c"
+        ]
+      }
+    ]
+  },
+  "correct": [
+    "path"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "The route a-b-c repeats neither a vertex nor an edge. a-b-a repeats an edge, and a-b-c-d-b repeats vertex b."
+}

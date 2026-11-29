@@ -1,0 +1,30 @@
+{
+  "id": "concept-degree-cycle-medium",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Lemma 8.3",
+  "term": "Degree forces a cycle",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "An endpoint of a ____ path has another neighbor on the path, and that edge closes a ____.",
+  "blanks": [
+    "maximal",
+    "cycle"
+  ],
+  "statement": "Minimum degree at least 2 forces a cycle in a finite graph: an endpoint of a maximal path has another neighbor on the path, and that edge closes a cycle. The infinite path has degree 2 at every vertex, no cycle, and no maximal path, so finiteness is required.",
+  "choices": [
+    "closed | component",
+    "maximum | trail",
+    "shortest | cut-edge",
+    "maximal | cycle"
+  ],
+  "choice_index": 3,
+  "response_prompt": "An endpoint of a ____ path has another neighbor on the path, and that edge closes a ____.",
+  "response_answer": "Minimum degree at least 2 forces a cycle in a finite graph: an endpoint of a maximal path has another neighbor on the path, and that edge closes a cycle. The infinite path has degree 2 at every vertex, no cycle, and no maximal path, so finiteness is required.",
+  "self_grade": true
+}

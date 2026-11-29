@@ -1,0 +1,33 @@
+{
+  "id": "formula-11.1-trails-hard",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Theorem 11.1",
+  "term": "Trail count",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ nontrivial graph, ____ odd vertices: at least ____ trails.",
+  "blanks": [
+    "Connected",
+    "2k",
+    "max{k, 1}"
+  ],
+  "statement": "For a connected nontrivial graph with exactly 2k odd vertices, the minimum number of trails in a decomposition is max{k, 1}.",
+  "choices": [
+    "Bipartite | k | 2k",
+    "Connected | 2k | max{k, 1}",
+    "Even | k | 1",
+    "Connected | k | k+1"
+  ],
+  "choice_index": 1,
+  "response_prompt": "____ nontrivial graph, ____ odd vertices: at least ____ trails.",
+  "response_answer": "For a connected nontrivial graph with exactly 2k odd vertices, the minimum number of trails in a decomposition is max{k, 1}.",
+  "self_grade": true,
+  "definition_id": "def-11.1-trails-hard",
+  "cited": "The notes use that the number of odd-degree vertices is even. That fact is proved in section 1.2, not in section 1.1."
+}

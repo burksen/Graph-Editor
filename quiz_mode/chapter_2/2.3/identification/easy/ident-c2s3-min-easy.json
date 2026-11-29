@@ -1,0 +1,63 @@
+{
+  "id": "ident-c2s3-min-easy",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Definition 2.1",
+  "term": "Minimum degree",
+  "prompt": "Identify a vertex of minimum degree.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "k0",
+        "x": 0,
+        "y": -120
+      },
+      {
+        "id": "k1",
+        "x": 104,
+        "y": 60
+      },
+      {
+        "id": "k2",
+        "x": -104,
+        "y": 60
+      },
+      {
+        "id": "leaf",
+        "x": 320,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "k0-k1",
+        "u": "k0",
+        "v": "k1"
+      },
+      {
+        "id": "k0-k2",
+        "u": "k0",
+        "v": "k2"
+      },
+      {
+        "id": "k1-k2",
+        "u": "k1",
+        "v": "k2"
+      },
+      {
+        "id": "pendant",
+        "u": "k0",
+        "v": "leaf"
+      }
+    ]
+  },
+  "correct": [
+    "leaf"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "The pendant vertex has degree 1. Every clique vertex has degree at least the clique degree."
+}

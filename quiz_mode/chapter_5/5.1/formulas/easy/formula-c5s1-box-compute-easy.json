@@ -1,0 +1,31 @@
+{
+  "id": "formula-c5s1-box-compute-easy",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Proposition 20.9",
+  "term": "Product chromatic number",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The cartesian product of the 5-cycle with K2 has ____.",
+  "blanks": [
+    "chromatic number 3"
+  ],
+  "statement": "The cartesian product of the 5-cycle with K2 has chromatic number 3.",
+  "choices": [
+    "chord",
+    "loop",
+    "chromatic number 3",
+    "digraph"
+  ],
+  "choice_index": 2,
+  "response_prompt": "The cartesian product of the 5-cycle with K2 has ____.",
+  "response_answer": "The cartesian product of the 5-cycle with K2 has chromatic number 3.",
+  "self_grade": true,
+  "definition_id": "def-c5s1-box-easy",
+  "compute": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "def-c5s1-welsh-extreme",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Proposition 20.12",
+  "term": "Welsh-Powell bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "If the degrees are d1 at least d2 and so on down to dn, then the chromatic number is at most 1 plus the maximum of min{di, i - 1}."
+  ],
+  "statement": "If the degrees are d1 at least d2 and so on down to dn, then the chromatic number is at most 1 plus the maximum of min{di, i - 1}.",
+  "choices": [
+    "A k-coloring is a map from the vertices to a set of k colors, and the vertices of one color form a color class.",
+    "A graph is k-colorable when it has a proper k-coloring, and the chromatic number chi(G) is the least such k.",
+    "A coloring is proper when adjacent vertices receive different colors.",
+    "If the degrees are d1 at least d2 and so on down to dn, then the chromatic number is at most 1 plus the maximum of min{di, i - 1}."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: Welsh-Powell bound.",
+  "response_answer": "If the degrees are d1 at least d2 and so on down to dn, then the chromatic number is at most 1 plus the maximum of min{di, i - 1}.",
+  "self_grade": true,
+  "formula_id": "formula-c5s1-welsh-extreme"
+}

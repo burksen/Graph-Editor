@@ -1,0 +1,30 @@
+{
+  "id": "def-c2s3-postman-hard",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 3.1",
+  "term": "Postman tour",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ walk through every edge at least ____.",
+  "blanks": [
+    "closed",
+    "once"
+  ],
+  "statement": "A postman tour is a closed walk that traverses every edge at least once. The Chinese Postman Problem asks for a shortest postman tour.",
+  "choices": [
+    "closed | chord",
+    "loop | once",
+    "digraph | matching",
+    "closed | once"
+  ],
+  "choice_index": 3,
+  "response_prompt": "A ____ walk through every edge at least ____.",
+  "response_answer": "A postman tour is a closed walk that traverses every edge at least once. The Chinese Postman Problem asks for a shortest postman tour.",
+  "self_grade": true
+}

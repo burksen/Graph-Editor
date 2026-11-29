@@ -1,0 +1,30 @@
+{
+  "id": "concept-c5s3-alpha-theta-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Example 22.25",
+  "term": "Matchings and covers in the line graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "For a bipartite graph G, the Konig-Egervary theorem gives alpha of L(G) equal to theta of L(G)."
+  ],
+  "statement": "For a bipartite graph G, the Konig-Egervary theorem gives alpha of L(G) equal to theta of L(G).",
+  "choices": [
+    "Two proper colorings that use different names for the same partition are counted as distinct values of chi(G; k).",
+    "The chromatic number is the least k for which chi(G; k) is positive.",
+    "For a bipartite graph G, the Konig-Egervary theorem gives alpha of L(G) equal to theta of L(G).",
+    "A polynomial is determined by its values at infinitely many integers, so the chromatic polynomial is well defined."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Matchings and covers in the line graph.",
+  "response_answer": "For a bipartite graph G, the Konig-Egervary theorem gives alpha of L(G) equal to theta of L(G).",
+  "self_grade": true,
+  "cited": "Konig-Egervary, proved in Chapter 3, says that a bipartite graph has equal matching number and vertex-cover number."
+}

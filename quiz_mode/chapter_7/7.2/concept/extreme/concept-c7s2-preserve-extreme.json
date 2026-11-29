@@ -1,0 +1,29 @@
+{
+  "id": "concept-c7s2-preserve-extreme",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 27.11",
+  "term": "The condition survives edges",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Adding an edge does not decrease any term of the sorted degree sequence, so a graph that satisfies Chvátal's condition still satisfies it after the closure edges are added."
+  ],
+  "statement": "Adding an edge does not decrease any term of the sorted degree sequence, so a graph that satisfies Chvátal's condition still satisfies it after the closure edges are added.",
+  "choices": [
+    "Adding an edge does not decrease any term of the sorted degree sequence, so a graph that satisfies Chvátal's condition still satisfies it after the closure edges are added.",
+    "Deleting S from a Hamiltonian cycle leaves at most as many paths as the size of S, and every component of G minus S contains one of those paths.",
+    "Three vertices of degree 2 can force all six of their edges into every Hamiltonian cycle, and three of those edges can meet one vertex. The component condition can hold and the graph can still fail to be Hamiltonian.",
+    "A Hamiltonian cycle of the Petersen graph would be a 2-factor isomorphic to a 10-cycle. Every 2-factor is two 5-cycles, by the edge-coloring argument of Lecture 26."
+  ],
+  "choice_index": 0,
+  "response_prompt": "Explain: The condition survives edges.",
+  "response_answer": "Adding an edge does not decrease any term of the sorted degree sequence, so a graph that satisfies Chvátal's condition still satisfies it after the closure edges are added.",
+  "self_grade": true
+}

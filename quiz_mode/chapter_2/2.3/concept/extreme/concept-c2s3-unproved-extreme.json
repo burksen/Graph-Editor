@@ -1,0 +1,30 @@
+{
+  "id": "concept-c2s3-unproved-extreme",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 3.4",
+  "term": "Minimum pairing",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Minimum pairing: ____.",
+  "blanks": [
+    "The shortest postman tour adds a minimum-distance pairing of the odd vertices. The minimum pairing itself is taken as a known step and is not proved in these notes."
+  ],
+  "statement": "The shortest postman tour adds a minimum-distance pairing of the odd vertices. The minimum pairing itself is taken as a known step and is not proved in these notes.",
+  "choices": [
+    "Each graph built by Kruskal's algorithm is a forest, because an accepted edge joins two different components and closes no cycle.",
+    "Breaking weight ties differently may return a different tree, and that tree is also a minimum spanning tree.",
+    "If the next accepted edge is missing from a minimum spanning tree, some other edge on the new cycle can replace it without raising the weight.",
+    "The shortest postman tour adds a minimum-distance pairing of the odd vertices. The minimum pairing itself is taken as a known step and is not proved in these notes."
+  ],
+  "choice_index": 3,
+  "response_prompt": "Explain: Minimum pairing.",
+  "response_answer": "The shortest postman tour adds a minimum-distance pairing of the odd vertices. The minimum pairing itself is taken as a known step and is not proved in these notes.",
+  "self_grade": true,
+  "cited": "The minimum-weight perfect matching on the odd vertices is used and not proved here."
+}

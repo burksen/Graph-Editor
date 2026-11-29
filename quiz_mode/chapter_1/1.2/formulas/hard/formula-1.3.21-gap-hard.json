@@ -1,0 +1,32 @@
+{
+  "id": "formula-1.3.21-gap-hard",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Remark 1.3.21",
+  "term": "Odd-cycle gap",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Maximum ____ minus edges that meet every ____ ____.",
+  "blanks": [
+    "e(G)",
+    "odd",
+    "cycle"
+  ],
+  "statement": "In a graph G, the maximum number of edges in a bipartite subgraph is e(G) minus the minimum number of edges that meet every odd cycle.",
+  "choices": [
+    "e(G) | odd | component",
+    "2e(G) | odd | cycle",
+    "e(G) | odd | cycle",
+    "n(G) | even | cycle"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Maximum ____ minus edges that meet every ____ ____.",
+  "response_answer": "In a graph G, the maximum number of edges in a bipartite subgraph is e(G) minus the minimum number of edges that meet every odd cycle.",
+  "self_grade": true,
+  "definition_id": "def-1.3.21-gap-hard"
+}

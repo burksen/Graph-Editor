@@ -1,0 +1,31 @@
+{
+  "id": "def-c7s2-closed-hard",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Theorem 27.11",
+  "term": "Closed graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "closed",
+    "equals",
+    "Hamiltonian closure"
+  ],
+  "statement": "A graph is closed when it equals its Hamiltonian closure.",
+  "choices": [
+    "closed | equals | chord",
+    "closed | equals | Hamiltonian closure",
+    "digraph | matching | cover",
+    "loop | equals | Hamiltonian closure"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "A graph is closed when it equals its Hamiltonian closure.",
+  "self_grade": true
+}

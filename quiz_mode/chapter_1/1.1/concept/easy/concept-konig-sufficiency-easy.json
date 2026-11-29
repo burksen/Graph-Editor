@@ -1,0 +1,29 @@
+{
+  "id": "concept-konig-sufficiency-easy",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Theorem 6.4",
+  "term": "König sufficiency",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "König's sufficiency proof classifies each vertex by the parity of its shortest-path ____ from a fixed vertex.",
+  "blanks": [
+    "length"
+  ],
+  "statement": "If a component has no odd cycle, fix u and let f(v) be the length of a shortest u,v-path. The even values of f and the odd values of f form independent sets. An edge inside one of them would give an odd closed walk, and Lemma 6.1 would turn that walk into an odd cycle.",
+  "choices": [
+    "number of incident cut-edges",
+    "degree",
+    "component index",
+    "length"
+  ],
+  "choice_index": 3,
+  "response_prompt": "König's sufficiency proof classifies each vertex by the parity of its shortest-path ____ from a fixed vertex.",
+  "response_answer": "If a component has no odd cycle, fix u and let f(v) be the length of a shortest u,v-path. The even values of f and the odd values of f form independent sets. An edge inside one of them would give an odd closed walk, and Lemma 6.1 would turn that walk into an odd cycle.",
+  "self_grade": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "formula-9.1-path-compute-medium",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Proposition 9.1",
+  "term": "Path length bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Minimum degree at least ____ forces a path of length at least ____.",
+  "blanks": [
+    "4",
+    "4"
+  ],
+  "statement": "A simple graph with minimum degree at least 4 has a path of length at least 4.",
+  "choices": [
+    "4 | 5",
+    "3 | 4",
+    "4 | 8",
+    "4 | 4"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Minimum degree at least ____ forces a path of length at least ____.",
+  "response_answer": "A simple graph with minimum degree at least 4 has a path of length at least 4.",
+  "self_grade": true,
+  "definition_id": "def-9.1-path-medium",
+  "compute": true
+}

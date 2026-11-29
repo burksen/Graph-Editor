@@ -1,0 +1,32 @@
+{
+  "id": "def-c4s3-dual-hard",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Corollary 19.7",
+  "term": "Weak duality",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ has value ____ the capacity of every ____.",
+  "blanks": [
+    "feasible flow",
+    "at most",
+    "source/sink cut"
+  ],
+  "statement": "The value of a feasible flow is at most the capacity of every source/sink cut.",
+  "choices": [
+    "loop | at most | source/sink cut",
+    "digraph | matching | cover",
+    "feasible flow | at most | source/sink cut",
+    "feasible flow | at most | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A ____ has value ____ the capacity of every ____.",
+  "response_answer": "The value of a feasible flow is at most the capacity of every source/sink cut.",
+  "self_grade": true,
+  "formula_id": "formula-c4s3-dual-hard"
+}

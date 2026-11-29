@@ -1,0 +1,52 @@
+{
+  "id": "ident-c5s3-next-easy",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Algorithm 22.2",
+  "term": "Next simplicial",
+  "prompt": "Identify the next simplicial vertex. The marked vertices have already been deleted.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "p0",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "p1",
+        "x": 90,
+        "y": 0
+      },
+      {
+        "id": "p2",
+        "x": 180,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "p0-p1",
+        "u": "p0",
+        "v": "p1"
+      },
+      {
+        "id": "p1-p2",
+        "u": "p1",
+        "v": "p2"
+      }
+    ]
+  },
+  "correct": [
+    "p2"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "One vertex remains. Its neighborhood in the remaining subgraph is empty, which is a clique, so it is simplicial.",
+  "marked": [
+    "p0",
+    "p1"
+  ]
+}

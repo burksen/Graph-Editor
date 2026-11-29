@@ -1,0 +1,32 @@
+{
+  "id": "def-7.1-union-hard",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 7.1",
+  "term": "Union",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ of the ____ sets; ____ of the ____ sets.",
+  "blanks": [
+    "union",
+    "vertex",
+    "union",
+    "edge"
+  ],
+  "statement": "The union of graphs G1, ..., Gk is the graph whose vertex set is the union of their vertex sets and whose edge set is the union of their edge sets.",
+  "choices": [
+    "union | edge | intersection | vertex",
+    "union | vertex | union | edge",
+    "intersection | vertex | intersection | edge",
+    "sum | component | sum | cycle"
+  ],
+  "choice_index": 1,
+  "response_prompt": "____ of the ____ sets; ____ of the ____ sets.",
+  "response_answer": "The union of graphs G1, ..., Gk is the graph whose vertex set is the union of their vertex sets and whose edge set is the union of their edge sets.",
+  "self_grade": true
+}

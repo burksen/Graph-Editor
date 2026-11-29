@@ -1,0 +1,31 @@
+{
+  "id": "concept-c7s2-order-hard",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Lemma 27.9",
+  "term": "The closure is well defined",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "closure",
+    "order of the added edges",
+    "does not depend"
+  ],
+  "statement": "The closure does not depend on the order of the added edges. An edge added in one run still has degree sum at least n in the graph produced by the other run.",
+  "choices": [
+    "closure | order of the added edges | chord",
+    "closure | order of the added edges | does not depend",
+    "digraph | matching | cover",
+    "loop | order of the added edges | does not depend"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "The closure does not depend on the order of the added edges. An edge added in one run still has degree sum at least n in the graph produced by the other run.",
+  "self_grade": true
+}

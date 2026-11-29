@@ -1,0 +1,29 @@
+{
+  "id": "concept-graphic-test-extreme",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Remark S2.7",
+  "term": "Graphic test",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Graphic test: ____.",
+  "blanks": [
+    "The deletion is undefined when Delta >= n, and a simple graph on n vertices has maximum degree at most n-1, so that list is not graphic. A negative entry also means the list is not graphic, as when (2, 1, 0, 0) reduces to (0, -1, 0). The reduced list need not be sorted, so the next step reorders it. The sum of the reduced list equals the old sum minus 2*Delta, so the two lists have the same parity."
+  ],
+  "statement": "The deletion is undefined when Delta >= n, and a simple graph on n vertices has maximum degree at most n-1, so that list is not graphic. A negative entry also means the list is not graphic, as when (2, 1, 0, 0) reduces to (0, -1, 0). The reduced list need not be sorted, so the next step reorders it. The sum of the reduced list equals the old sum minus 2*Delta, so the two lists have the same parity.",
+  "choices": [
+    "A 2-switch preserves every degree, and it is reversible by a 2-switch on the same four vertices. The swap in the proof of Theorem 1.3.31 is a 2-switch on the edges wz and xy.",
+    "From any bipartition, keep the cross edges. If a vertex has fewer than half its edges in that bipartite subgraph, move it to the other part. Each move raises the number of cross edges, so the process stops, and the degree sum then gives at least half the edges. Looplessness gives every edge a second endpoint.",
+    "The deletion is undefined when Delta >= n, and a simple graph on n vertices has maximum degree at most n-1, so that list is not graphic. A negative entry also means the list is not graphic, as when (2, 1, 0, 0) reduces to (0, -1, 0). The reduced list need not be sorted, so the next step reorders it. The sum of the reduced list equals the old sum minus 2*Delta, so the two lists have the same parity.",
+    "A bipartite subgraph with the most edges cannot contain a vertex with fewer than half its edges inside it, because moving that vertex would add an edge. Finiteness replaces the iteration. The extremal proof and the algorithmic proof are the same switching argument."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Graphic test.",
+  "response_answer": "The deletion is undefined when Delta >= n, and a simple graph on n vertices has maximum degree at most n-1, so that list is not graphic. A negative entry also means the list is not graphic, as when (2, 1, 0, 0) reduces to (0, -1, 0). The reduced list need not be sorted, so the next step reorders it. The sum of the reduced list equals the old sum minus 2*Delta, so the two lists have the same parity.",
+  "self_grade": true
+}

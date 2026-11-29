@@ -1,0 +1,33 @@
+{
+  "id": "formula-c7s1-petersen-compute-hard",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Example 26.9",
+  "term": "The Petersen graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "5-cycle",
+    "spokes",
+    "proper 4-edge-coloring"
+  ],
+  "statement": "The drawing that colors each 5-cycle with three colors and the spokes with a fourth color is a proper 4-edge-coloring.",
+  "choices": [
+    "loop | spokes | proper 4-edge-coloring",
+    "5-cycle | spokes | proper 4-edge-coloring",
+    "5-cycle | spokes | chord",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "The drawing that colors each 5-cycle with three colors and the spokes with a fourth color is a proper 4-edge-coloring.",
+  "self_grade": true,
+  "definition_id": "def-c7s1-petersen-hard",
+  "compute": true
+}

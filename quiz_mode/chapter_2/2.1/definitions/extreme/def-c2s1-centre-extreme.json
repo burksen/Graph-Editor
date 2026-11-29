@@ -1,0 +1,29 @@
+{
+  "id": "def-c2s1-centre-extreme",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 9.1",
+  "term": "Centre",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Centre: ____.",
+  "blanks": [
+    "The centre of a graph is the subgraph induced by the vertices of minimum eccentricity. The centre is the whole graph exactly when the radius equals the diameter."
+  ],
+  "statement": "The centre of a graph is the subgraph induced by the vertices of minimum eccentricity. The centre is the whole graph exactly when the radius equals the diameter.",
+  "choices": [
+    "A tree is a connected acyclic graph.",
+    "The centre of a graph is the subgraph induced by the vertices of minimum eccentricity. The centre is the whole graph exactly when the radius equals the diameter.",
+    "A graph with no cycle is acyclic.",
+    "A forest is an acyclic graph."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Centre.",
+  "response_answer": "The centre of a graph is the subgraph induced by the vertices of minimum eccentricity. The centre is the whole graph exactly when the radius equals the diameter.",
+  "self_grade": true
+}

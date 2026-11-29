@@ -1,0 +1,31 @@
+{
+  "id": "def-c3s3-berge-hard",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Corollary 16.9",
+  "term": "Berge-Tutte",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ the matching number uses the ____ of that difference.",
+  "blanks": [
+    "Twice",
+    "maximum"
+  ],
+  "statement": "Twice the matching number equals n(G) minus the maximum of o(G - S) minus the size of S.",
+  "choices": [
+    "Twice | chord",
+    "Twice | maximum",
+    "digraph | matching",
+    "loop | maximum"
+  ],
+  "choice_index": 1,
+  "response_prompt": "____ the matching number uses the ____ of that difference.",
+  "response_answer": "Twice the matching number equals n(G) minus the maximum of o(G - S) minus the size of S.",
+  "self_grade": true,
+  "formula_id": "formula-c3s3-berge-hard"
+}

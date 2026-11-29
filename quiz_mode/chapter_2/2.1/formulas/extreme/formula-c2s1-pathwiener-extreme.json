@@ -1,0 +1,30 @@
+{
+  "id": "formula-c2s1-pathwiener-extreme",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 10.3",
+  "term": "Path Wiener index",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Path Wiener index: ____.",
+  "blanks": [
+    "Among trees on n vertices, the path alone maximizes the Wiener index, and that maximum is (n + 1)n(n - 1)/6."
+  ],
+  "statement": "Among trees on n vertices, the path alone maximizes the Wiener index, and that maximum is (n + 1)n(n - 1)/6.",
+  "choices": [
+    "Among trees on n vertices, the path alone maximizes the Wiener index, and that maximum is (n + 1)n(n - 1)/6.",
+    "A forest on n vertices with k components has n - k edges.",
+    "Every tree with at least two vertices has at least two leaves.",
+    "A tree on n vertices has n - 1 edges."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the result: Path Wiener index.",
+  "response_answer": "Among trees on n vertices, the path alone maximizes the Wiener index, and that maximum is (n + 1)n(n - 1)/6.",
+  "self_grade": true,
+  "definition_id": "def-c2s1-pathwiener-extreme"
+}

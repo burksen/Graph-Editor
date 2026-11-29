@@ -1,0 +1,32 @@
+{
+  "id": "concept-c4s1-dipole-gap-hard",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Pitfall 17.21",
+  "term": "Dipole exception",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Outside the ____, a ____ graph has equal numbers, but the exception has ____ and ____.",
+  "blanks": [
+    "3-dipole",
+    "3-regular",
+    "connectivity 1",
+    "edge-connectivity 3"
+  ],
+  "statement": "Every loopless 3-regular graph other than the 3-dipole has equal connectivity and edge-connectivity, while that exception has connectivity 1 and edge-connectivity 3.",
+  "choices": [
+    "loop | 3-regular | connectivity 1 | edge-connectivity 3",
+    "3-dipole | 3-regular | connectivity 1 | chord",
+    "digraph | matching | cover | flow",
+    "3-dipole | 3-regular | connectivity 1 | edge-connectivity 3"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Outside the ____, a ____ graph has equal numbers, but the exception has ____ and ____.",
+  "response_answer": "Every loopless 3-regular graph other than the 3-dipole has equal connectivity and edge-connectivity, while that exception has connectivity 1 and edge-connectivity 3.",
+  "self_grade": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "def-c4s3-maximal-hard",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Example 19.2",
+  "term": "Maximal flow",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Call it ____ unless another flow has a ____ while dominating this ____.",
+  "blanks": [
+    "maximal",
+    "strictly larger value",
+    "feasible flow"
+  ],
+  "statement": "A feasible flow is maximal when no other feasible flow is at least as large on every edge and has a strictly larger value.",
+  "choices": [
+    "maximal | strictly larger value | feasible flow",
+    "digraph | matching | cover",
+    "maximal | strictly larger value | chord",
+    "loop | strictly larger value | feasible flow"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Call it ____ unless another flow has a ____ while dominating this ____.",
+  "response_answer": "A feasible flow is maximal when no other feasible flow is at least as large on every edge and has a strictly larger value.",
+  "self_grade": true
+}

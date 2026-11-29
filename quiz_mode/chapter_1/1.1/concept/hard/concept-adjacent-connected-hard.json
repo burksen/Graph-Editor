@@ -1,0 +1,31 @@
+{
+  "id": "concept-adjacent-connected-hard",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Pitfall 4.2",
+  "term": "Adjacent and connected",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____: an edge. ____: a path. not ____.",
+  "blanks": [
+    "Adjacent",
+    "Connected",
+    "adjacent"
+  ],
+  "statement": "Adjacent vertices are joined by an edge. Connected vertices are joined by a path. Adjacent vertices are connected, and connected vertices need not be adjacent.",
+  "choices": [
+    "Connected | Adjacent | adjacent",
+    "Adjacent | Connected | adjacent",
+    "Adjacent | Connected | equal",
+    "Even | Connected | adjacent"
+  ],
+  "choice_index": 1,
+  "response_prompt": "____: an edge. ____: a path. not ____.",
+  "response_answer": "Adjacent vertices are joined by an edge. Connected vertices are joined by a path. Adjacent vertices are connected, and connected vertices need not be adjacent.",
+  "self_grade": true
+}

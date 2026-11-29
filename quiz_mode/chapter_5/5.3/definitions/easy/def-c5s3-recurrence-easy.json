@@ -1,0 +1,30 @@
+{
+  "id": "def-c5s3-recurrence-easy",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Theorem 22.6",
+  "term": "Deletion-contraction",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If G is simple and e is an edge, then chi(G; k) = chi(G - e; k) - ____.",
+  "blanks": [
+    "chi(G dot e; k)"
+  ],
+  "statement": "If G is simple and e is an edge, then chi(G; k) = chi(G - e; k) - chi(G dot e; k).",
+  "choices": [
+    "chord",
+    "loop",
+    "digraph",
+    "chi(G dot e; k)"
+  ],
+  "choice_index": 3,
+  "response_prompt": "If G is simple and e is an edge, then chi(G; k) = chi(G - e; k) - ____.",
+  "response_answer": "If G is simple and e is an edge, then chi(G; k) = chi(G - e; k) - chi(G dot e; k).",
+  "self_grade": true,
+  "formula_id": "formula-c5s3-recurrence-easy"
+}

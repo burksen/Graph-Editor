@@ -1,0 +1,29 @@
+{
+  "id": "concept-c6s1-place-easy",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Proposition 23.3",
+  "term": "Placing the chords",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The five chords of K5 have conflict graph a 5-cycle, so at most two go inside a spanning cycle and at most two go outside. The three chords of K3,3 pairwise conflict, so they ____.",
+  "blanks": [
+    "cannot all be placed"
+  ],
+  "statement": "The five chords of K5 have conflict graph a 5-cycle, so at most two go inside a spanning cycle and at most two go outside. The three chords of K3,3 pairwise conflict, so they cannot all be placed.",
+  "choices": [
+    "loop",
+    "cannot all be placed",
+    "chord",
+    "digraph"
+  ],
+  "choice_index": 1,
+  "response_prompt": "The five chords of K5 have conflict graph a 5-cycle, so at most two go inside a spanning cycle and at most two go outside. The three chords of K3,3 pairwise conflict, so they ____.",
+  "response_answer": "The five chords of K5 have conflict graph a 5-cycle, so at most two go inside a spanning cycle and at most two go outside. The three chords of K3,3 pairwise conflict, so they cannot all be placed.",
+  "self_grade": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "formula-c5s1-bounds-compute-extreme",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Proposition 20.6",
+  "term": "Clique and cover bounds",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The complete graph K4 meets both bounds with chromatic number 4, clique number 4, and independence number 1."
+  ],
+  "statement": "The complete graph K4 meets both bounds with chromatic number 4, clique number 4, and independence number 1.",
+  "choices": [
+    "Each of the 5-cycle and the Petersen graph has an odd cycle, and each has a proper coloring with 3 colors.",
+    "The complete graph K4 meets both bounds with chromatic number 4, clique number 4, and independence number 1.",
+    "A second edge parallel to the single edge of K2 keeps the chromatic number at 2, so that multigraph is not 2-critical.",
+    "The join of the 5-cycle with K1 has clique number 3 and chromatic number 4."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the result: Clique and cover bounds.",
+  "response_answer": "The complete graph K4 meets both bounds with chromatic number 4, clique number 4, and independence number 1.",
+  "self_grade": true,
+  "definition_id": "def-c5s1-bounds-extreme",
+  "compute": true
+}

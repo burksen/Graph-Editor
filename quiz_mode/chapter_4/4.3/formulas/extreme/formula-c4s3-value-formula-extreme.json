@@ -1,0 +1,30 @@
+{
+  "id": "formula-c4s3-value-formula-extreme",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Definition 19.1",
+  "term": "Value formula",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Value formula: ____.",
+  "blanks": [
+    "The value of a flow equals the flow entering the sink minus the flow leaving the sink."
+  ],
+  "statement": "The value of a flow equals the flow entering the sink minus the flow leaving the sink.",
+  "choices": [
+    "Augmenting along a path of tolerance z raises the value of the flow by z.",
+    "For a feasible flow and a source/sink cut, the net flow out of the source side equals the value of the flow.",
+    "The value of a flow equals the flow entering the sink minus the flow leaving the sink.",
+    "The value of a feasible flow is at most the capacity of every source/sink cut."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Value formula.",
+  "response_answer": "The value of a flow equals the flow entering the sink minus the flow leaving the sink.",
+  "self_grade": true,
+  "definition_id": "def-c4s3-value-formula-extreme"
+}

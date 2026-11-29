@@ -1,0 +1,31 @@
+{
+  "id": "concept-graphic-test-hard",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Remark S2.7",
+  "term": "Graphic test",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Not ____. Negative means not ____. Same ____.",
+  "blanks": [
+    "graphic",
+    "graphic",
+    "parity"
+  ],
+  "statement": "The deletion is undefined when Delta >= n, and a simple graph on n vertices has maximum degree at most n-1, so that list is not graphic. A negative entry also means the list is not graphic, as when (2, 1, 0, 0) reduces to (0, -1, 0). The reduced list need not be sorted, so the next step reorders it. The sum of the reduced list equals the old sum minus 2*Delta, so the two lists have the same parity.",
+  "choices": [
+    "sorted | graphic | parity",
+    "even | graphic | degree",
+    "graphic | graphic | parity",
+    "graphic | simple | sign"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Not ____. Negative means not ____. Same ____.",
+  "response_answer": "The deletion is undefined when Delta >= n, and a simple graph on n vertices has maximum degree at most n-1, so that list is not graphic. A negative entry also means the list is not graphic, as when (2, 1, 0, 0) reduces to (0, -1, 0). The reduced list need not be sorted, so the next step reorders it. The sum of the reduced list equals the old sum minus 2*Delta, so the two lists have the same parity.",
+  "self_grade": true
+}

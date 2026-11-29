@@ -1,0 +1,29 @@
+{
+  "id": "concept-c3s1-even-extreme",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Example 13.3",
+  "term": "Even saturation",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Even saturation: ____.",
+  "blanks": [
+    "A matching meets an even number of vertices. Even order does not by itself give a perfect matching."
+  ],
+  "statement": "A matching meets an even number of vertices. Even order does not by itself give a perfect matching.",
+  "choices": [
+    "A matching meets an even number of vertices. Even order does not by itself give a perfect matching.",
+    "Switching along an augmenting path deletes the matching edges on the path, adds the other edges, and raises the matching size by 1.",
+    "A single unsaturated vertex is not an augmenting path. An augmenting path has at least one edge.",
+    "The path on four vertices is the smallest graph with a maximal matching that is not maximum. Its middle edge is maximal of size 1, and the two end edges form a matching of size 2."
+  ],
+  "choice_index": 0,
+  "response_prompt": "Explain: Even saturation.",
+  "response_answer": "A matching meets an even number of vertices. Even order does not by itself give a perfect matching.",
+  "self_grade": true
+}

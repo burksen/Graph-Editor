@@ -1,0 +1,31 @@
+{
+  "id": "formula-c3s1-regular-medium",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Corollary 13.21",
+  "term": "Regular parts",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "For every ____ integer k, a k-regular bipartite graph has a ____ matching, so the two parts have the same size.",
+  "blanks": [
+    "positive",
+    "perfect"
+  ],
+  "statement": "For every positive integer k, a k-regular bipartite graph has a perfect matching, so the two parts have the same size.",
+  "choices": [
+    "digraph | matching",
+    "positive | chord",
+    "positive | perfect",
+    "loop | perfect"
+  ],
+  "choice_index": 2,
+  "response_prompt": "For every ____ integer k, a k-regular bipartite graph has a ____ matching, so the two parts have the same size.",
+  "response_answer": "For every positive integer k, a k-regular bipartite graph has a perfect matching, so the two parts have the same size.",
+  "self_grade": true,
+  "definition_id": "def-c3s1-regular-medium"
+}

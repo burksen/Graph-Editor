@@ -1,0 +1,32 @@
+{
+  "id": "def-c7s2-sharp-hard",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Example 27.5",
+  "term": "Sharpness of the degree bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "Two cliques",
+    "share one vertex",
+    "non-Hamiltonian"
+  ],
+  "statement": "Two cliques that share one vertex, of orders floor of (n plus 1) over 2 and ceil of (n plus 1) over 2, give a non-Hamiltonian graph of minimum degree floor of (n minus 1) over 2.",
+  "choices": [
+    "Two cliques | share one vertex | non-Hamiltonian",
+    "digraph | matching | cover",
+    "Two cliques | share one vertex | chord",
+    "loop | share one vertex | non-Hamiltonian"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "Two cliques that share one vertex, of orders floor of (n plus 1) over 2 and ceil of (n plus 1) over 2, give a non-Hamiltonian graph of minimum degree floor of (n minus 1) over 2.",
+  "self_grade": true,
+  "formula_id": "formula-c7s2-sharp-hard"
+}

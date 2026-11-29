@@ -1,0 +1,33 @@
+{
+  "id": "formula-7.4-bipartite-union-compute-hard",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Theorem 7.4",
+  "term": "Bipartite union bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "For k=3, the ____ n such that K_n is a union of ____ bipartite graphs is ____.",
+  "blanks": [
+    "largest",
+    "k",
+    "8"
+  ],
+  "statement": "For k=3, the largest n such that K_n is a union of k bipartite graphs is 8.",
+  "choices": [
+    "smallest | k | 8",
+    "largest | n | 3",
+    "largest | 3 | 6",
+    "largest | k | 8"
+  ],
+  "choice_index": 3,
+  "response_prompt": "For k=3, the ____ n such that K_n is a union of ____ bipartite graphs is ____.",
+  "response_answer": "For k=3, the largest n such that K_n is a union of k bipartite graphs is 8.",
+  "self_grade": true,
+  "definition_id": "def-7.4-bipartite-union-hard",
+  "compute": true
+}

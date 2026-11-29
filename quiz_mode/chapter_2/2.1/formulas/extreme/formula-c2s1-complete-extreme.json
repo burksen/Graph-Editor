@@ -1,0 +1,30 @@
+{
+  "id": "formula-c2s1-complete-extreme",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Corollary 10.6",
+  "term": "Complete Wiener index",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Complete Wiener index: ____.",
+  "blanks": [
+    "A connected graph on n vertices has Wiener index at least n(n - 1)/2, the Wiener index of the complete graph, with equality exactly when the graph is complete."
+  ],
+  "statement": "A connected graph on n vertices has Wiener index at least n(n - 1)/2, the Wiener index of the complete graph, with equality exactly when the graph is complete.",
+  "choices": [
+    "A connected graph on n vertices has Wiener index at least n(n - 1)/2, the Wiener index of the complete graph, with equality exactly when the graph is complete.",
+    "Every tree with at least two vertices has at least two leaves.",
+    "A forest on n vertices with k components has n - k edges.",
+    "A tree on n vertices has n - 1 edges."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the result: Complete Wiener index.",
+  "response_answer": "A connected graph on n vertices has Wiener index at least n(n - 1)/2, the Wiener index of the complete graph, with equality exactly when the graph is complete.",
+  "self_grade": true,
+  "definition_id": "def-c2s1-complete-extreme"
+}

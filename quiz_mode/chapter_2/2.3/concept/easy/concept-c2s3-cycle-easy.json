@@ -1,0 +1,29 @@
+{
+  "id": "concept-c2s3-cycle-easy",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Theorem 3.4",
+  "term": "No duplicated cycle",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "With ____ weights an optimal duplication contains no cycle. With a zero weight it may contain a cycle.",
+  "blanks": [
+    "positive"
+  ],
+  "statement": "With positive weights an optimal duplication contains no cycle. With a zero weight it may contain a cycle.",
+  "choices": [
+    "loop",
+    "chord",
+    "positive",
+    "digraph"
+  ],
+  "choice_index": 2,
+  "response_prompt": "With ____ weights an optimal duplication contains no cycle. With a zero weight it may contain a cycle.",
+  "response_answer": "With positive weights an optimal duplication contains no cycle. With a zero weight it may contain a cycle.",
+  "self_grade": true
+}

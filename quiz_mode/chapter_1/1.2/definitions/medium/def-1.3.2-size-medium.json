@@ -1,0 +1,30 @@
+{
+  "id": "def-1.3.2-size-medium",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 1.3.2",
+  "term": "Size",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The size of G, written ____, is the number of ____ of G.",
+  "blanks": [
+    "e(G)",
+    "edges"
+  ],
+  "statement": "The size of a graph G, written e(G), is the number of edges of G.",
+  "choices": [
+    "N(v) | neighbors",
+    "n(G) | vertices",
+    "d(v) | ends",
+    "e(G) | edges"
+  ],
+  "choice_index": 3,
+  "response_prompt": "The size of G, written ____, is the number of ____ of G.",
+  "response_answer": "The size of a graph G, written e(G), is the number of edges of G.",
+  "self_grade": true
+}

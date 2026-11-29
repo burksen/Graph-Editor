@@ -1,0 +1,206 @@
+{
+  "id": "ident-c4s3-augment-extreme",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "identification",
+  "difficulty": "extreme",
+  "source": "Definition 19.3",
+  "term": "Augmenting edge",
+  "prompt": ".",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "s",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "a0",
+        "x": 110,
+        "y": 0
+      },
+      {
+        "id": "a1",
+        "x": 220,
+        "y": 0
+      },
+      {
+        "id": "t",
+        "x": 330,
+        "y": 0
+      },
+      {
+        "id": "z",
+        "x": 0,
+        "y": 180
+      },
+      {
+        "id": "q0",
+        "x": 140,
+        "y": 180
+      },
+      {
+        "id": "q1",
+        "x": 250,
+        "y": 180
+      },
+      {
+        "id": "q2",
+        "x": 360,
+        "y": 180
+      },
+      {
+        "id": "q3",
+        "x": 470,
+        "y": 180
+      },
+      {
+        "id": "q4",
+        "x": 580,
+        "y": 180
+      },
+      {
+        "id": "q5",
+        "x": 690,
+        "y": 180
+      },
+      {
+        "id": "q6",
+        "x": 800,
+        "y": 180
+      },
+      {
+        "id": "q7",
+        "x": 910,
+        "y": 180
+      }
+    ],
+    "edges": [
+      {
+        "id": "p0",
+        "u": "s",
+        "v": "a0",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      },
+      {
+        "id": "p1",
+        "u": "a0",
+        "v": "a1",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      },
+      {
+        "id": "p2",
+        "u": "a1",
+        "v": "t",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      },
+      {
+        "id": "sz",
+        "u": "s",
+        "v": "z",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      },
+      {
+        "id": "z0",
+        "u": "z",
+        "v": "q0",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      },
+      {
+        "id": "z1",
+        "u": "z",
+        "v": "q1",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      },
+      {
+        "id": "z2",
+        "u": "z",
+        "v": "q2",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      },
+      {
+        "id": "z3",
+        "u": "z",
+        "v": "q3",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      },
+      {
+        "id": "z4",
+        "u": "z",
+        "v": "q4",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      },
+      {
+        "id": "z5",
+        "u": "z",
+        "v": "q5",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      },
+      {
+        "id": "z6",
+        "u": "z",
+        "v": "q6",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      },
+      {
+        "id": "z7",
+        "u": "z",
+        "v": "q7",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      }
+    ]
+  },
+  "correct": [
+    "p0",
+    "p1",
+    "p2"
+  ],
+  "count": 3,
+  "found_limit": 1,
+  "reason": "The three-edge residual path is the only augmenting path here.",
+  "marked": [
+    "s",
+    "t"
+  ],
+  "board": {
+    "arrows": true,
+    "labels": true
+  }
+}

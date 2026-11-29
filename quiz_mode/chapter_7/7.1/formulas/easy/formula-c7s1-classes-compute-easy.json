@@ -1,0 +1,31 @@
+{
+  "id": "formula-c7s1-classes-compute-easy",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Definition 26.13",
+  "term": "Which graphs are Class 1",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A 5-cycle has maximum degree 2 and chromatic index 3, so it is ____.",
+  "blanks": [
+    "Class 2"
+  ],
+  "statement": "A 5-cycle has maximum degree 2 and chromatic index 3, so it is Class 2.",
+  "choices": [
+    "loop",
+    "chord",
+    "digraph",
+    "Class 2"
+  ],
+  "choice_index": 3,
+  "response_prompt": "A 5-cycle has maximum degree 2 and chromatic index 3, so it is ____.",
+  "response_answer": "A 5-cycle has maximum degree 2 and chromatic index 3, so it is Class 2.",
+  "self_grade": true,
+  "definition_id": "def-c7s1-classes-easy",
+  "compute": true
+}

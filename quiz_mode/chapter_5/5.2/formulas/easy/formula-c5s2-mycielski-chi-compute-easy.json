@@ -1,0 +1,31 @@
+{
+  "id": "formula-c5s2-mycielski-chi-compute-easy",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Theorem 21.2",
+  "term": "Mycielski chromatic number",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Starting from K2, the Mycielski iterates have 5, 11, and ____ and chromatic numbers 3, 4, and 5.",
+  "blanks": [
+    "23 vertices"
+  ],
+  "statement": "Starting from K2, the Mycielski iterates have 5, 11, and 23 vertices and chromatic numbers 3, 4, and 5.",
+  "choices": [
+    "23 vertices",
+    "chord",
+    "digraph",
+    "loop"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Starting from K2, the Mycielski iterates have 5, 11, and ____ and chromatic numbers 3, 4, and 5.",
+  "response_answer": "Starting from K2, the Mycielski iterates have 5, 11, and 23 vertices and chromatic numbers 3, 4, and 5.",
+  "self_grade": true,
+  "definition_id": "def-c5s2-mycielski-chi-easy",
+  "compute": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "concept-c7s1-order-medium",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Remark 26.12",
+  "term": "Switch, then shift",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "In the augmentation, the ____ is switched ____. Reversing that order can color an edge with a color still present at its other end.",
+  "blanks": [
+    "two-colored path",
+    "before the fan is shifted"
+  ],
+  "statement": "In the augmentation, the two-colored path is switched before the fan is shifted. Reversing that order can color an edge with a color still present at its other end.",
+  "choices": [
+    "two-colored path | before the fan is shifted",
+    "loop | before the fan is shifted",
+    "digraph | matching",
+    "two-colored path | chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "In the augmentation, the ____ is switched ____. Reversing that order can color an edge with a color still present at its other end.",
+  "response_answer": "In the augmentation, the two-colored path is switched before the fan is shifted. Reversing that order can color an edge with a color still present at its other end.",
+  "self_grade": true
+}

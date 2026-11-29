@@ -1,0 +1,31 @@
+{
+  "id": "def-c7s1-fat-hard",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Example 26.3",
+  "term": "Fat triangle",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "fat triangle",
+    "k parallel edges",
+    "three vertices"
+  ],
+  "statement": "The fat triangle F_k has three vertices and k parallel edges between each pair.",
+  "choices": [
+    "fat triangle | k parallel edges | chord",
+    "fat triangle | k parallel edges | three vertices",
+    "loop | k parallel edges | three vertices",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "The fat triangle F_k has three vertices and k parallel edges between each pair.",
+  "self_grade": true
+}

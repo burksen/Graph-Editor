@@ -1,0 +1,31 @@
+{
+  "id": "def-c2s1-leaves-medium",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Lemma 2.1",
+  "term": "Two leaves",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Every tree with at least ____ vertices has at least two ____.",
+  "blanks": [
+    "two",
+    "leaves"
+  ],
+  "statement": "Every tree with at least two vertices has at least two leaves.",
+  "choices": [
+    "digraph | matching",
+    "two | leaves",
+    "loop | leaves",
+    "two | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Every tree with at least ____ vertices has at least two ____.",
+  "response_answer": "Every tree with at least two vertices has at least two leaves.",
+  "self_grade": true,
+  "formula_id": "formula-c2s1-leaves-medium"
+}

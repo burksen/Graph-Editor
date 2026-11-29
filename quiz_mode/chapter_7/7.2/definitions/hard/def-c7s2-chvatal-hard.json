@@ -1,0 +1,31 @@
+{
+  "id": "def-c7s2-chvatal-hard",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Theorem 27.11",
+  "term": "Chvátal's condition",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "Chvátal's condition",
+    "ith degree",
+    "n over 2"
+  ],
+  "statement": "Chvátal's condition says that for every i with 1 at most i and i less than n over 2, the ith degree exceeds i or the degree in position n minus i is at least n minus i.",
+  "choices": [
+    "Chvátal's condition | ith degree | chord",
+    "digraph | matching | cover",
+    "Chvátal's condition | ith degree | n over 2",
+    "loop | ith degree | n over 2"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "Chvátal's condition says that for every i with 1 at most i and i less than n over 2, the ith degree exceeds i or the degree in position n minus i is at least n minus i.",
+  "self_grade": true
+}

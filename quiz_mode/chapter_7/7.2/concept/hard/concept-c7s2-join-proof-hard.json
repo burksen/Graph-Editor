@@ -1,0 +1,31 @@
+{
+  "id": "concept-c7s2-join-proof-hard",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Theorem 27.16",
+  "term": "Degrees of the join",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "path theorem",
+    "extra vertex",
+    "increases by 1"
+  ],
+  "statement": "The path theorem joins G to one extra vertex. Every old degree increases by 1, and that vertex has degree n. The resulting sequence satisfies Chvátal's condition.",
+  "choices": [
+    "path theorem | extra vertex | chord",
+    "path theorem | extra vertex | increases by 1",
+    "digraph | matching | cover",
+    "loop | extra vertex | increases by 1"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "The path theorem joins G to one extra vertex. Every old degree increases by 1, and that vertex has degree n. The resulting sequence satisfies Chvátal's condition.",
+  "self_grade": true
+}

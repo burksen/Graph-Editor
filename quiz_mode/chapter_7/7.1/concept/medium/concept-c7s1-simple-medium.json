@@ -1,0 +1,30 @@
+{
+  "id": "concept-c7s1-simple-medium",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Theorem 26.10",
+  "term": "Why simplicity is used",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ is stated for ____. A repeated edge at the uncolored pair would be a second edge of a color the fan treats as missing.",
+  "blanks": [
+    "Vizing's theorem",
+    "simple graphs"
+  ],
+  "statement": "Vizing's theorem is stated for simple graphs. A repeated edge at the uncolored pair would be a second edge of a color the fan treats as missing.",
+  "choices": [
+    "Vizing's theorem | chord",
+    "digraph | matching",
+    "Vizing's theorem | simple graphs",
+    "loop | simple graphs"
+  ],
+  "choice_index": 2,
+  "response_prompt": "____ is stated for ____. A repeated edge at the uncolored pair would be a second edge of a color the fan treats as missing.",
+  "response_answer": "Vizing's theorem is stated for simple graphs. A repeated edge at the uncolored pair would be a second edge of a color the fan treats as missing.",
+  "self_grade": true
+}

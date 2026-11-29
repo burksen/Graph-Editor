@@ -1,0 +1,32 @@
+{
+  "id": "def-4.7-components-medium",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Proposition 4.7",
+  "term": "Component bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Every graph with ____ vertices and ____ edges has at least ____ components.",
+  "blanks": [
+    "n",
+    "k",
+    "n-k"
+  ],
+  "statement": "Every graph with n vertices and k edges has at least n-k components.",
+  "choices": [
+    "n | k | n-k",
+    "n | k | k",
+    "k | n | n+k",
+    "n | k | n"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Every graph with ____ vertices and ____ edges has at least ____ components.",
+  "response_answer": "Every graph with n vertices and k edges has at least n-k components.",
+  "self_grade": true,
+  "formula_id": "formula-4.7-components-medium"
+}

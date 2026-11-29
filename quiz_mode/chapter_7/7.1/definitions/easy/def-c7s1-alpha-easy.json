@@ -1,0 +1,30 @@
+{
+  "id": "def-c7s1-alpha-easy",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 26.1",
+  "term": "Matching number of the line graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The matching number of G equals the ____.",
+  "blanks": [
+    "independence number of L(G)"
+  ],
+  "statement": "The matching number of G equals the independence number of L(G).",
+  "choices": [
+    "loop",
+    "digraph",
+    "chord",
+    "independence number of L(G)"
+  ],
+  "choice_index": 3,
+  "response_prompt": "The matching number of G equals the ____.",
+  "response_answer": "The matching number of G equals the independence number of L(G).",
+  "self_grade": true,
+  "formula_id": "formula-c7s1-alpha-easy"
+}

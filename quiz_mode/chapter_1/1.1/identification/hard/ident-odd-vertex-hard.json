@@ -1,0 +1,89 @@
+{
+  "id": "ident-odd-vertex-hard",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "identification",
+  "difficulty": "hard",
+  "source": "Theorem 11.1",
+  "term": "Odd vertex",
+  "prompt": "Odd vertex.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a0",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b0",
+        "x": 60,
+        "y": 0
+      },
+      {
+        "id": "c0",
+        "x": 30,
+        "y": 80
+      },
+      {
+        "id": "a1",
+        "x": 140,
+        "y": 0
+      },
+      {
+        "id": "b1",
+        "x": 200,
+        "y": 0
+      },
+      {
+        "id": "c1",
+        "x": 170,
+        "y": 80
+      }
+    ],
+    "edges": [
+      {
+        "id": "a0b0",
+        "u": "a0",
+        "v": "b0"
+      },
+      {
+        "id": "b0c0",
+        "u": "b0",
+        "v": "c0"
+      },
+      {
+        "id": "a0c0",
+        "u": "a0",
+        "v": "c0"
+      },
+      {
+        "id": "a1b1",
+        "u": "a1",
+        "v": "b1"
+      },
+      {
+        "id": "b1c1",
+        "u": "b1",
+        "v": "c1"
+      },
+      {
+        "id": "a1c1",
+        "u": "a1",
+        "v": "c1"
+      },
+      {
+        "id": "bridge1",
+        "u": "b0",
+        "v": "a1"
+      }
+    ]
+  },
+  "correct": [
+    "a1",
+    "b0"
+  ],
+  "count": 2,
+  "found_limit": 1,
+  "reason": "The two bridge ends have degree 3. The other four vertices have degree 2. Those two odd vertices are the ends of a trail decomposition."
+}

@@ -1,0 +1,30 @@
+{
+  "id": "def-c2s1-pathwiener-extreme",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Theorem 10.3",
+  "term": "Path Wiener index",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Path Wiener index: ____.",
+  "blanks": [
+    "Among trees on n vertices, the path alone maximizes the Wiener index, and that maximum is (n + 1)n(n - 1)/6."
+  ],
+  "statement": "Among trees on n vertices, the path alone maximizes the Wiener index, and that maximum is (n + 1)n(n - 1)/6.",
+  "choices": [
+    "A tree is a connected acyclic graph.",
+    "A graph with no cycle is acyclic.",
+    "Among trees on n vertices, the path alone maximizes the Wiener index, and that maximum is (n + 1)n(n - 1)/6.",
+    "A forest is an acyclic graph."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Path Wiener index.",
+  "response_answer": "Among trees on n vertices, the path alone maximizes the Wiener index, and that maximum is (n + 1)n(n - 1)/6.",
+  "self_grade": true,
+  "formula_id": "formula-c2s1-pathwiener-extreme"
+}

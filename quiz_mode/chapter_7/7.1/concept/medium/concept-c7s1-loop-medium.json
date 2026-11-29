@@ -1,0 +1,30 @@
+{
+  "id": "concept-c7s1-loop-medium",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Definition 26.2",
+  "term": "Loops and parallel edges",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ has ____, because it meets itself at its vertex. Parallel edges are adjacent in the line graph.",
+  "blanks": [
+    "loop",
+    "no proper edge coloring"
+  ],
+  "statement": "A loop has no proper edge coloring, because it meets itself at its vertex. Parallel edges are adjacent in the line graph.",
+  "choices": [
+    "loop | no proper edge coloring",
+    "chord | no proper edge coloring",
+    "loop | digraph",
+    "matching | cover"
+  ],
+  "choice_index": 0,
+  "response_prompt": "A ____ has ____, because it meets itself at its vertex. Parallel edges are adjacent in the line graph.",
+  "response_answer": "A loop has no proper edge coloring, because it meets itself at its vertex. Parallel edges are adjacent in the line graph.",
+  "self_grade": true
+}

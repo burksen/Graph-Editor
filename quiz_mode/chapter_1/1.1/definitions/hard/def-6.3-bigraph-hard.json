@@ -1,0 +1,31 @@
+{
+  "id": "def-6.3-bigraph-hard",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 6.3",
+  "term": "X,Y-bigraph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "X,Y-____: a ____ graph whose ____ is X, Y.",
+  "blanks": [
+    "bigraph",
+    "bipartite",
+    "bipartition"
+  ],
+  "statement": "An X,Y-bigraph is a bipartite graph with bipartition X, Y. The sets of a bipartition are the partite sets.",
+  "choices": [
+    "bigraph | bipartite | bipartition",
+    "cycle | even | degree pair",
+    "union | disjoint | vertex set",
+    "path | connected | component pair"
+  ],
+  "choice_index": 0,
+  "response_prompt": "X,Y-____: a ____ graph whose ____ is X, Y.",
+  "response_answer": "An X,Y-bigraph is a bipartite graph with bipartition X, Y. The sets of a bipartition are the partite sets.",
+  "self_grade": true
+}

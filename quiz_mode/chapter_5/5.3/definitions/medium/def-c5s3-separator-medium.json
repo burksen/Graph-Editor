@@ -1,0 +1,30 @@
+{
+  "id": "def-c5s3-separator-medium",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Lemma 22.18",
+  "term": "Pair separator",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "An ____ is a set of vertices, containing neither x nor y, whose deletion puts x and y in ____.",
+  "blanks": [
+    "x,y-separating set",
+    "different components"
+  ],
+  "statement": "An x,y-separating set is a set of vertices, containing neither x nor y, whose deletion puts x and y in different components.",
+  "choices": [
+    "x,y-separating set | chord",
+    "digraph | matching",
+    "x,y-separating set | different components",
+    "loop | different components"
+  ],
+  "choice_index": 2,
+  "response_prompt": "An ____ is a set of vertices, containing neither x nor y, whose deletion puts x and y in ____.",
+  "response_answer": "An x,y-separating set is a set of vertices, containing neither x nor y, whose deletion puts x and y in different components.",
+  "self_grade": true
+}

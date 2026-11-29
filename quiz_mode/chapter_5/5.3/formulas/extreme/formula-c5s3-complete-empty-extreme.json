@@ -1,0 +1,30 @@
+{
+  "id": "formula-c5s3-complete-empty-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Example 22.2",
+  "term": "Empty and complete counts",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The edgeless graph on n vertices has chi(G; k) = k to the n, and the complete graph on n vertices has chi(G; k) = k_(n)."
+  ],
+  "statement": "The edgeless graph on n vertices has chi(G; k) = k to the n, and the complete graph on n vertices has chi(G; k) = k_(n).",
+  "choices": [
+    "chi(G; k) equals the sum over r of p_r(G) times the falling factorial k_(r).",
+    "The edgeless graph on n vertices has chi(G; k) = k to the n, and the complete graph on n vertices has chi(G; k) = k_(n).",
+    "A tree on n vertices, with n at least 1, has chi(T; k) = k(k - 1) to the power n - 1.",
+    "For the 4-cycle, p1 = 0, p2 = 1, p3 = 2, and p4 = 1, and chi(C4; k) = k(k - 1)(k squared - 3k + 3)."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the result: Empty and complete counts.",
+  "response_answer": "The edgeless graph on n vertices has chi(G; k) = k to the n, and the complete graph on n vertices has chi(G; k) = k_(n).",
+  "self_grade": true,
+  "definition_id": "def-c5s3-complete-empty-extreme"
+}

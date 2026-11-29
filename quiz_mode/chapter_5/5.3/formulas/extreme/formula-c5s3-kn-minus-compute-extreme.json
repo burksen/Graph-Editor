@@ -1,0 +1,31 @@
+{
+  "id": "formula-c5s3-kn-minus-compute-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Example 22.10",
+  "term": "Complete graph minus an edge",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "K3 minus an edge is a path on 3 vertices, and the count is k(k - 1) squared."
+  ],
+  "statement": "K3 minus an edge is a path on 3 vertices, and the count is k(k - 1) squared.",
+  "choices": [
+    "Counting K3 gives chi(K3; 3) = 6 and also chi(K3; 4) = 24.",
+    "A tree on 4 vertices has k(k - 1) cubed proper k-colorings, which equals 2 when k = 2.",
+    "The partition of all vertices into singletons is the unique partition into n(G) blocks, so the leading coefficient is 1.",
+    "K3 minus an edge is a path on 3 vertices, and the count is k(k - 1) squared."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the result: Complete graph minus an edge.",
+  "response_answer": "K3 minus an edge is a path on 3 vertices, and the count is k(k - 1) squared.",
+  "self_grade": true,
+  "definition_id": "def-c5s3-kn-minus-extreme",
+  "compute": true
+}

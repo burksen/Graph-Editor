@@ -1,0 +1,30 @@
+{
+  "id": "def-c2s1-centre-hard",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 9.1",
+  "term": "Centre",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____: vertices of ____ eccentricity.",
+  "blanks": [
+    "centre",
+    "minimum"
+  ],
+  "statement": "The centre of a graph is the subgraph induced by the vertices of minimum eccentricity. The centre is the whole graph exactly when the radius equals the diameter.",
+  "choices": [
+    "centre | minimum",
+    "centre | chord",
+    "digraph | matching",
+    "loop | minimum"
+  ],
+  "choice_index": 0,
+  "response_prompt": "____: vertices of ____ eccentricity.",
+  "response_answer": "The centre of a graph is the subgraph induced by the vertices of minimum eccentricity. The centre is the whole graph exactly when the radius equals the diameter.",
+  "self_grade": true
+}

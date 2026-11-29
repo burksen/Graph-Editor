@@ -1,0 +1,31 @@
+{
+  "id": "formula-c4s1-complete-compute-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Example 17.3",
+  "term": "Complete connectivity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The complete graph on 5 vertices has connectivity 4."
+  ],
+  "statement": "The complete graph on 5 vertices has connectivity 4.",
+  "choices": [
+    "The complete bipartite graph K3,3 has connectivity 3, so it is 3-connected and not 4-connected.",
+    "The 3-dimensional cube has connectivity 3.",
+    "A graph on 6 vertices has connectivity at most 5, and if it has two nonadjacent vertices then its connectivity is at most 4.",
+    "The complete graph on 5 vertices has connectivity 4."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the result: Complete connectivity.",
+  "response_answer": "The complete graph on 5 vertices has connectivity 4.",
+  "self_grade": true,
+  "definition_id": "def-c4s1-complete-extreme",
+  "compute": true
+}

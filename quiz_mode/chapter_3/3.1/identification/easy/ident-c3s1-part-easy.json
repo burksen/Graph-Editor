@@ -1,0 +1,41 @@
+{
+  "id": "ident-c3s1-part-easy",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Theorem 13.17",
+  "term": "Partite set",
+  "prompt": "Identify the part containing the marked vertex.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 80,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      }
+    ]
+  },
+  "correct": [
+    "a"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "The two vertices of an edge are the two parts. The marked vertex is its own part.",
+  "marked": [
+    "a"
+  ]
+}

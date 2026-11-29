@@ -1,0 +1,31 @@
+{
+  "id": "def-c2s1-radbound-hard",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 7.1",
+  "term": "Radius bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ is at most the ____.",
+  "blanks": [
+    "radius",
+    "diameter"
+  ],
+  "statement": "The radius is at most the diameter.",
+  "choices": [
+    "loop | diameter",
+    "radius | chord",
+    "radius | diameter",
+    "digraph | matching"
+  ],
+  "choice_index": 2,
+  "response_prompt": "____ is at most the ____.",
+  "response_answer": "The radius is at most the diameter.",
+  "self_grade": true,
+  "formula_id": "formula-c2s1-radbound-hard"
+}

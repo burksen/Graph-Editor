@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s1-gap-easy",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Example 20.7",
+  "term": "Chromatic number above the clique",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "For r at least 2 the join of a cycle of length 2r + 1 with a clique has chromatic number ____ than its clique number.",
+  "blanks": [
+    "one larger"
+  ],
+  "statement": "For r at least 2 the join of a cycle of length 2r + 1 with a clique has chromatic number one larger than its clique number.",
+  "choices": [
+    "loop",
+    "chord",
+    "one larger",
+    "digraph"
+  ],
+  "choice_index": 2,
+  "response_prompt": "For r at least 2 the join of a cycle of length 2r + 1 with a clique has chromatic number ____ than its clique number.",
+  "response_answer": "For r at least 2 the join of a cycle of length 2r + 1 with a clique has chromatic number one larger than its clique number.",
+  "self_grade": true
+}

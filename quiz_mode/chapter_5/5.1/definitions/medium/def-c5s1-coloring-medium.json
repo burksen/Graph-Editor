@@ -1,0 +1,30 @@
+{
+  "id": "def-c5s1-coloring-medium",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 20.1",
+  "term": "k-coloring",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ is a map from the vertices to a set of k colors, and the vertices of one color form a ____.",
+  "blanks": [
+    "k-coloring",
+    "color class"
+  ],
+  "statement": "A k-coloring is a map from the vertices to a set of k colors, and the vertices of one color form a color class.",
+  "choices": [
+    "digraph | matching",
+    "k-coloring | chord",
+    "k-coloring | color class",
+    "loop | color class"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A ____ is a map from the vertices to a set of k colors, and the vertices of one color form a ____.",
+  "response_answer": "A k-coloring is a map from the vertices to a set of k colors, and the vertices of one color form a color class.",
+  "self_grade": true
+}

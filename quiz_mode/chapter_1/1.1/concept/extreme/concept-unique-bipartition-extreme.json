@@ -1,0 +1,30 @@
+{
+  "id": "concept-unique-bipartition-extreme",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Exercise 6.4",
+  "term": "Unique bipartition",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Unique bipartition: ____.",
+  "blanks": [
+    "The notes state that a connected bipartite graph has only one bipartition, up to swapping the two sets. The proof is Exercise 6.4 and is not written in the section."
+  ],
+  "statement": "The notes state that a connected bipartite graph has only one bipartition, up to swapping the two sets. The proof is Exercise 6.4 and is not written in the section.",
+  "choices": [
+    "Deleting a vertex can increase the number of components by more than 1. Deleting the center of K_{1,m} leaves m components.",
+    "Every closed odd walk contains an odd cycle. If a vertex repeats, the walk splits into two closed walks whose lengths sum to an odd number, so exactly one piece is odd and shorter.",
+    "The notes state that a connected bipartite graph has only one bipartition, up to swapping the two sets. The proof is Exercise 6.4 and is not written in the section.",
+    "Adding an edge changes the number of components by 0 or by 1. Deleting an edge changes that number by 0 or by 1 as well."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Unique bipartition.",
+  "response_answer": "The notes state that a connected bipartite graph has only one bipartition, up to swapping the two sets. The proof is Exercise 6.4 and is not written in the section.",
+  "self_grade": true,
+  "cited": "The notes state that a connected bipartite graph has one bipartition up to swapping the sets. The proof is Exercise 6.4 and is not given in the section."
+}

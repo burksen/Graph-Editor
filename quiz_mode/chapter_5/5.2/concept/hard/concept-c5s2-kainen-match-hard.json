@@ -1,0 +1,32 @@
+{
+  "id": "concept-c5s2-kainen-match-hard",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Lemma 21.11",
+  "term": "Kainen matching",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "color classes",
+    "bipartite graph",
+    "Konig-Egervary"
+  ],
+  "statement": "Kainen's proof builds a bipartite graph on the color classes of the two sides and invokes the Konig-Egervary theorem to find a matching that would k-color G.",
+  "choices": [
+    "loop | bipartite graph | Konig-Egervary",
+    "color classes | bipartite graph | chord",
+    "digraph | matching | cover",
+    "color classes | bipartite graph | Konig-Egervary"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "Kainen's proof builds a bipartite graph on the color classes of the two sides and invokes the Konig-Egervary theorem to find a matching that would k-color G.",
+  "self_grade": true,
+  "cited": "Konig-Egervary is the Chapter 3 theorem that a bipartite graph has a matching as large as a minimum vertex cover."
+}

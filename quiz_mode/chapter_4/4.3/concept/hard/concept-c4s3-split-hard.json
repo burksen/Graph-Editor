@@ -1,0 +1,31 @@
+{
+  "id": "concept-c4s3-split-hard",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Remark 19.17",
+  "term": "Vertex splitting",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Join ____ by ____ at each ____.",
+  "blanks": [
+    "v- to v+",
+    "capacity 1",
+    "intermediate vertex"
+  ],
+  "statement": "Internally disjoint directed paths are modeled by replacing each intermediate vertex v with an edge from v- to v+ of capacity 1.",
+  "choices": [
+    "loop | capacity 1 | intermediate vertex",
+    "digraph | matching | cover",
+    "v- to v+ | capacity 1 | chord",
+    "v- to v+ | capacity 1 | intermediate vertex"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Join ____ by ____ at each ____.",
+  "response_answer": "Internally disjoint directed paths are modeled by replacing each intermediate vertex v with an edge from v- to v+ of capacity 1.",
+  "self_grade": true
+}

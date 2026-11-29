@@ -1,0 +1,30 @@
+{
+  "id": "def-c2s3-twoodd-extreme",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Theorem 3.4",
+  "term": "Two odd vertices",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Two odd vertices: ____.",
+  "blanks": [
+    "If a connected graph has exactly two odd vertices, a shortest postman tour has length w(G) plus the distance between those vertices."
+  ],
+  "statement": "If a connected graph has exactly two odd vertices, a shortest postman tour has length w(G) plus the distance between those vertices.",
+  "choices": [
+    "From the shortest-path section on, every weight is nonnegative. The distance is the least length of a path, or infinite if none exists, and the distance from a vertex to itself is 0.",
+    "If a connected graph has exactly two odd vertices, a shortest postman tour has length w(G) plus the distance between those vertices.",
+    "Kruskal's algorithm sorts edges into nondecreasing order of weight and accepts the next edge exactly when its endpoints lie in different components.",
+    "A minimum spanning tree of a connected weighted graph is a spanning tree whose total weight is least."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Two odd vertices.",
+  "response_answer": "If a connected graph has exactly two odd vertices, a shortest postman tour has length w(G) plus the distance between those vertices.",
+  "self_grade": true,
+  "formula_id": "formula-c2s3-twoodd-extreme"
+}

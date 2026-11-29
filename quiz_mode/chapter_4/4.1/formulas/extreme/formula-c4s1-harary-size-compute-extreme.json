@@ -1,0 +1,31 @@
+{
+  "id": "formula-c4s1-harary-size-compute-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Lemma 17.8",
+  "term": "Harary degree",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Harary degree: ____.",
+  "blanks": [
+    "The Harary graph H5,9 has minimum degree 5 and 23 edges, and its vertex h has degree 6."
+  ],
+  "statement": "The Harary graph H5,9 has minimum degree 5 and 23 edges, and its vertex h has degree 6.",
+  "choices": [
+    "The complete graph on 5 vertices has connectivity 4.",
+    "The Harary graph H5,9 has minimum degree 5 and 23 edges, and its vertex h has degree 6.",
+    "A graph on 6 vertices has connectivity at most 5, and if it has two nonadjacent vertices then its connectivity is at most 4.",
+    "The complete bipartite graph K3,3 has connectivity 3, so it is 3-connected and not 4-connected."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the result: Harary degree.",
+  "response_answer": "The Harary graph H5,9 has minimum degree 5 and 23 edges, and its vertex h has degree 6.",
+  "self_grade": true,
+  "definition_id": "def-c4s1-harary-size-extreme",
+  "compute": true
+}

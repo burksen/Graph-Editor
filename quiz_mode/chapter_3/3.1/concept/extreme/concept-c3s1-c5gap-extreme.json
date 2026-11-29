@@ -1,0 +1,29 @@
+{
+  "id": "concept-c3s1-c5gap-extreme",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 13.25",
+  "term": "Nonbipartite gap",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Nonbipartite gap: ____.",
+  "blanks": [
+    "On the 5-cycle the maximum matching and the minimum vertex cover differ. The equality needs a bipartite graph."
+  ],
+  "statement": "On the 5-cycle the maximum matching and the minimum vertex cover differ. The equality needs a bipartite graph.",
+  "choices": [
+    "A single unsaturated vertex is not an augmenting path. An augmenting path has at least one edge.",
+    "Switching along an augmenting path deletes the matching edges on the path, adds the other edges, and raises the matching size by 1.",
+    "The path on four vertices is the smallest graph with a maximal matching that is not maximum. Its middle edge is maximal of size 1, and the two end edges form a matching of size 2.",
+    "On the 5-cycle the maximum matching and the minimum vertex cover differ. The equality needs a bipartite graph."
+  ],
+  "choice_index": 3,
+  "response_prompt": "Explain: Nonbipartite gap.",
+  "response_answer": "On the 5-cycle the maximum matching and the minimum vertex cover differ. The equality needs a bipartite graph.",
+  "self_grade": true
+}

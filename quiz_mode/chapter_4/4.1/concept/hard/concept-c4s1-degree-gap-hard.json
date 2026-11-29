@@ -1,0 +1,31 @@
+{
+  "id": "concept-c4s1-degree-gap-hard",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Proposition 17.6",
+  "term": "Degree gap",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Deleting the neighbors of a ____ disconnects the graph or leaves one vertex, yet the gap example has degree ____ and ____.",
+  "blanks": [
+    "minimum-degree vertex",
+    "m - 1",
+    "connectivity 0"
+  ],
+  "statement": "The neighbors of a minimum-degree vertex form a set whose deletion disconnects the graph or leaves one vertex, but two disjoint copies of K_m have minimum degree m - 1 and connectivity 0.",
+  "choices": [
+    "digraph | matching | cover",
+    "loop | m - 1 | connectivity 0",
+    "minimum-degree vertex | m - 1 | connectivity 0",
+    "minimum-degree vertex | m - 1 | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Deleting the neighbors of a ____ disconnects the graph or leaves one vertex, yet the gap example has degree ____ and ____.",
+  "response_answer": "The neighbors of a minimum-degree vertex form a set whose deletion disconnects the graph or leaves one vertex, but two disjoint copies of K_m have minimum degree m - 1 and connectivity 0.",
+  "self_grade": true
+}

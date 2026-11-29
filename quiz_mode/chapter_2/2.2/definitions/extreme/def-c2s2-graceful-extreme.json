@@ -1,0 +1,29 @@
+{
+  "id": "def-c2s2-graceful-extreme",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 5.4",
+  "term": "Graceful labeling",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Graceful labeling: ____.",
+  "blanks": [
+    "A graceful labeling of a graph with m edges gives the vertices distinct integers from 0 through m so that the absolute edge differences are exactly the integers from 1 through m."
+  ],
+  "statement": "A graceful labeling of a graph with m edges gives the vertices distinct integers from 0 through m so that the absolute edge differences are exactly the integers from 1 through m.",
+  "choices": [
+    "The code records the neighbor of the deleted leaf, not the leaf itself.",
+    "The leaves are exactly the vertices that do not appear in the Prufer code.",
+    "The Prufer code of a tree on n at least 2 labeled vertices is the list of n - 2 neighbors recorded by repeatedly deleting the least remaining leaf.",
+    "A graceful labeling of a graph with m edges gives the vertices distinct integers from 0 through m so that the absolute edge differences are exactly the integers from 1 through m."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: Graceful labeling.",
+  "response_answer": "A graceful labeling of a graph with m edges gives the vertices distinct integers from 0 through m so that the absolute edge differences are exactly the integers from 1 through m.",
+  "self_grade": true
+}

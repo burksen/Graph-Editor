@@ -1,0 +1,29 @@
+{
+  "id": "def-c3s2-gale-extreme",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 15.16",
+  "term": "Gale-Shapley",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Gale-Shapley: ____.",
+  "blanks": [
+    "In the Gale-Shapley algorithm the men propose. A woman who has at least one proposal keeps the man she ranks highest among them and rejects the others."
+  ],
+  "statement": "In the Gale-Shapley algorithm the men propose. A woman who has at least one proposal keeps the man she ranks highest among them and rejects the others.",
+  "choices": [
+    "The running time of an algorithm is the greatest number of steps it uses, as a function of the input size. A good algorithm has running time bounded by a polynomial.",
+    "In the Gale-Shapley algorithm the men propose. A woman who has at least one proposal keeps the man she ranks highest among them and rejects the others.",
+    "A transversal of an n by n matrix is n positions with one in each row and each column.",
+    "In an X, Y-bigraph the augmenting-path search starts from every unsaturated vertex of X at once and grows a set S in X and a set T in Y."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Gale-Shapley.",
+  "response_answer": "In the Gale-Shapley algorithm the men propose. A woman who has at least one proposal keeps the man she ranks highest among them and rejects the others.",
+  "self_grade": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "formula-c7s2-path-cond-compute-extreme",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 27.16",
+  "term": "A degree condition for paths",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A path on 3 vertices has a Hamiltonian path, and the join with K1 is a fan on 4 vertices."
+  ],
+  "statement": "A path on 3 vertices has a Hamiltonian path, and the join with K1 is a fan on 4 vertices.",
+  "choices": [
+    "A path on 3 vertices has a Hamiltonian path, and the join with K1 is a fan on 4 vertices.",
+    "Deleting the two vertices a and b of that bipartite example leaves three components.",
+    "A bipartite graph with parts of sizes 2 and 3 has no spanning cycle.",
+    "Deleting one vertex of a cycle leaves a path, which is one component."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the result: A degree condition for paths.",
+  "response_answer": "A path on 3 vertices has a Hamiltonian path, and the join with K1 is a fan on 4 vertices.",
+  "self_grade": true,
+  "definition_id": "def-c7s2-path-cond-extreme",
+  "compute": true
+}

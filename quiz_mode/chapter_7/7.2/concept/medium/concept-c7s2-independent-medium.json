@@ -1,0 +1,30 @@
+{
+  "id": "concept-c7s2-independent-medium",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Theorem 27.17",
+  "term": "The successors are independent",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Those successors are ____. An edge between two of them, together with a path through H, would again lengthen the cycle. The successors plus a vertex of H then exceed the ____.",
+  "blanks": [
+    "pairwise nonadjacent",
+    "independence number"
+  ],
+  "statement": "Those successors are pairwise nonadjacent. An edge between two of them, together with a path through H, would again lengthen the cycle. The successors plus a vertex of H then exceed the independence number.",
+  "choices": [
+    "digraph | matching",
+    "loop | independence number",
+    "pairwise nonadjacent | independence number",
+    "pairwise nonadjacent | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Those successors are ____. An edge between two of them, together with a path through H, would again lengthen the cycle. The successors plus a vertex of H then exceed the ____.",
+  "response_answer": "Those successors are pairwise nonadjacent. An edge between two of them, together with a path through H, would again lengthen the cycle. The successors plus a vertex of H then exceed the independence number.",
+  "self_grade": true
+}

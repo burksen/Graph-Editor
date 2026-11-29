@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s1-cube-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Example 17.4",
+  "term": "Cube connectivity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Cube connectivity: ____.",
+  "blanks": [
+    "The k-dimensional cube has connectivity k for every k at least 0."
+  ],
+  "statement": "The k-dimensional cube has connectivity k for every k at least 0.",
+  "choices": [
+    "For a set S of vertices, G - S is the subgraph induced by the vertices that remain, and a cut-vertex is a vertex whose deletion increases the number of components.",
+    "The connectivity kappa(G) is the minimum size of a vertex set S such that G - S is disconnected or has only one vertex, and G is k-connected when that number is at least k.",
+    "A separating set, or vertex cut, is a set of vertices whose deletion leaves more than one component.",
+    "The k-dimensional cube has connectivity k for every k at least 0."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: Cube connectivity.",
+  "response_answer": "The k-dimensional cube has connectivity k for every k at least 0.",
+  "self_grade": true,
+  "formula_id": "formula-c4s1-cube-extreme"
+}

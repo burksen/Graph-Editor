@@ -1,0 +1,31 @@
+{
+  "id": "def-c6s1-planar-hard",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 23.1",
+  "term": "Planar graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "planar",
+    "without crossings",
+    "planar embedding"
+  ],
+  "statement": "A graph is planar when it has a drawing without crossings, and that drawing is a planar embedding.",
+  "choices": [
+    "loop | without crossings | planar embedding",
+    "planar | without crossings | planar embedding",
+    "digraph | matching | cover",
+    "planar | without crossings | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "A graph is planar when it has a drawing without crossings, and that drawing is a planar embedding.",
+  "self_grade": true
+}

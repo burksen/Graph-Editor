@@ -1,0 +1,30 @@
+{
+  "id": "concept-lemma-3-1-proof-medium",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Lemma 3.1",
+  "term": "Walk-to-path proof",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If a vertex repeats, the proof deletes what lies strictly ____ two appearances, then uses a ____ walk.",
+  "blanks": [
+    "between",
+    "shorter"
+  ],
+  "statement": "Lemma 3.1 inducts on the length of the walk. The length-0 walk is a path. If a vertex repeats, the edges and vertices strictly between two appearances are deleted, leaving a shorter u,v-walk, and the induction hypothesis supplies a u,v-path inside it.",
+  "choices": [
+    "on | closed",
+    "between | shorter",
+    "after | longer",
+    "inside | Eulerian"
+  ],
+  "choice_index": 1,
+  "response_prompt": "If a vertex repeats, the proof deletes what lies strictly ____ two appearances, then uses a ____ walk.",
+  "response_answer": "Lemma 3.1 inducts on the length of the walk. The length-0 walk is a path. If a vertex repeats, the edges and vertices strictly between two appearances are deleted, leaving a shorter u,v-walk, and the induction hypothesis supplies a u,v-path inside it.",
+  "self_grade": true
+}

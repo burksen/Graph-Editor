@@ -1,0 +1,30 @@
+{
+  "id": "formula-c7s1-chi-line-extreme",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Definition 26.2",
+  "term": "Index and the line graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The chromatic index of G equals the chromatic number of L(G), and that number is at least the maximum degree of G."
+  ],
+  "statement": "The chromatic index of G equals the chromatic number of L(G), and that number is at least the maximum degree of G.",
+  "choices": [
+    "The chromatic index of K_{2n} is 2n minus 1.",
+    "F_k has chromatic index 3k, maximum degree 2k and multiplicity k, so the index equals 3 Delta over 2 and also Delta plus mu.",
+    "The matching number of G equals the independence number of L(G).",
+    "The chromatic index of G equals the chromatic number of L(G), and that number is at least the maximum degree of G."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the result: Index and the line graph.",
+  "response_answer": "The chromatic index of G equals the chromatic number of L(G), and that number is at least the maximum degree of G.",
+  "self_grade": true,
+  "definition_id": "def-c7s1-chi-line-extreme"
+}

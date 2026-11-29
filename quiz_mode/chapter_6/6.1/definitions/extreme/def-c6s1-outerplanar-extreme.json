@@ -1,0 +1,29 @@
+{
+  "id": "def-c6s1-outerplanar-extreme",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 23.12",
+  "term": "Outerplanar graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A graph is outerplanar when it has an embedding in which every vertex lies on the outer face."
+  ],
+  "statement": "A graph is outerplanar when it has an embedding in which every vertex lies on the outer face.",
+  "choices": [
+    "A curve is the image of a continuous map from the unit interval into the plane. A polygonal curve is made of finitely many line segments.",
+    "A drawing assigns distinct points to the vertices and a polygonal curve to each edge.",
+    "A graph is outerplanar when it has an embedding in which every vertex lies on the outer face.",
+    "A crossing is a point common to two edges that is not a common endpoint."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Outerplanar graph.",
+  "response_answer": "A graph is outerplanar when it has an embedding in which every vertex lies on the outer face.",
+  "self_grade": true
+}

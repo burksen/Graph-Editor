@@ -1,0 +1,29 @@
+{
+  "id": "concept-c3s3-universal-easy",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Theorem 16.4",
+  "term": "Universal vertices",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If every component of G minus the universal vertices is ____, the Tutte condition builds a 1-factor by pairing inside those components and matching the leftovers into the universal set.",
+  "blanks": [
+    "complete"
+  ],
+  "statement": "If every component of G minus the universal vertices is complete, the Tutte condition builds a 1-factor by pairing inside those components and matching the leftovers into the universal set.",
+  "choices": [
+    "complete",
+    "loop",
+    "digraph",
+    "chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "If every component of G minus the universal vertices is ____, the Tutte condition builds a 1-factor by pairing inside those components and matching the leftovers into the universal set.",
+  "response_answer": "If every component of G minus the universal vertices is complete, the Tutte condition builds a 1-factor by pairing inside those components and matching the leftovers into the universal set.",
+  "self_grade": true
+}

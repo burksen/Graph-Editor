@@ -1,0 +1,30 @@
+{
+  "id": "def-c2s1-leaves-extreme",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Lemma 2.1",
+  "term": "Two leaves",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Two leaves: ____.",
+  "blanks": [
+    "Every tree with at least two vertices has at least two leaves."
+  ],
+  "statement": "Every tree with at least two vertices has at least two leaves.",
+  "choices": [
+    "A graph with no cycle is acyclic.",
+    "A tree is a connected acyclic graph.",
+    "Every tree with at least two vertices has at least two leaves.",
+    "A forest is an acyclic graph."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Two leaves.",
+  "response_answer": "Every tree with at least two vertices has at least two leaves.",
+  "self_grade": true,
+  "formula_id": "formula-c2s1-leaves-extreme"
+}

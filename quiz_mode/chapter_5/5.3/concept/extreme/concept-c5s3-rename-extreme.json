@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s3-rename-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Definition 22.1",
+  "term": "Renamed colorings",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Two proper colorings that use different names for the same partition are counted as distinct values of chi(G; k)."
+  ],
+  "statement": "Two proper colorings that use different names for the same partition are counted as distinct values of chi(G; k).",
+  "choices": [
+    "A polynomial is determined by its values at infinitely many integers, so the chromatic polynomial is well defined.",
+    "The chromatic number is the least k for which chi(G; k) is positive.",
+    "Two proper colorings that use different names for the same partition are counted as distinct values of chi(G; k).",
+    "The proper colorings of G - e split into those with different colors on the ends of e, which color G, and those with equal colors on the ends, which color the contraction."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Renamed colorings.",
+  "response_answer": "Two proper colorings that use different names for the same partition are counted as distinct values of chi(G; k).",
+  "self_grade": true
+}

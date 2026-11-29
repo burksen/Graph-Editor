@@ -1,0 +1,30 @@
+{
+  "id": "def-c2s2-missing-medium",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Lemma 1.4",
+  "term": "Code leaves",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The ____ are exactly the vertices that do not appear in the ____ code.",
+  "blanks": [
+    "leaves",
+    "Prufer"
+  ],
+  "statement": "The leaves are exactly the vertices that do not appear in the Prufer code.",
+  "choices": [
+    "leaves | chord",
+    "leaves | Prufer",
+    "loop | Prufer",
+    "digraph | matching"
+  ],
+  "choice_index": 1,
+  "response_prompt": "The ____ are exactly the vertices that do not appear in the ____ code.",
+  "response_answer": "The leaves are exactly the vertices that do not appear in the Prufer code.",
+  "self_grade": true
+}

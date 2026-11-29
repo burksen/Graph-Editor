@@ -1,0 +1,31 @@
+{
+  "id": "def-c4s3-iterations-medium",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Lemma 19.8",
+  "term": "Labeling bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Ford-Fulkerson ____ finishes after ____ iterations, where n is the number of vertices.",
+  "blanks": [
+    "labeling",
+    "at most n"
+  ],
+  "statement": "Ford-Fulkerson labeling finishes after at most n iterations, where n is the number of vertices.",
+  "choices": [
+    "labeling | chord",
+    "labeling | at most n",
+    "digraph | matching",
+    "loop | at most n"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Ford-Fulkerson ____ finishes after ____ iterations, where n is the number of vertices.",
+  "response_answer": "Ford-Fulkerson labeling finishes after at most n iterations, where n is the number of vertices.",
+  "self_grade": true,
+  "formula_id": "formula-c4s3-iterations-medium"
+}

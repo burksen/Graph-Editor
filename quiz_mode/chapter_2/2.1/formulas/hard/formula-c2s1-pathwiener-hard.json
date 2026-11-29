@@ -1,0 +1,31 @@
+{
+  "id": "formula-c2s1-pathwiener-hard",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Theorem 10.3",
+  "term": "Path Wiener index",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The ____ alone maximizes it, at ____.",
+  "blanks": [
+    "path",
+    "(n + 1)n(n - 1)/6"
+  ],
+  "statement": "Among trees on n vertices, the path alone maximizes the Wiener index, and that maximum is (n + 1)n(n - 1)/6.",
+  "choices": [
+    "path | (n + 1)n(n - 1)/6",
+    "digraph | matching",
+    "path | chord",
+    "loop | (n + 1)n(n - 1)/6"
+  ],
+  "choice_index": 0,
+  "response_prompt": "The ____ alone maximizes it, at ____.",
+  "response_answer": "Among trees on n vertices, the path alone maximizes the Wiener index, and that maximum is (n + 1)n(n - 1)/6.",
+  "self_grade": true,
+  "definition_id": "def-c2s1-pathwiener-hard"
+}

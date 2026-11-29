@@ -1,0 +1,29 @@
+{
+  "id": "concept-c4s2-dipole-easy",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Pitfall 18.26",
+  "term": "Dipole local gap",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Equating connectivity with the minimum of lambda fails for the 3-dipole: lambda(x, y) is 3 while the ____.",
+  "blanks": [
+    "connectivity is 1"
+  ],
+  "statement": "Equating connectivity with the minimum of lambda fails for the 3-dipole: lambda(x, y) is 3 while the connectivity is 1.",
+  "choices": [
+    "digraph",
+    "connectivity is 1",
+    "chord",
+    "loop"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Equating connectivity with the minimum of lambda fails for the 3-dipole: lambda(x, y) is 3 while the ____.",
+  "response_answer": "Equating connectivity with the minimum of lambda fails for the 3-dipole: lambda(x, y) is 3 while the connectivity is 1.",
+  "self_grade": true
+}

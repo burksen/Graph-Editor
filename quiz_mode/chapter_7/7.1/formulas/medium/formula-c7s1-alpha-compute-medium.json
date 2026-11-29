@@ -1,0 +1,32 @@
+{
+  "id": "formula-c7s1-alpha-compute-medium",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Definition 26.1",
+  "term": "Matching number of the line graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A matching of ____ gives an independent set of ____ in the line graph.",
+  "blanks": [
+    "two edges",
+    "two vertices"
+  ],
+  "statement": "A matching of two edges gives an independent set of two vertices in the line graph.",
+  "choices": [
+    "two edges | chord",
+    "two edges | two vertices",
+    "loop | two vertices",
+    "digraph | matching"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A matching of ____ gives an independent set of ____ in the line graph.",
+  "response_answer": "A matching of two edges gives an independent set of two vertices in the line graph.",
+  "self_grade": true,
+  "definition_id": "def-c7s1-alpha-medium",
+  "compute": true
+}

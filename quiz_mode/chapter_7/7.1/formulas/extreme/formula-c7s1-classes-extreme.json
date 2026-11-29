@@ -1,0 +1,30 @@
+{
+  "id": "formula-c7s1-classes-extreme",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Definition 26.13",
+  "term": "Which graphs are Class 1",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Bipartite graphs and K_{2n} are Class 1. Odd cycles, K_{2n+1} and the Petersen graph are Class 2."
+  ],
+  "statement": "Bipartite graphs and K_{2n} are Class 1. Odd cycles, K_{2n+1} and the Petersen graph are Class 2.",
+  "choices": [
+    "The matching number of G equals the independence number of L(G).",
+    "F_k has chromatic index 3k, maximum degree 2k and multiplicity k, so the index equals 3 Delta over 2 and also Delta plus mu.",
+    "The chromatic index of G equals the chromatic number of L(G), and that number is at least the maximum degree of G.",
+    "Bipartite graphs and K_{2n} are Class 1. Odd cycles, K_{2n+1} and the Petersen graph are Class 2."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the result: Which graphs are Class 1.",
+  "response_answer": "Bipartite graphs and K_{2n} are Class 1. Odd cycles, K_{2n+1} and the Petersen graph are Class 2.",
+  "self_grade": true,
+  "definition_id": "def-c7s1-classes-extreme"
+}

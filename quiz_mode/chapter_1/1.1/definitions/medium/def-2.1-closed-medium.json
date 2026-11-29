@@ -1,0 +1,30 @@
+{
+  "id": "def-2.1-closed-medium",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 2.1",
+  "term": "Closed walk",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A walk or trail is ____ if its ____ are equal.",
+  "blanks": [
+    "closed",
+    "endpoints"
+  ],
+  "statement": "A walk or trail is closed if its endpoints are equal.",
+  "choices": [
+    "even | degrees",
+    "connected | components",
+    "closed | endpoints",
+    "a path | internal vertices"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A walk or trail is ____ if its ____ are equal.",
+  "response_answer": "A walk or trail is closed if its endpoints are equal.",
+  "self_grade": true
+}

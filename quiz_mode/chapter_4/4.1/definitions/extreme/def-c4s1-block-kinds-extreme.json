@@ -1,0 +1,29 @@
+{
+  "id": "def-c4s1-block-kinds-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Proposition 17.29",
+  "term": "Block kinds",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Block kinds: ____.",
+  "blanks": [
+    "The blocks of a loopless graph are its isolated vertices, its cut-edges, its blocks on two vertices formed by at least two parallel edges, and its maximal 2-connected subgraphs."
+  ],
+  "statement": "The blocks of a loopless graph are its isolated vertices, its cut-edges, its blocks on two vertices formed by at least two parallel edges, and its maximal 2-connected subgraphs.",
+  "choices": [
+    "A separating set, or vertex cut, is a set of vertices whose deletion leaves more than one component.",
+    "For a set S of vertices, G - S is the subgraph induced by the vertices that remain, and a cut-vertex is a vertex whose deletion increases the number of components.",
+    "The connectivity kappa(G) is the minimum size of a vertex set S such that G - S is disconnected or has only one vertex, and G is k-connected when that number is at least k.",
+    "The blocks of a loopless graph are its isolated vertices, its cut-edges, its blocks on two vertices formed by at least two parallel edges, and its maximal 2-connected subgraphs."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: Block kinds.",
+  "response_answer": "The blocks of a loopless graph are its isolated vertices, its cut-edges, its blocks on two vertices formed by at least two parallel edges, and its maximal 2-connected subgraphs.",
+  "self_grade": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s1-examples-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Example 17.18",
+  "term": "Whitney examples",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Whitney examples: ____.",
+  "blanks": [
+    "Two disjoint copies of K_m have connectivity 0 and kappa' equal to 0, with minimum degree m - 1, while two copies of K_m that share one vertex have connectivity 1 and have both kappa' and the minimum degree equal to m - 1. Separately, some loopless graph has those three numbers equal to 1, 2, and 3 in that order, and no minimum edge cut isolates a vertex."
+  ],
+  "statement": "Two disjoint copies of K_m have connectivity 0 and kappa' equal to 0, with minimum degree m - 1, while two copies of K_m that share one vertex have connectivity 1 and have both kappa' and the minimum degree equal to m - 1. Separately, some loopless graph has those three numbers equal to 1, 2, and 3 in that order, and no minimum edge cut isolates a vertex.",
+  "choices": [
+    "For a set S of vertices, G - S is the subgraph induced by the vertices that remain, and a cut-vertex is a vertex whose deletion increases the number of components.",
+    "The connectivity kappa(G) is the minimum size of a vertex set S such that G - S is disconnected or has only one vertex, and G is k-connected when that number is at least k.",
+    "A separating set, or vertex cut, is a set of vertices whose deletion leaves more than one component.",
+    "Two disjoint copies of K_m have connectivity 0 and kappa' equal to 0, with minimum degree m - 1, while two copies of K_m that share one vertex have connectivity 1 and have both kappa' and the minimum degree equal to m - 1. Separately, some loopless graph has those three numbers equal to 1, 2, and 3 in that order, and no minimum edge cut isolates a vertex."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: Whitney examples.",
+  "response_answer": "Two disjoint copies of K_m have connectivity 0 and kappa' equal to 0, with minimum degree m - 1, while two copies of K_m that share one vertex have connectivity 1 and have both kappa' and the minimum degree equal to m - 1. Separately, some loopless graph has those three numbers equal to 1, 2, and 3 in that order, and no minimum edge cut isolates a vertex.",
+  "self_grade": true,
+  "formula_id": "formula-c4s1-examples-extreme"
+}

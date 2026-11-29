@@ -1,0 +1,104 @@
+{
+  "id": "ident-c4s1-cut-medium",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Definition 17.1",
+  "term": "Cut-vertex",
+  "prompt": "Find every cut-vertex.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 60
+      },
+      {
+        "id": "b",
+        "x": 0,
+        "y": -60
+      },
+      {
+        "id": "c",
+        "x": 100,
+        "y": 0
+      },
+      {
+        "id": "d",
+        "x": 200,
+        "y": 60
+      },
+      {
+        "id": "e",
+        "x": 200,
+        "y": -60
+      },
+      {
+        "id": "f",
+        "x": 300,
+        "y": 60
+      },
+      {
+        "id": "g",
+        "x": 300,
+        "y": -60
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "a-c",
+        "u": "c",
+        "v": "a"
+      },
+      {
+        "id": "c-d",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "d-e",
+        "u": "d",
+        "v": "e"
+      },
+      {
+        "id": "c-e",
+        "u": "e",
+        "v": "c"
+      },
+      {
+        "id": "e-f",
+        "u": "e",
+        "v": "f"
+      },
+      {
+        "id": "f-g",
+        "u": "f",
+        "v": "g"
+      },
+      {
+        "id": "e-g",
+        "u": "g",
+        "v": "e"
+      }
+    ]
+  },
+  "correct": [
+    "c",
+    "e"
+  ],
+  "count": 2,
+  "found_limit": 1,
+  "reason": "The two vertices where consecutive triangles meet are the cut-vertices."
+}

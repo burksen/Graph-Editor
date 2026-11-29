@@ -1,0 +1,29 @@
+{
+  "id": "def-c3s2-hungarian-easy",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 15.10",
+  "term": "Hungarian",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "On the complete bipartite graph with ____ weights, the Hungarian algorithm starts from the row-maximum labels and adjusts the labels until the equality subgraph has a perfect matching.",
+  "blanks": [
+    "rational"
+  ],
+  "statement": "On the complete bipartite graph with rational weights, the Hungarian algorithm starts from the row-maximum labels and adjusts the labels until the equality subgraph has a perfect matching.",
+  "choices": [
+    "rational",
+    "digraph",
+    "chord",
+    "loop"
+  ],
+  "choice_index": 0,
+  "response_prompt": "On the complete bipartite graph with ____ weights, the Hungarian algorithm starts from the row-maximum labels and adjusts the labels until the equality subgraph has a perfect matching.",
+  "response_answer": "On the complete bipartite graph with rational weights, the Hungarian algorithm starts from the row-maximum labels and adjusts the labels until the equality subgraph has a perfect matching.",
+  "self_grade": true
+}

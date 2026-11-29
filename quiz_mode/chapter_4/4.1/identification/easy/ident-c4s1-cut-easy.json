@@ -1,0 +1,59 @@
+{
+  "id": "ident-c4s1-cut-easy",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Definition 17.1",
+  "term": "Cut-vertex",
+  "prompt": "Identify every cut-vertex.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "w",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "x",
+        "x": 80,
+        "y": 0
+      },
+      {
+        "id": "a",
+        "x": 160,
+        "y": 0
+      },
+      {
+        "id": "y",
+        "x": 240,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "w-x",
+        "u": "w",
+        "v": "x"
+      },
+      {
+        "id": "a-x",
+        "u": "x",
+        "v": "a"
+      },
+      {
+        "id": "a-y",
+        "u": "a",
+        "v": "y"
+      }
+    ]
+  },
+  "correct": [
+    "a",
+    "x"
+  ],
+  "count": 2,
+  "found_limit": 1,
+  "reason": "Both internal vertices of a path on 4 vertices are cut-vertices."
+}

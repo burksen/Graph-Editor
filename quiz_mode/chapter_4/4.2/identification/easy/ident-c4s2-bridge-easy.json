@@ -1,0 +1,70 @@
+{
+  "id": "ident-c4s2-bridge-easy",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Theorem 18.15",
+  "term": "Cut-edge",
+  "prompt": "Identify every edge that blocks a strong orientation.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 140,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 70,
+        "y": 120
+      },
+      {
+        "id": "d",
+        "x": 70,
+        "y": 240
+      }
+    ],
+    "edges": [
+      {
+        "id": "a>b",
+        "u": "a",
+        "v": "b",
+        "directed": true
+      },
+      {
+        "id": "b>c",
+        "u": "b",
+        "v": "c",
+        "directed": true
+      },
+      {
+        "id": "c>a",
+        "u": "c",
+        "v": "a",
+        "directed": true
+      },
+      {
+        "id": "c>d",
+        "u": "c",
+        "v": "d",
+        "directed": true
+      }
+    ]
+  },
+  "correct": [
+    "c>d"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "The pendant arrow is a bridge of the underlying graph, so no orientation is strong.",
+  "board": {
+    "arrows": true
+  }
+}

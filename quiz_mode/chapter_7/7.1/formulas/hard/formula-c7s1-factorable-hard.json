@@ -1,0 +1,32 @@
+{
+  "id": "formula-c7s1-factorable-hard",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Definition 26.8",
+  "term": "Regular graphs and 1-factors",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "k-regular",
+    "chromatic index k",
+    "1-factorable"
+  ],
+  "statement": "A k-regular loopless graph has chromatic index k if and only if it is 1-factorable.",
+  "choices": [
+    "k-regular | chromatic index k | chord",
+    "digraph | matching | cover",
+    "k-regular | chromatic index k | 1-factorable",
+    "loop | chromatic index k | 1-factorable"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "A k-regular loopless graph has chromatic index k if and only if it is 1-factorable.",
+  "self_grade": true,
+  "definition_id": "def-c7s1-factorable-hard"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "formula-c6s1-two-embeddings-compute-easy",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Example 23.7",
+  "term": "Nonisomorphic duals",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Those two embeddings have ____, so twice the number of edges is 16.",
+  "blanks": [
+    "8 edges"
+  ],
+  "statement": "Those two embeddings have 8 edges, so twice the number of edges is 16.",
+  "choices": [
+    "8 edges",
+    "loop",
+    "digraph",
+    "chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Those two embeddings have ____, so twice the number of edges is 16.",
+  "response_answer": "Those two embeddings have 8 edges, so twice the number of edges is 16.",
+  "self_grade": true,
+  "definition_id": "def-c6s1-two-embeddings-easy",
+  "compute": true
+}

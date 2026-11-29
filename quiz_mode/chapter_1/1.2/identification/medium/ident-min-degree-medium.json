@@ -1,0 +1,63 @@
+{
+  "id": "ident-min-degree-medium",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Definition 1.3.1",
+  "term": "Minimum degree",
+  "prompt": "Minimum degree.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "o",
+        "x": 80,
+        "y": 80
+      },
+      {
+        "id": "a",
+        "x": 0,
+        "y": 80
+      },
+      {
+        "id": "b",
+        "x": 160,
+        "y": 80
+      },
+      {
+        "id": "c",
+        "x": 80,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-o",
+        "u": "o",
+        "v": "a"
+      },
+      {
+        "id": "b-o",
+        "u": "o",
+        "v": "b"
+      },
+      {
+        "id": "c-o",
+        "u": "o",
+        "v": "c"
+      },
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      }
+    ]
+  },
+  "correct": [
+    "c"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "The degrees are 3, 2, 2, and 1, so the unique minimum is c."
+}

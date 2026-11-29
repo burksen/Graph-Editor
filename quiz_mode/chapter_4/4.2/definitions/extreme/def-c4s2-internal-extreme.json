@@ -1,0 +1,29 @@
+{
+  "id": "def-c4s2-internal-extreme",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 18.17",
+  "term": "Internally disjoint",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Two paths are internally disjoint when they share no internal vertex."
+  ],
+  "statement": "Two paths are internally disjoint when they share no internal vertex.",
+  "choices": [
+    "Two paths are internally disjoint when they share no internal vertex.",
+    "Subdividing an edge uv replaces that edge by a path through a new vertex w from u to v.",
+    "An ear decomposition starts with a cycle, and each later path has two distinct endpoints in the graph already built and has its internal vertices outside that graph.",
+    "An ear is a maximal path whose internal vertices have degree 2 in the graph."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Internally disjoint.",
+  "response_answer": "Two paths are internally disjoint when they share no internal vertex.",
+  "self_grade": true
+}

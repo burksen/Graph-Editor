@@ -1,0 +1,30 @@
+{
+  "id": "def-c3s3-onefactor-hard",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Remark 16.2",
+  "term": "One-factor",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ contains no ____.",
+  "blanks": [
+    "1-factor",
+    "loop"
+  ],
+  "statement": "A 1-factor is a spanning 1-regular subgraph, and a perfect matching is its set of edges. A loop contributes 2 to the degree, so a 1-factor contains no loop.",
+  "choices": [
+    "matching | cover",
+    "chord | loop",
+    "1-factor | loop",
+    "1-factor | digraph"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A ____ contains no ____.",
+  "response_answer": "A 1-factor is a spanning 1-regular subgraph, and a perfect matching is its set of edges. A loop contributes 2 to the degree, so a 1-factor contains no loop.",
+  "self_grade": true
+}

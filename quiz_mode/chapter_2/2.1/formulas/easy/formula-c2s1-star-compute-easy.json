@@ -1,0 +1,31 @@
+{
+  "id": "formula-c2s1-star-compute-easy",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Theorem 10.3",
+  "term": "Star Wiener index",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The star on 5 vertices has Wiener index ____.",
+  "blanks": [
+    "16"
+  ],
+  "statement": "The star on 5 vertices has Wiener index 16.",
+  "choices": [
+    "16",
+    "chord",
+    "digraph",
+    "loop"
+  ],
+  "choice_index": 0,
+  "response_prompt": "The star on 5 vertices has Wiener index ____.",
+  "response_answer": "The star on 5 vertices has Wiener index 16.",
+  "self_grade": true,
+  "definition_id": "def-c2s1-star-easy",
+  "compute": true
+}

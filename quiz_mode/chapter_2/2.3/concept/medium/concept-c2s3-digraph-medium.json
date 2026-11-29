@@ -1,0 +1,30 @@
+{
+  "id": "concept-c2s3-digraph-medium",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Theorem 2.10",
+  "term": "Extra arc",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ can put an extra arc on the breadth-first tree path, and a ____ edge can do the same.",
+  "blanks": [
+    "digraph",
+    "repeated"
+  ],
+  "statement": "A digraph can put an extra arc on the breadth-first tree path, and a repeated edge can do the same.",
+  "choices": [
+    "matching | cover",
+    "loop | repeated",
+    "digraph | chord",
+    "digraph | repeated"
+  ],
+  "choice_index": 3,
+  "response_prompt": "A ____ can put an extra arc on the breadth-first tree path, and a ____ edge can do the same.",
+  "response_answer": "A digraph can put an extra arc on the breadth-first tree path, and a repeated edge can do the same.",
+  "self_grade": true
+}

@@ -1,0 +1,101 @@
+{
+  "id": "ident-c4s2-fan-extreme",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "identification",
+  "difficulty": "extreme",
+  "source": "Theorem 18.28",
+  "term": "Fan edge",
+  "prompt": ".",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "x",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "u",
+        "x": 180,
+        "y": -120
+      },
+      {
+        "id": "w",
+        "x": 180,
+        "y": 0
+      },
+      {
+        "id": "z",
+        "x": 180,
+        "y": 120
+      },
+      {
+        "id": "p",
+        "x": 360,
+        "y": 80
+      },
+      {
+        "id": "q",
+        "x": 360,
+        "y": -80
+      }
+    ],
+    "edges": [
+      {
+        "id": "u-x",
+        "u": "x",
+        "v": "u"
+      },
+      {
+        "id": "w-x",
+        "u": "x",
+        "v": "w"
+      },
+      {
+        "id": "x-z",
+        "u": "x",
+        "v": "z"
+      },
+      {
+        "id": "u-w",
+        "u": "u",
+        "v": "w"
+      },
+      {
+        "id": "w-z",
+        "u": "w",
+        "v": "z"
+      },
+      {
+        "id": "p-z",
+        "u": "z",
+        "v": "p"
+      },
+      {
+        "id": "p-q",
+        "u": "p",
+        "v": "q"
+      },
+      {
+        "id": "q-u",
+        "u": "u",
+        "v": "q"
+      }
+    ]
+  },
+  "correct": [
+    "u-x",
+    "w-x",
+    "x-z"
+  ],
+  "count": 3,
+  "found_limit": 1,
+  "reason": "A larger host makes the three fan edges a smaller share.",
+  "marked": [
+    "x",
+    "u",
+    "w",
+    "z"
+  ]
+}

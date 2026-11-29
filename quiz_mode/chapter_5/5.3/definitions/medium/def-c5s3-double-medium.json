@@ -1,0 +1,31 @@
+{
+  "id": "def-c5s3-double-medium",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Pitfall 22.9",
+  "term": "A double edge",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Two vertices joined by ____ have chi(G; k) = ____, so the second coefficient is not minus the number of edges.",
+  "blanks": [
+    "two parallel edges",
+    "k squared - k"
+  ],
+  "statement": "Two vertices joined by two parallel edges have chi(G; k) = k squared - k, so the second coefficient is not minus the number of edges.",
+  "choices": [
+    "two parallel edges | k squared - k",
+    "loop | k squared - k",
+    "digraph | matching",
+    "two parallel edges | chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Two vertices joined by ____ have chi(G; k) = ____, so the second coefficient is not minus the number of edges.",
+  "response_answer": "Two vertices joined by two parallel edges have chi(G; k) = k squared - k, so the second coefficient is not minus the number of edges.",
+  "self_grade": true,
+  "formula_id": "formula-c5s3-double-medium"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "concept-c5s2-same-color-medium",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Proposition 21.10",
+  "term": "Endpoints share a color",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "In a ____ graph, every proper coloring of G minus an edge gives the two ends of that edge the ____.",
+  "blanks": [
+    "k-critical",
+    "same color"
+  ],
+  "statement": "In a k-critical graph, every proper coloring of G minus an edge gives the two ends of that edge the same color.",
+  "choices": [
+    "k-critical | same color",
+    "loop | same color",
+    "k-critical | chord",
+    "digraph | matching"
+  ],
+  "choice_index": 0,
+  "response_prompt": "In a ____ graph, every proper coloring of G minus an edge gives the two ends of that edge the ____.",
+  "response_answer": "In a k-critical graph, every proper coloring of G minus an edge gives the two ends of that edge the same color.",
+  "self_grade": true
+}

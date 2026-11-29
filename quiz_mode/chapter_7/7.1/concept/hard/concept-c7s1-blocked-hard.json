@@ -1,0 +1,31 @@
+{
+  "id": "concept-c7s1-blocked-hard",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Proposition 26.6",
+  "term": "How many colors are blocked",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "greedily",
+    "Delta minus 1",
+    "2 Delta minus 2"
+  ],
+  "statement": "When an edge is colored greedily, at most Delta minus 1 other edges are already colored at each end, so at most 2 Delta minus 2 colors are blocked.",
+  "choices": [
+    "greedily | Delta minus 1 | chord",
+    "greedily | Delta minus 1 | 2 Delta minus 2",
+    "loop | Delta minus 1 | 2 Delta minus 2",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "When an edge is colored greedily, at most Delta minus 1 other edges are already colored at each end, so at most 2 Delta minus 2 colors are blocked.",
+  "self_grade": true
+}

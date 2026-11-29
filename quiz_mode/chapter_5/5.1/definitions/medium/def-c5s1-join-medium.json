@@ -1,0 +1,31 @@
+{
+  "id": "def-c5s1-join-medium",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Example 20.7",
+  "term": "Odd cycle joined to a clique",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "For r at least 2 and s at least 1, the join of a cycle of length 2r + 1 with Ks has ____ and chromatic number ____.",
+  "blanks": [
+    "clique number s + 2",
+    "s + 3"
+  ],
+  "statement": "For r at least 2 and s at least 1, the join of a cycle of length 2r + 1 with Ks has clique number s + 2 and chromatic number s + 3.",
+  "choices": [
+    "clique number s + 2 | s + 3",
+    "digraph | matching",
+    "clique number s + 2 | chord",
+    "loop | s + 3"
+  ],
+  "choice_index": 0,
+  "response_prompt": "For r at least 2 and s at least 1, the join of a cycle of length 2r + 1 with Ks has ____ and chromatic number ____.",
+  "response_answer": "For r at least 2 and s at least 1, the join of a cycle of length 2r + 1 with Ks has clique number s + 2 and chromatic number s + 3.",
+  "self_grade": true,
+  "formula_id": "formula-c5s1-join-medium"
+}

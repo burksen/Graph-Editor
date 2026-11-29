@@ -1,0 +1,33 @@
+{
+  "id": "formula-c4s2-global-vertex-hard",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Theorem 18.25",
+  "term": "Global connectivity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "In a ____, connectivity equals the minimum of ____ over ____.",
+  "blanks": [
+    "simple graph",
+    "lambda(x, y)",
+    "distinct vertices"
+  ],
+  "statement": "For a simple graph, the connectivity equals the minimum of lambda(x, y) over distinct vertices x and y.",
+  "choices": [
+    "simple graph | lambda(x, y) | distinct vertices",
+    "simple graph | lambda(x, y) | chord",
+    "digraph | matching | cover",
+    "loop | lambda(x, y) | distinct vertices"
+  ],
+  "choice_index": 0,
+  "response_prompt": "In a ____, connectivity equals the minimum of ____ over ____.",
+  "response_answer": "For a simple graph, the connectivity equals the minimum of lambda(x, y) over distinct vertices x and y.",
+  "self_grade": true,
+  "definition_id": "def-c4s2-global-vertex-hard",
+  "cited": "The equality can fail for a multigraph whose underlying simple graph is complete. The 3-dipole has lambda 3 and connectivity 1."
+}

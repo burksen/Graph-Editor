@@ -1,0 +1,52 @@
+{
+  "id": "ident-c3s2-part-easy",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Theorem 15.2",
+  "term": "Partite set",
+  "prompt": "Identify the part containing the marked vertex.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 80,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 160,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      }
+    ]
+  },
+  "correct": [
+    "a",
+    "c"
+  ],
+  "count": 2,
+  "found_limit": 1,
+  "reason": "A path is bipartite. The marked end and every second vertex after it form its part.",
+  "marked": [
+    "a"
+  ]
+}

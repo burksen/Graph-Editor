@@ -1,0 +1,43 @@
+{
+  "id": "ident-c2s2-loop-easy",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Theorem 4.6",
+  "term": "Loop",
+  "prompt": "Identify a loop.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 80,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "loop-a",
+        "u": "a",
+        "v": "a"
+      }
+    ]
+  },
+  "correct": [
+    "loop-a"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "A loop must be removed before the Laplacian is built. The path edges are ordinary."
+}

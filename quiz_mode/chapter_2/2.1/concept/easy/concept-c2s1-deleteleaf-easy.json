@@ -1,0 +1,29 @@
+{
+  "id": "concept-c2s1-deleteleaf-easy",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Lemma 2.1",
+  "term": "Leaf deletion",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Deleting a ____ from an n-vertex tree produces a tree with n - 1 vertices.",
+  "blanks": [
+    "leaf"
+  ],
+  "statement": "Deleting a leaf from an n-vertex tree produces a tree with n - 1 vertices.",
+  "choices": [
+    "leaf",
+    "chord",
+    "digraph",
+    "loop"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Deleting a ____ from an n-vertex tree produces a tree with n - 1 vertices.",
+  "response_answer": "Deleting a leaf from an n-vertex tree produces a tree with n - 1 vertices.",
+  "self_grade": true
+}

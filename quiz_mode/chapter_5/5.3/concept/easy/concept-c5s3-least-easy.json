@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s3-least-easy",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Definition 22.1",
+  "term": "Least positive k",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The chromatic number is the least k for which chi(G; k) ____.",
+  "blanks": [
+    "is positive"
+  ],
+  "statement": "The chromatic number is the least k for which chi(G; k) is positive.",
+  "choices": [
+    "chord",
+    "is positive",
+    "loop",
+    "digraph"
+  ],
+  "choice_index": 1,
+  "response_prompt": "The chromatic number is the least k for which chi(G; k) ____.",
+  "response_answer": "The chromatic number is the least k for which chi(G; k) is positive.",
+  "self_grade": true
+}

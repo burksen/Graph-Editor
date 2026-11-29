@@ -1,0 +1,33 @@
+{
+  "id": "formula-c4s2-edge-menger-compute-hard",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Theorem 18.22",
+  "term": "Edge Menger",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "In ____ the degree is ____ and both local edge numbers ____.",
+  "blanks": [
+    "K4",
+    "degree 3",
+    "equal 3"
+  ],
+  "statement": "In K4 every vertex has degree 3, and two vertices have 3 edge-disjoint paths, so both local edge numbers equal 3.",
+  "choices": [
+    "digraph | matching | cover",
+    "K4 | degree 3 | equal 3",
+    "K4 | degree 3 | chord",
+    "loop | degree 3 | equal 3"
+  ],
+  "choice_index": 1,
+  "response_prompt": "In ____ the degree is ____ and both local edge numbers ____.",
+  "response_answer": "In K4 every vertex has degree 3, and two vertices have 3 edge-disjoint paths, so both local edge numbers equal 3.",
+  "self_grade": true,
+  "definition_id": "def-c4s2-edge-menger-hard",
+  "compute": true
+}

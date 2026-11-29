@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s3-simple-needed-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Pitfall 22.9",
+  "term": "Simplicity is required",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The second coefficient of the chromatic polynomial equals minus the number of edges only for simple graphs; a double edge gives k squared - k."
+  ],
+  "statement": "The second coefficient of the chromatic polynomial equals minus the number of edges only for simple graphs; a double edge gives k squared - k.",
+  "choices": [
+    "Two proper colorings that use different names for the same partition are counted as distinct values of chi(G; k).",
+    "A polynomial is determined by its values at infinitely many integers, so the chromatic polynomial is well defined.",
+    "The second coefficient of the chromatic polynomial equals minus the number of edges only for simple graphs; a double edge gives k squared - k.",
+    "The chromatic number is the least k for which chi(G; k) is positive."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Simplicity is required.",
+  "response_answer": "The second coefficient of the chromatic polynomial equals minus the number of edges only for simple graphs; a double edge gives k squared - k.",
+  "self_grade": true
+}

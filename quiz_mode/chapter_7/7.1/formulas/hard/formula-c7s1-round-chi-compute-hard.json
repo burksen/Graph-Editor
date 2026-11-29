@@ -1,0 +1,33 @@
+{
+  "id": "formula-c7s1-round-chi-compute-hard",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Proposition 26.5",
+  "term": "Coloring the even complete graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "K4",
+    "chromatic index 3",
+    "is 3"
+  ],
+  "statement": "K4 has chromatic index 3, and 2 times 2 minus 1 is 3.",
+  "choices": [
+    "K4 | chromatic index 3 | is 3",
+    "loop | chromatic index 3 | is 3",
+    "K4 | chromatic index 3 | chord",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "K4 has chromatic index 3, and 2 times 2 minus 1 is 3.",
+  "self_grade": true,
+  "definition_id": "def-c7s1-round-chi-hard",
+  "compute": true
+}

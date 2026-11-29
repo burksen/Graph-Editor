@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s2-no-clique-cut-extreme",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Proposition 21.14",
+  "term": "No clique cut",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A k-critical graph has no separating set that is a clique, and a separating pair of vertices is therefore nonadjacent."
+  ],
+  "statement": "A k-critical graph has no separating set that is a clique, and a separating pair of vertices is therefore nonadjacent.",
+  "choices": [
+    "If a k-coloring of the Mycielski graph uses color k only at the apex, those original vertices are recolored with the color of their copies, and no triangle contains the apex because its neighborhood is independent.",
+    "In an optimal coloring of a k-chromatic graph, every pair of color classes has an edge between them, since otherwise the two classes could be merged.",
+    "A k-critical graph has no separating set that is a clique, and a separating pair of vertices is therefore nonadjacent.",
+    "In a complete multipartite graph, moving a vertex from a part of size at least two larger than another part to the smaller part increases the number of edges."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: No clique cut.",
+  "response_answer": "A k-critical graph has no separating set that is a clique, and a separating pair of vertices is therefore nonadjacent.",
+  "self_grade": true
+}

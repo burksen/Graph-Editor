@@ -1,0 +1,31 @@
+{
+  "id": "concept-c7s2-four-hard",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Lemma 27.7",
+  "term": "Why at least 4 vertices",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "Ore's lemma",
+    "at least 4 vertices",
+    "n minus 2"
+  ],
+  "statement": "Ore's lemma uses at least 4 vertices: the nonadjacent vertices have degree at most n minus 2, and those degrees already sum to at least n.",
+  "choices": [
+    "digraph | matching | cover",
+    "Ore's lemma | at least 4 vertices | chord",
+    "Ore's lemma | at least 4 vertices | n minus 2",
+    "loop | at least 4 vertices | n minus 2"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "Ore's lemma uses at least 4 vertices: the nonadjacent vertices have degree at most n minus 2, and those degrees already sum to at least n.",
+  "self_grade": true
+}

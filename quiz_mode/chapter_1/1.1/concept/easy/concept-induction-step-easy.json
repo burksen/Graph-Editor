@@ -1,0 +1,29 @@
+{
+  "id": "concept-induction-step-easy",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Theorem 1.1",
+  "term": "Induction step",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "In strong induction, the induction step may use P(k) for every k ____ n.",
+  "blanks": [
+    "<"
+  ],
+  "statement": "In strong induction, the induction step assumes P(k) for every k with 1 ≤ k < n and concludes P(n). The basis step is P(1). That assumption is the induction hypothesis, and n is the induction parameter.",
+  "choices": [
+    "<",
+    "adjacent to",
+    "equal to",
+    "greater than"
+  ],
+  "choice_index": 0,
+  "response_prompt": "In strong induction, the induction step may use P(k) for every k ____ n.",
+  "response_answer": "In strong induction, the induction step assumes P(k) for every k with 1 ≤ k < n and concludes P(n). The basis step is P(1). That assumption is the induction hypothesis, and n is the induction parameter.",
+  "self_grade": true
+}

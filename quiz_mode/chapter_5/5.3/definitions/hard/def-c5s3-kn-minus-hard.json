@@ -1,0 +1,32 @@
+{
+  "id": "def-c5s3-kn-minus-hard",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Example 22.10",
+  "term": "Complete graph minus an edge",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "n at least 2",
+    "k_(n - 1)",
+    "k - n + 2"
+  ],
+  "statement": "For n at least 2, chi(Kn - e; k) = k_(n - 1) times (k - n + 2).",
+  "choices": [
+    "loop | k_(n - 1) | k - n + 2",
+    "n at least 2 | k_(n - 1) | k - n + 2",
+    "n at least 2 | k_(n - 1) | chord",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "For n at least 2, chi(Kn - e; k) = k_(n - 1) times (k - n + 2).",
+  "self_grade": true,
+  "formula_id": "formula-c5s3-kn-minus-hard"
+}

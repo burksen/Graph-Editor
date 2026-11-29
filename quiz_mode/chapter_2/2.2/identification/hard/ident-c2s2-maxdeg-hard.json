@@ -1,0 +1,98 @@
+{
+  "id": "ident-c2s2-maxdeg-hard",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "identification",
+  "difficulty": "hard",
+  "source": "Lemma 1.4",
+  "term": "Maximum degree",
+  "prompt": "Maximum degree.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 80,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 160,
+        "y": 0
+      },
+      {
+        "id": "d",
+        "x": 240,
+        "y": 0
+      },
+      {
+        "id": "e",
+        "x": 320,
+        "y": 0
+      },
+      {
+        "id": "f",
+        "x": 400,
+        "y": 0
+      },
+      {
+        "id": "g",
+        "x": 80,
+        "y": -120
+      },
+      {
+        "id": "h",
+        "x": 160,
+        "y": -120
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "c-d",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "d-e",
+        "u": "d",
+        "v": "e"
+      },
+      {
+        "id": "e-f",
+        "u": "e",
+        "v": "f"
+      },
+      {
+        "id": "b-g",
+        "u": "b",
+        "v": "g"
+      },
+      {
+        "id": "b-h",
+        "u": "b",
+        "v": "h"
+      }
+    ]
+  },
+  "correct": [
+    "b"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "Vertex b has degree 4, and no other vertex does."
+}

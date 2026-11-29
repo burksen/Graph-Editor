@@ -1,0 +1,31 @@
+{
+  "id": "formula-c5s1-small-critical-medium",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Example 20.4",
+  "term": "Small critical graphs",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "K1 is the only ____ graph, and K2 is the only ____ graph.",
+  "blanks": [
+    "1-critical",
+    "2-critical"
+  ],
+  "statement": "K1 is the only 1-critical graph, and K2 is the only 2-critical graph.",
+  "choices": [
+    "digraph | matching",
+    "loop | 2-critical",
+    "1-critical | 2-critical",
+    "1-critical | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "K1 is the only ____ graph, and K2 is the only ____ graph.",
+  "response_answer": "K1 is the only 1-critical graph, and K2 is the only 2-critical graph.",
+  "self_grade": true,
+  "definition_id": "def-c5s1-small-critical-medium"
+}

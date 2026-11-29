@@ -1,0 +1,80 @@
+{
+  "id": "ident-havel-neighbor-medium",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Theorem 1.3.31",
+  "term": "Prescribed neighbor",
+  "prompt": "Neighbor of w.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "w",
+        "x": 90,
+        "y": 40
+      },
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 180,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 90,
+        "y": 130
+      },
+      {
+        "id": "d",
+        "x": 0,
+        "y": 200
+      },
+      {
+        "id": "e",
+        "x": 180,
+        "y": 200
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-w",
+        "u": "w",
+        "v": "a"
+      },
+      {
+        "id": "b-w",
+        "u": "w",
+        "v": "b"
+      },
+      {
+        "id": "c-w",
+        "u": "w",
+        "v": "c"
+      },
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "d-e",
+        "u": "d",
+        "v": "e"
+      }
+    ]
+  },
+  "correct": [
+    "a",
+    "b",
+    "c"
+  ],
+  "count": 3,
+  "found_limit": 1,
+  "reason": "The step joins w to a, b, and c. d and e are present and are not neighbors of w."
+}

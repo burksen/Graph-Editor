@@ -1,0 +1,30 @@
+{
+  "id": "formula-c6s1-edge-bound-extreme",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 23.17",
+  "term": "Planar edge bounds",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A simple planar graph with at least 3 vertices has at most 3n minus 6 edges. If it is also triangle-free, it has at most 2n minus 4 edges."
+  ],
+  "statement": "A simple planar graph with at least 3 vertices has at most 3n minus 6 edges. If it is also triangle-free, it has at most 2n minus 4 edges.",
+  "choices": [
+    "K5 and K3,3 are not planar. On a 5-cycle the conflict graph of the five chords is a 5-cycle, and the three chords of K3,3 pairwise conflict.",
+    "A simple planar graph with at least 3 vertices has at most 3n minus 6 edges. If it is also triangle-free, it has at most 2n minus 4 edges.",
+    "Every embedding of K4 has dual isomorphic to K4, the dual of the cube is K2,2,2, and the dual of the paw has 2 vertices and 4 edges.",
+    "One graph has an embedding with face lengths 3, 6, 7 and another with face lengths 3, 4, 9, and both lists sum to 16."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the result: Planar edge bounds.",
+  "response_answer": "A simple planar graph with at least 3 vertices has at most 3n minus 6 edges. If it is also triangle-free, it has at most 2n minus 4 edges.",
+  "self_grade": true,
+  "definition_id": "def-c6s1-edge-bound-extreme"
+}

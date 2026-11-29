@@ -1,0 +1,30 @@
+{
+  "id": "def-c2s1-radius-medium",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 7.1",
+  "term": "Radius",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The ____ is the ____ eccentricity.",
+  "blanks": [
+    "radius",
+    "least"
+  ],
+  "statement": "The radius is the least eccentricity.",
+  "choices": [
+    "radius | chord",
+    "digraph | matching",
+    "loop | least",
+    "radius | least"
+  ],
+  "choice_index": 3,
+  "response_prompt": "The ____ is the ____ eccentricity.",
+  "response_answer": "The radius is the least eccentricity.",
+  "self_grade": true
+}

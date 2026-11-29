@@ -1,0 +1,29 @@
+{
+  "id": "def-c4s1-block-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 17.27",
+  "term": "Block",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Block: ____.",
+  "blanks": [
+    "A block of a graph is a maximal connected subgraph that has no cut-vertex of itself."
+  ],
+  "statement": "A block of a graph is a maximal connected subgraph that has no cut-vertex of itself.",
+  "choices": [
+    "A block of a graph is a maximal connected subgraph that has no cut-vertex of itself.",
+    "A separating set, or vertex cut, is a set of vertices whose deletion leaves more than one component.",
+    "The connectivity kappa(G) is the minimum size of a vertex set S such that G - S is disconnected or has only one vertex, and G is k-connected when that number is at least k.",
+    "For a set S of vertices, G - S is the subgraph induced by the vertices that remain, and a cut-vertex is a vertex whose deletion increases the number of components."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Block.",
+  "response_answer": "A block of a graph is a maximal connected subgraph that has no cut-vertex of itself.",
+  "self_grade": true
+}

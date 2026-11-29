@@ -1,0 +1,31 @@
+{
+  "id": "def-11.1-trails-extreme",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Theorem 11.1",
+  "term": "Trail count",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Trail count: ____.",
+  "blanks": [
+    "For a connected nontrivial graph with exactly 2k odd vertices, the minimum number of trails in a decomposition is max{k, 1}."
+  ],
+  "statement": "For a connected nontrivial graph with exactly 2k odd vertices, the minimum number of trails in a decomposition is max{k, 1}.",
+  "choices": [
+    "A graph with 6 vertices and 4 edges has at least 2 components.",
+    "For a connected nontrivial graph with exactly 2k odd vertices, the minimum number of trails in a decomposition is max{k, 1}.",
+    "A simple graph with minimum degree at least k has a path of length at least k.",
+    "A simple graph with minimum degree at least 3 has a cycle of length at least 4."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the result: Trail count.",
+  "response_answer": "For a connected nontrivial graph with exactly 2k odd vertices, the minimum number of trails in a decomposition is max{k, 1}.",
+  "self_grade": true,
+  "formula_id": "formula-11.1-trails-extreme",
+  "cited": "The notes use that the number of odd-degree vertices is even. That fact is proved in section 1.2, not in section 1.1."
+}

@@ -1,0 +1,29 @@
+{
+  "id": "concept-c2s1-jordan-extreme",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 9.2",
+  "term": "Jordan centre",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Jordan centre: ____.",
+  "blanks": [
+    "The centre of a tree is one vertex or one edge."
+  ],
+  "statement": "The centre of a tree is one vertex or one edge.",
+  "choices": [
+    "In an acyclic graph, the two endpoints of a maximal nontrivial path are leaves.",
+    "For an n-vertex graph, any two of the properties connected, acyclic, and n - 1 edges imply the third.",
+    "The centre of a tree is one vertex or one edge.",
+    "Deleting a leaf from an n-vertex tree produces a tree with n - 1 vertices."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Jordan centre.",
+  "response_answer": "The centre of a tree is one vertex or one edge.",
+  "self_grade": true
+}

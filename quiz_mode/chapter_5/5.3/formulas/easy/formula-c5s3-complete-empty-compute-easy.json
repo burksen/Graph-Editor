@@ -1,0 +1,31 @@
+{
+  "id": "formula-c5s3-complete-empty-compute-easy",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Example 22.2",
+  "term": "Empty and complete counts",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Counting K3 gives chi(K3; 3) = 6 and also chi(K3; 4) = ____.",
+  "blanks": [
+    "24"
+  ],
+  "statement": "Counting K3 gives chi(K3; 3) = 6 and also chi(K3; 4) = 24.",
+  "choices": [
+    "chord",
+    "digraph",
+    "24",
+    "loop"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Counting K3 gives chi(K3; 3) = 6 and also chi(K3; 4) = ____.",
+  "response_answer": "Counting K3 gives chi(K3; 3) = 6 and also chi(K3; 4) = 24.",
+  "self_grade": true,
+  "definition_id": "def-c5s3-complete-empty-easy",
+  "compute": true
+}

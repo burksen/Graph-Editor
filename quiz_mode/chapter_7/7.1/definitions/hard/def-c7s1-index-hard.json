@@ -1,0 +1,31 @@
+{
+  "id": "def-c7s1-index-hard",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 26.2",
+  "term": "Chromatic index",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "chi'(G)",
+    "proper k-edge-coloring",
+    "chromatic index"
+  ],
+  "statement": "The chromatic index chi'(G) is the least k such that G has a proper k-edge-coloring.",
+  "choices": [
+    "digraph | matching | cover",
+    "chi'(G) | proper k-edge-coloring | chromatic index",
+    "chi'(G) | proper k-edge-coloring | chord",
+    "loop | proper k-edge-coloring | chromatic index"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "The chromatic index chi'(G) is the least k such that G has a proper k-edge-coloring.",
+  "self_grade": true
+}

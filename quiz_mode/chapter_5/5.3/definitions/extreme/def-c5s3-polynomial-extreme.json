@@ -1,0 +1,29 @@
+{
+  "id": "def-c5s3-polynomial-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Proposition 22.4",
+  "term": "Chromatic polynomial",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "For a graph with at least one vertex, chi(G; k) is given by a polynomial in k of degree n(G) with leading coefficient 1, called the chromatic polynomial."
+  ],
+  "statement": "For a graph with at least one vertex, chi(G; k) is given by a polynomial in k of degree n(G) with leading coefficient 1, called the chromatic polynomial.",
+  "choices": [
+    "For a positive integer k, chi(G; k) is the number of proper colorings of the vertices with colors from 1 through k.",
+    "The falling factorial k_(r) is the product k(k - 1) through (k - r + 1), and k_(0) equals 1.",
+    "p_r(G) is the number of partitions of the vertex set into r nonempty independent sets.",
+    "For a graph with at least one vertex, chi(G; k) is given by a polynomial in k of degree n(G) with leading coefficient 1, called the chromatic polynomial."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: Chromatic polynomial.",
+  "response_answer": "For a graph with at least one vertex, chi(G; k) is given by a polynomial in k of degree n(G) with leading coefficient 1, called the chromatic polynomial.",
+  "self_grade": true
+}

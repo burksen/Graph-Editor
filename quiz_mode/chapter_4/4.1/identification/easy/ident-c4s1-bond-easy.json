@@ -1,0 +1,63 @@
+{
+  "id": "ident-c4s1-bond-easy",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Proposition 17.25",
+  "term": "Bond edge",
+  "prompt": "Identify the edges of the unique bond of minimum size.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 120,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 60,
+        "y": 110
+      },
+      {
+        "id": "d",
+        "x": 60,
+        "y": 230
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "a-c",
+        "u": "c",
+        "v": "a"
+      },
+      {
+        "id": "c-d",
+        "u": "c",
+        "v": "d"
+      }
+    ]
+  },
+  "correct": [
+    "c-d"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "The pendant edge is a bond. The three edges at the degree-3 triangle vertex leave more than two components, so that larger set is an edge cut but not a bond."
+}

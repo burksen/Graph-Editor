@@ -1,0 +1,30 @@
+{
+  "id": "concept-c4s1-one-vertex-medium",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Remark 17.2",
+  "term": "One vertex",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The empty set shows that the connectivity of ____ is 0, and ____ never change the connectivity.",
+  "blanks": [
+    "K1",
+    "multiple edges"
+  ],
+  "statement": "The empty set shows that the connectivity of K1 is 0, and multiple edges never change the connectivity.",
+  "choices": [
+    "K1 | chord",
+    "K1 | multiple edges",
+    "digraph | matching",
+    "loop | multiple edges"
+  ],
+  "choice_index": 1,
+  "response_prompt": "The empty set shows that the connectivity of ____ is 0, and ____ never change the connectivity.",
+  "response_answer": "The empty set shows that the connectivity of K1 is 0, and multiple edges never change the connectivity.",
+  "self_grade": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "concept-c3s3-zero-extreme",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Pitfall 16.14",
+  "term": "Degree zero",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Degree zero: ____.",
+  "blanks": [
+    "A 0-regular graph with at least one vertex has no 2-factor. The hypothesis k at least 1 cannot be dropped."
+  ],
+  "statement": "A 0-regular graph with at least one vertex has no 2-factor. The hypothesis k at least 1 cannot be dropped.",
+  "choices": [
+    "A 0-regular graph with at least one vertex has no 2-factor. The hypothesis k at least 1 cannot be dropped.",
+    "Adding an edge does not increase o(G - S). The maximal simple graph with no 1-factor still satisfies Tutte's condition.",
+    "A 1-factor certifies that one exists. A set S with more odd components in G - S than vertices certifies that none exists.",
+    "Deleting loops, and all but one edge from each parallel class, changes neither the odd components of G - S nor the existence of a 1-factor."
+  ],
+  "choice_index": 0,
+  "response_prompt": "Explain: Degree zero.",
+  "response_answer": "A 0-regular graph with at least one vertex has no 2-factor. The hypothesis k at least 1 cannot be dropped.",
+  "self_grade": true,
+  "cited": "West stated the theorem for every regular graph of even degree. The notes correct the degree-0 case."
+}

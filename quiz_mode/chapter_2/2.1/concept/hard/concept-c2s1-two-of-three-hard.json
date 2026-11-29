@@ -1,0 +1,30 @@
+{
+  "id": "concept-c2s1-two-of-three-hard",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Theorem 3.1",
+  "term": "Two of three",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Any two imply the ____ property, starting from ____.",
+  "blanks": [
+    "third",
+    "connected"
+  ],
+  "statement": "For an n-vertex graph, any two of the properties connected, acyclic, and n - 1 edges imply the third.",
+  "choices": [
+    "digraph | matching",
+    "third | connected",
+    "third | chord",
+    "loop | connected"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Any two imply the ____ property, starting from ____.",
+  "response_answer": "For an n-vertex graph, any two of the properties connected, acyclic, and n - 1 edges imply the third.",
+  "self_grade": true
+}

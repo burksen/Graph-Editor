@@ -1,0 +1,33 @@
+{
+  "id": "formula-1.3.8-subcube-compute-medium",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Example 1.3.8",
+  "term": "Subcube count",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Fixing one coordinate of Q_3 produces ____ copies of ____.",
+  "blanks": [
+    "6",
+    "Q_2"
+  ],
+  "statement": "Fixing one coordinate of Q_3 produces 6 copies of Q_2.",
+  "choices": [
+    "12 | Q_1",
+    "6 | Q_2",
+    "3 | Q_2",
+    "8 | Q_3"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Fixing one coordinate of Q_3 produces ____ copies of ____.",
+  "response_answer": "Fixing one coordinate of Q_3 produces 6 copies of Q_2.",
+  "self_grade": true,
+  "definition_id": "def-1.3.8-subcube-medium",
+  "cited": "These are the subcubes obtained by fixing coordinates. The notes do not prove that every subcube arises in this way. That claim is Exercise 1.3.29.",
+  "compute": true
+}

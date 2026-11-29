@@ -1,0 +1,32 @@
+{
+  "id": "formula-c3s1-knn-compute-medium",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Proposition 13.2",
+  "term": "Bipartite matchings",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The complete bipartite graph with ____ vertices in each part has ____ perfect matchings.",
+  "blanks": [
+    "4",
+    "24"
+  ],
+  "statement": "The complete bipartite graph with 4 vertices in each part has 24 perfect matchings.",
+  "choices": [
+    "digraph | matching",
+    "4 | 24",
+    "loop | 24",
+    "4 | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "The complete bipartite graph with ____ vertices in each part has ____ perfect matchings.",
+  "response_answer": "The complete bipartite graph with 4 vertices in each part has 24 perfect matchings.",
+  "self_grade": true,
+  "definition_id": "def-c3s1-knn-medium",
+  "compute": true
+}

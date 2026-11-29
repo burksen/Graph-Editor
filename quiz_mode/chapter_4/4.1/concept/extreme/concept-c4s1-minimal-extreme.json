@@ -1,0 +1,29 @@
+{
+  "id": "concept-c4s1-minimal-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Proposition 17.15",
+  "term": "Minimal disconnecting set",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Minimal disconnecting set: ____.",
+  "blanks": [
+    "Every minimal disconnecting set is an edge cut, but adding one extra edge can leave a disconnecting set outside that class."
+  ],
+  "statement": "Every minimal disconnecting set is an edge cut, but adding one extra edge can leave a disconnecting set outside that class.",
+  "choices": [
+    "For k at least 2 the cube is two copies of the previous cube joined by a perfect matching, and every separating set has at least k vertices.",
+    "The empty set shows that the connectivity of K1 is 0, and multiple edges never change the connectivity.",
+    "In a complete bipartite graph, deleting the smaller part leaves an independent set, and every disconnecting vertex set contains one entire part.",
+    "Every minimal disconnecting set is an edge cut, but adding one extra edge can leave a disconnecting set outside that class."
+  ],
+  "choice_index": 3,
+  "response_prompt": "Explain: Minimal disconnecting set.",
+  "response_answer": "Every minimal disconnecting set is an edge cut, but adding one extra edge can leave a disconnecting set outside that class.",
+  "self_grade": true
+}

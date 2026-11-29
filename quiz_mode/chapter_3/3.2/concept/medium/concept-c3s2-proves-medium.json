@@ -1,0 +1,30 @@
+{
+  "id": "concept-c3s2-proves-medium",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Theorem 15.2",
+  "term": "Algorithm proves Konig",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The repeated search proves the Konig-Egervary theorem, because it stops with a ____ and a cover of ____ size.",
+  "blanks": [
+    "matching",
+    "equal"
+  ],
+  "statement": "The repeated search proves the Konig-Egervary theorem, because it stops with a matching and a cover of equal size.",
+  "choices": [
+    "matching | equal",
+    "matching | chord",
+    "digraph | cover",
+    "loop | equal"
+  ],
+  "choice_index": 0,
+  "response_prompt": "The repeated search proves the Konig-Egervary theorem, because it stops with a ____ and a cover of ____ size.",
+  "response_answer": "The repeated search proves the Konig-Egervary theorem, because it stops with a matching and a cover of equal size.",
+  "self_grade": true
+}

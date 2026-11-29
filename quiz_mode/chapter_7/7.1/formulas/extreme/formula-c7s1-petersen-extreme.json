@@ -1,0 +1,30 @@
+{
+  "id": "formula-c7s1-petersen-extreme",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Example 26.9",
+  "term": "The Petersen graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The Petersen graph has chromatic index 4, and every 2-factor is two 5-cycles."
+  ],
+  "statement": "The Petersen graph has chromatic index 4, and every 2-factor is two 5-cycles.",
+  "choices": [
+    "The Petersen graph has chromatic index 4, and every 2-factor is two 5-cycles.",
+    "The chromatic index of G equals the chromatic number of L(G), and that number is at least the maximum degree of G.",
+    "The matching number of G equals the independence number of L(G).",
+    "F_k has chromatic index 3k, maximum degree 2k and multiplicity k, so the index equals 3 Delta over 2 and also Delta plus mu."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the result: The Petersen graph.",
+  "response_answer": "The Petersen graph has chromatic index 4, and every 2-factor is two 5-cycles.",
+  "self_grade": true,
+  "definition_id": "def-c7s1-petersen-extreme"
+}

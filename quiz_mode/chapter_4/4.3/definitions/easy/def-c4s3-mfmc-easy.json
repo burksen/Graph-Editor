@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s3-mfmc-easy",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Theorem 19.10",
+  "term": "Max-flow min-cut",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "In every network the maximum value of a feasible flow equals the ____ of a source/sink cut.",
+  "blanks": [
+    "minimum capacity"
+  ],
+  "statement": "In every network the maximum value of a feasible flow equals the minimum capacity of a source/sink cut.",
+  "choices": [
+    "minimum capacity",
+    "loop",
+    "digraph",
+    "chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "In every network the maximum value of a feasible flow equals the ____ of a source/sink cut.",
+  "response_answer": "In every network the maximum value of a feasible flow equals the minimum capacity of a source/sink cut.",
+  "self_grade": true,
+  "formula_id": "formula-c4s3-mfmc-easy"
+}

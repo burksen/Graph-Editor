@@ -1,0 +1,29 @@
+{
+  "id": "def-c6s1-length-extreme",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 23.6",
+  "term": "Face length",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The length of a face is the total length of the closed walks bounding it, and a cut-edge on the boundary contributes 2."
+  ],
+  "statement": "The length of a face is the total length of the closed walks bounding it, and a cut-edge on the boundary contributes 2.",
+  "choices": [
+    "The length of a face is the total length of the closed walks bounding it, and a cut-edge on the boundary contributes 2.",
+    "A curve is the image of a continuous map from the unit interval into the plane. A polygonal curve is made of finitely many line segments.",
+    "A crossing is a point common to two edges that is not a common endpoint.",
+    "A drawing assigns distinct points to the vertices and a polygonal curve to each edge."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Face length.",
+  "response_answer": "The length of a face is the total length of the closed walks bounding it, and a cut-edge on the boundary contributes 2.",
+  "self_grade": true
+}

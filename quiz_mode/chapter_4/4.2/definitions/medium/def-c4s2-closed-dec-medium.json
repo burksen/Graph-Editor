@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s2-closed-dec-medium",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 18.10",
+  "term": "Closed-ear decomposition",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A closed-ear decomposition starts with a ____, and each later piece is an open ear or a ____.",
+  "blanks": [
+    "cycle",
+    "closed ear"
+  ],
+  "statement": "A closed-ear decomposition starts with a cycle, and each later piece is an open ear or a closed ear.",
+  "choices": [
+    "digraph | matching",
+    "cycle | chord",
+    "cycle | closed ear",
+    "loop | closed ear"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A closed-ear decomposition starts with a ____, and each later piece is an open ear or a ____.",
+  "response_answer": "A closed-ear decomposition starts with a cycle, and each later piece is an open ear or a closed ear.",
+  "self_grade": true
+}

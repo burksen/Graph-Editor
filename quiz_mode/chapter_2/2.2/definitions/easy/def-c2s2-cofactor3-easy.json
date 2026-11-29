@@ -1,0 +1,31 @@
+{
+  "id": "def-c2s2-cofactor3-easy",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Theorem 4.6",
+  "term": "Spoiled cofactor",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "One edge with a loop at one end has one spanning tree, but if the loop is left in the degree then a cofactor becomes ____.",
+  "blanks": [
+    "3"
+  ],
+  "statement": "One edge with a loop at one end has one spanning tree, but if the loop is left in the degree then a cofactor becomes 3.",
+  "choices": [
+    "3",
+    "chord",
+    "digraph",
+    "loop"
+  ],
+  "choice_index": 0,
+  "response_prompt": "One edge with a loop at one end has one spanning tree, but if the loop is left in the degree then a cofactor becomes ____.",
+  "response_answer": "One edge with a loop at one end has one spanning tree, but if the loop is left in the degree then a cofactor becomes 3.",
+  "self_grade": true,
+  "formula_id": "formula-c2s2-cofactor3-easy",
+  "cited": "The Matrix Tree Theorem is proved in these notes. West lists the section as optional."
+}

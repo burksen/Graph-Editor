@@ -1,0 +1,31 @@
+{
+  "id": "concept-c5s1-has-critical-hard",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Lemma 20.17",
+  "term": "Critical subgraph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "k-chromatic",
+    "minimal subgraph",
+    "k-critical subgraph"
+  ],
+  "statement": "Every k-chromatic graph has a k-critical subgraph, obtained by taking a minimal subgraph that still needs k colors.",
+  "choices": [
+    "k-chromatic | minimal subgraph | k-critical subgraph",
+    "k-chromatic | minimal subgraph | chord",
+    "digraph | matching | cover",
+    "loop | minimal subgraph | k-critical subgraph"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "Every k-chromatic graph has a k-critical subgraph, obtained by taking a minimal subgraph that still needs k colors.",
+  "self_grade": true
+}

@@ -1,0 +1,128 @@
+{
+  "id": "ident-c4s1-bond-hard",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "identification",
+  "difficulty": "hard",
+  "source": "Proposition 17.25",
+  "term": "Bond edge",
+  "prompt": "Bond edge.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": -300,
+        "y": -100
+      },
+      {
+        "id": "b",
+        "x": -200,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": -300,
+        "y": 100
+      },
+      {
+        "id": "d",
+        "x": -400,
+        "y": 0
+      },
+      {
+        "id": "p",
+        "x": 300,
+        "y": -100
+      },
+      {
+        "id": "q",
+        "x": 400,
+        "y": 0
+      },
+      {
+        "id": "r",
+        "x": 300,
+        "y": 100
+      },
+      {
+        "id": "s",
+        "x": 200,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "a-c",
+        "u": "a",
+        "v": "c"
+      },
+      {
+        "id": "a-d",
+        "u": "a",
+        "v": "d"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "b-d",
+        "u": "b",
+        "v": "d"
+      },
+      {
+        "id": "c-d",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "p-q",
+        "u": "p",
+        "v": "q"
+      },
+      {
+        "id": "p-r",
+        "u": "p",
+        "v": "r"
+      },
+      {
+        "id": "p-s",
+        "u": "p",
+        "v": "s"
+      },
+      {
+        "id": "q-r",
+        "u": "q",
+        "v": "r"
+      },
+      {
+        "id": "q-s",
+        "u": "q",
+        "v": "s"
+      },
+      {
+        "id": "r-s",
+        "u": "r",
+        "v": "s"
+      },
+      {
+        "id": "d~p",
+        "u": "d",
+        "v": "p"
+      }
+    ]
+  },
+  "correct": [
+    "d~p"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "The bridge between two copies of K4 is the unique minimum bond."
+}

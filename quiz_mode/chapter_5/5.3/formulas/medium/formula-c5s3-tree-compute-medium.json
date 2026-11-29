@@ -1,0 +1,32 @@
+{
+  "id": "formula-c5s3-tree-compute-medium",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Proposition 22.3",
+  "term": "Trees",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A tree on ____ has k(k - 1) cubed proper k-colorings, which ____ when k = 2.",
+  "blanks": [
+    "4 vertices",
+    "equals 2"
+  ],
+  "statement": "A tree on 4 vertices has k(k - 1) cubed proper k-colorings, which equals 2 when k = 2.",
+  "choices": [
+    "loop | equals 2",
+    "digraph | matching",
+    "4 vertices | chord",
+    "4 vertices | equals 2"
+  ],
+  "choice_index": 3,
+  "response_prompt": "A tree on ____ has k(k - 1) cubed proper k-colorings, which ____ when k = 2.",
+  "response_answer": "A tree on 4 vertices has k(k - 1) cubed proper k-colorings, which equals 2 when k = 2.",
+  "self_grade": true,
+  "definition_id": "def-c5s3-tree-medium",
+  "compute": true
+}

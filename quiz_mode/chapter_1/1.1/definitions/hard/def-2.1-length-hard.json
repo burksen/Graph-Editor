@@ -1,0 +1,32 @@
+{
+  "id": "def-2.1-length-hard",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 2.1",
+  "term": "Length",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ of a ____, ____, path, or cycle: number of ____.",
+  "blanks": [
+    "Length",
+    "walk",
+    "trail",
+    "edges"
+  ],
+  "statement": "The length of a walk, trail, path, or cycle is its number of edges.",
+  "choices": [
+    "Length | edge | vertex | components",
+    "Order | path | cycle | vertices",
+    "Length | walk | trail | edges",
+    "Size | walk | trail | vertices"
+  ],
+  "choice_index": 2,
+  "response_prompt": "____ of a ____, ____, path, or cycle: number of ____.",
+  "response_answer": "The length of a walk, trail, path, or cycle is its number of edges.",
+  "self_grade": true
+}

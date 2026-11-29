@@ -1,0 +1,31 @@
+{
+  "id": "concept-c4s2-ear-thm-hard",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Theorem 18.8",
+  "term": "Ear theorem",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ graphs are those with an ____, and each later ear is a ____.",
+  "blanks": [
+    "2-connected",
+    "ear decomposition",
+    "shortest path"
+  ],
+  "statement": "A graph is 2-connected exactly when it has an ear decomposition, and the ear algorithm grows each later ear by a shortest path.",
+  "choices": [
+    "2-connected | ear decomposition | shortest path",
+    "loop | ear decomposition | shortest path",
+    "digraph | matching | cover",
+    "2-connected | ear decomposition | chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "____ graphs are those with an ____, and each later ear is a ____.",
+  "response_answer": "A graph is 2-connected exactly when it has an ear decomposition, and the ear algorithm grows each later ear by a shortest path.",
+  "self_grade": true
+}

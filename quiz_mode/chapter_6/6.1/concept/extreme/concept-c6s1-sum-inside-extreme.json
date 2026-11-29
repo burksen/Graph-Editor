@@ -1,0 +1,29 @@
+{
+  "id": "concept-c6s1-sum-inside-extreme",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 23.11",
+  "term": "Lengths inside a cycle",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "If every face has even length, a cycle is even: the sum of the lengths of the faces inside the cycle counts each cycle edge once and each interior edge twice."
+  ],
+  "statement": "If every face has even length, a cycle is even: the sum of the lengths of the faces inside the cycle counts each cycle edge once and each interior edge twice.",
+  "choices": [
+    "If every face has even length, a cycle is even: the sum of the lengths of the faces inside the cycle counts each cycle edge once and each interior edge twice.",
+    "Conflicting chords of a cycle in a plane graph do not both lie in the interior, and they do not both lie in the exterior.",
+    "The five chords of K5 have conflict graph a 5-cycle, so at most two go inside a spanning cycle and at most two go outside. The three chords of K3,3 pairwise conflict, so they cannot all be placed.",
+    "Euler's formula gives a second proof that K5 and K3,3 are nonplanar: 10 exceeds 3 times 5 minus 6, and 9 exceeds 2 times 6 minus 4."
+  ],
+  "choice_index": 0,
+  "response_prompt": "Explain: Lengths inside a cycle.",
+  "response_answer": "If every face has even length, a cycle is even: the sum of the lengths of the faces inside the cycle counts each cycle edge once and each interior edge twice.",
+  "self_grade": true
+}

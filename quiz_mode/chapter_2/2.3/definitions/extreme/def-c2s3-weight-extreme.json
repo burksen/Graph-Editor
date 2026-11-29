@@ -1,0 +1,29 @@
+{
+  "id": "def-c2s3-weight-extreme",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 2.1",
+  "term": "Weighted distance",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Weighted distance: ____.",
+  "blanks": [
+    "From the shortest-path section on, every weight is nonnegative. The distance is the least length of a path, or infinite if none exists, and the distance from a vertex to itself is 0."
+  ],
+  "statement": "From the shortest-path section on, every weight is nonnegative. The distance is the least length of a path, or infinite if none exists, and the distance from a vertex to itself is 0.",
+  "choices": [
+    "Kruskal's algorithm sorts edges into nondecreasing order of weight and accepts the next edge exactly when its endpoints lie in different components.",
+    "From the shortest-path section on, every weight is nonnegative. The distance is the least length of a path, or infinite if none exists, and the distance from a vertex to itself is 0.",
+    "A minimum spanning tree of a connected weighted graph is a spanning tree whose total weight is least.",
+    "Dijkstra's algorithm, on a graph or digraph with nonnegative weights, grows a set S by repeatedly adding an outside vertex of smallest tentative distance."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Weighted distance.",
+  "response_answer": "From the shortest-path section on, every weight is nonnegative. The distance is the least length of a path, or infinite if none exists, and the distance from a vertex to itself is 0.",
+  "self_grade": true
+}

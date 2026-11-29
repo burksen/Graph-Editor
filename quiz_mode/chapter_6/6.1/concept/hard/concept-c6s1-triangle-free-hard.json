@@ -1,0 +1,31 @@
+{
+  "id": "concept-c6s1-triangle-free-hard",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Theorem 23.17",
+  "term": "Faces of length at least 4",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "triangle-free",
+    "length 3",
+    "at least 4"
+  ],
+  "statement": "A simple triangle-free plane graph has no face of length 3, so every face has length at least 4. The bound of 2n minus 4 needs at least 3 vertices, since K2 is a counterexample without that hypothesis.",
+  "choices": [
+    "digraph | matching | cover",
+    "triangle-free | length 3 | at least 4",
+    "loop | length 3 | at least 4",
+    "triangle-free | length 3 | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "A simple triangle-free plane graph has no face of length 3, so every face has length at least 4. The bound of 2n minus 4 needs at least 3 vertices, since K2 is a counterexample without that hypothesis.",
+  "self_grade": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "formula-c3s2-reject-hard",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Lemma 15.18",
+  "term": "Rejections",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "At most ____ ____ occur.",
+  "blanks": [
+    "n(n - 1)",
+    "rejections"
+  ],
+  "statement": "At most n(n - 1) rejections occur in the Gale-Shapley algorithm.",
+  "choices": [
+    "digraph | matching",
+    "n(n - 1) | rejections",
+    "n(n - 1) | chord",
+    "loop | rejections"
+  ],
+  "choice_index": 1,
+  "response_prompt": "At most ____ ____ occur.",
+  "response_answer": "At most n(n - 1) rejections occur in the Gale-Shapley algorithm.",
+  "self_grade": true,
+  "definition_id": "def-c3s2-reject-hard"
+}

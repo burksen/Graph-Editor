@@ -1,0 +1,33 @@
+{
+  "id": "formula-c7s1-overfull-chi-compute-hard",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Proposition 26.15",
+  "term": "Overfull graphs are Class 2",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "K5",
+    "maximum degree 4",
+    "Class 2"
+  ],
+  "statement": "K5 has 10 edges and maximum degree 4. Twice 10 exceeds 4 times 4, and 5 is odd, so K5 is overfull and Class 2.",
+  "choices": [
+    "K5 | maximum degree 4 | chord",
+    "loop | maximum degree 4 | Class 2",
+    "K5 | maximum degree 4 | Class 2",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "K5 has 10 edges and maximum degree 4. Twice 10 exceeds 4 times 4, and 5 is odd, so K5 is overfull and Class 2.",
+  "self_grade": true,
+  "definition_id": "def-c7s1-overfull-chi-hard",
+  "compute": true
+}

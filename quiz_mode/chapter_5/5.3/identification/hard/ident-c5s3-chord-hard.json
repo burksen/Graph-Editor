@@ -1,0 +1,124 @@
+{
+  "id": "ident-c5s3-chord-hard",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "identification",
+  "difficulty": "hard",
+  "source": "Definition 22.17",
+  "term": "Chord",
+  "prompt": "Chord.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "c0",
+        "x": 0,
+        "y": -130
+      },
+      {
+        "id": "c1",
+        "x": 92,
+        "y": -92
+      },
+      {
+        "id": "c2",
+        "x": 130,
+        "y": 0
+      },
+      {
+        "id": "c3",
+        "x": 92,
+        "y": 92
+      },
+      {
+        "id": "c4",
+        "x": 0,
+        "y": 130
+      },
+      {
+        "id": "c5",
+        "x": -92,
+        "y": 92
+      },
+      {
+        "id": "c6",
+        "x": -130,
+        "y": 0
+      },
+      {
+        "id": "c7",
+        "x": -92,
+        "y": -92
+      }
+    ],
+    "edges": [
+      {
+        "id": "c0-c1",
+        "u": "c0",
+        "v": "c1"
+      },
+      {
+        "id": "c1-c2",
+        "u": "c1",
+        "v": "c2"
+      },
+      {
+        "id": "c2-c3",
+        "u": "c2",
+        "v": "c3"
+      },
+      {
+        "id": "c3-c4",
+        "u": "c3",
+        "v": "c4"
+      },
+      {
+        "id": "c4-c5",
+        "u": "c4",
+        "v": "c5"
+      },
+      {
+        "id": "c5-c6",
+        "u": "c5",
+        "v": "c6"
+      },
+      {
+        "id": "c6-c7",
+        "u": "c6",
+        "v": "c7"
+      },
+      {
+        "id": "c0-c7",
+        "u": "c7",
+        "v": "c0"
+      },
+      {
+        "id": "chord0",
+        "u": "c0",
+        "v": "c3"
+      },
+      {
+        "id": "chord1",
+        "u": "c4",
+        "v": "c7"
+      }
+    ]
+  },
+  "correct": [
+    "chord0",
+    "chord1"
+  ],
+  "count": 2,
+  "found_limit": 1,
+  "reason": "The built edges are the cycle. Every other edge joins two vertices of that cycle and is a chord.",
+  "built": [
+    "c0-c1",
+    "c1-c2",
+    "c2-c3",
+    "c3-c4",
+    "c4-c5",
+    "c5-c6",
+    "c6-c7",
+    "c0-c7"
+  ]
+}

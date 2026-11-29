@@ -1,0 +1,31 @@
+{
+  "id": "formula-c5s3-whitney-medium",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Theorem 22.8",
+  "term": "Whitney coefficients",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "For a ____, the chromatic polynomial has the form sum (-1) to the i times a_i k to the n - i, with ____ and a1 equal to the number of edges.",
+  "blanks": [
+    "simple graph",
+    "a0 = 1"
+  ],
+  "statement": "For a simple graph, the chromatic polynomial has the form sum (-1) to the i times a_i k to the n - i, with a0 = 1 and a1 equal to the number of edges.",
+  "choices": [
+    "simple graph | chord",
+    "simple graph | a0 = 1",
+    "digraph | matching",
+    "loop | a0 = 1"
+  ],
+  "choice_index": 1,
+  "response_prompt": "For a ____, the chromatic polynomial has the form sum (-1) to the i times a_i k to the n - i, with ____ and a1 equal to the number of edges.",
+  "response_answer": "For a simple graph, the chromatic polynomial has the form sum (-1) to the i times a_i k to the n - i, with a0 = 1 and a1 equal to the number of edges.",
+  "self_grade": true,
+  "definition_id": "def-c5s3-whitney-medium"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "concept-c4s2-pendant-medium",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Pitfall 18.7",
+  "term": "Pendant ear",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ plus a ____ is not an ear decomposition under the corrected definition, because that added edge has only one end in the cycle.",
+  "blanks": [
+    "4-cycle",
+    "pendant edge"
+  ],
+  "statement": "A 4-cycle plus a pendant edge is not an ear decomposition under the corrected definition, because that added edge has only one end in the cycle.",
+  "choices": [
+    "4-cycle | pendant edge",
+    "loop | pendant edge",
+    "digraph | matching",
+    "4-cycle | chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "A ____ plus a ____ is not an ear decomposition under the corrected definition, because that added edge has only one end in the cycle.",
+  "response_answer": "A 4-cycle plus a pendant edge is not an ear decomposition under the corrected definition, because that added edge has only one end in the cycle.",
+  "self_grade": true
+}

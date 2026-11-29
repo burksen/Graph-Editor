@@ -1,0 +1,30 @@
+{
+  "id": "def-5.1-independent-medium",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 5.1",
+  "term": "Independent set",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "S is ____ if and only if the induced subgraph G[S] has no ____.",
+  "blanks": [
+    "independent",
+    "edges"
+  ],
+  "statement": "A set S of vertices is independent if and only if G[S] has no edges.",
+  "choices": [
+    "connected | cut-edges",
+    "independent | edges",
+    "bipartite | odd cycles",
+    "a component | vertices"
+  ],
+  "choice_index": 1,
+  "response_prompt": "S is ____ if and only if the induced subgraph G[S] has no ____.",
+  "response_answer": "A set S of vertices is independent if and only if G[S] has no edges.",
+  "self_grade": true
+}

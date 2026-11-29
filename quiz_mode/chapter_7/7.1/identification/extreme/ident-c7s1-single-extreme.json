@@ -1,0 +1,127 @@
+{
+  "id": "ident-c7s1-single-extreme",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "identification",
+  "difficulty": "extreme",
+  "source": "Definition 26.2",
+  "term": "Singleton color",
+  "prompt": ".",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "p0",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "p1",
+        "x": 110,
+        "y": 0
+      },
+      {
+        "id": "p2",
+        "x": 220,
+        "y": 0
+      },
+      {
+        "id": "p3",
+        "x": 330,
+        "y": 0
+      },
+      {
+        "id": "p4",
+        "x": 440,
+        "y": 0
+      },
+      {
+        "id": "p5",
+        "x": 550,
+        "y": 0
+      },
+      {
+        "id": "p6",
+        "x": 660,
+        "y": 0
+      },
+      {
+        "id": "p7",
+        "x": 770,
+        "y": 0
+      },
+      {
+        "id": "p8",
+        "x": 880,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "p0-p1",
+        "u": "p0",
+        "v": "p1",
+        "label": "red",
+        "color": "#c23b3b"
+      },
+      {
+        "id": "p1-p2",
+        "u": "p1",
+        "v": "p2",
+        "label": "blue",
+        "color": "#2f6fdb"
+      },
+      {
+        "id": "p2-p3",
+        "u": "p2",
+        "v": "p3",
+        "label": "blue",
+        "color": "#2f6fdb"
+      },
+      {
+        "id": "p3-p4",
+        "u": "p3",
+        "v": "p4",
+        "label": "blue",
+        "color": "#2f6fdb"
+      },
+      {
+        "id": "p4-p5",
+        "u": "p4",
+        "v": "p5",
+        "label": "blue",
+        "color": "#2f6fdb"
+      },
+      {
+        "id": "p5-p6",
+        "u": "p5",
+        "v": "p6",
+        "label": "blue",
+        "color": "#2f6fdb"
+      },
+      {
+        "id": "p6-p7",
+        "u": "p6",
+        "v": "p7",
+        "label": "blue",
+        "color": "#2f6fdb"
+      },
+      {
+        "id": "p7-p8",
+        "u": "p7",
+        "v": "p8",
+        "label": "blue",
+        "color": "#2f6fdb"
+      }
+    ]
+  },
+  "correct": [
+    "p0-p1"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "One edge is red and the path edges are blue, so red is the only color used once.",
+  "board": {
+    "labels": true
+  }
+}

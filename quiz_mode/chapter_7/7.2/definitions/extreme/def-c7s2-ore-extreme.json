@@ -1,0 +1,30 @@
+{
+  "id": "def-c7s2-ore-extreme",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Lemma 27.7",
+  "term": "Ore's lemma",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "If u and v are nonadjacent and the sum of their degrees is at least n, then G is Hamiltonian if and only if G plus the edge uv is Hamiltonian. The sets S and T of path indices then meet."
+  ],
+  "statement": "If u and v are nonadjacent and the sum of their degrees is at least n, then G is Hamiltonian if and only if G plus the edge uv is Hamiltonian. The sets S and T of path indices then meet.",
+  "choices": [
+    "The closure C(G) is obtained by repeatedly adding an edge between nonadjacent vertices whose current degrees sum to at least n, until no such pair remains.",
+    "A Hamiltonian path is a spanning path through every vertex.",
+    "If u and v are nonadjacent and the sum of their degrees is at least n, then G is Hamiltonian if and only if G plus the edge uv is Hamiltonian. The sets S and T of path indices then meet.",
+    "A Hamiltonian cycle is a spanning cycle, and a graph that has one is Hamiltonian."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Ore's lemma.",
+  "response_answer": "If u and v are nonadjacent and the sum of their degrees is at least n, then G is Hamiltonian if and only if G plus the edge uv is Hamiltonian. The sets S and T of path indices then meet.",
+  "self_grade": true,
+  "formula_id": "formula-c7s2-ore-extreme"
+}

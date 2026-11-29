@@ -1,0 +1,31 @@
+{
+  "id": "formula-c6s1-bipartite-compute-extreme",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 23.11",
+  "term": "Even faces",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A drawn 4-cycle is bipartite and both of its faces have length 4."
+  ],
+  "statement": "A drawn 4-cycle is bipartite and both of its faces have length 4.",
+  "choices": [
+    "A drawn 4-cycle is bipartite and both of its faces have length 4.",
+    "Those two embeddings have 8 edges, so twice the number of edges is 16.",
+    "At most two of the five chords of K5 can lie inside a spanning cycle, and at most two can lie outside.",
+    "The pendant edge of the paw is a cut-edge, so the corresponding dual edge is a loop."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the result: Even faces.",
+  "response_answer": "A drawn 4-cycle is bipartite and both of its faces have length 4.",
+  "self_grade": true,
+  "definition_id": "def-c6s1-bipartite-extreme",
+  "compute": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "def-c2s1-tree-medium",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 1.1",
+  "term": "Tree",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ is a connected ____ graph.",
+  "blanks": [
+    "tree",
+    "acyclic"
+  ],
+  "statement": "A tree is a connected acyclic graph.",
+  "choices": [
+    "tree | acyclic",
+    "loop | acyclic",
+    "digraph | matching",
+    "tree | chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "A ____ is a connected ____ graph.",
+  "response_answer": "A tree is a connected acyclic graph.",
+  "self_grade": true
+}

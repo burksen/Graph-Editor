@@ -1,0 +1,30 @@
+{
+  "id": "def-c3s2-time-medium",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 15.4",
+  "term": "Running time",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The running time of an algorithm is the ____ number of steps it uses, as a function of the input size. A good algorithm has running time bounded by a ____.",
+  "blanks": [
+    "greatest",
+    "polynomial"
+  ],
+  "statement": "The running time of an algorithm is the greatest number of steps it uses, as a function of the input size. A good algorithm has running time bounded by a polynomial.",
+  "choices": [
+    "greatest | polynomial",
+    "digraph | matching",
+    "greatest | chord",
+    "loop | polynomial"
+  ],
+  "choice_index": 0,
+  "response_prompt": "The running time of an algorithm is the ____ number of steps it uses, as a function of the input size. A good algorithm has running time bounded by a ____.",
+  "response_answer": "The running time of an algorithm is the greatest number of steps it uses, as a function of the input size. A good algorithm has running time bounded by a polynomial.",
+  "self_grade": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "def-c2s3-euler-hard",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Theorem 3.4",
+  "term": "Eulerian tour",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "No odd vertex: the graph is ____ and the length is ____.",
+  "blanks": [
+    "Eulerian",
+    "w(G)"
+  ],
+  "statement": "If there is no odd vertex, the graph is Eulerian and a shortest postman tour has length w(G).",
+  "choices": [
+    "loop | w(G)",
+    "Eulerian | w(G)",
+    "digraph | matching",
+    "Eulerian | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "No odd vertex: the graph is ____ and the length is ____.",
+  "response_answer": "If there is no odd vertex, the graph is Eulerian and a shortest postman tour has length w(G).",
+  "self_grade": true,
+  "formula_id": "formula-c2s3-euler-hard",
+  "cited": "Even degrees yield an Eulerian circuit only when the graph is connected."
+}

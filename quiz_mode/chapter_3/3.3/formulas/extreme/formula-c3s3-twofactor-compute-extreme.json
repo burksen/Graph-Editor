@@ -1,0 +1,32 @@
+{
+  "id": "formula-c3s3-twofactor-compute-extreme",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 16.13",
+  "term": "Two-factor",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Two-factor: ____.",
+  "blanks": [
+    "K5 is 4-regular, so it has a 2-factor."
+  ],
+  "statement": "K5 is 4-regular, so it has a 2-factor.",
+  "choices": [
+    "The path on 5 vertices has matching number 2.",
+    "K5 is 4-regular, so it has a 2-factor.",
+    "Deleting the center leaves three components of order 5, so this 16-vertex graph has no 1-factor.",
+    "If the order is even and there is no 1-factor, some value o(G - S) minus the size of S is at least 2."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the result: Two-factor.",
+  "response_answer": "K5 is 4-regular, so it has a 2-factor.",
+  "self_grade": true,
+  "definition_id": "def-c3s3-twofactor-extreme",
+  "cited": "Degree 0 is even, but the theorem requires a positive even degree. West's unrestricted statement is corrected in the notes.",
+  "compute": true
+}

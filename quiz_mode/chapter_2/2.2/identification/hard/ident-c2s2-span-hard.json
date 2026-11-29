@@ -1,0 +1,123 @@
+{
+  "id": "ident-c2s2-span-hard",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "identification",
+  "difficulty": "hard",
+  "source": "Proposition 3.4",
+  "term": "Bridge of a tree",
+  "prompt": "Bridge of a tree.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "c0",
+        "x": 0,
+        "y": -140
+      },
+      {
+        "id": "c1",
+        "x": 90,
+        "y": -107
+      },
+      {
+        "id": "c2",
+        "x": 138,
+        "y": -24
+      },
+      {
+        "id": "c3",
+        "x": 121,
+        "y": 70
+      },
+      {
+        "id": "c4",
+        "x": 48,
+        "y": 132
+      },
+      {
+        "id": "c5",
+        "x": -48,
+        "y": 132
+      },
+      {
+        "id": "c6",
+        "x": -121,
+        "y": 70
+      },
+      {
+        "id": "c7",
+        "x": -138,
+        "y": -24
+      },
+      {
+        "id": "c8",
+        "x": -90,
+        "y": -107
+      },
+      {
+        "id": "p",
+        "x": 360,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "c0-c1",
+        "u": "c0",
+        "v": "c1"
+      },
+      {
+        "id": "c1-c2",
+        "u": "c1",
+        "v": "c2"
+      },
+      {
+        "id": "c2-c3",
+        "u": "c2",
+        "v": "c3"
+      },
+      {
+        "id": "c3-c4",
+        "u": "c3",
+        "v": "c4"
+      },
+      {
+        "id": "c4-c5",
+        "u": "c4",
+        "v": "c5"
+      },
+      {
+        "id": "c5-c6",
+        "u": "c5",
+        "v": "c6"
+      },
+      {
+        "id": "c6-c7",
+        "u": "c6",
+        "v": "c7"
+      },
+      {
+        "id": "c7-c8",
+        "u": "c7",
+        "v": "c8"
+      },
+      {
+        "id": "c0-c8",
+        "u": "c8",
+        "v": "c0"
+      },
+      {
+        "id": "pendant",
+        "u": "c0",
+        "v": "p"
+      }
+    ]
+  },
+  "correct": [
+    "pendant"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "A pendant edge lies in every spanning tree. Every cycle edge is avoided by some spanning tree."
+}

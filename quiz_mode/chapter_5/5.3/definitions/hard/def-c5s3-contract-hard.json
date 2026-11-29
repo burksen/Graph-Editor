@@ -1,0 +1,31 @@
+{
+  "id": "def-c5s3-contract-hard",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Theorem 22.6",
+  "term": "Contraction",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "Contracting an edge",
+    "identifies its ends",
+    "parallel edges"
+  ],
+  "statement": "Contracting an edge identifies its ends and discards any parallel edges that the identification creates, so the result is simple when the original graph is simple.",
+  "choices": [
+    "digraph | matching | cover",
+    "Contracting an edge | identifies its ends | chord",
+    "loop | identifies its ends | parallel edges",
+    "Contracting an edge | identifies its ends | parallel edges"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "Contracting an edge identifies its ends and discards any parallel edges that the identification creates, so the result is simple when the original graph is simple.",
+  "self_grade": true
+}

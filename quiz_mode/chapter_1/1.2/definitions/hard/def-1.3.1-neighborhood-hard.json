@@ -1,0 +1,31 @@
+{
+  "id": "def-1.3.1-neighborhood-hard",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 1.3.1",
+  "term": "Neighborhood",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ of v: vertices ____ to v. v is not a ____ of N(v).",
+  "blanks": [
+    "neighborhood",
+    "adjacent",
+    "member"
+  ],
+  "statement": "The neighborhood of a vertex v, written N(v), is the set of vertices adjacent to v. The vertex v is not a member of N(v).",
+  "choices": [
+    "order | equal | neighbor",
+    "neighborhood | adjacent | member",
+    "degree | incident | copy",
+    "size | adjacent | loop"
+  ],
+  "choice_index": 1,
+  "response_prompt": "____ of v: vertices ____ to v. v is not a ____ of N(v).",
+  "response_answer": "The neighborhood of a vertex v, written N(v), is the set of vertices adjacent to v. The vertex v is not a member of N(v).",
+  "self_grade": true
+}

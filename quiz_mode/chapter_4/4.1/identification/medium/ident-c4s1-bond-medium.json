@@ -1,0 +1,88 @@
+{
+  "id": "ident-c4s1-bond-medium",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Proposition 17.25",
+  "term": "Bond edge",
+  "prompt": "Find the edges of the unique bond of minimum size.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 80
+      },
+      {
+        "id": "b",
+        "x": 0,
+        "y": -40
+      },
+      {
+        "id": "c",
+        "x": 140,
+        "y": 20
+      },
+      {
+        "id": "m",
+        "x": 280,
+        "y": 20
+      },
+      {
+        "id": "d",
+        "x": 420,
+        "y": 80
+      },
+      {
+        "id": "e",
+        "x": 420,
+        "y": -40
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "a-c",
+        "u": "c",
+        "v": "a"
+      },
+      {
+        "id": "c-m",
+        "u": "c",
+        "v": "m"
+      },
+      {
+        "id": "d-m",
+        "u": "m",
+        "v": "d"
+      },
+      {
+        "id": "d-e",
+        "u": "d",
+        "v": "e"
+      },
+      {
+        "id": "e-m",
+        "u": "e",
+        "v": "m"
+      }
+    ]
+  },
+  "correct": [
+    "c-m"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "The bridge between two triangles is the unique minimum bond. Deleting every edge at one end of the bridge leaves more than two components."
+}

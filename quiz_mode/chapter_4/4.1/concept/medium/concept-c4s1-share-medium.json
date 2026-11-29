@@ -1,0 +1,30 @@
+{
+  "id": "concept-c4s1-share-medium",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Proposition 17.31",
+  "term": "One shared vertex",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Two distinct blocks share ____, and the two triangles of a bowtie share a ____.",
+  "blanks": [
+    "at most one vertex",
+    "cut-vertex"
+  ],
+  "statement": "Two distinct blocks share at most one vertex, and the two triangles of a bowtie share a cut-vertex.",
+  "choices": [
+    "loop | cut-vertex",
+    "at most one vertex | cut-vertex",
+    "at most one vertex | chord",
+    "digraph | matching"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Two distinct blocks share ____, and the two triangles of a bowtie share a ____.",
+  "response_answer": "Two distinct blocks share at most one vertex, and the two triangles of a bowtie share a cut-vertex.",
+  "self_grade": true
+}

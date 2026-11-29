@@ -1,0 +1,31 @@
+{
+  "id": "def-c3s2-runtime-extreme",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Proposition 15.5",
+  "term": "Bipartite time",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Bipartite time: ____.",
+  "blanks": [
+    "For an X, Y-bigraph with at least one vertex and at least one edge, repeated augmenting-path search from the empty matching runs in time O(nm)."
+  ],
+  "statement": "For an X, Y-bigraph with at least one vertex and at least one edge, repeated augmenting-path search from the empty matching runs in time O(nm).",
+  "choices": [
+    "For an X, Y-bigraph with at least one vertex and at least one edge, repeated augmenting-path search from the empty matching runs in time O(nm).",
+    "The running time of an algorithm is the greatest number of steps it uses, as a function of the input size. A good algorithm has running time bounded by a polynomial.",
+    "In an X, Y-bigraph the augmenting-path search starts from every unsaturated vertex of X at once and grows a set S in X and a set T in Y.",
+    "A transversal of an n by n matrix is n positions with one in each row and each column."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Bipartite time.",
+  "response_answer": "For an X, Y-bigraph with at least one vertex and at least one edge, repeated augmenting-path search from the empty matching runs in time O(nm).",
+  "self_grade": true,
+  "formula_id": "formula-c3s2-runtime-extreme",
+  "cited": "The count asks for at least one edge. A faster algorithm is left in an omitted section."
+}

@@ -1,0 +1,29 @@
+{
+  "id": "def-c6s1-maximal-planar-extreme",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 23.19",
+  "term": "Maximal planar",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A maximal planar graph is a simple planar graph that is not a spanning subgraph of any other simple planar graph."
+  ],
+  "statement": "A maximal planar graph is a simple planar graph that is not a spanning subgraph of any other simple planar graph.",
+  "choices": [
+    "A crossing is a point common to two edges that is not a common endpoint.",
+    "A drawing assigns distinct points to the vertices and a polygonal curve to each edge.",
+    "A maximal planar graph is a simple planar graph that is not a spanning subgraph of any other simple planar graph.",
+    "A curve is the image of a continuous map from the unit interval into the plane. A polygonal curve is made of finitely many line segments."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Maximal planar.",
+  "response_answer": "A maximal planar graph is a simple planar graph that is not a spanning subgraph of any other simple planar graph.",
+  "self_grade": true
+}

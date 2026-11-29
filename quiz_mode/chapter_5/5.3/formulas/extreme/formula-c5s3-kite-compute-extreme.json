@@ -1,0 +1,31 @@
+{
+  "id": "formula-c5s3-kite-compute-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Example 22.13",
+  "term": "The kite",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "For 3 colors that kite polynomial equals 6."
+  ],
+  "statement": "For 3 colors that kite polynomial equals 6.",
+  "choices": [
+    "The partition of all vertices into singletons is the unique partition into n(G) blocks, so the leading coefficient is 1.",
+    "Counting K3 gives chi(K3; 3) = 6 and also chi(K3; 4) = 24.",
+    "For 3 colors that kite polynomial equals 6.",
+    "A tree on 4 vertices has k(k - 1) cubed proper k-colorings, which equals 2 when k = 2."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: The kite.",
+  "response_answer": "For 3 colors that kite polynomial equals 6.",
+  "self_grade": true,
+  "definition_id": "def-c5s3-kite-extreme",
+  "compute": true
+}

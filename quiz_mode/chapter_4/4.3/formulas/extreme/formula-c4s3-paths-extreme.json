@@ -1,0 +1,30 @@
+{
+  "id": "formula-c4s3-paths-extreme",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 19.13",
+  "term": "Path decomposition",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Path decomposition: ____.",
+  "blanks": [
+    "If every capacity is an integer, some integral maximum flow is the sum of that many unit flows along directed s,t-paths, the number of paths being the value."
+  ],
+  "statement": "If every capacity is an integer, some integral maximum flow is the sum of that many unit flows along directed s,t-paths, the number of paths being the value.",
+  "choices": [
+    "For a feasible flow and a source/sink cut, the net flow out of the source side equals the value of the flow.",
+    "Augmenting along a path of tolerance z raises the value of the flow by z.",
+    "If every capacity is an integer, some integral maximum flow is the sum of that many unit flows along directed s,t-paths, the number of paths being the value.",
+    "The value of a flow equals the flow entering the sink minus the flow leaving the sink."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Path decomposition.",
+  "response_answer": "If every capacity is an integer, some integral maximum flow is the sum of that many unit flows along directed s,t-paths, the number of paths being the value.",
+  "self_grade": true,
+  "definition_id": "def-c4s3-paths-extreme"
+}

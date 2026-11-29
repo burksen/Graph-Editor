@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s3-cut-medium",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 19.5",
+  "term": "Source/sink cut",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A source/sink cut partitions the vertices into S and T with the ____ and the sink in T, and its capacity is the total capacity of the edges ____.",
+  "blanks": [
+    "source in S",
+    "from S to T"
+  ],
+  "statement": "A source/sink cut partitions the vertices into S and T with the source in S and the sink in T, and its capacity is the total capacity of the edges from S to T.",
+  "choices": [
+    "source in S | chord",
+    "loop | from S to T",
+    "source in S | from S to T",
+    "digraph | matching"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A source/sink cut partitions the vertices into S and T with the ____ and the sink in T, and its capacity is the total capacity of the edges ____.",
+  "response_answer": "A source/sink cut partitions the vertices into S and T with the source in S and the sink in T, and its capacity is the total capacity of the edges from S to T.",
+  "self_grade": true
+}

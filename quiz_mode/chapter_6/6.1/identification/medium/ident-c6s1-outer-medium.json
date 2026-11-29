@@ -1,0 +1,68 @@
+{
+  "id": "ident-c6s1-outer-medium",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Definition 23.1",
+  "term": "Outer face",
+  "prompt": "Find the outer face.",
+  "target": "face",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 320,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 320,
+        "y": 320
+      },
+      {
+        "id": "d",
+        "x": 0,
+        "y": 320
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "c-d",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "a-d",
+        "u": "d",
+        "v": "a"
+      },
+      {
+        "id": "a-c",
+        "u": "a",
+        "v": "c"
+      }
+    ]
+  },
+  "correct": [
+    "F:a-b:b>a|a-d:a>d|c-d:d>c|b-c:c>b"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "The outer face is the unique unbounded face. Its boundary walk is the clockwise one."
+}

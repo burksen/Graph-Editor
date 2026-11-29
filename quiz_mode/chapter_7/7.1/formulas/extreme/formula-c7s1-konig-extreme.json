@@ -1,0 +1,30 @@
+{
+  "id": "formula-c7s1-konig-extreme",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 26.7",
+  "term": "König's theorem",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Every bipartite graph, with multiple edges allowed, has chromatic index equal to its maximum degree."
+  ],
+  "statement": "Every bipartite graph, with multiple edges allowed, has chromatic index equal to its maximum degree.",
+  "choices": [
+    "Every bipartite graph, with multiple edges allowed, has chromatic index equal to its maximum degree.",
+    "F_k has chromatic index 3k, maximum degree 2k and multiplicity k, so the index equals 3 Delta over 2 and also Delta plus mu.",
+    "The matching number of G equals the independence number of L(G).",
+    "The chromatic index of G equals the chromatic number of L(G), and that number is at least the maximum degree of G."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the result: König's theorem.",
+  "response_answer": "Every bipartite graph, with multiple edges allowed, has chromatic index equal to its maximum degree.",
+  "self_grade": true,
+  "definition_id": "def-c7s1-konig-extreme"
+}

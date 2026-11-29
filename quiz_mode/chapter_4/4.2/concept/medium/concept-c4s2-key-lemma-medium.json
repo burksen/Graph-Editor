@@ -1,0 +1,30 @@
+{
+  "id": "concept-c4s2-key-lemma-medium",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Remark 18.23",
+  "term": "Key Lemma",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Edge-disjoint x,y-paths correspond to internally disjoint paths in the ____ after a source and a sink are added, and the ____ turns a walk there into an x,y-path.",
+  "blanks": [
+    "line graph",
+    "Key Lemma"
+  ],
+  "statement": "Edge-disjoint x,y-paths correspond to internally disjoint paths in the line graph after a source and a sink are added, and the Key Lemma turns a walk there into an x,y-path.",
+  "choices": [
+    "loop | Key Lemma",
+    "line graph | chord",
+    "digraph | matching",
+    "line graph | Key Lemma"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Edge-disjoint x,y-paths correspond to internally disjoint paths in the ____ after a source and a sink are added, and the ____ turns a walk there into an x,y-path.",
+  "response_answer": "Edge-disjoint x,y-paths correspond to internally disjoint paths in the line graph after a source and a sink are added, and the Key Lemma turns a walk there into an x,y-path.",
+  "self_grade": true
+}

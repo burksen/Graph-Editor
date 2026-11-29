@@ -1,0 +1,31 @@
+{
+  "id": "concept-c7s1-match-bound-hard",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Proposition 26.15",
+  "term": "Matchings in an odd subgraph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "proper Delta-edge-coloring",
+    "matching",
+    "(n(H) minus 1) over 2"
+  ],
+  "statement": "In a proper Delta-edge-coloring, each color meets an odd subgraph H in a matching of at most (n(H) minus 1) over 2 edges.",
+  "choices": [
+    "proper Delta-edge-coloring | matching | (n(H) minus 1) over 2",
+    "proper Delta-edge-coloring | matching | chord",
+    "loop | matching | (n(H) minus 1) over 2",
+    "digraph | cover | flow"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "In a proper Delta-edge-coloring, each color meets an odd subgraph H in a matching of at most (n(H) minus 1) over 2 edges.",
+  "self_grade": true
+}

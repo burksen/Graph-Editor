@@ -1,0 +1,29 @@
+{
+  "id": "concept-c4s1-shores-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Corollary 17.23",
+  "term": "Both shores",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Both shores: ____.",
+  "blanks": [
+    "When the edge-connectivity is less than the minimum degree, both shores of every minimum edge cut have more vertices than that degree."
+  ],
+  "statement": "When the edge-connectivity is less than the minimum degree, both shores of every minimum edge cut have more vertices than that degree.",
+  "choices": [
+    "The empty set shows that the connectivity of K1 is 0, and multiple edges never change the connectivity.",
+    "In a complete bipartite graph, deleting the smaller part leaves an independent set, and every disconnecting vertex set contains one entire part.",
+    "For k at least 2 the cube is two copies of the previous cube joined by a perfect matching, and every separating set has at least k vertices.",
+    "When the edge-connectivity is less than the minimum degree, both shores of every minimum edge cut have more vertices than that degree."
+  ],
+  "choice_index": 3,
+  "response_prompt": "Explain: Both shores.",
+  "response_answer": "When the edge-connectivity is less than the minimum degree, both shores of every minimum edge cut have more vertices than that degree.",
+  "self_grade": true
+}

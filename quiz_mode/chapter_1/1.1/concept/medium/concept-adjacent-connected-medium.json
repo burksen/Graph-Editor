@@ -1,0 +1,30 @@
+{
+  "id": "concept-adjacent-connected-medium",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Pitfall 4.2",
+  "term": "Adjacent and connected",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Adjacent means an ____. Connected means a ____.",
+  "blanks": [
+    "edge",
+    "path"
+  ],
+  "statement": "Adjacent vertices are joined by an edge. Connected vertices are joined by a path. Adjacent vertices are connected, and connected vertices need not be adjacent.",
+  "choices": [
+    "edge | path",
+    "cycle | trail",
+    "component | vertex",
+    "path | edge"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Adjacent means an ____. Connected means a ____.",
+  "response_answer": "Adjacent vertices are joined by an edge. Connected vertices are joined by a path. Adjacent vertices are connected, and connected vertices need not be adjacent.",
+  "self_grade": true
+}

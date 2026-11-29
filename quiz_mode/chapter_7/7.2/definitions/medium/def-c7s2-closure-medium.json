@@ -1,0 +1,30 @@
+{
+  "id": "def-c7s2-closure-medium",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 27.8",
+  "term": "Hamiltonian closure",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The ____ ____ is obtained by repeatedly adding an edge between nonadjacent vertices whose current degrees sum to at least n, until no such pair remains.",
+  "blanks": [
+    "closure",
+    "C(G)"
+  ],
+  "statement": "The closure C(G) is obtained by repeatedly adding an edge between nonadjacent vertices whose current degrees sum to at least n, until no such pair remains.",
+  "choices": [
+    "closure | C(G)",
+    "digraph | matching",
+    "loop | C(G)",
+    "closure | chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "The ____ ____ is obtained by repeatedly adding an edge between nonadjacent vertices whose current degrees sum to at least n, until no such pair remains.",
+  "response_answer": "The closure C(G) is obtained by repeatedly adding an edge between nonadjacent vertices whose current degrees sum to at least n, until no such pair remains.",
+  "self_grade": true
+}

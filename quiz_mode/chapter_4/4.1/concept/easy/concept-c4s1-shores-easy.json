@@ -1,0 +1,29 @@
+{
+  "id": "concept-c4s1-shores-easy",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Corollary 17.23",
+  "term": "Both shores",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "When the edge-connectivity is less than the minimum degree, ____ of every minimum edge cut have more vertices than that degree.",
+  "blanks": [
+    "both shores"
+  ],
+  "statement": "When the edge-connectivity is less than the minimum degree, both shores of every minimum edge cut have more vertices than that degree.",
+  "choices": [
+    "chord",
+    "both shores",
+    "loop",
+    "digraph"
+  ],
+  "choice_index": 1,
+  "response_prompt": "When the edge-connectivity is less than the minimum degree, ____ of every minimum edge cut have more vertices than that degree.",
+  "response_answer": "When the edge-connectivity is less than the minimum degree, both shores of every minimum edge cut have more vertices than that degree.",
+  "self_grade": true
+}

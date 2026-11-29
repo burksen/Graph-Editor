@@ -1,0 +1,120 @@
+{
+  "id": "ident-c6s1-bridge-easy",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Example 23.5",
+  "term": "Plane bridge",
+  "prompt": "Identify the cut-edges. Each is a loop in the dual drawn beside the graph.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "c0",
+        "x": 0,
+        "y": -200
+      },
+      {
+        "id": "c1",
+        "x": 173,
+        "y": 100
+      },
+      {
+        "id": "c2",
+        "x": -173,
+        "y": 100
+      },
+      {
+        "id": "t0",
+        "x": 0,
+        "y": -340
+      },
+      {
+        "id": "t1",
+        "x": 294,
+        "y": 170
+      }
+    ],
+    "edges": [
+      {
+        "id": "c0-c1",
+        "u": "c0",
+        "v": "c1"
+      },
+      {
+        "id": "c1-c2",
+        "u": "c1",
+        "v": "c2"
+      },
+      {
+        "id": "c0-c2",
+        "u": "c2",
+        "v": "c0"
+      },
+      {
+        "id": "c0-t0",
+        "u": "c0",
+        "v": "t0"
+      },
+      {
+        "id": "c1-t1",
+        "u": "c1",
+        "v": "t1"
+      }
+    ]
+  },
+  "correct": [
+    "c0-t0",
+    "c1-t1"
+  ],
+  "count": 2,
+  "found_limit": 1,
+  "reason": "A pendant edge is a cut-edge, so both of its sides lie in the outer face and its dual edge is a loop. Cycle edges are not cut-edges.",
+  "dual": {
+    "vertices": [
+      {
+        "id": "F:c0-c1:c0>c1|c1-c2:c1>c2|c0-c2:c2>c0",
+        "x": 0.0,
+        "y": 0.0
+      },
+      {
+        "id": "F:c0-c1:c1>c0|c0-t0:c0>t0|c0-t0:t0>c0|c0-c2:c0>c2|c1-c2:c2>c1|c1-t1:c1>t1|c1-t1:t1>c1",
+        "x": -393.0,
+        "y": -560.0
+      }
+    ],
+    "edges": [
+      {
+        "id": "d:c0-c1",
+        "u": "F:c0-c1:c0>c1|c1-c2:c1>c2|c0-c2:c2>c0",
+        "v": "F:c0-c1:c1>c0|c0-t0:c0>t0|c0-t0:t0>c0|c0-c2:c0>c2|c1-c2:c2>c1|c1-t1:c1>t1|c1-t1:t1>c1",
+        "primal": "c0-c1"
+      },
+      {
+        "id": "d:c1-c2",
+        "u": "F:c0-c1:c0>c1|c1-c2:c1>c2|c0-c2:c2>c0",
+        "v": "F:c0-c1:c1>c0|c0-t0:c0>t0|c0-t0:t0>c0|c0-c2:c0>c2|c1-c2:c2>c1|c1-t1:c1>t1|c1-t1:t1>c1",
+        "primal": "c1-c2"
+      },
+      {
+        "id": "d:c0-c2",
+        "u": "F:c0-c1:c0>c1|c1-c2:c1>c2|c0-c2:c2>c0",
+        "v": "F:c0-c1:c1>c0|c0-t0:c0>t0|c0-t0:t0>c0|c0-c2:c0>c2|c1-c2:c2>c1|c1-t1:c1>t1|c1-t1:t1>c1",
+        "primal": "c0-c2"
+      },
+      {
+        "id": "d:c0-t0",
+        "u": "F:c0-c1:c1>c0|c0-t0:c0>t0|c0-t0:t0>c0|c0-c2:c0>c2|c1-c2:c2>c1|c1-t1:c1>t1|c1-t1:t1>c1",
+        "v": "F:c0-c1:c1>c0|c0-t0:c0>t0|c0-t0:t0>c0|c0-c2:c0>c2|c1-c2:c2>c1|c1-t1:c1>t1|c1-t1:t1>c1",
+        "primal": "c0-t0"
+      },
+      {
+        "id": "d:c1-t1",
+        "u": "F:c0-c1:c1>c0|c0-t0:c0>t0|c0-t0:t0>c0|c0-c2:c0>c2|c1-c2:c2>c1|c1-t1:c1>t1|c1-t1:t1>c1",
+        "v": "F:c0-c1:c1>c0|c0-t0:c0>t0|c0-t0:t0>c0|c0-c2:c0>c2|c1-c2:c2>c1|c1-t1:c1>t1|c1-t1:t1>c1",
+        "primal": "c1-t1"
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "def-c4s2-xy-path-extreme",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 18.17",
+  "term": "Bipartition path",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Bipartition path: ____.",
+  "blanks": [
+    "An X,Y-path has its first vertex in X, its last vertex in Y, and no other vertex in X or in Y."
+  ],
+  "statement": "An X,Y-path has its first vertex in X, its last vertex in Y, and no other vertex in X or in Y.",
+  "choices": [
+    "Subdividing an edge uv replaces that edge by a path through a new vertex w from u to v.",
+    "Two paths are internally disjoint when they share no internal vertex.",
+    "An X,Y-path has its first vertex in X, its last vertex in Y, and no other vertex in X or in Y.",
+    "An ear is a maximal path whose internal vertices have degree 2 in the graph."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Bipartition path.",
+  "response_answer": "An X,Y-path has its first vertex in X, its last vertex in Y, and no other vertex in X or in Y.",
+  "self_grade": true
+}

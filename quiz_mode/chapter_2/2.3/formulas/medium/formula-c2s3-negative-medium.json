@@ -1,0 +1,32 @@
+{
+  "id": "formula-c2s3-negative-medium",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Pitfall 2.5",
+  "term": "Negative weight",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "On the triangle with weights w(ua) = ____, w(ub) = 3, and w(ab) = -2, Dijkstra's algorithm sets t(a) = 2, but the path u, b, a has length ____.",
+  "blanks": [
+    "2",
+    "1"
+  ],
+  "statement": "On the triangle with weights w(ua) = 2, w(ub) = 3, and w(ab) = -2, Dijkstra's algorithm sets t(a) = 2, but the path u, b, a has length 1.",
+  "choices": [
+    "loop | 1",
+    "2 | chord",
+    "digraph | matching",
+    "2 | 1"
+  ],
+  "choice_index": 3,
+  "response_prompt": "On the triangle with weights w(ua) = ____, w(ub) = 3, and w(ab) = -2, Dijkstra's algorithm sets t(a) = 2, but the path u, b, a has length ____.",
+  "response_answer": "On the triangle with weights w(ua) = 2, w(ub) = 3, and w(ab) = -2, Dijkstra's algorithm sets t(a) = 2, but the path u, b, a has length 1.",
+  "self_grade": true,
+  "definition_id": "def-c2s3-negative-medium",
+  "cited": "Nonnegative weights are required. The equality t(z) = d(u, z) can fail when a weight is negative."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "formula-c2s2-length-compute-extreme",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Definition 1.1",
+  "term": "Code length",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Code length: ____.",
+  "blanks": [
+    "The Prufer code of a tree on 6 vertices has length 4."
+  ],
+  "statement": "The Prufer code of a tree on 6 vertices has length 4.",
+  "choices": [
+    "The degrees 3, 1, 1, 1 are realized by exactly 1 tree on vertices 1 through 4.",
+    "The Prufer code of a tree on 6 vertices has length 4.",
+    "A vertex of degree 4 appears 3 times in the Prufer code.",
+    "There are exactly 16 trees on a fixed set of 4 vertices."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the result: Code length.",
+  "response_answer": "The Prufer code of a tree on 6 vertices has length 4.",
+  "self_grade": true,
+  "definition_id": "def-c2s2-length-extreme",
+  "compute": true
+}

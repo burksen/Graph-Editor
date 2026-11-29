@@ -1,0 +1,32 @@
+{
+  "id": "def-8.1-circuit-hard",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 8.1",
+  "term": "Circuit",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____: a ____ ____ in ____ order, no first vertex chosen.",
+  "blanks": [
+    "Circuit",
+    "closed",
+    "trail",
+    "cyclic"
+  ],
+  "statement": "A circuit is a closed trail written in cyclic order, without a specified first vertex.",
+  "choices": [
+    "Circuit | open | walk | path",
+    "Circuit | closed | trail | cyclic",
+    "Cycle | even | path | degree",
+    "Path | open | walk | vertex"
+  ],
+  "choice_index": 1,
+  "response_prompt": "____: a ____ ____ in ____ order, no first vertex chosen.",
+  "response_answer": "A circuit is a closed trail written in cyclic order, without a specified first vertex.",
+  "self_grade": true
+}

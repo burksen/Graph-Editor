@@ -1,0 +1,31 @@
+{
+  "id": "formula-c6s1-outer-degree-compute-extreme",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Proposition 23.15",
+  "term": "Outerplanar degree",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A cycle is outerplanar and its minimum degree is 2."
+  ],
+  "statement": "A cycle is outerplanar and its minimum degree is 2.",
+  "choices": [
+    "At most two of the five chords of K5 can lie inside a spanning cycle, and at most two can lie outside.",
+    "The pendant edge of the paw is a cut-edge, so the corresponding dual edge is a loop.",
+    "Those two embeddings have 8 edges, so twice the number of edges is 16.",
+    "A cycle is outerplanar and its minimum degree is 2."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the result: Outerplanar degree.",
+  "response_answer": "A cycle is outerplanar and its minimum degree is 2.",
+  "self_grade": true,
+  "definition_id": "def-c6s1-outer-degree-extreme",
+  "compute": true
+}

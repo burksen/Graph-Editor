@@ -1,0 +1,29 @@
+{
+  "id": "def-c4s2-closed-ear-extreme",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 18.10",
+  "term": "Closed ear",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Closed ear: ____.",
+  "blanks": [
+    "A closed ear is a cycle that shares exactly one vertex with the graph already built."
+  ],
+  "statement": "A closed ear is a cycle that shares exactly one vertex with the graph already built.",
+  "choices": [
+    "A closed ear is a cycle that shares exactly one vertex with the graph already built.",
+    "An ear is a maximal path whose internal vertices have degree 2 in the graph.",
+    "Subdividing an edge uv replaces that edge by a path through a new vertex w from u to v.",
+    "Two paths are internally disjoint when they share no internal vertex."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Closed ear.",
+  "response_answer": "A closed ear is a cycle that shares exactly one vertex with the graph already built.",
+  "self_grade": true
+}

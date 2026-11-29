@@ -1,0 +1,29 @@
+{
+  "id": "def-c5s1-intervals-easy",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 20.13",
+  "term": "Interval representation",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "An interval representation assigns each vertex a ____ so that distinct vertices are adjacent exactly when their intervals intersect.",
+  "blanks": [
+    "closed real interval"
+  ],
+  "statement": "An interval representation assigns each vertex a closed real interval so that distinct vertices are adjacent exactly when their intervals intersect.",
+  "choices": [
+    "chord",
+    "closed real interval",
+    "loop",
+    "digraph"
+  ],
+  "choice_index": 1,
+  "response_prompt": "An interval representation assigns each vertex a ____ so that distinct vertices are adjacent exactly when their intervals intersect.",
+  "response_answer": "An interval representation assigns each vertex a closed real interval so that distinct vertices are adjacent exactly when their intervals intersect.",
+  "self_grade": true
+}

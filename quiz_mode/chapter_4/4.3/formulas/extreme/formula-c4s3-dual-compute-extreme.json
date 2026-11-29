@@ -1,0 +1,31 @@
+{
+  "id": "formula-c4s3-dual-compute-extreme",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Corollary 19.7",
+  "term": "Weak duality",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The lecture flow of value 1 is at most the source/sink cut of capacity 2."
+  ],
+  "statement": "The lecture flow of value 1 is at most the source/sink cut of capacity 2.",
+  "choices": [
+    "Augmenting the lecture flow of value 1 along a path of tolerance 1 produces a flow of value 2.",
+    "In the lecture flow of value 1, the sink has 1 unit entering and 0 units leaving.",
+    "On the lecture flow of value 1, the net flow out of the source side of a minimum cut equals 1.",
+    "The lecture flow of value 1 is at most the source/sink cut of capacity 2."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the result: Weak duality.",
+  "response_answer": "The lecture flow of value 1 is at most the source/sink cut of capacity 2.",
+  "self_grade": true,
+  "definition_id": "def-c4s3-dual-extreme",
+  "compute": true
+}

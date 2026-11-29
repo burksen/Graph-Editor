@@ -1,0 +1,29 @@
+{
+  "id": "def-c7s2-closed-easy",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Theorem 27.11",
+  "term": "Closed graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A graph is ____ when it equals its Hamiltonian closure.",
+  "blanks": [
+    "closed"
+  ],
+  "statement": "A graph is closed when it equals its Hamiltonian closure.",
+  "choices": [
+    "closed",
+    "loop",
+    "digraph",
+    "chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "A graph is ____ when it equals its Hamiltonian closure.",
+  "response_answer": "A graph is closed when it equals its Hamiltonian closure.",
+  "self_grade": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "def-c5s3-c4-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Example 22.5",
+  "term": "The 4-cycle polynomial",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "For the 4-cycle, p1 = 0, p2 = 1, p3 = 2, and p4 = 1, and chi(C4; k) = k(k - 1)(k squared - 3k + 3)."
+  ],
+  "statement": "For the 4-cycle, p1 = 0, p2 = 1, p3 = 2, and p4 = 1, and chi(C4; k) = k(k - 1)(k squared - 3k + 3).",
+  "choices": [
+    "p_r(G) is the number of partitions of the vertex set into r nonempty independent sets.",
+    "The falling factorial k_(r) is the product k(k - 1) through (k - r + 1), and k_(0) equals 1.",
+    "For a positive integer k, chi(G; k) is the number of proper colorings of the vertices with colors from 1 through k.",
+    "For the 4-cycle, p1 = 0, p2 = 1, p3 = 2, and p4 = 1, and chi(C4; k) = k(k - 1)(k squared - 3k + 3)."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: The 4-cycle polynomial.",
+  "response_answer": "For the 4-cycle, p1 = 0, p2 = 1, p3 = 2, and p4 = 1, and chi(C4; k) = k(k - 1)(k squared - 3k + 3).",
+  "self_grade": true,
+  "formula_id": "formula-c5s3-c4-extreme"
+}

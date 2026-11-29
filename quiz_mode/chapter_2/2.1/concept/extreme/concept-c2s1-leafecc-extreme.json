@@ -1,0 +1,29 @@
+{
+  "id": "concept-c2s1-leafecc-extreme",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 9.2",
+  "term": "Leaf eccentricity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Leaf eccentricity: ____.",
+  "blanks": [
+    "In a tree with at least three vertices, a leaf has greater eccentricity than its neighbor."
+  ],
+  "statement": "In a tree with at least three vertices, a leaf has greater eccentricity than its neighbor.",
+  "choices": [
+    "For an n-vertex graph, any two of the properties connected, acyclic, and n - 1 edges imply the third.",
+    "In a tree with at least three vertices, a leaf has greater eccentricity than its neighbor.",
+    "In an acyclic graph, the two endpoints of a maximal nontrivial path are leaves.",
+    "Deleting a leaf from an n-vertex tree produces a tree with n - 1 vertices."
+  ],
+  "choice_index": 1,
+  "response_prompt": "Explain: Leaf eccentricity.",
+  "response_answer": "In a tree with at least three vertices, a leaf has greater eccentricity than its neighbor.",
+  "self_grade": true
+}

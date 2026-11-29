@@ -1,0 +1,32 @@
+{
+  "id": "def-c2s3-negative-hard",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Pitfall 2.5",
+  "term": "Negative weight",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The algorithm keeps ____, while the true distance is ____.",
+  "blanks": [
+    "2",
+    "1"
+  ],
+  "statement": "On the triangle with weights w(ua) = 2, w(ub) = 3, and w(ab) = -2, Dijkstra's algorithm sets t(a) = 2, but the path u, b, a has length 1.",
+  "choices": [
+    "2 | chord",
+    "2 | 1",
+    "digraph | matching",
+    "loop | 1"
+  ],
+  "choice_index": 1,
+  "response_prompt": "The algorithm keeps ____, while the true distance is ____.",
+  "response_answer": "On the triangle with weights w(ua) = 2, w(ub) = 3, and w(ab) = -2, Dijkstra's algorithm sets t(a) = 2, but the path u, b, a has length 1.",
+  "self_grade": true,
+  "formula_id": "formula-c2s3-negative-hard",
+  "cited": "Nonnegative weights are required. The equality t(z) = d(u, z) can fail when a weight is negative."
+}

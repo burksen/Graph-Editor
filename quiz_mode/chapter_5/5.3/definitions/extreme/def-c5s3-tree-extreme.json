@@ -1,0 +1,30 @@
+{
+  "id": "def-c5s3-tree-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Proposition 22.3",
+  "term": "Trees",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A tree on n vertices, with n at least 1, has chi(T; k) = k(k - 1) to the power n - 1."
+  ],
+  "statement": "A tree on n vertices, with n at least 1, has chi(T; k) = k(k - 1) to the power n - 1.",
+  "choices": [
+    "A tree on n vertices, with n at least 1, has chi(T; k) = k(k - 1) to the power n - 1.",
+    "The falling factorial k_(r) is the product k(k - 1) through (k - r + 1), and k_(0) equals 1.",
+    "p_r(G) is the number of partitions of the vertex set into r nonempty independent sets.",
+    "For a positive integer k, chi(G; k) is the number of proper colorings of the vertices with colors from 1 through k."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Trees.",
+  "response_answer": "A tree on n vertices, with n at least 1, has chi(T; k) = k(k - 1) to the power n - 1.",
+  "self_grade": true,
+  "formula_id": "formula-c5s3-tree-extreme"
+}

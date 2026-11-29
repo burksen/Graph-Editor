@@ -1,0 +1,32 @@
+{
+  "id": "def-c4s1-harary-size-hard",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Lemma 17.8",
+  "term": "Harary degree",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The degree is ____, the size is ____, and h has ____.",
+  "blanks": [
+    "minimum degree k",
+    "ceil(kn/2)",
+    "degree k + 1"
+  ],
+  "statement": "If 2 is at most k and k is less than n, the Harary graph has minimum degree k and ceil(kn/2) edges, and when k and n are both odd the vertex h has degree k + 1.",
+  "choices": [
+    "digraph | matching | cover",
+    "minimum degree k | ceil(kn/2) | degree k + 1",
+    "loop | ceil(kn/2) | degree k + 1",
+    "minimum degree k | ceil(kn/2) | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "The degree is ____, the size is ____, and h has ____.",
+  "response_answer": "If 2 is at most k and k is less than n, the Harary graph has minimum degree k and ceil(kn/2) edges, and when k and n are both odd the vertex h has degree k + 1.",
+  "self_grade": true,
+  "formula_id": "formula-c4s1-harary-size-hard"
+}

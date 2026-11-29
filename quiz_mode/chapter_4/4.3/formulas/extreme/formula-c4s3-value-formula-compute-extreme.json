@@ -1,0 +1,31 @@
+{
+  "id": "formula-c4s3-value-formula-compute-extreme",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Definition 19.1",
+  "term": "Value formula",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Value formula: ____.",
+  "blanks": [
+    "In the lecture flow of value 1, the sink has 1 unit entering and 0 units leaving."
+  ],
+  "statement": "In the lecture flow of value 1, the sink has 1 unit entering and 0 units leaving.",
+  "choices": [
+    "On the lecture flow of value 1, the net flow out of the source side of a minimum cut equals 1.",
+    "The lecture flow of value 1 is at most the source/sink cut of capacity 2.",
+    "In the lecture flow of value 1, the sink has 1 unit entering and 0 units leaving.",
+    "Augmenting the lecture flow of value 1 along a path of tolerance 1 produces a flow of value 2."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Value formula.",
+  "response_answer": "In the lecture flow of value 1, the sink has 1 unit entering and 0 units leaving.",
+  "self_grade": true,
+  "definition_id": "def-c4s3-value-formula-extreme",
+  "compute": true
+}

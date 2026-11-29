@@ -1,0 +1,30 @@
+{
+  "id": "concept-extremal-switch-medium",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Theorem 1.3.19",
+  "term": "Extremal switching",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Moving a vertex with fewer than half its edges inside would add an ____, so a largest subgraph has no such vertex. Finiteness replaces the ____.",
+  "blanks": [
+    "edge",
+    "iteration"
+  ],
+  "statement": "A bipartite subgraph with the most edges cannot contain a vertex with fewer than half its edges inside it, because moving that vertex would add an edge. Finiteness replaces the iteration. The extremal proof and the algorithmic proof are the same switching argument.",
+  "choices": [
+    "edge | iteration",
+    "vertex | iteration",
+    "edge | hypothesis",
+    "loop | iteration"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Moving a vertex with fewer than half its edges inside would add an ____, so a largest subgraph has no such vertex. Finiteness replaces the ____.",
+  "response_answer": "A bipartite subgraph with the most edges cannot contain a vertex with fewer than half its edges inside it, because moving that vertex would add an edge. Finiteness replaces the iteration. The extremal proof and the algorithmic proof are the same switching argument.",
+  "self_grade": true
+}

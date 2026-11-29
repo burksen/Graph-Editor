@@ -1,0 +1,31 @@
+{
+  "id": "def-c7s1-factor-hard",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 26.8",
+  "term": "1-factorization",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "1-factorization",
+    "1-factors",
+    "1-factorable"
+  ],
+  "statement": "A 1-factorization is a decomposition of a regular graph into 1-factors, and a graph that has one is 1-factorable.",
+  "choices": [
+    "1-factorization | 1-factors | chord",
+    "1-factorization | 1-factors | 1-factorable",
+    "loop | 1-factors | 1-factorable",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "A 1-factorization is a decomposition of a regular graph into 1-factors, and a graph that has one is 1-factorable.",
+  "self_grade": true
+}

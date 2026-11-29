@@ -1,0 +1,29 @@
+{
+  "id": "def-c6s1-conflict-extreme",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Lemma 23.2",
+  "term": "Conflicting chords",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Two chords of a cycle conflict when their four endpoints are distinct and alternate around the cycle."
+  ],
+  "statement": "Two chords of a cycle conflict when their four endpoints are distinct and alternate around the cycle.",
+  "choices": [
+    "Two chords of a cycle conflict when their four endpoints are distinct and alternate around the cycle.",
+    "A curve is the image of a continuous map from the unit interval into the plane. A polygonal curve is made of finitely many line segments.",
+    "A drawing assigns distinct points to the vertices and a polygonal curve to each edge.",
+    "A crossing is a point common to two edges that is not a common endpoint."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Conflicting chords.",
+  "response_answer": "Two chords of a cycle conflict when their four endpoints are distinct and alternate around the cycle.",
+  "self_grade": true
+}

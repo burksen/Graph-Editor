@@ -1,0 +1,78 @@
+{
+  "id": "ident-c6s1-odd-medium",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Theorem 23.11",
+  "term": "Odd face",
+  "prompt": "Find the unique bounded face of odd length.",
+  "target": "face",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 360,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 180,
+        "y": 340
+      },
+      {
+        "id": "p0",
+        "x": 90,
+        "y": -220
+      },
+      {
+        "id": "q0",
+        "x": 270,
+        "y": -220
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "a-c",
+        "u": "c",
+        "v": "a"
+      },
+      {
+        "id": "a-p0",
+        "u": "a",
+        "v": "p0"
+      },
+      {
+        "id": "p0-q0",
+        "u": "p0",
+        "v": "q0"
+      },
+      {
+        "id": "b-q0",
+        "u": "q0",
+        "v": "b"
+      }
+    ]
+  },
+  "correct": [
+    "F:a-b:a>b|b-c:b>c|a-c:c>a"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "An odd bounded face shows that the plane graph is not bipartite. The other bounded faces in these drawings are even."
+}

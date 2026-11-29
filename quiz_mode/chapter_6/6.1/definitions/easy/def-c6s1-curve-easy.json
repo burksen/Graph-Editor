@@ -1,0 +1,29 @@
+{
+  "id": "def-c6s1-curve-easy",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 23.1",
+  "term": "Polygonal curve",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A curve is the image of a continuous map from the unit interval into the plane. A ____ is made of finitely many line segments.",
+  "blanks": [
+    "polygonal curve"
+  ],
+  "statement": "A curve is the image of a continuous map from the unit interval into the plane. A polygonal curve is made of finitely many line segments.",
+  "choices": [
+    "chord",
+    "digraph",
+    "loop",
+    "polygonal curve"
+  ],
+  "choice_index": 3,
+  "response_prompt": "A curve is the image of a continuous map from the unit interval into the plane. A ____ is made of finitely many line segments.",
+  "response_answer": "A curve is the image of a continuous map from the unit interval into the plane. A polygonal curve is made of finitely many line segments.",
+  "self_grade": true
+}

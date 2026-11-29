@@ -1,0 +1,29 @@
+{
+  "id": "concept-c3s3-split-extreme",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 16.13",
+  "term": "Split vertices",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Split vertices: ____.",
+  "blanks": [
+    "Replacing each vertex by an in-copy and an out-copy turns the oriented graph into a k-regular bipartite graph, whose 1-factor returns a 2-factor of the original graph."
+  ],
+  "statement": "Replacing each vertex by an in-copy and an out-copy turns the oriented graph into a k-regular bipartite graph, whose 1-factor returns a 2-factor of the original graph.",
+  "choices": [
+    "Replacing each vertex by an in-copy and an out-copy turns the oriented graph into a k-regular bipartite graph, whose 1-factor returns a 2-factor of the original graph.",
+    "Deleting loops, and all but one edge from each parallel class, changes neither the odd components of G - S nor the existence of a 1-factor.",
+    "A 1-factor certifies that one exists. A set S with more odd components in G - S than vertices certifies that none exists.",
+    "Adding an edge does not increase o(G - S). The maximal simple graph with no 1-factor still satisfies Tutte's condition."
+  ],
+  "choice_index": 0,
+  "response_prompt": "Explain: Split vertices.",
+  "response_answer": "Replacing each vertex by an in-copy and an out-copy turns the oriented graph into a k-regular bipartite graph, whose 1-factor returns a 2-factor of the original graph.",
+  "self_grade": true
+}

@@ -1,0 +1,33 @@
+{
+  "id": "formula-c7s2-erdos-compute-hard",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Theorem 27.17",
+  "term": "Chvátal–Erdős",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "K3",
+    "connectivity 2",
+    "independence number 1"
+  ],
+  "statement": "K3 has connectivity 2 and independence number 1, so the theorem applies.",
+  "choices": [
+    "digraph | matching | cover",
+    "K3 | connectivity 2 | chord",
+    "K3 | connectivity 2 | independence number 1",
+    "loop | connectivity 2 | independence number 1"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "K3 has connectivity 2 and independence number 1, so the theorem applies.",
+  "self_grade": true,
+  "definition_id": "def-c7s2-erdos-hard",
+  "compute": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "formula-c2s2-cofactor3-extreme",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 4.6",
+  "term": "Spoiled cofactor",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Spoiled cofactor: ____.",
+  "blanks": [
+    "One edge with a loop at one end has one spanning tree, but if the loop is left in the degree then a cofactor becomes 3."
+  ],
+  "statement": "One edge with a loop at one end has one spanning tree, but if the loop is left in the degree then a cofactor becomes 3.",
+  "choices": [
+    "In the Prufer code, each vertex x appears exactly one time fewer than its degree.",
+    "The Prufer code of a tree on n at least 2 vertices has length n - 2.",
+    "One edge with a loop at one end has one spanning tree, but if the loop is left in the degree then a cofactor becomes 3.",
+    "For n at least 2, a fixed set of n vertices is the vertex set of exactly n^(n - 2) trees."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Spoiled cofactor.",
+  "response_answer": "One edge with a loop at one end has one spanning tree, but if the loop is left in the degree then a cofactor becomes 3.",
+  "self_grade": true,
+  "definition_id": "def-c2s2-cofactor3-extreme",
+  "cited": "The Matrix Tree Theorem is proved in these notes. West lists the section as optional."
+}

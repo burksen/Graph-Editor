@@ -1,0 +1,30 @@
+{
+  "id": "formula-1.3.4-average-extreme",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Corollary 1.3.4",
+  "term": "Average degree",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Average degree: ____.",
+  "blanks": [
+    "In a graph G with at least one vertex, the average degree is 2e(G)/n(G), and delta(G) is at most that average, which is at most Delta(G)."
+  ],
+  "statement": "In a graph G with at least one vertex, the average degree is 2e(G)/n(G), and delta(G) is at most that average, which is at most Delta(G).",
+  "choices": [
+    "In a graph G with at least one vertex, the average degree is 2e(G)/n(G), and delta(G) is at most that average, which is at most Delta(G).",
+    "The hypercube Q_k has 2^k vertices, it is k-regular, and it has k*2^{k-1} edges.",
+    "A k-regular graph with n vertices has nk/2 edges.",
+    "Every graph has an even number of vertices of odd degree, and no graph of odd order is regular of odd degree."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the result: Average degree.",
+  "response_answer": "In a graph G with at least one vertex, the average degree is 2e(G)/n(G), and delta(G) is at most that average, which is at most Delta(G).",
+  "self_grade": true,
+  "definition_id": "def-1.3.4-average-extreme"
+}

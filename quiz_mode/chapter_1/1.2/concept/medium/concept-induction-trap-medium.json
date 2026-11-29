@@ -1,0 +1,31 @@
+{
+  "id": "concept-induction-trap-medium",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Example 1.3.24",
+  "term": "Induction trap",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The attempt only builds graphs that contain the ____ graph of the smaller order. The repair is Exercise ____.",
+  "blanks": [
+    "extremal",
+    "1.3.51"
+  ],
+  "statement": "The attempted induction builds only those triangle-free graphs on the larger order that contain the extremal graph of the smaller order. It does not start from an arbitrary triangle-free graph of the larger order. A correct induction is Exercise 1.3.51 and is not written here.",
+  "choices": [
+    "extremal | 1.3.51",
+    "maximum | 1.3.63",
+    "extremal | 1.3.23",
+    "arbitrary | 1.3.51"
+  ],
+  "choice_index": 0,
+  "response_prompt": "The attempt only builds graphs that contain the ____ graph of the smaller order. The repair is Exercise ____.",
+  "response_answer": "The attempted induction builds only those triangle-free graphs on the larger order that contain the extremal graph of the smaller order. It does not start from an arbitrary triangle-free graph of the larger order. A correct induction is Exercise 1.3.51 and is not written here.",
+  "self_grade": true,
+  "cited": "A correct induction for Mantel's theorem is Exercise 1.3.51 and is not written in section 1.2."
+}

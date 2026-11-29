@@ -1,0 +1,31 @@
+{
+  "id": "concept-c2s2-ringel-medium",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Conjecture 5.2",
+  "term": "Ringel conjecture",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Ringel's ____ says that every tree with m edges decomposes the complete graph on 2m + 1 vertices. These notes state it as a conjecture. Rosa's theorem proves it when the tree is ____.",
+  "blanks": [
+    "conjecture",
+    "graceful"
+  ],
+  "statement": "Ringel's conjecture says that every tree with m edges decomposes the complete graph on 2m + 1 vertices. These notes state it as a conjecture. Rosa's theorem proves it when the tree is graceful.",
+  "choices": [
+    "conjecture | chord",
+    "conjecture | graceful",
+    "digraph | matching",
+    "loop | graceful"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Ringel's ____ says that every tree with m edges decomposes the complete graph on 2m + 1 vertices. These notes state it as a conjecture. Rosa's theorem proves it when the tree is ____.",
+  "response_answer": "Ringel's conjecture says that every tree with m edges decomposes the complete graph on 2m + 1 vertices. These notes state it as a conjecture. Rosa's theorem proves it when the tree is graceful.",
+  "self_grade": true,
+  "cited": "Ringel's conjecture, 1964. Not proved in these notes."
+}

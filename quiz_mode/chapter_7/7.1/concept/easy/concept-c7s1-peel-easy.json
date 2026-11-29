@@ -1,0 +1,29 @@
+{
+  "id": "concept-c7s1-peel-easy",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Algorithm 26.2",
+  "term": "Peeling 1-factors",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A regular bipartite graph has a perfect matching, and deleting it leaves a regular graph of ____. Repeating peels a 1-factorization.",
+  "blanks": [
+    "degree one less"
+  ],
+  "statement": "A regular bipartite graph has a perfect matching, and deleting it leaves a regular graph of degree one less. Repeating peels a 1-factorization.",
+  "choices": [
+    "degree one less",
+    "loop",
+    "chord",
+    "digraph"
+  ],
+  "choice_index": 0,
+  "response_prompt": "A regular bipartite graph has a perfect matching, and deleting it leaves a regular graph of ____. Repeating peels a 1-factorization.",
+  "response_answer": "A regular bipartite graph has a perfect matching, and deleting it leaves a regular graph of degree one less. Repeating peels a 1-factorization.",
+  "self_grade": true
+}

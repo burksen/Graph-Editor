@@ -1,0 +1,30 @@
+{
+  "id": "def-c7s2-example-easy",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Example 27.3",
+  "term": "The condition is not sufficient",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A bipartite graph with two parts of size 10 can fail the component condition at a set of two vertices and therefore is ____. The Petersen graph meets the condition and is non-Hamiltonian as well.",
+  "blanks": [
+    "not Hamiltonian"
+  ],
+  "statement": "A bipartite graph with two parts of size 10 can fail the component condition at a set of two vertices and therefore is not Hamiltonian. The Petersen graph meets the condition and is non-Hamiltonian as well.",
+  "choices": [
+    "digraph",
+    "chord",
+    "not Hamiltonian",
+    "loop"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A bipartite graph with two parts of size 10 can fail the component condition at a set of two vertices and therefore is ____. The Petersen graph meets the condition and is non-Hamiltonian as well.",
+  "response_answer": "A bipartite graph with two parts of size 10 can fail the component condition at a set of two vertices and therefore is not Hamiltonian. The Petersen graph meets the condition and is non-Hamiltonian as well.",
+  "self_grade": true,
+  "formula_id": "formula-c7s2-example-easy"
+}

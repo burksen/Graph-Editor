@@ -1,0 +1,142 @@
+{
+  "id": "ident-cycle-chord-extreme",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "identification",
+  "difficulty": "extreme",
+  "source": "Remark S2.2",
+  "term": "Cycle edge",
+  "prompt": ".",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 120,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 120,
+        "y": 120
+      },
+      {
+        "id": "d",
+        "x": 0,
+        "y": 120
+      },
+      {
+        "id": "p",
+        "x": 260,
+        "y": 0
+      },
+      {
+        "id": "q",
+        "x": 260,
+        "y": 120
+      },
+      {
+        "id": "r",
+        "x": -140,
+        "y": 0
+      },
+      {
+        "id": "s",
+        "x": -140,
+        "y": 120
+      },
+      {
+        "id": "t",
+        "x": 120,
+        "y": 280
+      },
+      {
+        "id": "u",
+        "x": 0,
+        "y": 280
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "c-d",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "a-d",
+        "u": "d",
+        "v": "a"
+      },
+      {
+        "id": "a-c",
+        "u": "a",
+        "v": "c"
+      },
+      {
+        "id": "b-d",
+        "u": "b",
+        "v": "d"
+      },
+      {
+        "id": "b-p",
+        "u": "b",
+        "v": "p"
+      },
+      {
+        "id": "c-q",
+        "u": "c",
+        "v": "q"
+      },
+      {
+        "id": "a-r",
+        "u": "a",
+        "v": "r"
+      },
+      {
+        "id": "d-s",
+        "u": "d",
+        "v": "s"
+      },
+      {
+        "id": "c-t",
+        "u": "c",
+        "v": "t"
+      },
+      {
+        "id": "d-u",
+        "u": "d",
+        "v": "u"
+      }
+    ]
+  },
+  "correct": [
+    "a-b",
+    "a-d",
+    "b-c",
+    "c-d"
+  ],
+  "count": 4,
+  "found_limit": 1,
+  "reason": "The marked vertices are the 4-cycle. Its edges are ab, bc, cd, and da. The chords and the pendants are not those edges.",
+  "marked": [
+    "a",
+    "b",
+    "c",
+    "d"
+  ]
+}

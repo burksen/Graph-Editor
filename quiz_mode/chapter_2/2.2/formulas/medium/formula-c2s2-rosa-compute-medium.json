@@ -1,0 +1,32 @@
+{
+  "id": "formula-c2s2-rosa-compute-medium",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Theorem 5.7",
+  "term": "Rosa count",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A graceful tree with ____ edges decomposes the complete graph on ____ vertices into 7 copies.",
+  "blanks": [
+    "3",
+    "7"
+  ],
+  "statement": "A graceful tree with 3 edges decomposes the complete graph on 7 vertices into 7 copies.",
+  "choices": [
+    "loop | 7",
+    "3 | 7",
+    "digraph | matching",
+    "3 | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A graceful tree with ____ edges decomposes the complete graph on ____ vertices into 7 copies.",
+  "response_answer": "A graceful tree with 3 edges decomposes the complete graph on 7 vertices into 7 copies.",
+  "self_grade": true,
+  "definition_id": "def-c2s2-rosa-medium",
+  "compute": true
+}

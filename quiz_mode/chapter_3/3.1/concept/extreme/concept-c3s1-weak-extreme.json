@@ -1,0 +1,29 @@
+{
+  "id": "concept-c3s1-weak-extreme",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Lemma 13.23",
+  "term": "Weak duality",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Weak duality: ____.",
+  "blanks": [
+    "If M is a matching and Q is a vertex cover, then the size of M is at most the size of Q. Equal sizes mean both are optimal."
+  ],
+  "statement": "If M is a matching and Q is a vertex cover, then the size of M is at most the size of Q. Equal sizes mean both are optimal.",
+  "choices": [
+    "The path on four vertices is the smallest graph with a maximal matching that is not maximum. Its middle edge is maximal of size 1, and the two end edges form a matching of size 2.",
+    "A single unsaturated vertex is not an augmenting path. An augmenting path has at least one edge.",
+    "If M is a matching and Q is a vertex cover, then the size of M is at most the size of Q. Equal sizes mean both are optimal.",
+    "Switching along an augmenting path deletes the matching edges on the path, adds the other edges, and raises the matching size by 1."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Weak duality.",
+  "response_answer": "If M is a matching and Q is a vertex cover, then the size of M is at most the size of Q. Equal sizes mean both are optimal.",
+  "self_grade": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "def-c2s3-mst-extreme",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 1.1",
+  "term": "Minimum spanning tree",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Minimum spanning tree: ____.",
+  "blanks": [
+    "A minimum spanning tree of a connected weighted graph is a spanning tree whose total weight is least."
+  ],
+  "statement": "A minimum spanning tree of a connected weighted graph is a spanning tree whose total weight is least.",
+  "choices": [
+    "From the shortest-path section on, every weight is nonnegative. The distance is the least length of a path, or infinite if none exists, and the distance from a vertex to itself is 0.",
+    "A minimum spanning tree of a connected weighted graph is a spanning tree whose total weight is least.",
+    "Kruskal's algorithm sorts edges into nondecreasing order of weight and accepts the next edge exactly when its endpoints lie in different components.",
+    "Dijkstra's algorithm, on a graph or digraph with nonnegative weights, grows a set S by repeatedly adding an outside vertex of smallest tentative distance."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Minimum spanning tree.",
+  "response_answer": "A minimum spanning tree of a connected weighted graph is a spanning tree whose total weight is least.",
+  "self_grade": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "concept-c4s3-integer-proof-hard",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Proposition 19.11",
+  "term": "Integrality steps",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ make each tolerance a ____, so the returned maximum flow is ____.",
+  "blanks": [
+    "integer capacities",
+    "positive integer",
+    "integral"
+  ],
+  "statement": "With integer capacities the tolerance of every augmenting path is a positive integer, so the algorithm stays on integral flows and returns an integral maximum flow.",
+  "choices": [
+    "loop | positive integer | integral",
+    "integer capacities | positive integer | integral",
+    "digraph | matching | cover",
+    "integer capacities | positive integer | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "____ make each tolerance a ____, so the returned maximum flow is ____.",
+  "response_answer": "With integer capacities the tolerance of every augmenting path is a positive integer, so the algorithm stays on integral flows and returns an integral maximum flow.",
+  "self_grade": true
+}

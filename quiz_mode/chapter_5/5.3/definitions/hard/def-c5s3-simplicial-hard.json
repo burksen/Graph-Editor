@@ -1,0 +1,31 @@
+{
+  "id": "def-c5s3-simplicial-hard",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 22.14",
+  "term": "Simplicial vertex",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "simplicial",
+    "neighborhood",
+    "clique"
+  ],
+  "statement": "A vertex is simplicial when its neighborhood is a clique.",
+  "choices": [
+    "loop | neighborhood | clique",
+    "simplicial | neighborhood | chord",
+    "digraph | matching | cover",
+    "simplicial | neighborhood | clique"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "A vertex is simplicial when its neighborhood is a clique.",
+  "self_grade": true
+}

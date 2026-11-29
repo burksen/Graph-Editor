@@ -1,0 +1,32 @@
+{
+  "id": "formula-c4s3-raise-hard",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Lemma 19.4",
+  "term": "Augmentation",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A path of ____ raises the value ____ while ____.",
+  "blanks": [
+    "tolerance z",
+    "by z",
+    "Augmenting"
+  ],
+  "statement": "Augmenting along a path of tolerance z raises the value of the flow by z.",
+  "choices": [
+    "tolerance z | by z | chord",
+    "loop | by z | Augmenting",
+    "digraph | matching | cover",
+    "tolerance z | by z | Augmenting"
+  ],
+  "choice_index": 3,
+  "response_prompt": "A path of ____ raises the value ____ while ____.",
+  "response_answer": "Augmenting along a path of tolerance z raises the value of the flow by z.",
+  "self_grade": true,
+  "definition_id": "def-c4s3-raise-hard"
+}

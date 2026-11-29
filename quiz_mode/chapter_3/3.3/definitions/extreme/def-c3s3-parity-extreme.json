@@ -1,0 +1,30 @@
+{
+  "id": "def-c3s3-parity-extreme",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Remark 16.7",
+  "term": "Tutte parity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Tutte parity: ____.",
+  "blanks": [
+    "For every set S of vertices, o(G - S) minus the size of S and n(G) have the same parity. If n(G) is even and G has no 1-factor, then for some S the difference is at least 2."
+  ],
+  "statement": "For every set S of vertices, o(G - S) minus the size of S and n(G) have the same parity. If n(G) is even and G has no 1-factor, then for some S the difference is at least 2.",
+  "choices": [
+    "A factor of a graph is a spanning subgraph. A k-factor is a spanning k-regular subgraph.",
+    "A 1-factor is a spanning 1-regular subgraph, and a perfect matching is its set of edges. A loop contributes 2 to the degree, so a 1-factor contains no loop.",
+    "An odd component is a component of odd order, and o(H) is the number of odd components of H.",
+    "For every set S of vertices, o(G - S) minus the size of S and n(G) have the same parity. If n(G) is even and G has no 1-factor, then for some S the difference is at least 2."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: Tutte parity.",
+  "response_answer": "For every set S of vertices, o(G - S) minus the size of S and n(G) have the same parity. If n(G) is even and G has no 1-factor, then for some S the difference is at least 2.",
+  "self_grade": true,
+  "formula_id": "formula-c3s3-parity-extreme"
+}

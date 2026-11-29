@@ -1,0 +1,30 @@
+{
+  "id": "concept-c2s1-exists-hard",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Corollary 4.1",
+  "term": "Existence",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ ____ remains.",
+  "blanks": [
+    "spanning",
+    "tree"
+  ],
+  "statement": "Every connected graph has a spanning tree.",
+  "choices": [
+    "spanning | tree",
+    "digraph | matching",
+    "spanning | chord",
+    "loop | tree"
+  ],
+  "choice_index": 0,
+  "response_prompt": "A ____ ____ remains.",
+  "response_answer": "Every connected graph has a spanning tree.",
+  "self_grade": true
+}

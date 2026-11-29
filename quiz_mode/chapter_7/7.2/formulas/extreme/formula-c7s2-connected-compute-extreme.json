@@ -1,0 +1,31 @@
+{
+  "id": "formula-c7s2-connected-compute-extreme",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Definition 27.1",
+  "term": "Necessary connectivity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A bipartite graph with parts of sizes 2 and 3 has no spanning cycle."
+  ],
+  "statement": "A bipartite graph with parts of sizes 2 and 3 has no spanning cycle.",
+  "choices": [
+    "Deleting one vertex of a cycle leaves a path, which is one component.",
+    "For odd n, the complete bipartite graph with parts (n minus 1) over 2 and (n plus 1) over 2 is another non-Hamiltonian example.",
+    "A bipartite graph with parts of sizes 2 and 3 has no spanning cycle.",
+    "Deleting the two vertices a and b of that bipartite example leaves three components."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Necessary connectivity.",
+  "response_answer": "A bipartite graph with parts of sizes 2 and 3 has no spanning cycle.",
+  "self_grade": true,
+  "definition_id": "def-c7s2-connected-extreme",
+  "compute": true
+}

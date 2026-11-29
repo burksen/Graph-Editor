@@ -1,0 +1,30 @@
+{
+  "id": "def-c7s1-missing-medium",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Theorem 26.10",
+  "term": "Missing colors",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "In a ____, ____ is the set of colors that appear on no edge at x.",
+  "blanks": [
+    "partial edge coloring",
+    "M(x)"
+  ],
+  "statement": "In a partial edge coloring, M(x) is the set of colors that appear on no edge at x.",
+  "choices": [
+    "digraph | matching",
+    "loop | M(x)",
+    "partial edge coloring | M(x)",
+    "partial edge coloring | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "In a ____, ____ is the set of colors that appear on no edge at x.",
+  "response_answer": "In a partial edge coloring, M(x) is the set of colors that appear on no edge at x.",
+  "self_grade": true
+}

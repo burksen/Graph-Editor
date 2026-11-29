@@ -1,0 +1,31 @@
+{
+  "id": "concept-odd-cycle-gap-hard",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Remark 1.3.21",
+  "term": "Odd-cycle gap",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Every ____ cycle. Use a ____ hitting set. Gap subtracts from ____.",
+  "blanks": [
+    "odd",
+    "minimum",
+    "e(G)"
+  ],
+  "statement": "The edges left out of a largest bipartite subgraph meet every odd cycle. The minimum number of edges with that property equals e(G) minus the number of edges in that subgraph.",
+  "choices": [
+    "odd | maximum | n",
+    "odd | minimum | e(G)",
+    "closed | minimum | 2e(G)",
+    "even | minimum | e(G)"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Every ____ cycle. Use a ____ hitting set. Gap subtracts from ____.",
+  "response_answer": "The edges left out of a largest bipartite subgraph meet every odd cycle. The minimum number of edges with that property equals e(G) minus the number of edges in that subgraph.",
+  "self_grade": true
+}

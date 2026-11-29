@@ -1,0 +1,31 @@
+{
+  "id": "formula-c7s2-join-path-medium",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Remark 27.15",
+  "term": "Paths and a new vertex",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "For a graph on ____, G has a ____ if and only if the join of G with K1 is Hamiltonian.",
+  "blanks": [
+    "at least 2 vertices",
+    "Hamiltonian path"
+  ],
+  "statement": "For a graph on at least 2 vertices, G has a Hamiltonian path if and only if the join of G with K1 is Hamiltonian.",
+  "choices": [
+    "loop | Hamiltonian path",
+    "digraph | matching",
+    "at least 2 vertices | Hamiltonian path",
+    "at least 2 vertices | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "For a graph on ____, G has a ____ if and only if the join of G with K1 is Hamiltonian.",
+  "response_answer": "For a graph on at least 2 vertices, G has a Hamiltonian path if and only if the join of G with K1 is Hamiltonian.",
+  "self_grade": true,
+  "definition_id": "def-c7s2-join-path-medium"
+}

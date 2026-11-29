@@ -1,0 +1,29 @@
+{
+  "id": "def-c2s1-forest-extreme",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 1.1",
+  "term": "Forest",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Forest: ____.",
+  "blanks": [
+    "A forest is an acyclic graph."
+  ],
+  "statement": "A forest is an acyclic graph.",
+  "choices": [
+    "A forest is an acyclic graph.",
+    "A leaf is a vertex of degree 1.",
+    "A graph with no cycle is acyclic.",
+    "A tree is a connected acyclic graph."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Forest.",
+  "response_answer": "A forest is an acyclic graph.",
+  "self_grade": true
+}

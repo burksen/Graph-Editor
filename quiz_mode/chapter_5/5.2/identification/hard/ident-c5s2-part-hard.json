@@ -1,0 +1,140 @@
+{
+  "id": "ident-c5s2-part-hard",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "identification",
+  "difficulty": "hard",
+  "source": "Example 21.6",
+  "term": "Partite set large",
+  "prompt": "Partite set large.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "p0v0",
+        "x": 0,
+        "y": -106
+      },
+      {
+        "id": "p0v1",
+        "x": 92,
+        "y": 53
+      },
+      {
+        "id": "p0v2",
+        "x": -92,
+        "y": 53
+      },
+      {
+        "id": "p1v0",
+        "x": 420,
+        "y": -94
+      },
+      {
+        "id": "p1v1",
+        "x": 420,
+        "y": 94
+      },
+      {
+        "id": "p2v0",
+        "x": 840,
+        "y": -94
+      },
+      {
+        "id": "p2v1",
+        "x": 840,
+        "y": 94
+      }
+    ],
+    "edges": [
+      {
+        "id": "p0v0-p1v0",
+        "u": "p0v0",
+        "v": "p1v0"
+      },
+      {
+        "id": "p0v0-p1v1",
+        "u": "p0v0",
+        "v": "p1v1"
+      },
+      {
+        "id": "p0v1-p1v0",
+        "u": "p0v1",
+        "v": "p1v0"
+      },
+      {
+        "id": "p0v1-p1v1",
+        "u": "p0v1",
+        "v": "p1v1"
+      },
+      {
+        "id": "p0v2-p1v0",
+        "u": "p0v2",
+        "v": "p1v0"
+      },
+      {
+        "id": "p0v2-p1v1",
+        "u": "p0v2",
+        "v": "p1v1"
+      },
+      {
+        "id": "p0v0-p2v0",
+        "u": "p0v0",
+        "v": "p2v0"
+      },
+      {
+        "id": "p0v0-p2v1",
+        "u": "p0v0",
+        "v": "p2v1"
+      },
+      {
+        "id": "p0v1-p2v0",
+        "u": "p0v1",
+        "v": "p2v0"
+      },
+      {
+        "id": "p0v1-p2v1",
+        "u": "p0v1",
+        "v": "p2v1"
+      },
+      {
+        "id": "p0v2-p2v0",
+        "u": "p0v2",
+        "v": "p2v0"
+      },
+      {
+        "id": "p0v2-p2v1",
+        "u": "p0v2",
+        "v": "p2v1"
+      },
+      {
+        "id": "p1v0-p2v0",
+        "u": "p1v0",
+        "v": "p2v0"
+      },
+      {
+        "id": "p1v0-p2v1",
+        "u": "p1v0",
+        "v": "p2v1"
+      },
+      {
+        "id": "p1v1-p2v0",
+        "u": "p1v1",
+        "v": "p2v0"
+      },
+      {
+        "id": "p1v1-p2v1",
+        "u": "p1v1",
+        "v": "p2v1"
+      }
+    ]
+  },
+  "correct": [
+    "p0v0",
+    "p0v1",
+    "p0v2"
+  ],
+  "count": 3,
+  "found_limit": 1,
+  "reason": "The graph is complete multipartite, so the parts are the maximal independent sets. One part is strictly largest."
+}

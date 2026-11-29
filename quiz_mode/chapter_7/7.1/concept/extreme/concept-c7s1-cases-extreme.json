@@ -1,0 +1,29 @@
+{
+  "id": "concept-c7s1-cases-extreme",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Example 26.9",
+  "term": "The three spoke counts",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Zero spokes leaves the outer and inner 5-cycles. Two spokes force a vertex of degree 3 in the 2-factor. Four spokes also close into two 5-cycles."
+  ],
+  "statement": "Zero spokes leaves the outer and inner 5-cycles. Two spokes force a vertex of degree 3 in the 2-factor. Four spokes also close into two 5-cycles.",
+  "choices": [
+    "Zero spokes leaves the outer and inner 5-cycles. Two spokes force a vertex of degree 3 in the 2-factor. Four spokes also close into two 5-cycles.",
+    "With multiple edges, Delta plus 1 colors need not suffice: the fat triangle F_k needs 3k colors and its maximum degree is 2k.",
+    "A loop has no proper edge coloring, because it meets itself at its vertex. Parallel edges are adjacent in the line graph.",
+    "An Eulerian circuit of G gives a spanning cycle of L(G), by reading the edges in the order of the circuit."
+  ],
+  "choice_index": 0,
+  "response_prompt": "Explain: The three spoke counts.",
+  "response_answer": "Zero spokes leaves the outer and inner 5-cycles. Two spokes force a vertex of degree 3 in the 2-factor. Four spokes also close into two 5-cycles.",
+  "self_grade": true
+}

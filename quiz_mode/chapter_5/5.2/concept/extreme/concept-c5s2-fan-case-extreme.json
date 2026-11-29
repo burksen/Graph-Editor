@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s2-fan-case-extreme",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Pitfall 21.17",
+  "term": "Fan inside the critical subgraph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "When the 4-critical subgraph is at least 3-connected, three paths from a vertex x of that subgraph to a cycle form a K4-subdivision, and x must be one of its vertices."
+  ],
+  "statement": "When the 4-critical subgraph is at least 3-connected, three paths from a vertex x of that subgraph to a cycle form a K4-subdivision, and x must be one of its vertices.",
+  "choices": [
+    "In a complete multipartite graph, moving a vertex from a part of size at least two larger than another part to the smaller part increases the number of edges.",
+    "When the 4-critical subgraph is at least 3-connected, three paths from a vertex x of that subgraph to a cycle form a K4-subdivision, and x must be one of its vertices.",
+    "In an optimal coloring of a k-chromatic graph, every pair of color classes has an edge between them, since otherwise the two classes could be merged.",
+    "If a k-coloring of the Mycielski graph uses color k only at the apex, those original vertices are recolored with the color of their copies, and no triangle contains the apex because its neighborhood is independent."
+  ],
+  "choice_index": 1,
+  "response_prompt": "Explain: Fan inside the critical subgraph.",
+  "response_answer": "When the 4-critical subgraph is at least 3-connected, three paths from a vertex x of that subgraph to a cycle form a K4-subdivision, and x must be one of its vertices.",
+  "self_grade": true
+}

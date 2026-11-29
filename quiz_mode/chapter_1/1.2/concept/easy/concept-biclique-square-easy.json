@@ -1,0 +1,29 @@
+{
+  "id": "concept-biclique-square-easy",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Remark S2.3",
+  "term": "Biclique square",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The quantity k(n-k) is at most ____.",
+  "blanks": [
+    "floor(n^2/4)"
+  ],
+  "statement": "For an integer k, k(n-k) equals (n^2 - (n-2k)^2)/4, and that quantity is at most floor(n^2/4). This is another route to the Mantel bound. The switching computation is used again for Turan's theorem on graphs forbidding K_{r+1}.",
+  "choices": [
+    "n-1",
+    "floor(n^2/4)",
+    "k",
+    "2e(G)"
+  ],
+  "choice_index": 1,
+  "response_prompt": "The quantity k(n-k) is at most ____.",
+  "response_answer": "For an integer k, k(n-k) equals (n^2 - (n-2k)^2)/4, and that quantity is at most floor(n^2/4). This is another route to the Mantel bound. The switching computation is used again for Turan's theorem on graphs forbidding K_{r+1}.",
+  "self_grade": true
+}

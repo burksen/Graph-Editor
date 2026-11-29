@@ -1,0 +1,30 @@
+{
+  "id": "concept-c7s1-shift-medium",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Lemma 26.11",
+  "term": "The shift",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Uncoloring the fan edges and ____ one step toward the uncolored edge ____.",
+  "blanks": [
+    "shifting each color",
+    "keeps the coloring proper"
+  ],
+  "statement": "Uncoloring the fan edges and shifting each color one step toward the uncolored edge keeps the coloring proper.",
+  "choices": [
+    "digraph | matching",
+    "shifting each color | chord",
+    "shifting each color | keeps the coloring proper",
+    "loop | keeps the coloring proper"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Uncoloring the fan edges and ____ one step toward the uncolored edge ____.",
+  "response_answer": "Uncoloring the fan edges and shifting each color one step toward the uncolored edge keeps the coloring proper.",
+  "self_grade": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "def-c4s1-separating-easy",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 17.1",
+  "term": "Separating set",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____, or vertex cut, is a set of vertices whose deletion leaves more than one component.",
+  "blanks": [
+    "separating set"
+  ],
+  "statement": "A separating set, or vertex cut, is a set of vertices whose deletion leaves more than one component.",
+  "choices": [
+    "loop",
+    "separating set",
+    "digraph",
+    "chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A ____, or vertex cut, is a set of vertices whose deletion leaves more than one component.",
+  "response_answer": "A separating set, or vertex cut, is a set of vertices whose deletion leaves more than one component.",
+  "self_grade": true
+}

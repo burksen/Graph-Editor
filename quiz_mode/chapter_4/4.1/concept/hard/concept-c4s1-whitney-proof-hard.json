@@ -1,0 +1,31 @@
+{
+  "id": "concept-c4s1-whitney-proof-hard",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Remark 17.17",
+  "term": "Whitney cases",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ graphs suffice: ____ shores give at least n - 1 edges, and a nonadjacent pair gives a ____.",
+  "blanks": [
+    "loopless",
+    "fully joined",
+    "separating set"
+  ],
+  "statement": "Whitney's inequality needs only a loopless graph: fully joined shores give a cut of at least n - 1 edges, and a nonadjacent pair across the cut yields a separating set no larger than the cut.",
+  "choices": [
+    "loopless | fully joined | chord",
+    "loopless | fully joined | separating set",
+    "digraph | matching | cover",
+    "loop | fully joined | separating set"
+  ],
+  "choice_index": 1,
+  "response_prompt": "____ graphs suffice: ____ shores give at least n - 1 edges, and a nonadjacent pair gives a ____.",
+  "response_answer": "Whitney's inequality needs only a loopless graph: fully joined shores give a cut of at least n - 1 edges, and a nonadjacent pair across the cut yields a separating set no larger than the cut.",
+  "self_grade": true
+}

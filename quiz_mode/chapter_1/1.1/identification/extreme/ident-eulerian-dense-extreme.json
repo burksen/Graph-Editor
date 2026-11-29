@@ -1,0 +1,149 @@
+{
+  "id": "ident-eulerian-dense-extreme",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "identification",
+  "difficulty": "extreme",
+  "source": "Theorem 8.5",
+  "term": "Eulerian circuit",
+  "prompt": ".",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "o",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "a1",
+        "x": 130,
+        "y": 0
+      },
+      {
+        "id": "a2",
+        "x": 99,
+        "y": 84
+      },
+      {
+        "id": "b1",
+        "x": -54,
+        "y": 118
+      },
+      {
+        "id": "b2",
+        "x": -118,
+        "y": 56
+      },
+      {
+        "id": "c1",
+        "x": -85,
+        "y": -98
+      },
+      {
+        "id": "c2",
+        "x": -2,
+        "y": -130
+      },
+      {
+        "id": "z0",
+        "x": -280,
+        "y": 260
+      },
+      {
+        "id": "z1",
+        "x": -200,
+        "y": 260
+      },
+      {
+        "id": "z2",
+        "x": -120,
+        "y": 260
+      },
+      {
+        "id": "z3",
+        "x": -40,
+        "y": 260
+      },
+      {
+        "id": "z4",
+        "x": 40,
+        "y": 260
+      },
+      {
+        "id": "z5",
+        "x": 120,
+        "y": 260
+      },
+      {
+        "id": "z6",
+        "x": 200,
+        "y": 260
+      },
+      {
+        "id": "z7",
+        "x": 280,
+        "y": 260
+      }
+    ],
+    "edges": [
+      {
+        "id": "oa1",
+        "u": "o",
+        "v": "a1"
+      },
+      {
+        "id": "oa2",
+        "u": "o",
+        "v": "a2"
+      },
+      {
+        "id": "a12",
+        "u": "a1",
+        "v": "a2"
+      },
+      {
+        "id": "ob1",
+        "u": "o",
+        "v": "b1"
+      },
+      {
+        "id": "ob2",
+        "u": "o",
+        "v": "b2"
+      },
+      {
+        "id": "b12",
+        "u": "b1",
+        "v": "b2"
+      },
+      {
+        "id": "oc1",
+        "u": "o",
+        "v": "c1"
+      },
+      {
+        "id": "oc2",
+        "u": "o",
+        "v": "c2"
+      },
+      {
+        "id": "c12",
+        "u": "c1",
+        "v": "c2"
+      }
+    ]
+  },
+  "correct": [
+    "a1",
+    "a2",
+    "b1",
+    "b2",
+    "c1",
+    "c2",
+    "o"
+  ],
+  "count": 7,
+  "found_limit": 1,
+  "reason": "Three triangles share a vertex of degree 6. Every degree is even. The circuit misses the isolated vertices."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "formula-c5s2-edges-medium",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Proposition 21.4",
+  "term": "Edges in a k-chromatic graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Every ____ graph has at least ____ edges, with equality for Kk plus isolated vertices.",
+  "blanks": [
+    "k-chromatic",
+    "k(k - 1)/2"
+  ],
+  "statement": "Every k-chromatic graph has at least k(k - 1)/2 edges, with equality for Kk plus isolated vertices.",
+  "choices": [
+    "k-chromatic | chord",
+    "digraph | matching",
+    "k-chromatic | k(k - 1)/2",
+    "loop | k(k - 1)/2"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Every ____ graph has at least ____ edges, with equality for Kk plus isolated vertices.",
+  "response_answer": "Every k-chromatic graph has at least k(k - 1)/2 edges, with equality for Kk plus isolated vertices.",
+  "self_grade": true,
+  "definition_id": "def-c5s2-edges-medium"
+}

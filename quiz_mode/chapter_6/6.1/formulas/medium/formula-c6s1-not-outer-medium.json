@@ -1,0 +1,31 @@
+{
+  "id": "formula-c6s1-not-outer-medium",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Proposition 23.14",
+  "term": "Planar but not outerplanar",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ and K2,3 are planar, and ____.",
+  "blanks": [
+    "K4",
+    "neither is outerplanar"
+  ],
+  "statement": "K4 and K2,3 are planar, and neither is outerplanar.",
+  "choices": [
+    "digraph | matching",
+    "loop | neither is outerplanar",
+    "K4 | chord",
+    "K4 | neither is outerplanar"
+  ],
+  "choice_index": 3,
+  "response_prompt": "____ and K2,3 are planar, and ____.",
+  "response_answer": "K4 and K2,3 are planar, and neither is outerplanar.",
+  "self_grade": true,
+  "definition_id": "def-c6s1-not-outer-medium"
+}

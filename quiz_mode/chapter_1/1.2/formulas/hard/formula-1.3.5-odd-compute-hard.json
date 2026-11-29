@@ -1,0 +1,33 @@
+{
+  "id": "formula-1.3.5-odd-compute-hard",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Corollary 1.3.5",
+  "term": "Odd-degree count",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____-regular graph ____ have ____ vertices.",
+  "blanks": [
+    "3",
+    "cannot",
+    "5"
+  ],
+  "statement": "A 3-regular graph cannot have 5 vertices.",
+  "choices": [
+    "3 | cannot | 6",
+    "3 | cannot | 5",
+    "2 | cannot | 5",
+    "3 | can | 6"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A ____-regular graph ____ have ____ vertices.",
+  "response_answer": "A 3-regular graph cannot have 5 vertices.",
+  "self_grade": true,
+  "definition_id": "def-1.3.5-odd-hard",
+  "compute": true
+}

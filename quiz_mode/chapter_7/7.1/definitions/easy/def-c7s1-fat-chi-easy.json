@@ -1,0 +1,30 @@
+{
+  "id": "def-c7s1-fat-chi-easy",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Example 26.3",
+  "term": "Chromatic index of a fat triangle",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "F_k has chromatic index ____, maximum degree 2k and multiplicity k, so the index equals 3 Delta over 2 and also Delta plus mu.",
+  "blanks": [
+    "3k"
+  ],
+  "statement": "F_k has chromatic index 3k, maximum degree 2k and multiplicity k, so the index equals 3 Delta over 2 and also Delta plus mu.",
+  "choices": [
+    "loop",
+    "3k",
+    "digraph",
+    "chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "F_k has chromatic index ____, maximum degree 2k and multiplicity k, so the index equals 3 Delta over 2 and also Delta plus mu.",
+  "response_answer": "F_k has chromatic index 3k, maximum degree 2k and multiplicity k, so the index equals 3 Delta over 2 and also Delta plus mu.",
+  "self_grade": true,
+  "formula_id": "formula-c7s1-fat-chi-easy"
+}

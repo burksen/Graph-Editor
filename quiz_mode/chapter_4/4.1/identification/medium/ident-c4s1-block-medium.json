@@ -1,0 +1,75 @@
+{
+  "id": "ident-c4s1-block-medium",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Example 17.28",
+  "term": "Block vertex",
+  "prompt": "Find the vertices that lie in a block on at least three vertices.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 120,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 60,
+        "y": 110
+      },
+      {
+        "id": "d",
+        "x": 220,
+        "y": 0
+      },
+      {
+        "id": "e",
+        "x": 300,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "a-c",
+        "u": "c",
+        "v": "a"
+      },
+      {
+        "id": "c-d",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "d-e",
+        "u": "d",
+        "v": "e"
+      }
+    ]
+  },
+  "correct": [
+    "a",
+    "b",
+    "c"
+  ],
+  "count": 3,
+  "found_limit": 1,
+  "reason": "A longer tail does not add another large block."
+}

@@ -1,0 +1,30 @@
+{
+  "id": "concept-edge-used-once-medium",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Remark 6.2",
+  "term": "Edge used once",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Deleting that single use leaves a walk between the endpoints. Lemma ____ turns it into a path, and the edge completes a ____.",
+  "blanks": [
+    "3.1",
+    "cycle"
+  ],
+  "statement": "If an edge appears exactly once in a closed walk, the walk contains a cycle through that edge: delete that use, apply Lemma 3.1 to the remaining walk between its endpoints, and put the edge back. A closed even walk need not contain a cycle.",
+  "choices": [
+    "6.4 | bipartition",
+    "5.3 | cut-vertex",
+    "3.1 | cycle",
+    "6.1 | component"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Deleting that single use leaves a walk between the endpoints. Lemma ____ turns it into a path, and the edge completes a ____.",
+  "response_answer": "If an edge appears exactly once in a closed walk, the walk contains a cycle through that edge: delete that use, apply Lemma 3.1 to the remaining walk between its endpoints, and put the edge back. A closed even walk need not contain a cycle.",
+  "self_grade": true
+}

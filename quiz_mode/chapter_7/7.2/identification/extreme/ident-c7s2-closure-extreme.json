@@ -1,0 +1,144 @@
+{
+  "id": "ident-c7s2-closure-extreme",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "identification",
+  "difficulty": "extreme",
+  "source": "Definition 27.8",
+  "term": "Closure edge",
+  "prompt": ".",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "k0",
+        "x": 0,
+        "y": -200
+      },
+      {
+        "id": "k1",
+        "x": 173,
+        "y": -100
+      },
+      {
+        "id": "k2",
+        "x": 173,
+        "y": 100
+      },
+      {
+        "id": "k3",
+        "x": 0,
+        "y": 200
+      },
+      {
+        "id": "k4",
+        "x": -173,
+        "y": 100
+      },
+      {
+        "id": "k5",
+        "x": -173,
+        "y": -100
+      }
+    ],
+    "edges": [
+      {
+        "id": "k0-k1",
+        "u": "k0",
+        "v": "k1"
+      },
+      {
+        "id": "k0-k2",
+        "u": "k0",
+        "v": "k2"
+      },
+      {
+        "id": "k0-k3",
+        "u": "k0",
+        "v": "k3"
+      },
+      {
+        "id": "k0-k4",
+        "u": "k0",
+        "v": "k4"
+      },
+      {
+        "id": "k0-k5",
+        "u": "k0",
+        "v": "k5"
+      },
+      {
+        "id": "k1-k2",
+        "u": "k1",
+        "v": "k2"
+      },
+      {
+        "id": "k1-k3",
+        "u": "k1",
+        "v": "k3"
+      },
+      {
+        "id": "k1-k4",
+        "u": "k1",
+        "v": "k4"
+      },
+      {
+        "id": "k1-k5",
+        "u": "k1",
+        "v": "k5"
+      },
+      {
+        "id": "k2-k3",
+        "u": "k2",
+        "v": "k3"
+      },
+      {
+        "id": "k2-k4",
+        "u": "k2",
+        "v": "k4"
+      },
+      {
+        "id": "k2-k5",
+        "u": "k2",
+        "v": "k5"
+      },
+      {
+        "id": "k3-k4",
+        "u": "k3",
+        "v": "k4"
+      },
+      {
+        "id": "k3-k5",
+        "u": "k3",
+        "v": "k5"
+      },
+      {
+        "id": "k4-k5",
+        "u": "k4",
+        "v": "k5"
+      }
+    ]
+  },
+  "correct": [
+    "k0-k1"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "The built edges are the graph before the closure. The remaining edges are exactly the ones the degree-sum rule adds.",
+  "built": [
+    "k0-k2",
+    "k0-k3",
+    "k0-k4",
+    "k0-k5",
+    "k1-k2",
+    "k1-k3",
+    "k1-k4",
+    "k1-k5",
+    "k2-k3",
+    "k2-k4",
+    "k2-k5",
+    "k3-k4",
+    "k3-k5",
+    "k4-k5"
+  ]
+}

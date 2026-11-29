@@ -1,0 +1,29 @@
+{
+  "id": "def-c4s1-edge-cut-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 17.14",
+  "term": "Edge cut",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Edge cut: ____.",
+  "blanks": [
+    "An edge cut is the bracket of S and the complement of S, where S is a nonempty set of vertices and S is not the entire vertex set."
+  ],
+  "statement": "An edge cut is the bracket of S and the complement of S, where S is a nonempty set of vertices and S is not the entire vertex set.",
+  "choices": [
+    "A separating set, or vertex cut, is a set of vertices whose deletion leaves more than one component.",
+    "For a set S of vertices, G - S is the subgraph induced by the vertices that remain, and a cut-vertex is a vertex whose deletion increases the number of components.",
+    "An edge cut is the bracket of S and the complement of S, where S is a nonempty set of vertices and S is not the entire vertex set.",
+    "The connectivity kappa(G) is the minimum size of a vertex set S such that G - S is disconnected or has only one vertex, and G is k-connected when that number is at least k."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Edge cut.",
+  "response_answer": "An edge cut is the bracket of S and the complement of S, where S is a nonempty set of vertices and S is not the entire vertex set.",
+  "self_grade": true
+}

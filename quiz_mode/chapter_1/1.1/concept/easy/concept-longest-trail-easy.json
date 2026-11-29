@@ -1,0 +1,29 @@
+{
+  "id": "concept-longest-trail-easy",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Theorem 8.5",
+  "term": "Longest trail",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "In the second proof, a longest trail in a connected even graph includes every ____.",
+  "blanks": [
+    "edge"
+  ],
+  "statement": "In the second proof of Theorem 8.5 a longest trail is closed by Lemma 10.1. If it omitted an edge, a shortest path from that edge to the trail would end on an unused edge incident to the trail, and extending the closed trail along that edge would be longer.",
+  "choices": [
+    "added pairing edge",
+    "odd cycle",
+    "edge",
+    "vertex of a second component"
+  ],
+  "choice_index": 2,
+  "response_prompt": "In the second proof, a longest trail in a connected even graph includes every ____.",
+  "response_answer": "In the second proof of Theorem 8.5 a longest trail is closed by Lemma 10.1. If it omitted an edge, a shortest path from that edge to the trail would end on an unused edge incident to the trail, and extending the closed trail along that edge would be longer.",
+  "self_grade": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "concept-c4s2-key-lemma-extreme",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Remark 18.23",
+  "term": "Key Lemma",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Key Lemma: ____.",
+  "blanks": [
+    "Edge-disjoint x,y-paths correspond to internally disjoint paths in the line graph after a source and a sink are added, and the Key Lemma turns a walk there into an x,y-path."
+  ],
+  "statement": "Edge-disjoint x,y-paths correspond to internally disjoint paths in the line graph after a source and a sink are added, and the Key Lemma turns a walk there into an x,y-path.",
+  "choices": [
+    "For a graph on at least 3 vertices, being 2-connected, having two internally disjoint paths between every pair, having a cycle through every pair of vertices, and having a cycle through every pair of edges are equivalent.",
+    "Edge-disjoint x,y-paths correspond to internally disjoint paths in the line graph after a source and a sink are added, and the Key Lemma turns a walk there into an x,y-path.",
+    "If the new vertex lies in a separating set, the rest of that set separates the old graph, and if the new vertex keeps a neighbor outside the set, the set has at least k vertices.",
+    "A graph on at least 3 vertices is 2-connected exactly when every two vertices are joined by two internally disjoint paths."
+  ],
+  "choice_index": 1,
+  "response_prompt": "Explain: Key Lemma.",
+  "response_answer": "Edge-disjoint x,y-paths correspond to internally disjoint paths in the line graph after a source and a sink are added, and the Key Lemma turns a walk there into an x,y-path.",
+  "self_grade": true
+}

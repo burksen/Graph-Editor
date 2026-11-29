@@ -1,0 +1,103 @@
+{
+  "id": "ident-c2s2-span-medium",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Proposition 3.4",
+  "term": "Bridge of a tree",
+  "prompt": "Find an edge in every spanning tree.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "c0",
+        "x": 0,
+        "y": -140
+      },
+      {
+        "id": "c1",
+        "x": 109,
+        "y": -87
+      },
+      {
+        "id": "c2",
+        "x": 136,
+        "y": 31
+      },
+      {
+        "id": "c3",
+        "x": 61,
+        "y": 126
+      },
+      {
+        "id": "c4",
+        "x": -61,
+        "y": 126
+      },
+      {
+        "id": "c5",
+        "x": -136,
+        "y": 31
+      },
+      {
+        "id": "c6",
+        "x": -109,
+        "y": -87
+      },
+      {
+        "id": "p",
+        "x": 360,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "c0-c1",
+        "u": "c0",
+        "v": "c1"
+      },
+      {
+        "id": "c1-c2",
+        "u": "c1",
+        "v": "c2"
+      },
+      {
+        "id": "c2-c3",
+        "u": "c2",
+        "v": "c3"
+      },
+      {
+        "id": "c3-c4",
+        "u": "c3",
+        "v": "c4"
+      },
+      {
+        "id": "c4-c5",
+        "u": "c4",
+        "v": "c5"
+      },
+      {
+        "id": "c5-c6",
+        "u": "c5",
+        "v": "c6"
+      },
+      {
+        "id": "c0-c6",
+        "u": "c6",
+        "v": "c0"
+      },
+      {
+        "id": "pendant",
+        "u": "c0",
+        "v": "p"
+      }
+    ]
+  },
+  "correct": [
+    "pendant"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "A pendant edge lies in every spanning tree. Every cycle edge is avoided by some spanning tree."
+}

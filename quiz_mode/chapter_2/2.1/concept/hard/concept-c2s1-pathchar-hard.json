@@ -1,0 +1,31 @@
+{
+  "id": "concept-c2s1-pathchar-hard",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Example 1.2",
+  "term": "Path trees",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A tree is a ____ exactly when the maximum degree is at most ____.",
+  "blanks": [
+    "path",
+    "2"
+  ],
+  "statement": "A tree is a path if and only if its maximum degree is at most 2.",
+  "choices": [
+    "loop | 2",
+    "digraph | matching",
+    "path | 2",
+    "path | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A tree is a ____ exactly when the maximum degree is at most ____.",
+  "response_answer": "A tree is a path if and only if its maximum degree is at most 2.",
+  "self_grade": true,
+  "cited": "West's printed bound of maximum degree equal to 2 fails for the one-vertex and two-vertex paths."
+}

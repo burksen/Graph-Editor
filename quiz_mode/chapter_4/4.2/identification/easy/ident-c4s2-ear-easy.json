@@ -1,0 +1,74 @@
+{
+  "id": "ident-c4s2-ear-easy",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Definition 18.6",
+  "term": "Ear edge",
+  "prompt": "Identify the edges of the next ear. Marked edges are already built.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 140,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 70,
+        "y": 120
+      },
+      {
+        "id": "d",
+        "x": 220,
+        "y": 120
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "a-c",
+        "u": "c",
+        "v": "a"
+      },
+      {
+        "id": "a-d",
+        "u": "a",
+        "v": "d"
+      },
+      {
+        "id": "c-d",
+        "u": "d",
+        "v": "c"
+      }
+    ]
+  },
+  "correct": [
+    "a-d",
+    "c-d"
+  ],
+  "count": 2,
+  "found_limit": 1,
+  "reason": "The two new edges are the unique ear off the built triangle.",
+  "built": [
+    "a-b",
+    "b-c",
+    "a-c"
+  ]
+}

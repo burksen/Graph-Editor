@@ -1,0 +1,30 @@
+{
+  "id": "formula-c5s1-welsh-extreme",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Proposition 20.12",
+  "term": "Welsh-Powell bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "If the degrees are d1 at least d2 and so on down to dn, then the chromatic number is at most 1 plus the maximum of min{di, i - 1}."
+  ],
+  "statement": "If the degrees are d1 at least d2 and so on down to dn, then the chromatic number is at most 1 plus the maximum of min{di, i - 1}.",
+  "choices": [
+    "The 5-cycle and the Petersen graph both have chromatic number 3.",
+    "If the degrees are d1 at least d2 and so on down to dn, then the chromatic number is at most 1 plus the maximum of min{di, i - 1}.",
+    "For every graph with at least one vertex, the chromatic number is at least the clique number and at least n(G) divided by the independence number.",
+    "K1 is the only 1-critical graph, and K2 is the only 2-critical graph."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the result: Welsh-Powell bound.",
+  "response_answer": "If the degrees are d1 at least d2 and so on down to dn, then the chromatic number is at most 1 plus the maximum of min{di, i - 1}.",
+  "self_grade": true,
+  "definition_id": "def-c5s1-welsh-extreme"
+}

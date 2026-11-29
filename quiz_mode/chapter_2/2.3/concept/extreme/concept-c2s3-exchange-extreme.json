@@ -1,0 +1,29 @@
+{
+  "id": "concept-c2s3-exchange-extreme",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 1.4",
+  "term": "Kruskal exchange",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Kruskal exchange: ____.",
+  "blanks": [
+    "If the next accepted edge is missing from a minimum spanning tree, some other edge on the new cycle can replace it without raising the weight."
+  ],
+  "statement": "If the next accepted edge is missing from a minimum spanning tree, some other edge on the new cycle can replace it without raising the weight.",
+  "choices": [
+    "Breaking weight ties differently may return a different tree, and that tree is also a minimum spanning tree.",
+    "If the next accepted edge is missing from a minimum spanning tree, some other edge on the new cycle can replace it without raising the weight.",
+    "If P is a shortest u, z-path and v lies on P, then the u, v-portion of P is a shortest u, v-path.",
+    "Each graph built by Kruskal's algorithm is a forest, because an accepted edge joins two different components and closes no cycle."
+  ],
+  "choice_index": 1,
+  "response_prompt": "Explain: Kruskal exchange.",
+  "response_answer": "If the next accepted edge is missing from a minimum spanning tree, some other edge on the new cycle can replace it without raising the weight.",
+  "self_grade": true
+}

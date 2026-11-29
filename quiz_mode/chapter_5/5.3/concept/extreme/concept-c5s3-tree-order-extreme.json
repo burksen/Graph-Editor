@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s3-tree-order-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Example 22.16",
+  "term": "Leaves of a tree",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Deleting leaves one at a time is a simplicial elimination ordering of a tree."
+  ],
+  "statement": "Deleting leaves one at a time is a simplicial elimination ordering of a tree.",
+  "choices": [
+    "A polynomial is determined by its values at infinitely many integers, so the chromatic polynomial is well defined.",
+    "Two proper colorings that use different names for the same partition are counted as distinct values of chi(G; k).",
+    "Deleting leaves one at a time is a simplicial elimination ordering of a tree.",
+    "The chromatic number is the least k for which chi(G; k) is positive."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Leaves of a tree.",
+  "response_answer": "Deleting leaves one at a time is a simplicial elimination ordering of a tree.",
+  "self_grade": true
+}

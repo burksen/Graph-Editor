@@ -1,0 +1,30 @@
+{
+  "id": "def-c6s1-polyhedra-extreme",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Proposition 23.22",
+  "term": "Five regular polyhedra",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "If k and l are at least 3, then (k minus 2) times (l minus 2) is less than 4, and the only solutions are (3, 3), (3, 4), (4, 3), (3, 5) and (5, 3)."
+  ],
+  "statement": "If k and l are at least 3, then (k minus 2) times (l minus 2) is less than 4, and the only solutions are (3, 3), (3, 4), (4, 3), (3, 5) and (5, 3).",
+  "choices": [
+    "A drawing assigns distinct points to the vertices and a polygonal curve to each edge.",
+    "A crossing is a point common to two edges that is not a common endpoint.",
+    "If k and l are at least 3, then (k minus 2) times (l minus 2) is less than 4, and the only solutions are (3, 3), (3, 4), (4, 3), (3, 5) and (5, 3).",
+    "A curve is the image of a continuous map from the unit interval into the plane. A polygonal curve is made of finitely many line segments."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Five regular polyhedra.",
+  "response_answer": "If k and l are at least 3, then (k minus 2) times (l minus 2) is less than 4, and the only solutions are (3, 3), (3, 4), (4, 3), (3, 5) and (5, 3).",
+  "self_grade": true,
+  "formula_id": "formula-c6s1-polyhedra-extreme"
+}

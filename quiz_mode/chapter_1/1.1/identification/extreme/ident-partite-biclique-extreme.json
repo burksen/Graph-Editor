@@ -1,0 +1,127 @@
+{
+  "id": "ident-partite-biclique-extreme",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "identification",
+  "difficulty": "extreme",
+  "source": "Definition 6.3",
+  "term": "Partite set",
+  "prompt": ".",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 140,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 99,
+        "y": 99
+      },
+      {
+        "id": "c",
+        "x": 0,
+        "y": 140
+      },
+      {
+        "id": "d",
+        "x": -99,
+        "y": 99
+      },
+      {
+        "id": "e",
+        "x": -140,
+        "y": 0
+      },
+      {
+        "id": "f",
+        "x": -99,
+        "y": -99
+      },
+      {
+        "id": "g",
+        "x": 0,
+        "y": -140
+      },
+      {
+        "id": "h",
+        "x": 99,
+        "y": -99
+      }
+    ],
+    "edges": [
+      {
+        "id": "ac",
+        "u": "a",
+        "v": "c"
+      },
+      {
+        "id": "ad",
+        "u": "a",
+        "v": "d"
+      },
+      {
+        "id": "ae",
+        "u": "a",
+        "v": "e"
+      },
+      {
+        "id": "af",
+        "u": "a",
+        "v": "f"
+      },
+      {
+        "id": "ag",
+        "u": "a",
+        "v": "g"
+      },
+      {
+        "id": "ah",
+        "u": "a",
+        "v": "h"
+      },
+      {
+        "id": "bc",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "bd",
+        "u": "b",
+        "v": "d"
+      },
+      {
+        "id": "be",
+        "u": "b",
+        "v": "e"
+      },
+      {
+        "id": "bf",
+        "u": "b",
+        "v": "f"
+      },
+      {
+        "id": "bg",
+        "u": "b",
+        "v": "g"
+      },
+      {
+        "id": "bh",
+        "u": "b",
+        "v": "h"
+      }
+    ]
+  },
+  "correct": [
+    "a",
+    "b"
+  ],
+  "count": 2,
+  "found_limit": 1,
+  "reason": "The marked vertex a and the vertex b form one part of K_{2,6}. The other six vertices form the other part.",
+  "marked": [
+    "a"
+  ]
+}

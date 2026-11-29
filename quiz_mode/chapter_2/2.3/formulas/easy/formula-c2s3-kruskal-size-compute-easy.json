@@ -1,0 +1,31 @@
+{
+  "id": "formula-c2s3-kruskal-size-compute-easy",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Theorem 1.4",
+  "term": "Kruskal size",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "On 6 vertices, Kruskal's algorithm returns a tree with ____ edges.",
+  "blanks": [
+    "5"
+  ],
+  "statement": "On 6 vertices, Kruskal's algorithm returns a tree with 5 edges.",
+  "choices": [
+    "digraph",
+    "5",
+    "chord",
+    "loop"
+  ],
+  "choice_index": 1,
+  "response_prompt": "On 6 vertices, Kruskal's algorithm returns a tree with ____ edges.",
+  "response_answer": "On 6 vertices, Kruskal's algorithm returns a tree with 5 edges.",
+  "self_grade": true,
+  "definition_id": "def-c2s3-kruskal-size-easy",
+  "compute": true
+}

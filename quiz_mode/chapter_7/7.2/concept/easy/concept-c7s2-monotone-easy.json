@@ -1,0 +1,29 @@
+{
+  "id": "concept-c7s2-monotone-easy",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Pitfall 27.14",
+  "term": "The monotone reading",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The sequence 2, 2, 2, 2, 2 fails Chvátal's condition, but its only realization is ____, which is Hamiltonian. The proved reading is monotone: a sequence satisfies the condition exactly when every graph with a larger sorted degree sequence is Hamiltonian.",
+  "blanks": [
+    "the 5-cycle"
+  ],
+  "statement": "The sequence 2, 2, 2, 2, 2 fails Chvátal's condition, but its only realization is the 5-cycle, which is Hamiltonian. The proved reading is monotone: a sequence satisfies the condition exactly when every graph with a larger sorted degree sequence is Hamiltonian.",
+  "choices": [
+    "digraph",
+    "loop",
+    "the 5-cycle",
+    "chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "The sequence 2, 2, 2, 2, 2 fails Chvátal's condition, but its only realization is ____, which is Hamiltonian. The proved reading is monotone: a sequence satisfies the condition exactly when every graph with a larger sorted degree sequence is Hamiltonian.",
+  "response_answer": "The sequence 2, 2, 2, 2, 2 fails Chvátal's condition, but its only realization is the 5-cycle, which is Hamiltonian. The proved reading is monotone: a sequence satisfies the condition exactly when every graph with a larger sorted degree sequence is Hamiltonian.",
+  "self_grade": true
+}

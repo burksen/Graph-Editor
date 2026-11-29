@@ -1,0 +1,30 @@
+{
+  "id": "formula-c7s2-dirac-easy",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Theorem 27.6",
+  "term": "Dirac's theorem",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A simple graph on at least 3 vertices with minimum degree at least ____ is Hamiltonian.",
+  "blanks": [
+    "n over 2"
+  ],
+  "statement": "A simple graph on at least 3 vertices with minimum degree at least n over 2 is Hamiltonian.",
+  "choices": [
+    "digraph",
+    "chord",
+    "n over 2",
+    "loop"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A simple graph on at least 3 vertices with minimum degree at least ____ is Hamiltonian.",
+  "response_answer": "A simple graph on at least 3 vertices with minimum degree at least n over 2 is Hamiltonian.",
+  "self_grade": true,
+  "definition_id": "def-c7s2-dirac-easy"
+}

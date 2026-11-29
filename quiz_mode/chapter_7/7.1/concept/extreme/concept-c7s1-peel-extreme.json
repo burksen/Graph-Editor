@@ -1,0 +1,29 @@
+{
+  "id": "concept-c7s1-peel-extreme",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Algorithm 26.2",
+  "term": "Peeling 1-factors",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A regular bipartite graph has a perfect matching, and deleting it leaves a regular graph of degree one less. Repeating peels a 1-factorization."
+  ],
+  "statement": "A regular bipartite graph has a perfect matching, and deleting it leaves a regular graph of degree one less. Repeating peels a 1-factorization.",
+  "choices": [
+    "A regular bipartite graph has a perfect matching, and deleting it leaves a regular graph of degree one less. Repeating peels a 1-factorization.",
+    "A loop has no proper edge coloring, because it meets itself at its vertex. Parallel edges are adjacent in the line graph.",
+    "An Eulerian circuit of G gives a spanning cycle of L(G), by reading the edges in the order of the circuit.",
+    "With multiple edges, Delta plus 1 colors need not suffice: the fat triangle F_k needs 3k colors and its maximum degree is 2k."
+  ],
+  "choice_index": 0,
+  "response_prompt": "Explain: Peeling 1-factors.",
+  "response_answer": "A regular bipartite graph has a perfect matching, and deleting it leaves a regular graph of degree one less. Repeating peels a 1-factorization.",
+  "self_grade": true
+}

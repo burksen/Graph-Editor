@@ -1,0 +1,29 @@
+{
+  "id": "concept-odd-closed-walk-easy",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Lemma 6.1",
+  "term": "Odd closed walk",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Every closed odd walk contains an odd ____.",
+  "blanks": [
+    "cycle"
+  ],
+  "statement": "Every closed odd walk contains an odd cycle. If a vertex repeats, the walk splits into two closed walks whose lengths sum to an odd number, so exactly one piece is odd and shorter.",
+  "choices": [
+    "repeated edge",
+    "cycle",
+    "cut-edge",
+    "bipartition"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Every closed odd walk contains an odd ____.",
+  "response_answer": "Every closed odd walk contains an odd cycle. If a vertex repeats, the walk splits into two closed walks whose lengths sum to an odd number, so exactly one piece is odd and shorter.",
+  "self_grade": true
+}

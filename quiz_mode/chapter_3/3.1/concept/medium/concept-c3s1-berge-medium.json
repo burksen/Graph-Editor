@@ -1,0 +1,30 @@
+{
+  "id": "concept-c3s1-berge-medium",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Theorem 13.14",
+  "term": "Berge",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A matching is ____ if and only if the graph has no ____ path for it.",
+  "blanks": [
+    "maximum",
+    "augmenting"
+  ],
+  "statement": "A matching is maximum if and only if the graph has no augmenting path for it.",
+  "choices": [
+    "maximum | chord",
+    "digraph | matching",
+    "maximum | augmenting",
+    "loop | augmenting"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A matching is ____ if and only if the graph has no ____ path for it.",
+  "response_answer": "A matching is maximum if and only if the graph has no augmenting path for it.",
+  "self_grade": true
+}

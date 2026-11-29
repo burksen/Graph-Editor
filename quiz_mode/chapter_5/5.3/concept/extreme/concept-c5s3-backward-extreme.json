@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s3-backward-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Example 22.10",
+  "term": "Reading the recurrence backward",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The deletion-contraction recurrence rearranges to the count for G - e as the sum of the counts for G and for the contraction, and iteration ends at edgeless graphs."
+  ],
+  "statement": "The deletion-contraction recurrence rearranges to the count for G - e as the sum of the counts for G and for the contraction, and iteration ends at edgeless graphs.",
+  "choices": [
+    "The chromatic number is the least k for which chi(G; k) is positive.",
+    "The deletion-contraction recurrence rearranges to the count for G - e as the sum of the counts for G and for the contraction, and iteration ends at edgeless graphs.",
+    "Two proper colorings that use different names for the same partition are counted as distinct values of chi(G; k).",
+    "A polynomial is determined by its values at infinitely many integers, so the chromatic polynomial is well defined."
+  ],
+  "choice_index": 1,
+  "response_prompt": "Explain: Reading the recurrence backward.",
+  "response_answer": "The deletion-contraction recurrence rearranges to the count for G - e as the sum of the counts for G and for the contraction, and iteration ends at edgeless graphs.",
+  "self_grade": true
+}

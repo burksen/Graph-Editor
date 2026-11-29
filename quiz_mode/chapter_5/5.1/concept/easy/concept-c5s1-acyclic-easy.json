@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s1-acyclic-easy",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Theorem 20.19",
+  "term": "Acyclic subdigraph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Gallai-Roy-Vitaver colors a vertex by one plus the longest path that ends there in a maximal ____, and that color increases along every arc of the subdigraph.",
+  "blanks": [
+    "acyclic spanning subdigraph"
+  ],
+  "statement": "Gallai-Roy-Vitaver colors a vertex by one plus the longest path that ends there in a maximal acyclic spanning subdigraph, and that color increases along every arc of the subdigraph.",
+  "choices": [
+    "loop",
+    "digraph",
+    "chord",
+    "acyclic spanning subdigraph"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Gallai-Roy-Vitaver colors a vertex by one plus the longest path that ends there in a maximal ____, and that color increases along every arc of the subdigraph.",
+  "response_answer": "Gallai-Roy-Vitaver colors a vertex by one plus the longest path that ends there in a maximal acyclic spanning subdigraph, and that color increases along every arc of the subdigraph.",
+  "self_grade": true
+}

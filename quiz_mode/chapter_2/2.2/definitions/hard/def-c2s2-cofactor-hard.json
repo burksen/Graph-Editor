@@ -1,0 +1,31 @@
+{
+  "id": "def-c2s2-cofactor-hard",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Theorem 4.6",
+  "term": "Cofactor",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Drop each ____ before counting. The graph was ____.",
+  "blanks": [
+    "loop",
+    "loopless"
+  ],
+  "statement": "Every cofactor of the Laplacian of a loopless graph equals the number of spanning trees. A loop must be removed before the Laplacian is built.",
+  "choices": [
+    "chord | loopless",
+    "loop | digraph",
+    "matching | cover",
+    "loop | loopless"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Drop each ____ before counting. The graph was ____.",
+  "response_answer": "Every cofactor of the Laplacian of a loopless graph equals the number of spanning trees. A loop must be removed before the Laplacian is built.",
+  "self_grade": true,
+  "cited": "The Matrix Tree Theorem is proved in these notes. West lists the section as optional."
+}

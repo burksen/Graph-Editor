@@ -1,0 +1,29 @@
+{
+  "id": "concept-c2s1-exchange-easy",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Proposition 5.5",
+  "term": "Spanning exchange",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If e lies in ____ tree T but not in spanning tree T', then some edge e' lies in T' but not in T, and both T - e + e' and T' + e - e' are spanning trees.",
+  "blanks": [
+    "spanning"
+  ],
+  "statement": "If e lies in spanning tree T but not in spanning tree T', then some edge e' lies in T' but not in T, and both T - e + e' and T' + e - e' are spanning trees.",
+  "choices": [
+    "digraph",
+    "loop",
+    "spanning",
+    "chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "If e lies in ____ tree T but not in spanning tree T', then some edge e' lies in T' but not in T, and both T - e + e' and T' + e - e' are spanning trees.",
+  "response_answer": "If e lies in spanning tree T but not in spanning tree T', then some edge e' lies in T' but not in T, and both T - e + e' and T' + e - e' are spanning trees.",
+  "self_grade": true
+}

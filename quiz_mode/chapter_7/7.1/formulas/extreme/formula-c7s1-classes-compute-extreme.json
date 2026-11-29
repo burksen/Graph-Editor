@@ -1,0 +1,31 @@
+{
+  "id": "formula-c7s1-classes-compute-extreme",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Definition 26.13",
+  "term": "Which graphs are Class 1",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A 5-cycle has maximum degree 2 and chromatic index 3, so it is Class 2."
+  ],
+  "statement": "A 5-cycle has maximum degree 2 and chromatic index 3, so it is Class 2.",
+  "choices": [
+    "A 5-cycle has maximum degree 2 and chromatic index 3, so it is Class 2.",
+    "A matching of two edges gives an independent set of two vertices in the line graph.",
+    "A star with three edges has chromatic index 3, equal to its maximum degree.",
+    "F_1 is a triangle, with chromatic index 3 and maximum degree 2."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the result: Which graphs are Class 1.",
+  "response_answer": "A 5-cycle has maximum degree 2 and chromatic index 3, so it is Class 2.",
+  "self_grade": true,
+  "definition_id": "def-c7s1-classes-extreme",
+  "compute": true
+}

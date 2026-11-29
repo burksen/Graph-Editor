@@ -1,0 +1,31 @@
+{
+  "id": "def-c5s1-omega-hard",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 20.5",
+  "term": "Clique number",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "clique number",
+    "omega(G)",
+    "pairwise adjacent"
+  ],
+  "statement": "The clique number omega(G) is the maximum size of a set of pairwise adjacent vertices.",
+  "choices": [
+    "digraph | matching | cover",
+    "clique number | omega(G) | chord",
+    "clique number | omega(G) | pairwise adjacent",
+    "loop | omega(G) | pairwise adjacent"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "The clique number omega(G) is the maximum size of a set of pairwise adjacent vertices.",
+  "self_grade": true
+}

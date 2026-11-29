@@ -1,0 +1,29 @@
+{
+  "id": "concept-c6s1-euler-induct-extreme",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 23.16",
+  "term": "Induction for Euler",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Euler's formula is proved by induction on e minus n plus 1. Deleting a cycle edge keeps the graph connected and drops the number of faces by 1. West's contraction proof also needs the fact that contraction does not change the number of faces."
+  ],
+  "statement": "Euler's formula is proved by induction on e minus n plus 1. Deleting a cycle edge keeps the graph connected and drops the number of faces by 1. West's contraction proof also needs the fact that contraction does not change the number of faces.",
+  "choices": [
+    "Euler's formula gives a second proof that K5 and K3,3 are nonplanar: 10 exceeds 3 times 5 minus 6, and 9 exceeds 2 times 6 minus 4.",
+    "Euler's formula is proved by induction on e minus n plus 1. Deleting a cycle edge keeps the graph connected and drops the number of faces by 1. West's contraction proof also needs the fact that contraction does not change the number of faces.",
+    "Conflicting chords of a cycle in a plane graph do not both lie in the interior, and they do not both lie in the exterior.",
+    "The five chords of K5 have conflict graph a 5-cycle, so at most two go inside a spanning cycle and at most two go outside. The three chords of K3,3 pairwise conflict, so they cannot all be placed."
+  ],
+  "choice_index": 1,
+  "response_prompt": "Explain: Induction for Euler.",
+  "response_answer": "Euler's formula is proved by induction on e minus n plus 1. Deleting a cycle edge keeps the graph connected and drops the number of faces by 1. West's contraction proof also needs the fact that contraction does not change the number of faces.",
+  "self_grade": true
+}

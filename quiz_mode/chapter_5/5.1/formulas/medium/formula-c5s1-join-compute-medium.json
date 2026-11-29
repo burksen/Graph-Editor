@@ -1,0 +1,32 @@
+{
+  "id": "formula-c5s1-join-compute-medium",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Example 20.7",
+  "term": "Odd cycle joined to a clique",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The join of the 5-cycle with K1 has ____ and ____.",
+  "blanks": [
+    "clique number 3",
+    "chromatic number 4"
+  ],
+  "statement": "The join of the 5-cycle with K1 has clique number 3 and chromatic number 4.",
+  "choices": [
+    "clique number 3 | chord",
+    "clique number 3 | chromatic number 4",
+    "loop | chromatic number 4",
+    "digraph | matching"
+  ],
+  "choice_index": 1,
+  "response_prompt": "The join of the 5-cycle with K1 has ____ and ____.",
+  "response_answer": "The join of the 5-cycle with K1 has clique number 3 and chromatic number 4.",
+  "self_grade": true,
+  "definition_id": "def-c5s1-join-medium",
+  "compute": true
+}

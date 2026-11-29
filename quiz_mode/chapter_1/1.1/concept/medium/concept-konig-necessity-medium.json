@@ -1,0 +1,30 @@
+{
+  "id": "concept-konig-necessity-medium",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Theorem 6.4",
+  "term": "König necessity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Necessity: every edge joins the two partite sets, so a closed walk has ____ length and every cycle is ____.",
+  "blanks": [
+    "even",
+    "even"
+  ],
+  "statement": "If a graph has bipartition X, Y, every edge joins X to Y, so every walk alternates between the two sets. A closed walk then has even length, and every cycle is even.",
+  "choices": [
+    "even | a cut-edge",
+    "odd | odd",
+    "odd | even",
+    "even | even"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Necessity: every edge joins the two partite sets, so a closed walk has ____ length and every cycle is ____.",
+  "response_answer": "If a graph has bipartition X, Y, every edge joins X to Y, so every walk alternates between the two sets. A closed walk then has even length, and every cycle is even.",
+  "self_grade": true
+}

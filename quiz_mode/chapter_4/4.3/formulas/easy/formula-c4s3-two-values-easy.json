@@ -1,0 +1,30 @@
+{
+  "id": "formula-c4s3-two-values-easy",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Example 19.2",
+  "term": "Two flow values",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The lecture network has a feasible flow of value 1 that is not maximum and a feasible flow of ____.",
+  "blanks": [
+    "value 2"
+  ],
+  "statement": "The lecture network has a feasible flow of value 1 that is not maximum and a feasible flow of value 2.",
+  "choices": [
+    "chord",
+    "digraph",
+    "value 2",
+    "loop"
+  ],
+  "choice_index": 2,
+  "response_prompt": "The lecture network has a feasible flow of value 1 that is not maximum and a feasible flow of ____.",
+  "response_answer": "The lecture network has a feasible flow of value 1 that is not maximum and a feasible flow of value 2.",
+  "self_grade": true,
+  "definition_id": "def-c4s3-two-values-easy"
+}

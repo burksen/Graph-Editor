@@ -1,0 +1,162 @@
+{
+  "id": "ident-c7s1-split-hard",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "identification",
+  "difficulty": "hard",
+  "source": "Example 26.9",
+  "term": "Split matching",
+  "prompt": "Split matching.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a0",
+        "x": 0,
+        "y": -260
+      },
+      {
+        "id": "a1",
+        "x": 247,
+        "y": -80
+      },
+      {
+        "id": "a2",
+        "x": 153,
+        "y": 210
+      },
+      {
+        "id": "a3",
+        "x": -153,
+        "y": 210
+      },
+      {
+        "id": "a4",
+        "x": -247,
+        "y": -80
+      },
+      {
+        "id": "b0",
+        "x": 0,
+        "y": -110
+      },
+      {
+        "id": "b1",
+        "x": 105,
+        "y": -34
+      },
+      {
+        "id": "b2",
+        "x": 65,
+        "y": 89
+      },
+      {
+        "id": "b3",
+        "x": -65,
+        "y": 89
+      },
+      {
+        "id": "b4",
+        "x": -105,
+        "y": -34
+      }
+    ],
+    "edges": [
+      {
+        "id": "a0-a1",
+        "u": "a0",
+        "v": "a1"
+      },
+      {
+        "id": "a1-a2",
+        "u": "a1",
+        "v": "a2"
+      },
+      {
+        "id": "a2-a3",
+        "u": "a2",
+        "v": "a3"
+      },
+      {
+        "id": "a3-a4",
+        "u": "a3",
+        "v": "a4"
+      },
+      {
+        "id": "a0-a4",
+        "u": "a4",
+        "v": "a0"
+      },
+      {
+        "id": "b0-b1",
+        "u": "b0",
+        "v": "b1"
+      },
+      {
+        "id": "b1-b2",
+        "u": "b1",
+        "v": "b2"
+      },
+      {
+        "id": "b2-b3",
+        "u": "b2",
+        "v": "b3"
+      },
+      {
+        "id": "b3-b4",
+        "u": "b3",
+        "v": "b4"
+      },
+      {
+        "id": "b0-b4",
+        "u": "b4",
+        "v": "b0"
+      },
+      {
+        "id": "a0-b0",
+        "u": "a0",
+        "v": "b0"
+      },
+      {
+        "id": "a1-b1",
+        "u": "a1",
+        "v": "b1"
+      },
+      {
+        "id": "a2-b2",
+        "u": "a2",
+        "v": "b2"
+      },
+      {
+        "id": "a3-b3",
+        "u": "a3",
+        "v": "b3"
+      },
+      {
+        "id": "a4-b4",
+        "u": "a4",
+        "v": "b4"
+      },
+      {
+        "id": "a0-a2",
+        "u": "a0",
+        "v": "a2"
+      },
+      {
+        "id": "a1-a3",
+        "u": "a1",
+        "v": "a3"
+      }
+    ]
+  },
+  "correct": [
+    "a0-b0",
+    "a1-b1",
+    "a2-b2",
+    "a3-b3",
+    "a4-b4"
+  ],
+  "count": 5,
+  "found_limit": 1,
+  "reason": "The spokes join the two cycles. Deleting them leaves those cycles, and no other perfect matching does."
+}

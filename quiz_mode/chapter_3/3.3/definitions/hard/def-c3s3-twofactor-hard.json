@@ -1,0 +1,32 @@
+{
+  "id": "def-c3s3-twofactor-hard",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Theorem 16.13",
+  "term": "Two-factor",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "k at least ____ forces a ____.",
+  "blanks": [
+    "1",
+    "2-factor"
+  ],
+  "statement": "For every integer k at least 1, every 2k-regular graph has a 2-factor. A 0-regular graph with at least one vertex has no 2-factor.",
+  "choices": [
+    "digraph | matching",
+    "loop | 2-factor",
+    "1 | chord",
+    "1 | 2-factor"
+  ],
+  "choice_index": 3,
+  "response_prompt": "k at least ____ forces a ____.",
+  "response_answer": "For every integer k at least 1, every 2k-regular graph has a 2-factor. A 0-regular graph with at least one vertex has no 2-factor.",
+  "self_grade": true,
+  "formula_id": "formula-c3s3-twofactor-hard",
+  "cited": "Degree 0 is even, but the theorem requires a positive even degree. West's unrestricted statement is corrected in the notes."
+}

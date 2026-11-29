@@ -1,0 +1,30 @@
+{
+  "id": "def-c3s1-edgecover-hard",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 13.30",
+  "term": "Edge cover",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A set of ____ meeting every vertex, which needs no ____ vertex.",
+  "blanks": [
+    "edges",
+    "isolated"
+  ],
+  "statement": "An edge cover is a set of edges that together meet every vertex. One exists exactly when the graph has no isolated vertex.",
+  "choices": [
+    "edges | isolated",
+    "edges | chord",
+    "loop | isolated",
+    "digraph | matching"
+  ],
+  "choice_index": 0,
+  "response_prompt": "A set of ____ meeting every vertex, which needs no ____ vertex.",
+  "response_answer": "An edge cover is a set of edges that together meet every vertex. One exists exactly when the graph has no isolated vertex.",
+  "self_grade": true
+}

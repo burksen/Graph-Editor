@@ -1,0 +1,31 @@
+{
+  "id": "formula-c6s1-euler-compute-extreme",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 23.16",
+  "term": "Euler's formula",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A triangle has 3 vertices, 3 edges and 2 faces, and 3 minus 3 plus 2 equals 2."
+  ],
+  "statement": "A triangle has 3 vertices, 3 edges and 2 faces, and 3 minus 3 plus 2 equals 2.",
+  "choices": [
+    "Those two embeddings have 8 edges, so twice the number of edges is 16.",
+    "A triangle has 3 vertices, 3 edges and 2 faces, and 3 minus 3 plus 2 equals 2.",
+    "At most two of the five chords of K5 can lie inside a spanning cycle, and at most two can lie outside.",
+    "The pendant edge of the paw is a cut-edge, so the corresponding dual edge is a loop."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the result: Euler's formula.",
+  "response_answer": "A triangle has 3 vertices, 3 edges and 2 faces, and 3 minus 3 plus 2 equals 2.",
+  "self_grade": true,
+  "definition_id": "def-c6s1-euler-extreme",
+  "compute": true
+}

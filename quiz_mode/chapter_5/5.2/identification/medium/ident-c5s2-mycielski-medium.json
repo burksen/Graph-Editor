@@ -1,0 +1,182 @@
+{
+  "id": "ident-c5s2-mycielski-medium",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Definition 21.1",
+  "term": "Mycielski vertex",
+  "prompt": "Find the vertices Mycielski's construction adds to the complete graph: the copies and the apex.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "v0",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "v1",
+        "x": 120,
+        "y": 0
+      },
+      {
+        "id": "v2",
+        "x": 240,
+        "y": 0
+      },
+      {
+        "id": "v3",
+        "x": 360,
+        "y": 0
+      },
+      {
+        "id": "u0",
+        "x": 0,
+        "y": 120
+      },
+      {
+        "id": "u1",
+        "x": 120,
+        "y": 120
+      },
+      {
+        "id": "u2",
+        "x": 240,
+        "y": 120
+      },
+      {
+        "id": "u3",
+        "x": 360,
+        "y": 120
+      },
+      {
+        "id": "w",
+        "x": 0,
+        "y": 240
+      }
+    ],
+    "edges": [
+      {
+        "id": "v0-v1",
+        "u": "v0",
+        "v": "v1"
+      },
+      {
+        "id": "v0-v2",
+        "u": "v0",
+        "v": "v2"
+      },
+      {
+        "id": "v0-v3",
+        "u": "v0",
+        "v": "v3"
+      },
+      {
+        "id": "v1-v2",
+        "u": "v1",
+        "v": "v2"
+      },
+      {
+        "id": "v1-v3",
+        "u": "v1",
+        "v": "v3"
+      },
+      {
+        "id": "v2-v3",
+        "u": "v2",
+        "v": "v3"
+      },
+      {
+        "id": "u0-v1",
+        "u": "u0",
+        "v": "v1"
+      },
+      {
+        "id": "u0-v2",
+        "u": "u0",
+        "v": "v2"
+      },
+      {
+        "id": "u0-v3",
+        "u": "u0",
+        "v": "v3"
+      },
+      {
+        "id": "u0-w",
+        "u": "u0",
+        "v": "w"
+      },
+      {
+        "id": "u1-v0",
+        "u": "u1",
+        "v": "v0"
+      },
+      {
+        "id": "u1-v2",
+        "u": "u1",
+        "v": "v2"
+      },
+      {
+        "id": "u1-v3",
+        "u": "u1",
+        "v": "v3"
+      },
+      {
+        "id": "u1-w",
+        "u": "u1",
+        "v": "w"
+      },
+      {
+        "id": "u2-v0",
+        "u": "u2",
+        "v": "v0"
+      },
+      {
+        "id": "u2-v1",
+        "u": "u2",
+        "v": "v1"
+      },
+      {
+        "id": "u2-v3",
+        "u": "u2",
+        "v": "v3"
+      },
+      {
+        "id": "u2-w",
+        "u": "u2",
+        "v": "w"
+      },
+      {
+        "id": "u3-v0",
+        "u": "u3",
+        "v": "v0"
+      },
+      {
+        "id": "u3-v1",
+        "u": "u3",
+        "v": "v1"
+      },
+      {
+        "id": "u3-v2",
+        "u": "u3",
+        "v": "v2"
+      },
+      {
+        "id": "u3-w",
+        "u": "u3",
+        "v": "w"
+      }
+    ]
+  },
+  "correct": [
+    "u0",
+    "u1",
+    "u2",
+    "u3",
+    "w"
+  ],
+  "count": 5,
+  "found_limit": 1,
+  "reason": "The apex is the unique vertex whose neighborhood is an independent set of size (n - 1)/2. The answer is that neighborhood together with the apex."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "def-c6s1-platonic-hard",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Proposition 23.22",
+  "term": "Regular polyhedron",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "regular polyhedron",
+    "k-regular",
+    "length l"
+  ],
+  "statement": "A regular polyhedron in this section is a connected plane graph that is k-regular and has every face of length l, with k and l at least 3.",
+  "choices": [
+    "regular polyhedron | k-regular | chord",
+    "loop | k-regular | length l",
+    "regular polyhedron | k-regular | length l",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "A regular polyhedron in this section is a connected plane graph that is k-regular and has every face of length l, with k and l at least 3.",
+  "self_grade": true
+}

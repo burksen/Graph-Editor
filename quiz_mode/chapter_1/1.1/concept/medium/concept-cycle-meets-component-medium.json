@@ -1,0 +1,30 @@
+{
+  "id": "concept-cycle-meets-component-medium",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Remark 8.6",
+  "term": "Cycle meets component",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A nontrivial component of ____ meets ____, at the first vertex of a path that reaches the cycle.",
+  "blanks": [
+    "G-E(C)",
+    "C"
+  ],
+  "statement": "Every nontrivial component of G-E(C) meets the cycle C. A path from that component to C has a first vertex on C, and the edges before it survive in G-E(C), so that vertex lies in both.",
+  "choices": [
+    "C | G-E(C)",
+    "G | a cut-edge",
+    "G-E(C) | an omitted edge",
+    "G-E(C) | C"
+  ],
+  "choice_index": 3,
+  "response_prompt": "A nontrivial component of ____ meets ____, at the first vertex of a path that reaches the cycle.",
+  "response_answer": "Every nontrivial component of G-E(C) meets the cycle C. A path from that component to C has a first vertex on C, and the edges before it survive in G-E(C), so that vertex lies in both.",
+  "self_grade": true
+}

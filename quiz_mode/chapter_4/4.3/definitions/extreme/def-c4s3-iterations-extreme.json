@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s3-iterations-extreme",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Lemma 19.8",
+  "term": "Labeling bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Labeling bound: ____.",
+  "blanks": [
+    "Ford-Fulkerson labeling finishes after at most n iterations, where n is the number of vertices."
+  ],
+  "statement": "Ford-Fulkerson labeling finishes after at most n iterations, where n is the number of vertices.",
+  "choices": [
+    "A flow assigns a real number to each edge of the network.",
+    "For a vertex v, f+(v) is the total flow on edges leaving v and f-(v) is the total flow on edges entering v.",
+    "Ford-Fulkerson labeling finishes after at most n iterations, where n is the number of vertices.",
+    "A network is a loopless digraph with a nonnegative capacity on each edge, a source s, and a sink t distinct from s."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Labeling bound.",
+  "response_answer": "Ford-Fulkerson labeling finishes after at most n iterations, where n is the number of vertices.",
+  "self_grade": true,
+  "formula_id": "formula-c4s3-iterations-extreme"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "concept-c4s3-network-build-medium",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Theorem 19.19",
+  "term": "Elimination network",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The elimination network sends an edge from the source to each team node with capacity ____, and each pair node sends the number of ____ to the sink.",
+  "blanks": [
+    "W minus wi",
+    "remaining games"
+  ],
+  "statement": "The elimination network sends an edge from the source to each team node with capacity W minus wi, and each pair node sends the number of remaining games to the sink.",
+  "choices": [
+    "W minus wi | chord",
+    "W minus wi | remaining games",
+    "loop | remaining games",
+    "digraph | matching"
+  ],
+  "choice_index": 1,
+  "response_prompt": "The elimination network sends an edge from the source to each team node with capacity ____, and each pair node sends the number of ____ to the sink.",
+  "response_answer": "The elimination network sends an edge from the source to each team node with capacity W minus wi, and each pair node sends the number of remaining games to the sink.",
+  "self_grade": true
+}

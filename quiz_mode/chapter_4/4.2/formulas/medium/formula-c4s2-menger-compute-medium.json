@@ -1,0 +1,32 @@
+{
+  "id": "formula-c4s2-menger-compute-medium",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Theorem 18.19",
+  "term": "Menger",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "On the 5-cycle, two ____ vertices have kappa and lambda both ____.",
+  "blanks": [
+    "nonadjacent",
+    "equal to 2"
+  ],
+  "statement": "On the 5-cycle, two nonadjacent vertices have kappa and lambda both equal to 2.",
+  "choices": [
+    "nonadjacent | chord",
+    "loop | equal to 2",
+    "nonadjacent | equal to 2",
+    "digraph | matching"
+  ],
+  "choice_index": 2,
+  "response_prompt": "On the 5-cycle, two ____ vertices have kappa and lambda both ____.",
+  "response_answer": "On the 5-cycle, two nonadjacent vertices have kappa and lambda both equal to 2.",
+  "self_grade": true,
+  "definition_id": "def-c4s2-menger-medium",
+  "compute": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "def-4.4-component-hard",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 4.4",
+  "term": "Component",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____: a ____ ____ subgraph.",
+  "blanks": [
+    "Component",
+    "maximal",
+    "connected"
+  ],
+  "statement": "The components of a graph G are its maximal connected subgraphs. Maximal means contained in no larger connected subgraph of G.",
+  "choices": [
+    "Bipartition | disjoint | independent",
+    "Component | maximal | connected",
+    "Cycle | closed | even",
+    "Trail | open | repeated"
+  ],
+  "choice_index": 1,
+  "response_prompt": "____: a ____ ____ subgraph.",
+  "response_answer": "The components of a graph G are its maximal connected subgraphs. Maximal means contained in no larger connected subgraph of G.",
+  "self_grade": true
+}

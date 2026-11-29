@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s3-stars-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Example 22.25",
+  "term": "Cliques in a line graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Because a bipartite graph is triangle-free, every clique of its line graph is the set of edges at one vertex, so the clique number of the line graph is the maximum degree."
+  ],
+  "statement": "Because a bipartite graph is triangle-free, every clique of its line graph is the set of edges at one vertex, so the clique number of the line graph is the maximum degree.",
+  "choices": [
+    "The chromatic number is the least k for which chi(G; k) is positive.",
+    "Two proper colorings that use different names for the same partition are counted as distinct values of chi(G; k).",
+    "A polynomial is determined by its values at infinitely many integers, so the chromatic polynomial is well defined.",
+    "Because a bipartite graph is triangle-free, every clique of its line graph is the set of edges at one vertex, so the clique number of the line graph is the maximum degree."
+  ],
+  "choice_index": 3,
+  "response_prompt": "Explain: Cliques in a line graph.",
+  "response_answer": "Because a bipartite graph is triangle-free, every clique of its line graph is the set of edges at one vertex, so the clique number of the line graph is the maximum degree.",
+  "self_grade": true
+}

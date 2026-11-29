@@ -1,0 +1,29 @@
+{
+  "id": "concept-c2s3-outside-extreme",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 2.4",
+  "term": "Unreached vertices",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Unreached vertices: ____.",
+  "blanks": [
+    "When Dijkstra's algorithm stops, the vertices left outside S are exactly those at infinite distance from u."
+  ],
+  "statement": "When Dijkstra's algorithm stops, the vertices left outside S are exactly those at infinite distance from u.",
+  "choices": [
+    "When Dijkstra's algorithm stops, the vertices left outside S are exactly those at infinite distance from u.",
+    "If the next accepted edge is missing from a minimum spanning tree, some other edge on the new cycle can replace it without raising the weight.",
+    "Each graph built by Kruskal's algorithm is a forest, because an accepted edge joins two different components and closes no cycle.",
+    "Breaking weight ties differently may return a different tree, and that tree is also a minimum spanning tree."
+  ],
+  "choice_index": 0,
+  "response_prompt": "Explain: Unreached vertices.",
+  "response_answer": "When Dijkstra's algorithm stops, the vertices left outside S are exactly those at infinite distance from u.",
+  "self_grade": true
+}

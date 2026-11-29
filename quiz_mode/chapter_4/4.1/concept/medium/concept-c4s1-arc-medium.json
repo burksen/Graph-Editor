@@ -1,0 +1,30 @@
+{
+  "id": "concept-c4s1-arc-medium",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Lemma 17.9",
+  "term": "Arc lemma",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Deleting fewer than k vertices from the ____ leaves it connected, and the odd cases are finished by added edges that join the two ____.",
+  "blanks": [
+    "even Harary graph",
+    "surviving runs"
+  ],
+  "statement": "Deleting fewer than k vertices from the even Harary graph leaves it connected, and the odd cases are finished by added edges that join the two surviving runs.",
+  "choices": [
+    "digraph | matching",
+    "loop | surviving runs",
+    "even Harary graph | chord",
+    "even Harary graph | surviving runs"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Deleting fewer than k vertices from the ____ leaves it connected, and the odd cases are finished by added edges that join the two ____.",
+  "response_answer": "Deleting fewer than k vertices from the even Harary graph leaves it connected, and the odd cases are finished by added edges that join the two surviving runs.",
+  "self_grade": true
+}

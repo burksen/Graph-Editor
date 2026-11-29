@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s1-disconnecting-medium",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 17.14",
+  "term": "Disconnecting set",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ of edges is a set F of edges such that G - F has ____.",
+  "blanks": [
+    "disconnecting set",
+    "more than one component"
+  ],
+  "statement": "A disconnecting set of edges is a set F of edges such that G - F has more than one component.",
+  "choices": [
+    "disconnecting set | more than one component",
+    "loop | more than one component",
+    "digraph | matching",
+    "disconnecting set | chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "A ____ of edges is a set F of edges such that G - F has ____.",
+  "response_answer": "A disconnecting set of edges is a set F of edges such that G - F has more than one component.",
+  "self_grade": true
+}

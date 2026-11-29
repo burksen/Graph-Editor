@@ -1,0 +1,30 @@
+{
+  "id": "concept-airline-cities-medium",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Example 7.3",
+  "term": "Airline cities",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ airlines and no odd cycle, with union K_n: the largest n is ____.",
+  "blanks": [
+    "k",
+    "2^k"
+  ],
+  "statement": "With k airlines, service between every pair of cities, and no odd airline cycle, each airline graph is bipartite and the union is K_n. The largest possible number of cities is 2^k.",
+  "choices": [
+    "2^k | k",
+    "k | 2^k",
+    "k | 2k",
+    "n | k"
+  ],
+  "choice_index": 1,
+  "response_prompt": "____ airlines and no odd cycle, with union K_n: the largest n is ____.",
+  "response_answer": "With k airlines, service between every pair of cities, and no odd airline cycle, each airline graph is bipartite and the union is K_n. The largest possible number of cities is 2^k.",
+  "self_grade": true
+}

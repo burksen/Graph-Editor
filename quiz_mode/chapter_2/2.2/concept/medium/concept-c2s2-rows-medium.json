@@ -1,0 +1,31 @@
+{
+  "id": "concept-c2s2-rows-medium",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Lemma 4.4",
+  "term": "Row sums",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Every row of the Laplacian sums to ____, and a ____ left in a degree spoils those row sums.",
+  "blanks": [
+    "0",
+    "loop"
+  ],
+  "statement": "Every row of the Laplacian sums to 0, and a loop left in a degree spoils those row sums.",
+  "choices": [
+    "0 | loop",
+    "chord | loop",
+    "0 | digraph",
+    "matching | cover"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Every row of the Laplacian sums to ____, and a ____ left in a degree spoils those row sums.",
+  "response_answer": "Every row of the Laplacian sums to 0, and a loop left in a degree spoils those row sums.",
+  "self_grade": true,
+  "cited": "The Matrix Tree Theorem is proved in these notes. West lists the section as optional."
+}

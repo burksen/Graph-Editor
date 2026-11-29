@@ -1,0 +1,29 @@
+{
+  "id": "def-5.1-cut-edge-extreme",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 5.1",
+  "term": "Cut-edge",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Cut-edge: ____.",
+  "blanks": [
+    "A cut-edge is an edge whose deletion increases the number of components."
+  ],
+  "statement": "A cut-edge is an edge whose deletion increases the number of components.",
+  "choices": [
+    "The components of a graph G are its maximal connected subgraphs. Maximal means contained in no larger connected subgraph of G.",
+    "A cut-vertex is a vertex whose deletion increases the number of components.",
+    "A cut-edge is an edge whose deletion increases the number of components.",
+    "A set S of vertices is independent if and only if G[S] has no edges."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Cut-edge.",
+  "response_answer": "A cut-edge is an edge whose deletion increases the number of components.",
+  "self_grade": true
+}

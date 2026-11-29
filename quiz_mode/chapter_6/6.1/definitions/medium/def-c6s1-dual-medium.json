@@ -1,0 +1,30 @@
+{
+  "id": "def-c6s1-dual-medium",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 23.4",
+  "term": "Dual graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The ____ has ____ and one edge for each edge of the plane graph, joining the faces on the two sides of that edge.",
+  "blanks": [
+    "dual",
+    "one vertex for each face"
+  ],
+  "statement": "The dual has one vertex for each face and one edge for each edge of the plane graph, joining the faces on the two sides of that edge.",
+  "choices": [
+    "digraph | matching",
+    "dual | chord",
+    "loop | one vertex for each face",
+    "dual | one vertex for each face"
+  ],
+  "choice_index": 3,
+  "response_prompt": "The ____ has ____ and one edge for each edge of the plane graph, joining the faces on the two sides of that edge.",
+  "response_answer": "The dual has one vertex for each face and one edge for each edge of the plane graph, joining the faces on the two sides of that edge.",
+  "self_grade": true
+}

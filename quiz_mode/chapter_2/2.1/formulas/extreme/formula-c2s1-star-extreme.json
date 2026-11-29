@@ -1,0 +1,30 @@
+{
+  "id": "formula-c2s1-star-extreme",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 10.3",
+  "term": "Star Wiener index",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Star Wiener index: ____.",
+  "blanks": [
+    "Among trees on n vertices, the star alone minimizes the Wiener index, and that minimum is (n - 1)^2."
+  ],
+  "statement": "Among trees on n vertices, the star alone minimizes the Wiener index, and that minimum is (n - 1)^2.",
+  "choices": [
+    "Among trees on n vertices, the star alone minimizes the Wiener index, and that minimum is (n - 1)^2.",
+    "A forest on n vertices with k components has n - k edges.",
+    "A tree on n vertices has n - 1 edges.",
+    "Every tree with at least two vertices has at least two leaves."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the result: Star Wiener index.",
+  "response_answer": "Among trees on n vertices, the star alone minimizes the Wiener index, and that minimum is (n - 1)^2.",
+  "self_grade": true,
+  "definition_id": "def-c2s1-star-extreme"
+}

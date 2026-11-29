@@ -1,0 +1,29 @@
+{
+  "id": "concept-c2s3-exchange-easy",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Theorem 1.4",
+  "term": "Kruskal exchange",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If the next accepted edge is missing from a minimum spanning tree, some other edge on the new ____ can replace it without raising the weight.",
+  "blanks": [
+    "cycle"
+  ],
+  "statement": "If the next accepted edge is missing from a minimum spanning tree, some other edge on the new cycle can replace it without raising the weight.",
+  "choices": [
+    "digraph",
+    "cycle",
+    "loop",
+    "chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "If the next accepted edge is missing from a minimum spanning tree, some other edge on the new ____ can replace it without raising the weight.",
+  "response_answer": "If the next accepted edge is missing from a minimum spanning tree, some other edge on the new cycle can replace it without raising the weight.",
+  "self_grade": true
+}

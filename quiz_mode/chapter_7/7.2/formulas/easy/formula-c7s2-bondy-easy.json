@@ -1,0 +1,30 @@
+{
+  "id": "formula-c7s2-bondy-easy",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Theorem 27.10",
+  "term": "Bondy–Chvátal",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A simple graph is Hamiltonian if and only if ____.",
+  "blanks": [
+    "its closure is Hamiltonian"
+  ],
+  "statement": "A simple graph is Hamiltonian if and only if its closure is Hamiltonian.",
+  "choices": [
+    "loop",
+    "its closure is Hamiltonian",
+    "chord",
+    "digraph"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A simple graph is Hamiltonian if and only if ____.",
+  "response_answer": "A simple graph is Hamiltonian if and only if its closure is Hamiltonian.",
+  "self_grade": true,
+  "definition_id": "def-c7s2-bondy-easy"
+}

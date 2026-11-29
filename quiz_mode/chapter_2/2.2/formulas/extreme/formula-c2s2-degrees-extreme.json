@@ -1,0 +1,30 @@
+{
+  "id": "formula-c2s2-degrees-extreme",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Corollary 2.4",
+  "term": "Degree count",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Degree count: ____.",
+  "blanks": [
+    "If positive integers d1 through dn add to 2n - 2, the number of trees on vertices 1 through n with those degrees is (n - 2)! divided by the product of all (di - 1)!."
+  ],
+  "statement": "If positive integers d1 through dn add to 2n - 2, the number of trees on vertices 1 through n with those degrees is (n - 2)! divided by the product of all (di - 1)!.",
+  "choices": [
+    "If positive integers d1 through dn add to 2n - 2, the number of trees on vertices 1 through n with those degrees is (n - 2)! divided by the product of all (di - 1)!.",
+    "In the Prufer code, each vertex x appears exactly one time fewer than its degree.",
+    "The Prufer code of a tree on n at least 2 vertices has length n - 2.",
+    "For n at least 2, a fixed set of n vertices is the vertex set of exactly n^(n - 2) trees."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the result: Degree count.",
+  "response_answer": "If positive integers d1 through dn add to 2n - 2, the number of trees on vertices 1 through n with those degrees is (n - 2)! divided by the product of all (di - 1)!.",
+  "self_grade": true,
+  "definition_id": "def-c2s2-degrees-extreme"
+}

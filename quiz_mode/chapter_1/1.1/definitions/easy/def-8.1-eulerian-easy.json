@@ -1,0 +1,29 @@
+{
+  "id": "def-8.1-eulerian-easy",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 8.1",
+  "term": "Eulerian graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A graph is Eulerian if it has a closed trail containing all its ____.",
+  "blanks": [
+    "edges"
+  ],
+  "statement": "A graph is Eulerian if it has a closed trail containing all its edges.",
+  "choices": [
+    "vertices",
+    "cut-vertices",
+    "edges",
+    "components"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A graph is Eulerian if it has a closed trail containing all its ____.",
+  "response_answer": "A graph is Eulerian if it has a closed trail containing all its edges.",
+  "self_grade": true
+}

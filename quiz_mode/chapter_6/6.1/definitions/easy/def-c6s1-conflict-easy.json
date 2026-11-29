@@ -1,0 +1,29 @@
+{
+  "id": "def-c6s1-conflict-easy",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Lemma 23.2",
+  "term": "Conflicting chords",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Two chords of a cycle conflict when their four endpoints are distinct and ____ around the cycle.",
+  "blanks": [
+    "alternate"
+  ],
+  "statement": "Two chords of a cycle conflict when their four endpoints are distinct and alternate around the cycle.",
+  "choices": [
+    "digraph",
+    "alternate",
+    "loop",
+    "chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Two chords of a cycle conflict when their four endpoints are distinct and ____ around the cycle.",
+  "response_answer": "Two chords of a cycle conflict when their four endpoints are distinct and alternate around the cycle.",
+  "self_grade": true
+}

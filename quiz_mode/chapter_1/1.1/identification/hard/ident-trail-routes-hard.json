@@ -1,0 +1,100 @@
+{
+  "id": "ident-trail-routes-hard",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "identification",
+  "difficulty": "hard",
+  "source": "Pitfall 2.6",
+  "term": "Trail",
+  "prompt": "Trail.",
+  "target": "route",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 80,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 160,
+        "y": 0
+      },
+      {
+        "id": "d",
+        "x": 80,
+        "y": 90
+      }
+    ],
+    "edges": [
+      {
+        "id": "ab",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "bc",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "cd",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "db",
+        "u": "d",
+        "v": "b"
+      }
+    ],
+    "routes": [
+      {
+        "id": "repeat-ab",
+        "vertices": [
+          "a",
+          "b",
+          "a"
+        ]
+      },
+      {
+        "id": "repeat-cd",
+        "vertices": [
+          "c",
+          "d",
+          "c"
+        ]
+      },
+      {
+        "id": "path",
+        "vertices": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      {
+        "id": "repeat-vertex",
+        "vertices": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "b"
+        ]
+      }
+    ]
+  },
+  "correct": [
+    "path",
+    "repeat-vertex"
+  ],
+  "count": 2,
+  "found_limit": 1,
+  "reason": "A path is a trail, and a-b-c-d-b repeats a vertex but no edge. a-b-a and c-d-c repeat an edge."
+}

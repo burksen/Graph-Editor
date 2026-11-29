@@ -1,0 +1,30 @@
+{
+  "id": "concept-c3s3-switch-medium",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Theorem 16.4",
+  "term": "Two factors",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If some component outside the universal set is not complete, the proof adds one missing edge to get a ____ and adds another missing edge to get a second 1-factor, then recombines their ____ difference.",
+  "blanks": [
+    "1-factor",
+    "symmetric"
+  ],
+  "statement": "If some component outside the universal set is not complete, the proof adds one missing edge to get a 1-factor and adds another missing edge to get a second 1-factor, then recombines their symmetric difference.",
+  "choices": [
+    "1-factor | chord",
+    "digraph | matching",
+    "1-factor | symmetric",
+    "loop | symmetric"
+  ],
+  "choice_index": 2,
+  "response_prompt": "If some component outside the universal set is not complete, the proof adds one missing edge to get a ____ and adds another missing edge to get a second 1-factor, then recombines their ____ difference.",
+  "response_answer": "If some component outside the universal set is not complete, the proof adds one missing edge to get a 1-factor and adds another missing edge to get a second 1-factor, then recombines their symmetric difference.",
+  "self_grade": true
+}

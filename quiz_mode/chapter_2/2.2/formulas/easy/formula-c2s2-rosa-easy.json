@@ -1,0 +1,30 @@
+{
+  "id": "formula-c2s2-rosa-easy",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Theorem 5.7",
+  "term": "Rosa count",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If a tree with m edges has a graceful labeling, then the complete graph on ____ vertices decomposes into 2m + 1 copies of that tree.",
+  "blanks": [
+    "2m + 1"
+  ],
+  "statement": "If a tree with m edges has a graceful labeling, then the complete graph on 2m + 1 vertices decomposes into 2m + 1 copies of that tree.",
+  "choices": [
+    "loop",
+    "chord",
+    "2m + 1",
+    "digraph"
+  ],
+  "choice_index": 2,
+  "response_prompt": "If a tree with m edges has a graceful labeling, then the complete graph on ____ vertices decomposes into 2m + 1 copies of that tree.",
+  "response_answer": "If a tree with m edges has a graceful labeling, then the complete graph on 2m + 1 vertices decomposes into 2m + 1 copies of that tree.",
+  "self_grade": true,
+  "definition_id": "def-c2s2-rosa-easy"
+}

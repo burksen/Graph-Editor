@@ -1,0 +1,93 @@
+{
+  "id": "ident-c7s1-class-easy",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Proposition 26.5",
+  "term": "Color class",
+  "prompt": "Identify every edge of the color on the edge joining the two marked vertices.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "0",
+        "x": 0,
+        "y": -230
+      },
+      {
+        "id": "1",
+        "x": 199,
+        "y": 115
+      },
+      {
+        "id": "2",
+        "x": -199,
+        "y": 115
+      },
+      {
+        "id": "inf",
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "0-1",
+        "u": "0",
+        "v": "1",
+        "label": "2",
+        "color": "#2f9e44"
+      },
+      {
+        "id": "0-2",
+        "u": "0",
+        "v": "2",
+        "label": "1",
+        "color": "#2f6fdb"
+      },
+      {
+        "id": "0-inf",
+        "u": "0",
+        "v": "inf",
+        "label": "0",
+        "color": "#c23b3b"
+      },
+      {
+        "id": "1-2",
+        "u": "1",
+        "v": "2",
+        "label": "0",
+        "color": "#c23b3b"
+      },
+      {
+        "id": "1-inf",
+        "u": "1",
+        "v": "inf",
+        "label": "1",
+        "color": "#2f6fdb"
+      },
+      {
+        "id": "2-inf",
+        "u": "2",
+        "v": "inf",
+        "label": "2",
+        "color": "#2f9e44"
+      }
+    ]
+  },
+  "correct": [
+    "0-inf",
+    "1-2"
+  ],
+  "count": 2,
+  "found_limit": 1,
+  "reason": "The marked vertices are the infinity vertex and vertex 0. Their color class is a 1-factor of the round-robin coloring.",
+  "marked": [
+    "inf",
+    "0"
+  ],
+  "board": {
+    "labels": true
+  }
+}

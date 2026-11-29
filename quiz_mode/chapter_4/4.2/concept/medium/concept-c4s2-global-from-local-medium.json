@@ -1,0 +1,30 @@
+{
+  "id": "concept-c4s2-global-from-local-medium",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Theorem 18.25",
+  "term": "Global from local",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The edge-connectivity is the minimum of the local numbers ____, and in a ____ the connectivity is the minimum of the local numbers lambda.",
+  "blanks": [
+    "lambda'",
+    "simple graph"
+  ],
+  "statement": "The edge-connectivity is the minimum of the local numbers lambda', and in a simple graph the connectivity is the minimum of the local numbers lambda.",
+  "choices": [
+    "digraph | matching",
+    "loop | simple graph",
+    "lambda' | simple graph",
+    "lambda' | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "The edge-connectivity is the minimum of the local numbers ____, and in a ____ the connectivity is the minimum of the local numbers lambda.",
+  "response_answer": "The edge-connectivity is the minimum of the local numbers lambda', and in a simple graph the connectivity is the minimum of the local numbers lambda.",
+  "self_grade": true
+}

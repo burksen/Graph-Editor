@@ -1,0 +1,29 @@
+{
+  "id": "concept-c4s1-bond-two-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Proposition 17.25",
+  "term": "Bond components",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Bond components: ____.",
+  "blanks": [
+    "In a connected graph, an edge cut is a bond exactly when deleting it leaves two components."
+  ],
+  "statement": "In a connected graph, an edge cut is a bond exactly when deleting it leaves two components.",
+  "choices": [
+    "In a connected graph, an edge cut is a bond exactly when deleting it leaves two components.",
+    "The empty set shows that the connectivity of K1 is 0, and multiple edges never change the connectivity.",
+    "In a complete bipartite graph, deleting the smaller part leaves an independent set, and every disconnecting vertex set contains one entire part.",
+    "For k at least 2 the cube is two copies of the previous cube joined by a perfect matching, and every separating set has at least k vertices."
+  ],
+  "choice_index": 0,
+  "response_prompt": "Explain: Bond components.",
+  "response_answer": "In a connected graph, an edge cut is a bond exactly when deleting it leaves two components.",
+  "self_grade": true
+}

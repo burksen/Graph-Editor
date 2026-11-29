@@ -1,0 +1,32 @@
+{
+  "id": "concept-petersen-bijection-hard",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Example 1.3.10",
+  "term": "Petersen bijection",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Girth ____. Claw deletion leaves a ____ graph on ____ vertices.",
+  "blanks": [
+    "5",
+    "2-regular",
+    "six"
+  ],
+  "statement": "Claws and 6-cycles of the Petersen graph are in bijection. A 6-cycle is induced because the girth is 5. Each cycle vertex has one neighbor off the cycle. The three opposite pairs give three distinct common neighbors, and the tenth vertex is adjacent to all three of those. Deleting a claw leaves a 2-regular graph on six vertices, which the girth forces to be one 6-cycle. The common-neighbor fact and the girth are Proposition 1.1.38 and are not proved in these notes.",
+  "choices": [
+    "3 | 2-regular | six",
+    "4 | 2-regular | five",
+    "5 | 2-regular | six",
+    "5 | 3-regular | ten"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Girth ____. Claw deletion leaves a ____ graph on ____ vertices.",
+  "response_answer": "Claws and 6-cycles of the Petersen graph are in bijection. A 6-cycle is induced because the girth is 5. Each cycle vertex has one neighbor off the cycle. The three opposite pairs give three distinct common neighbors, and the tenth vertex is adjacent to all three of those. Deleting a claw leaves a 2-regular graph on six vertices, which the girth forces to be one 6-cycle. The common-neighbor fact and the girth are Proposition 1.1.38 and are not proved in these notes.",
+  "self_grade": true,
+  "cited": "The argument uses that the Petersen graph has girth 5 and that nonadjacent vertices have exactly one common neighbor. Those facts are Proposition 1.1.38 and are not proved in section 1.2."
+}

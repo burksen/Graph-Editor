@@ -1,0 +1,29 @@
+{
+  "id": "concept-bipartite-union-proof-easy",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Theorem 7.4",
+  "term": "Bipartite union proof",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Theorem 7.4 is proved by induction on ____.",
+  "blanks": [
+    "k"
+  ],
+  "statement": "Both directions of Theorem 7.4 are proved by induction on k. A bipartition X,Y of the last bipartite graph makes each of X and Y induce a union of k-1 bipartite graphs, so each has at most 2^(k-1) vertices. In the other direction the edges inside two such sets are covered by k-1 bipartite graphs, and the edges between the sets form one biclique.",
+  "choices": [
+    "n",
+    "m",
+    "the number of edges",
+    "k"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Theorem 7.4 is proved by induction on ____.",
+  "response_answer": "Both directions of Theorem 7.4 are proved by induction on k. A bipartition X,Y of the last bipartite graph makes each of X and Y induce a union of k-1 bipartite graphs, so each has at most 2^(k-1) vertices. In the other direction the edges inside two such sets are covered by k-1 bipartite graphs, and the edges between the sets form one biclique.",
+  "self_grade": true
+}

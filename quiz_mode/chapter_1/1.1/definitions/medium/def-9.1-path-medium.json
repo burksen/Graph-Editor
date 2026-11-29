@@ -1,0 +1,31 @@
+{
+  "id": "def-9.1-path-medium",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Proposition 9.1",
+  "term": "Path length bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A simple graph with minimum degree at least ____ has a path of length at least ____.",
+  "blanks": [
+    "k",
+    "k"
+  ],
+  "statement": "A simple graph with minimum degree at least k has a path of length at least k.",
+  "choices": [
+    "k+1 | k",
+    "2 | k+1",
+    "k | k",
+    "n | n-1"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A simple graph with minimum degree at least ____ has a path of length at least ____.",
+  "response_answer": "A simple graph with minimum degree at least k has a path of length at least k.",
+  "self_grade": true,
+  "formula_id": "formula-9.1-path-medium"
+}

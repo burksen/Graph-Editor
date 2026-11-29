@@ -1,0 +1,30 @@
+{
+  "id": "concept-c7s2-closed-case-medium",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Pitfall 27.12",
+  "term": "A closed graph that is not complete",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A closed graph other than the complete graph fails Chvátal's condition. If the ____, the failure is at ____, not at i = 0, where the condition says nothing.",
+  "blanks": [
+    "minimum degree is 0",
+    "i = 1"
+  ],
+  "statement": "A closed graph other than the complete graph fails Chvátal's condition. If the minimum degree is 0, the failure is at i = 1, not at i = 0, where the condition says nothing.",
+  "choices": [
+    "loop | i = 1",
+    "digraph | matching",
+    "minimum degree is 0 | chord",
+    "minimum degree is 0 | i = 1"
+  ],
+  "choice_index": 3,
+  "response_prompt": "A closed graph other than the complete graph fails Chvátal's condition. If the ____, the failure is at ____, not at i = 0, where the condition says nothing.",
+  "response_answer": "A closed graph other than the complete graph fails Chvátal's condition. If the minimum degree is 0, the failure is at i = 1, not at i = 0, where the condition says nothing.",
+  "self_grade": true
+}

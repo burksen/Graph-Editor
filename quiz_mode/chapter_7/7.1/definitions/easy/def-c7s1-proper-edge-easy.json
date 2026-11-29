@@ -1,0 +1,29 @@
+{
+  "id": "def-c7s1-proper-edge-easy",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 26.2",
+  "term": "Proper edge coloring",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "An edge coloring is proper when edges that share a vertex receive ____.",
+  "blanks": [
+    "different colors"
+  ],
+  "statement": "An edge coloring is proper when edges that share a vertex receive different colors.",
+  "choices": [
+    "different colors",
+    "digraph",
+    "chord",
+    "loop"
+  ],
+  "choice_index": 0,
+  "response_prompt": "An edge coloring is proper when edges that share a vertex receive ____.",
+  "response_answer": "An edge coloring is proper when edges that share a vertex receive different colors.",
+  "self_grade": true
+}

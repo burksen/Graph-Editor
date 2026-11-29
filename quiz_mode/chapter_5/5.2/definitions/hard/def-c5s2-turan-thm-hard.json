@@ -1,0 +1,32 @@
+{
+  "id": "def-c5s2-turan-thm-hard",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Theorem 21.8",
+  "term": "Turan theorem",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "T_n,r",
+    "no clique of order r + 1",
+    "most edges"
+  ],
+  "statement": "Among n-vertex simple graphs with no clique of order r + 1, the Turan graph T_n,r has the most edges.",
+  "choices": [
+    "loop | no clique of order r + 1 | most edges",
+    "digraph | matching | cover",
+    "T_n,r | no clique of order r + 1 | most edges",
+    "T_n,r | no clique of order r + 1 | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "Among n-vertex simple graphs with no clique of order r + 1, the Turan graph T_n,r has the most edges.",
+  "self_grade": true,
+  "formula_id": "formula-c5s2-turan-thm-hard"
+}

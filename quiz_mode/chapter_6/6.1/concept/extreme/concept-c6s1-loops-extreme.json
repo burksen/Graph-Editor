@@ -1,0 +1,29 @@
+{
+  "id": "concept-c6s1-loops-extreme",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Example 23.5",
+  "term": "Loops and multiple edges in the dual",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A cut-edge of a plane graph becomes a loop in the dual, and two faces that share several edges give multiple edges in the dual."
+  ],
+  "statement": "A cut-edge of a plane graph becomes a loop in the dual, and two faces that share several edges give multiple edges in the dual.",
+  "choices": [
+    "The five chords of K5 have conflict graph a 5-cycle, so at most two go inside a spanning cycle and at most two go outside. The three chords of K3,3 pairwise conflict, so they cannot all be placed.",
+    "Conflicting chords of a cycle in a plane graph do not both lie in the interior, and they do not both lie in the exterior.",
+    "Euler's formula gives a second proof that K5 and K3,3 are nonplanar: 10 exceeds 3 times 5 minus 6, and 9 exceeds 2 times 6 minus 4.",
+    "A cut-edge of a plane graph becomes a loop in the dual, and two faces that share several edges give multiple edges in the dual."
+  ],
+  "choice_index": 3,
+  "response_prompt": "Explain: Loops and multiple edges in the dual.",
+  "response_answer": "A cut-edge of a plane graph becomes a loop in the dual, and two faces that share several edges give multiple edges in the dual.",
+  "self_grade": true
+}

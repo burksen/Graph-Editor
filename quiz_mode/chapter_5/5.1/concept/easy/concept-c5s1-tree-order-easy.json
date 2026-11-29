@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s1-tree-order-easy",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Lemma 20.21",
+  "term": "Tree ordering",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Reversing a breadth-first search order puts the root last, and every other vertex has a ____, so it has at most one fewer earlier neighbor than its degree.",
+  "blanks": [
+    "later neighbor"
+  ],
+  "statement": "Reversing a breadth-first search order puts the root last, and every other vertex has a later neighbor, so it has at most one fewer earlier neighbor than its degree.",
+  "choices": [
+    "digraph",
+    "loop",
+    "chord",
+    "later neighbor"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Reversing a breadth-first search order puts the root last, and every other vertex has a ____, so it has at most one fewer earlier neighbor than its degree.",
+  "response_answer": "Reversing a breadth-first search order puts the root last, and every other vertex has a later neighbor, so it has at most one fewer earlier neighbor than its degree.",
+  "self_grade": true
+}

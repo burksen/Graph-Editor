@@ -1,0 +1,31 @@
+{
+  "id": "concept-local-maximum-hard",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Example 1.3.20",
+  "term": "Local maximum",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Own part ____. Other part ____. Larger subgraph ____.",
+  "blanks": [
+    "2",
+    "3",
+    "16"
+  ],
+  "statement": "In the 12-edge bipartite subgraph of Example 1.3.20, each vertex has 2 neighbors in its own part and 3 in the other, so moving one vertex gains 2 edges and loses 3. Another bipartition keeps 16 edges. A local move can stop short of the maximum.",
+  "choices": [
+    "2 | 3 | 16",
+    "3 | 2 | 16",
+    "2 | 3 | 12",
+    "4 | 1 | 20"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Own part ____. Other part ____. Larger subgraph ____.",
+  "response_answer": "In the 12-edge bipartite subgraph of Example 1.3.20, each vertex has 2 neighbors in its own part and 3 in the other, so moving one vertex gains 2 edges and loses 3. Another bipartition keeps 16 edges. A local move can stop short of the maximum.",
+  "self_grade": true
+}

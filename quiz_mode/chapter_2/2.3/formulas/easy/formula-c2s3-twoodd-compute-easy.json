@@ -1,0 +1,31 @@
+{
+  "id": "formula-c2s3-twoodd-compute-easy",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Theorem 3.4",
+  "term": "Two odd vertices",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Total weight 10 and two odd vertices at distance 4 give a shortest postman tour of length ____.",
+  "blanks": [
+    "14"
+  ],
+  "statement": "Total weight 10 and two odd vertices at distance 4 give a shortest postman tour of length 14.",
+  "choices": [
+    "loop",
+    "chord",
+    "14",
+    "digraph"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Total weight 10 and two odd vertices at distance 4 give a shortest postman tour of length ____.",
+  "response_answer": "Total weight 10 and two odd vertices at distance 4 give a shortest postman tour of length 14.",
+  "self_grade": true,
+  "definition_id": "def-c2s3-twoodd-easy",
+  "compute": true
+}

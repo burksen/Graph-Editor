@@ -1,0 +1,31 @@
+{
+  "id": "concept-c5s3-no-simplicial-hard",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Definition 22.17",
+  "term": "Cycles are not simplicial",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "cycle",
+    "length at least 4",
+    "no simplicial vertex"
+  ],
+  "statement": "A cycle of length at least 4 has no simplicial vertex, because every neighborhood on the cycle is a pair of nonadjacent vertices.",
+  "choices": [
+    "cycle | length at least 4 | no simplicial vertex",
+    "digraph | matching | cover",
+    "loop | length at least 4 | no simplicial vertex",
+    "cycle | length at least 4 | chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "A cycle of length at least 4 has no simplicial vertex, because every neighborhood on the cycle is a pair of nonadjacent vertices.",
+  "self_grade": true
+}

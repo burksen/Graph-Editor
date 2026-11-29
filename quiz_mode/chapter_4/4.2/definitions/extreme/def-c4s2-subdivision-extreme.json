@@ -1,0 +1,29 @@
+{
+  "id": "def-c4s2-subdivision-extreme",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 18.4",
+  "term": "Subdivision",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Subdivision: ____.",
+  "blanks": [
+    "Subdividing an edge uv replaces that edge by a path through a new vertex w from u to v."
+  ],
+  "statement": "Subdividing an edge uv replaces that edge by a path through a new vertex w from u to v.",
+  "choices": [
+    "Subdividing an edge uv replaces that edge by a path through a new vertex w from u to v.",
+    "An ear decomposition starts with a cycle, and each later path has two distinct endpoints in the graph already built and has its internal vertices outside that graph.",
+    "An ear is a maximal path whose internal vertices have degree 2 in the graph.",
+    "Two paths are internally disjoint when they share no internal vertex."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Subdivision.",
+  "response_answer": "Subdividing an edge uv replaces that edge by a path through a new vertex w from u to v.",
+  "self_grade": true
+}

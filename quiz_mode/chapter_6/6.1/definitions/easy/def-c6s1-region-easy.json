@@ -1,0 +1,29 @@
+{
+  "id": "def-c6s1-region-easy",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 23.1",
+  "term": "Region",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A region is an ____ that contains a polygonal curve between any two of its points.",
+  "blanks": [
+    "open set"
+  ],
+  "statement": "A region is an open set that contains a polygonal curve between any two of its points.",
+  "choices": [
+    "digraph",
+    "chord",
+    "open set",
+    "loop"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A region is an ____ that contains a polygonal curve between any two of its points.",
+  "response_answer": "A region is an open set that contains a polygonal curve between any two of its points.",
+  "self_grade": true
+}

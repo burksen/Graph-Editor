@@ -1,0 +1,30 @@
+{
+  "id": "def-c5s1-brooks-extreme",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Theorem 20.22",
+  "term": "Brooks bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A connected simple graph that is neither complete nor an odd cycle has chromatic number at most its maximum degree."
+  ],
+  "statement": "A connected simple graph that is neither complete nor an odd cycle has chromatic number at most its maximum degree.",
+  "choices": [
+    "A k-coloring is a map from the vertices to a set of k colors, and the vertices of one color form a color class.",
+    "A connected simple graph that is neither complete nor an odd cycle has chromatic number at most its maximum degree.",
+    "A graph is k-colorable when it has a proper k-coloring, and the chromatic number chi(G) is the least such k.",
+    "A coloring is proper when adjacent vertices receive different colors."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Brooks bound.",
+  "response_answer": "A connected simple graph that is neither complete nor an odd cycle has chromatic number at most its maximum degree.",
+  "self_grade": true,
+  "formula_id": "formula-c5s1-brooks-extreme"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "def-c2s2-record-hard",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 1.1",
+  "term": "Recorded neighbor",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Record the ____, not the ____.",
+  "blanks": [
+    "neighbor",
+    "leaf"
+  ],
+  "statement": "The code records the neighbor of the deleted leaf, not the leaf itself.",
+  "choices": [
+    "loop | leaf",
+    "neighbor | leaf",
+    "neighbor | chord",
+    "digraph | matching"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Record the ____, not the ____.",
+  "response_answer": "The code records the neighbor of the deleted leaf, not the leaf itself.",
+  "self_grade": true
+}

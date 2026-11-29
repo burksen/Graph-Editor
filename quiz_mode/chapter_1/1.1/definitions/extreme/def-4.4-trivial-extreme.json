@@ -1,0 +1,29 @@
+{
+  "id": "def-4.4-trivial-extreme",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 4.4",
+  "term": "Trivial component",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Trivial component: ____.",
+  "blanks": [
+    "A component is trivial if it has no edges, and nontrivial otherwise."
+  ],
+  "statement": "A component is trivial if it has no edges, and nontrivial otherwise.",
+  "choices": [
+    "A walk is a list v0, e1, v1, ..., ek, vk of vertices and edges such that, for each i, the edge ei has endpoints v(i-1) and vi.",
+    "A component is trivial if it has no edges, and nontrivial otherwise.",
+    "A graph G is connected if it has a u,v-path whenever u and v are vertices of G. Otherwise G is disconnected.",
+    "G-e is G with the edge e deleted. G-M deletes a set M of edges. G-v deletes the vertex v. G-S deletes a set S of vertices."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Trivial component.",
+  "response_answer": "A component is trivial if it has no edges, and nontrivial otherwise.",
+  "self_grade": true
+}

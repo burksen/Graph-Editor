@@ -1,0 +1,30 @@
+{
+  "id": "def-c2s2-cayley-easy",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Theorem 2.1",
+  "term": "Cayley count",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "For n at least 2, a fixed set of n vertices is the vertex set of exactly ____ trees.",
+  "blanks": [
+    "n^(n - 2)"
+  ],
+  "statement": "For n at least 2, a fixed set of n vertices is the vertex set of exactly n^(n - 2) trees.",
+  "choices": [
+    "digraph",
+    "chord",
+    "loop",
+    "n^(n - 2)"
+  ],
+  "choice_index": 3,
+  "response_prompt": "For n at least 2, a fixed set of n vertices is the vertex set of exactly ____ trees.",
+  "response_answer": "For n at least 2, a fixed set of n vertices is the vertex set of exactly n^(n - 2) trees.",
+  "self_grade": true,
+  "formula_id": "formula-c2s2-cayley-easy"
+}

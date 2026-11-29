@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s1-whitney-easy",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Theorem 17.16",
+  "term": "Whitney inequality",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "For every loopless graph on at least two vertices, the connectivity is at most the ____, which is at most the minimum degree.",
+  "blanks": [
+    "edge-connectivity"
+  ],
+  "statement": "For every loopless graph on at least two vertices, the connectivity is at most the edge-connectivity, which is at most the minimum degree.",
+  "choices": [
+    "loop",
+    "digraph",
+    "chord",
+    "edge-connectivity"
+  ],
+  "choice_index": 3,
+  "response_prompt": "For every loopless graph on at least two vertices, the connectivity is at most the ____, which is at most the minimum degree.",
+  "response_answer": "For every loopless graph on at least two vertices, the connectivity is at most the edge-connectivity, which is at most the minimum degree.",
+  "self_grade": true,
+  "formula_id": "formula-c4s1-whitney-easy"
+}

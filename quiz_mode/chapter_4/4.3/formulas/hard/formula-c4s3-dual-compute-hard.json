@@ -1,0 +1,33 @@
+{
+  "id": "formula-c4s3-dual-compute-hard",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Corollary 19.7",
+  "term": "Weak duality",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Fill ____ ____ ____.",
+  "blanks": [
+    "value 1",
+    "source/sink cut",
+    "capacity 2"
+  ],
+  "statement": "The lecture flow of value 1 is at most the source/sink cut of capacity 2.",
+  "choices": [
+    "loop | source/sink cut | capacity 2",
+    "value 1 | source/sink cut | capacity 2",
+    "value 1 | source/sink cut | chord",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Fill ____ ____ ____.",
+  "response_answer": "The lecture flow of value 1 is at most the source/sink cut of capacity 2.",
+  "self_grade": true,
+  "definition_id": "def-c4s3-dual-hard",
+  "compute": true
+}

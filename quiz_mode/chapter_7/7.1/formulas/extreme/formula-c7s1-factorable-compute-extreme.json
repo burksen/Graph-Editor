@@ -1,0 +1,31 @@
+{
+  "id": "formula-c7s1-factorable-compute-extreme",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Definition 26.8",
+  "term": "Regular graphs and 1-factors",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "An even cycle is 2-regular and 1-factorable, and its chromatic index is 2."
+  ],
+  "statement": "An even cycle is 2-regular and 1-factorable, and its chromatic index is 2.",
+  "choices": [
+    "A matching of two edges gives an independent set of two vertices in the line graph.",
+    "An even cycle is 2-regular and 1-factorable, and its chromatic index is 2.",
+    "F_1 is a triangle, with chromatic index 3 and maximum degree 2.",
+    "A star with three edges has chromatic index 3, equal to its maximum degree."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the result: Regular graphs and 1-factors.",
+  "response_answer": "An even cycle is 2-regular and 1-factorable, and its chromatic index is 2.",
+  "self_grade": true,
+  "definition_id": "def-c7s1-factorable-extreme",
+  "compute": true
+}

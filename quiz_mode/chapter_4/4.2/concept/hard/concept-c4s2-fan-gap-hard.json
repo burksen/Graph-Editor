@@ -1,0 +1,31 @@
+{
+  "id": "concept-c4s2-fan-gap-hard",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Pitfall 18.29",
+  "term": "Fan truncation",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Build the fan by ____ each Menger path at the ____, and do not apply the hypothesis to a vertex already ____.",
+  "blanks": [
+    "truncating",
+    "first vertex of U",
+    "in U"
+  ],
+  "statement": "A fan of size k is obtained by truncating internally disjoint paths at the first vertex of U, and the fan hypothesis is not applied to a vertex that already lies in U.",
+  "choices": [
+    "digraph | matching | cover",
+    "truncating | first vertex of U | chord",
+    "truncating | first vertex of U | in U",
+    "loop | first vertex of U | in U"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Build the fan by ____ each Menger path at the ____, and do not apply the hypothesis to a vertex already ____.",
+  "response_answer": "A fan of size k is obtained by truncating internally disjoint paths at the first vertex of U, and the fan hypothesis is not applied to a vertex that already lies in U.",
+  "self_grade": true
+}

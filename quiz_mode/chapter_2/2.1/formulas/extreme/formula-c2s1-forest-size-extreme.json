@@ -1,0 +1,30 @@
+{
+  "id": "formula-c2s1-forest-size-extreme",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 3.1",
+  "term": "Forest size",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Forest size: ____.",
+  "blanks": [
+    "A forest on n vertices with k components has n - k edges."
+  ],
+  "statement": "A forest on n vertices with k components has n - k edges.",
+  "choices": [
+    "Every tree with at least two vertices has at least two leaves.",
+    "A forest on n vertices with k components has n - k edges.",
+    "A tree on n vertices has n - 1 edges.",
+    "If T is a tree with k edges and G is a simple graph with minimum degree at least k, then T is a subgraph of G."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the result: Forest size.",
+  "response_answer": "A forest on n vertices with k components has n - k edges.",
+  "self_grade": true,
+  "definition_id": "def-c2s1-forest-size-extreme"
+}

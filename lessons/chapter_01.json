@@ -1,0 +1,3060 @@
+{
+  "number": 1,
+  "title": "Basics",
+  "items": [
+    {
+      "id": "def_2_1",
+      "type": "definition",
+      "name": "Walk, Trail, and Path",
+      "statement_text": "A walk is a list v0, e1, v1, ..., ek, vk of vertices and edges such that each edge ei has endpoints vi-1 and vi. A trail is a walk with no repeated edge. A path repeats neither a vertex nor an edge. The length is the number of edges. A walk or trail is closed if its endpoints are equal.",
+      "proof_text": null,
+      "animation_script": {
+        "steps": [
+          {
+            "index": 0,
+            "duration_ms": 4200,
+            "canvas_actions": [
+              {
+                "op": "add_vertex",
+                "ref": "A",
+                "x": -80,
+                "y": 30,
+                "label": "A"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "B",
+                "x": 80,
+                "y": 30,
+                "label": "B"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "C",
+                "x": 0,
+                "y": -80,
+                "label": "C"
+              },
+              {
+                "op": "add_edge",
+                "ref": "ab",
+                "u": "A",
+                "v": "B",
+                "directed": false
+              },
+              {
+                "op": "add_edge",
+                "ref": "bc",
+                "u": "B",
+                "v": "C",
+                "directed": false
+              },
+              {
+                "op": "add_edge",
+                "ref": "ca",
+                "u": "C",
+                "v": "A",
+                "directed": false
+              }
+            ],
+            "spans": [
+              {
+                "source": "statement",
+                "start": 0,
+                "end": 112,
+                "role": "context",
+                "group": "yellow",
+                "vertices": [
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "edges": [
+                  "ab",
+                  "bc",
+                  "ca"
+                ]
+              },
+              {
+                "source": "statement",
+                "start": 2,
+                "end": 6,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "edges": [
+                  "ab",
+                  "bc",
+                  "ca"
+                ]
+              },
+              {
+                "source": "statement",
+                "start": 44,
+                "end": 52,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "edges": []
+              },
+              {
+                "source": "statement",
+                "start": 57,
+                "end": 62,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [],
+                "edges": [
+                  "ab",
+                  "bc",
+                  "ca"
+                ]
+              },
+              {
+                "source": "statement",
+                "start": 78,
+                "end": 82,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [],
+                "edges": [
+                  "ab",
+                  "bc",
+                  "ca"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "duration_ms": 4200,
+            "canvas_actions": [
+              {
+                "op": "show_textbox",
+                "ref": "note",
+                "text": "This trail uses each edge once.",
+                "x": 0,
+                "y": -170
+              },
+              {
+                "op": "add_edge",
+                "ref": "ab2",
+                "u": "A",
+                "v": "B",
+                "directed": false
+              },
+              {
+                "op": "show_textbox",
+                "ref": "note",
+                "text": "A second A–B edge lets a walk repeat an edge.",
+                "x": 0,
+                "y": -170
+              }
+            ],
+            "spans": [
+              {
+                "source": "statement",
+                "start": 113,
+                "end": 153,
+                "role": "context",
+                "group": "yellow",
+                "vertices": [],
+                "edges": [
+                  "ab",
+                  "bc",
+                  "ca",
+                  "ab2"
+                ]
+              },
+              {
+                "source": "statement",
+                "start": 115,
+                "end": 120,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [],
+                "edges": [
+                  "ab",
+                  "bc",
+                  "ca"
+                ]
+              },
+              {
+                "source": "statement",
+                "start": 126,
+                "end": 130,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [],
+                "edges": [
+                  "ab",
+                  "bc",
+                  "ca",
+                  "ab2"
+                ]
+              },
+              {
+                "source": "statement",
+                "start": 136,
+                "end": 152,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [],
+                "edges": [
+                  "ab2"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "duration_ms": 4200,
+            "canvas_actions": [
+              {
+                "op": "show_textbox",
+                "ref": "note",
+                "text": "A–B–C repeats neither a vertex nor an edge.",
+                "x": 0,
+                "y": -170
+              }
+            ],
+            "spans": [
+              {
+                "source": "statement",
+                "start": 154,
+                "end": 198,
+                "role": "context",
+                "group": "yellow",
+                "vertices": [
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "edges": [
+                  "ab",
+                  "bc"
+                ]
+              },
+              {
+                "source": "statement",
+                "start": 156,
+                "end": 160,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [],
+                "edges": [
+                  "ab",
+                  "bc"
+                ]
+              },
+              {
+                "source": "statement",
+                "start": 169,
+                "end": 197,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "edges": [
+                  "ab",
+                  "bc"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemma_3_1",
+      "type": "lemma",
+      "name": "Every walk contains a path",
+      "statement_text": "Every u, v-walk contains a u, v-path.",
+      "proof_text": "Proof. Induction on the length of a u, v-walk W.\n\nBasis step: the length is 0. Then W is a single vertex, so u = v and W is a u, v-path.\n\nInduction step: the length is at least 1. If W has no repeated vertex, it is already a path. Otherwise some vertex w occurs twice. Delete the edges and vertices strictly between those two appearances of w. The shorter u, v-walk that remains contains a u, v-path, and that path also lies in W.",
+      "proof_beats": [
+        [
+          "Induction on the length of a u, v-walk",
+          0
+        ],
+        [
+          "Basis step: the length is 0.",
+          0
+        ],
+        [
+          "some vertex w occurs twice",
+          1
+        ],
+        [
+          "The shorter u, v-walk that remains",
+          3
+        ]
+      ],
+      "animation_script": {
+        "steps": [
+          {
+            "index": 0,
+            "duration_ms": 4200,
+            "canvas_actions": [
+              {
+                "op": "add_vertex",
+                "ref": "u",
+                "x": -180,
+                "y": 20,
+                "label": "u"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "a",
+                "x": -90,
+                "y": 20,
+                "label": "a"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "w",
+                "x": 0,
+                "y": 20,
+                "label": "w"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "b",
+                "x": 50,
+                "y": 110,
+                "label": "b"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "c",
+                "x": 130,
+                "y": 70,
+                "label": "c"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "v",
+                "x": 170,
+                "y": 20,
+                "label": "v"
+              },
+              {
+                "op": "add_edge",
+                "ref": "ua",
+                "u": "u",
+                "v": "a",
+                "directed": false
+              },
+              {
+                "op": "add_edge",
+                "ref": "aw",
+                "u": "a",
+                "v": "w",
+                "directed": false
+              },
+              {
+                "op": "add_edge",
+                "ref": "wb",
+                "u": "w",
+                "v": "b",
+                "directed": false
+              },
+              {
+                "op": "add_edge",
+                "ref": "bc",
+                "u": "b",
+                "v": "c",
+                "directed": false
+              },
+              {
+                "op": "add_edge",
+                "ref": "cw",
+                "u": "c",
+                "v": "w",
+                "directed": false
+              },
+              {
+                "op": "add_edge",
+                "ref": "wv",
+                "u": "w",
+                "v": "v",
+                "directed": false
+              },
+              {
+                "op": "show_textbox",
+                "ref": "note",
+                "text": "Walk u–a–w–b–c–w–v. It revisits w.",
+                "x": 0,
+                "y": -80
+              }
+            ],
+            "spans": [
+              {
+                "source": "proof",
+                "start": 0,
+                "end": 41,
+                "role": "context",
+                "group": "yellow",
+                "vertices": [
+                  "u",
+                  "a",
+                  "w",
+                  "b",
+                  "c",
+                  "v"
+                ],
+                "edges": [
+                  "ua",
+                  "aw",
+                  "wb",
+                  "bc",
+                  "cw",
+                  "wv"
+                ]
+              },
+              {
+                "source": "proof",
+                "start": 29,
+                "end": 38,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [
+                  "u",
+                  "a",
+                  "w",
+                  "b",
+                  "c",
+                  "v"
+                ],
+                "edges": [
+                  "ua",
+                  "aw",
+                  "wb",
+                  "bc",
+                  "cw",
+                  "wv"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "duration_ms": 2880,
+            "canvas_actions": [
+              {
+                "op": "show_textbox",
+                "ref": "note",
+                "text": "Delete the detour strictly between the two visits to w.",
+                "x": 0,
+                "y": -80
+              }
+            ],
+            "spans": [
+              {
+                "source": "proof",
+                "start": 224,
+                "end": 261,
+                "role": "context",
+                "group": "yellow",
+                "vertices": [
+                  "w"
+                ],
+                "edges": []
+              },
+              {
+                "source": "proof",
+                "start": 239,
+                "end": 247,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [
+                  "w"
+                ],
+                "edges": []
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "duration_ms": 4200,
+            "canvas_actions": [],
+            "spans": [
+              {
+                "source": "proof",
+                "start": 262,
+                "end": 336,
+                "role": "context",
+                "group": "yellow",
+                "vertices": [
+                  "b",
+                  "c"
+                ],
+                "edges": [
+                  "wb",
+                  "bc",
+                  "cw"
+                ]
+              },
+              {
+                "source": "proof",
+                "start": 273,
+                "end": 278,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [],
+                "edges": [
+                  "wb",
+                  "bc",
+                  "cw"
+                ]
+              },
+              {
+                "source": "proof",
+                "start": 283,
+                "end": 291,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [
+                  "b",
+                  "c"
+                ],
+                "edges": []
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "duration_ms": 4200,
+            "canvas_actions": [
+              {
+                "op": "remove_vertex",
+                "vertex": "b"
+              },
+              {
+                "op": "remove_vertex",
+                "vertex": "c"
+              },
+              {
+                "op": "show_textbox",
+                "ref": "note",
+                "text": "The path u–a–w–v remains inside the walk.",
+                "x": 0,
+                "y": -80
+              }
+            ],
+            "spans": [
+              {
+                "source": "proof",
+                "start": 337,
+                "end": 423,
+                "role": "context",
+                "group": "yellow",
+                "vertices": [],
+                "edges": [
+                  "ua",
+                  "aw",
+                  "wv"
+                ]
+              },
+              {
+                "source": "proof",
+                "start": 354,
+                "end": 358,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [],
+                "edges": [
+                  "ua",
+                  "aw",
+                  "wv"
+                ]
+              },
+              {
+                "source": "proof",
+                "start": 383,
+                "end": 392,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [],
+                "edges": [
+                  "ua",
+                  "aw",
+                  "wv"
+                ]
+              },
+              {
+                "source": "proof",
+                "start": 403,
+                "end": 407,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [],
+                "edges": [
+                  "ua",
+                  "aw",
+                  "wv"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "def_4_1",
+      "type": "definition",
+      "name": "Connected graph and components",
+      "statement_text": "A graph G is connected if it has a u, v-path whenever u and v are vertices of G; otherwise G is disconnected. The components of G are its maximal connected subgraphs.",
+      "proof_text": null,
+      "animation_script": {
+        "steps": [
+          {
+            "index": 0,
+            "duration_ms": 4200,
+            "canvas_actions": [
+              {
+                "op": "add_vertex",
+                "ref": "p",
+                "x": -160,
+                "y": 20,
+                "label": "p"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "q",
+                "x": -40,
+                "y": 80,
+                "label": "q"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "r",
+                "x": 50,
+                "y": 80,
+                "label": "r"
+              },
+              {
+                "op": "add_edge",
+                "ref": "qr",
+                "u": "q",
+                "v": "r",
+                "directed": false
+              },
+              {
+                "op": "add_vertex",
+                "ref": "s",
+                "x": -40,
+                "y": -50,
+                "label": "s"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "t",
+                "x": 50,
+                "y": -50,
+                "label": "t"
+              },
+              {
+                "op": "add_edge",
+                "ref": "st",
+                "u": "s",
+                "v": "t",
+                "directed": false
+              },
+              {
+                "op": "show_textbox",
+                "ref": "note",
+                "text": "No path joins p to q, or q to s.",
+                "x": 0,
+                "y": -150
+              }
+            ],
+            "spans": [
+              {
+                "source": "statement",
+                "start": 0,
+                "end": 109,
+                "role": "context",
+                "group": "yellow",
+                "vertices": [
+                  "p",
+                  "q",
+                  "r",
+                  "s",
+                  "t"
+                ],
+                "edges": [
+                  "qr",
+                  "st"
+                ]
+              },
+              {
+                "source": "statement",
+                "start": 40,
+                "end": 44,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [
+                  "p",
+                  "q",
+                  "r",
+                  "s",
+                  "t"
+                ],
+                "edges": [
+                  "qr",
+                  "st"
+                ]
+              },
+              {
+                "source": "statement",
+                "start": 66,
+                "end": 74,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [
+                  "p",
+                  "q",
+                  "r",
+                  "s",
+                  "t"
+                ],
+                "edges": []
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "duration_ms": 4200,
+            "canvas_actions": [
+              {
+                "op": "set_vertex_fill",
+                "vertex": "q",
+                "color": "#4c78d8"
+              },
+              {
+                "op": "set_vertex_fill",
+                "vertex": "r",
+                "color": "#4c78d8"
+              },
+              {
+                "op": "set_vertex_fill",
+                "vertex": "s",
+                "color": "#3aa36a"
+              },
+              {
+                "op": "set_vertex_fill",
+                "vertex": "t",
+                "color": "#3aa36a"
+              },
+              {
+                "op": "set_vertex_fill",
+                "vertex": "p",
+                "color": "#d24b4b"
+              },
+              {
+                "op": "show_textbox",
+                "ref": "note",
+                "text": "Three components, one of them the isolated vertex p.",
+                "x": 0,
+                "y": -150
+              }
+            ],
+            "spans": [
+              {
+                "source": "statement",
+                "start": 110,
+                "end": 166,
+                "role": "context",
+                "group": "yellow",
+                "vertices": [
+                  "q",
+                  "r",
+                  "s",
+                  "t",
+                  "p"
+                ],
+                "edges": []
+              },
+              {
+                "source": "statement",
+                "start": 114,
+                "end": 124,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [
+                  "q",
+                  "r",
+                  "s",
+                  "t",
+                  "p"
+                ],
+                "edges": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "thm_5_3",
+      "type": "theorem",
+      "name": "Cut-edge characterization",
+      "statement_text": "An edge is a cut-edge if and only if it belongs to no cycle.",
+      "proof_text": "Proof. Let e = xy be an edge in a component H. Then e is a cut-edge if and only if H without e is disconnected.\n\nIf H without e is still connected, it has an x, y-path, and that path plus e is a cycle through e.\n\nConversely, if e lies on a cycle, any path that used e can be rerouted along the rest of the cycle, so H without e stays connected.",
+      "proof_beats": [
+        [
+          "e is a cut-edge if and only if H without e is disconnected.",
+          3
+        ],
+        [
+          "that path plus e is a cycle through e.",
+          0
+        ],
+        [
+          "rerouted along the rest of the cycle",
+          1
+        ]
+      ],
+      "animation_script": {
+        "steps": [
+          {
+            "index": 0,
+            "duration_ms": 4200,
+            "canvas_actions": [
+              {
+                "op": "add_vertex",
+                "ref": "x",
+                "x": -70,
+                "y": 50,
+                "label": "x"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "y",
+                "x": 70,
+                "y": 50,
+                "label": "y"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "a",
+                "x": -70,
+                "y": -40,
+                "label": "a"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "b",
+                "x": 70,
+                "y": -40,
+                "label": "b"
+              },
+              {
+                "op": "add_edge",
+                "ref": "xy",
+                "u": "x",
+                "v": "y",
+                "directed": false
+              },
+              {
+                "op": "add_edge",
+                "ref": "xa",
+                "u": "x",
+                "v": "a",
+                "directed": false
+              },
+              {
+                "op": "add_edge",
+                "ref": "ab",
+                "u": "a",
+                "v": "b",
+                "directed": false
+              },
+              {
+                "op": "add_edge",
+                "ref": "by",
+                "u": "b",
+                "v": "y",
+                "directed": false
+              },
+              {
+                "op": "show_textbox",
+                "ref": "note",
+                "text": "xy lies on the cycle x–a–b–y–x.",
+                "x": 0,
+                "y": -140
+              }
+            ],
+            "spans": [
+              {
+                "source": "proof",
+                "start": 106,
+                "end": 204,
+                "role": "context",
+                "group": "yellow",
+                "vertices": [
+                  "x",
+                  "y",
+                  "a",
+                  "b"
+                ],
+                "edges": [
+                  "xy",
+                  "xa",
+                  "ab",
+                  "by"
+                ]
+              },
+              {
+                "source": "proof",
+                "start": 151,
+                "end": 160,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [
+                  "x",
+                  "y"
+                ],
+                "edges": [
+                  "xy"
+                ]
+              },
+              {
+                "source": "proof",
+                "start": 171,
+                "end": 175,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [],
+                "edges": [
+                  "xy",
+                  "xa",
+                  "ab",
+                  "by"
+                ]
+              },
+              {
+                "source": "proof",
+                "start": 188,
+                "end": 193,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [],
+                "edges": [
+                  "xy",
+                  "xa",
+                  "ab",
+                  "by"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "duration_ms": 4200,
+            "canvas_actions": [
+              {
+                "op": "remove_edge",
+                "edge": "xy"
+              },
+              {
+                "op": "show_textbox",
+                "ref": "note",
+                "text": "Delete xy. The path x–a–b–y remains, so xy is not a cut-edge.",
+                "x": 0,
+                "y": -140
+              }
+            ],
+            "spans": [
+              {
+                "source": "proof",
+                "start": 206,
+                "end": 337,
+                "role": "context",
+                "group": "yellow",
+                "vertices": [],
+                "edges": [
+                  "xa",
+                  "ab",
+                  "by"
+                ]
+              },
+              {
+                "source": "proof",
+                "start": 233,
+                "end": 238,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [],
+                "edges": [
+                  "xa",
+                  "ab",
+                  "by"
+                ]
+              },
+              {
+                "source": "proof",
+                "start": 244,
+                "end": 248,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [],
+                "edges": [
+                  "xa",
+                  "ab",
+                  "by"
+                ]
+              },
+              {
+                "source": "proof",
+                "start": 299,
+                "end": 304,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [],
+                "edges": [
+                  "xa",
+                  "ab",
+                  "by"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "duration_ms": 4200,
+            "canvas_actions": [
+              {
+                "op": "clear_board"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "x2",
+                "x": -100,
+                "y": 0,
+                "label": "x"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "y2",
+                "x": 0,
+                "y": 0,
+                "label": "y"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "z2",
+                "x": 100,
+                "y": 0,
+                "label": "z"
+              },
+              {
+                "op": "add_edge",
+                "ref": "xy2",
+                "u": "x2",
+                "v": "y2",
+                "directed": false
+              },
+              {
+                "op": "add_edge",
+                "ref": "yz",
+                "u": "y2",
+                "v": "z2",
+                "directed": false
+              },
+              {
+                "op": "show_textbox",
+                "ref": "note",
+                "text": "Now xy belongs to no cycle.",
+                "x": 0,
+                "y": -100
+              }
+            ],
+            "spans": [
+              {
+                "source": "statement",
+                "start": 0,
+                "end": 60,
+                "role": "context",
+                "group": "yellow",
+                "vertices": [
+                  "x2",
+                  "y2",
+                  "z2"
+                ],
+                "edges": [
+                  "xy2",
+                  "yz"
+                ]
+              },
+              {
+                "source": "statement",
+                "start": 3,
+                "end": 7,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [],
+                "edges": [
+                  "xy2",
+                  "yz"
+                ]
+              },
+              {
+                "source": "statement",
+                "start": 13,
+                "end": 21,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [
+                  "x2",
+                  "y2",
+                  "z2"
+                ],
+                "edges": [
+                  "xy2",
+                  "yz"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "duration_ms": 4200,
+            "canvas_actions": [
+              {
+                "op": "set_vertex_fill",
+                "vertex": "x2",
+                "color": "#4c78d8"
+              },
+              {
+                "op": "set_vertex_fill",
+                "vertex": "y2",
+                "color": "#d24b4b"
+              },
+              {
+                "op": "set_vertex_fill",
+                "vertex": "z2",
+                "color": "#d24b4b"
+              },
+              {
+                "op": "remove_edge",
+                "edge": "xy2"
+              },
+              {
+                "op": "show_textbox",
+                "ref": "note",
+                "text": "Deleting xy leaves two components.",
+                "x": 0,
+                "y": -100
+              }
+            ],
+            "spans": [
+              {
+                "source": "proof",
+                "start": 40,
+                "end": 104,
+                "role": "context",
+                "group": "yellow",
+                "vertices": [
+                  "x2",
+                  "y2",
+                  "z2"
+                ],
+                "edges": [
+                  "yz"
+                ]
+              },
+              {
+                "source": "proof",
+                "start": 52,
+                "end": 60,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [
+                  "z2",
+                  "x2",
+                  "y2"
+                ],
+                "edges": [
+                  "yz"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "thm_6_4",
+      "type": "theorem",
+      "name": "König's theorem",
+      "statement_text": "A graph is bipartite if and only if it has no odd cycle.",
+      "proof_text": "Proof. In a bipartite graph every walk alternates between the two partite sets, so every cycle has even length.\n\nConversely, suppose G has no odd cycle. In a nontrivial component, fix a vertex u and let f(v) be the length of a shortest u, v-path. The vertices with f(v) even and the vertices with f(v) odd are both independent: an edge inside either set would close an odd walk, and every closed odd walk contains an odd cycle. Those two sets are a bipartition.",
+      "proof_beats": [
+        [
+          "every cycle has even length.",
+          2
+        ],
+        [
+          "suppose G has no odd cycle.",
+          1
+        ],
+        [
+          "Those two sets are a bipartition.",
+          1
+        ]
+      ],
+      "animation_script": {
+        "steps": [
+          {
+            "index": 0,
+            "duration_ms": 4200,
+            "canvas_actions": [
+              {
+                "op": "add_vertex",
+                "ref": "u",
+                "x": 0,
+                "y": 80,
+                "label": "u"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "a",
+                "x": -80,
+                "y": -20,
+                "label": "a"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "b",
+                "x": 80,
+                "y": -20,
+                "label": "b"
+              },
+              {
+                "op": "add_edge",
+                "ref": "ua",
+                "u": "u",
+                "v": "a",
+                "directed": false
+              },
+              {
+                "op": "add_edge",
+                "ref": "ab",
+                "u": "a",
+                "v": "b",
+                "directed": false
+              },
+              {
+                "op": "add_edge",
+                "ref": "bu",
+                "u": "b",
+                "v": "u",
+                "directed": false
+              },
+              {
+                "op": "show_textbox",
+                "ref": "note",
+                "text": "A triangle is an odd cycle.",
+                "x": 0,
+                "y": -120
+              }
+            ],
+            "spans": [
+              {
+                "source": "statement",
+                "start": 0,
+                "end": 56,
+                "role": "context",
+                "group": "yellow",
+                "vertices": [
+                  "u",
+                  "a",
+                  "b"
+                ],
+                "edges": [
+                  "ua",
+                  "ab",
+                  "bu"
+                ]
+              },
+              {
+                "source": "statement",
+                "start": 46,
+                "end": 55,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [],
+                "edges": [
+                  "ua",
+                  "ab",
+                  "bu"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "duration_ms": 3360,
+            "canvas_actions": [
+              {
+                "op": "set_vertex_fill",
+                "vertex": "u",
+                "color": "#4c78d8"
+              },
+              {
+                "op": "set_vertex_fill",
+                "vertex": "a",
+                "color": "#d24b4b"
+              },
+              {
+                "op": "set_vertex_fill",
+                "vertex": "b",
+                "color": "#4c78d8"
+              },
+              {
+                "op": "show_textbox",
+                "ref": "note",
+                "text": "The third vertex gets the first color, so one edge has two blue ends.",
+                "x": 0,
+                "y": -120
+              }
+            ],
+            "spans": [
+              {
+                "source": "proof",
+                "start": 106,
+                "end": 145,
+                "role": "context",
+                "group": "yellow",
+                "vertices": [
+                  "u",
+                  "a",
+                  "b"
+                ],
+                "edges": [
+                  "bu"
+                ]
+              },
+              {
+                "source": "proof",
+                "start": 135,
+                "end": 144,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [],
+                "edges": [
+                  "bu"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "duration_ms": 4200,
+            "canvas_actions": [
+              {
+                "op": "clear_board"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "u2",
+                "x": -70,
+                "y": 60,
+                "label": "u"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "a2",
+                "x": 70,
+                "y": 60,
+                "label": "a"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "v2",
+                "x": 70,
+                "y": -50,
+                "label": "v"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "c2",
+                "x": -70,
+                "y": -50,
+                "label": "c"
+              },
+              {
+                "op": "add_edge",
+                "ref": "u2a2",
+                "u": "u2",
+                "v": "a2",
+                "directed": false
+              },
+              {
+                "op": "add_edge",
+                "ref": "a2v2",
+                "u": "a2",
+                "v": "v2",
+                "directed": false
+              },
+              {
+                "op": "add_edge",
+                "ref": "v2c2",
+                "u": "v2",
+                "v": "c2",
+                "directed": false
+              },
+              {
+                "op": "add_edge",
+                "ref": "c2u2",
+                "u": "c2",
+                "v": "u2",
+                "directed": false
+              },
+              {
+                "op": "set_vertex_fill",
+                "vertex": "u2",
+                "color": "#4c78d8"
+              },
+              {
+                "op": "set_vertex_fill",
+                "vertex": "v2",
+                "color": "#4c78d8"
+              },
+              {
+                "op": "set_vertex_fill",
+                "vertex": "a2",
+                "color": "#d24b4b"
+              },
+              {
+                "op": "set_vertex_fill",
+                "vertex": "c2",
+                "color": "#d24b4b"
+              },
+              {
+                "op": "show_textbox",
+                "ref": "note",
+                "text": "An even cycle 2-colors cleanly.",
+                "x": 0,
+                "y": -140
+              }
+            ],
+            "spans": [
+              {
+                "source": "proof",
+                "start": 0,
+                "end": 104,
+                "role": "context",
+                "group": "yellow",
+                "vertices": [
+                  "u2",
+                  "a2",
+                  "v2",
+                  "c2"
+                ],
+                "edges": [
+                  "u2a2",
+                  "a2v2",
+                  "v2c2",
+                  "c2u2"
+                ]
+              },
+              {
+                "source": "proof",
+                "start": 27,
+                "end": 31,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [],
+                "edges": [
+                  "u2a2",
+                  "a2v2",
+                  "v2c2",
+                  "c2u2"
+                ]
+              },
+              {
+                "source": "proof",
+                "start": 82,
+                "end": 87,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [
+                  "u2",
+                  "a2",
+                  "v2",
+                  "c2"
+                ],
+                "edges": [
+                  "u2a2",
+                  "a2v2",
+                  "v2c2",
+                  "c2u2"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "thm_8_5",
+      "type": "theorem",
+      "name": "Eulerian circuit characterization",
+      "statement_text": "A graph G is Eulerian if and only if it has at most one nontrivial component and all of its vertices have even degree.",
+      "proof_text": "Proof. An Eulerian circuit uses two edges at every visit to a vertex, so every degree is even, and every edge lies in one component.\n\nConversely, induct on the number of edges. A nontrivial even component has minimum degree at least 2, so it contains a cycle C. Deleting the edges of C leaves an even graph with fewer edges, so each of its components has an Eulerian circuit. Traverse C, and the first time the trail enters one of those components, detour around that component's circuit and then resume C. The detours splice the circuits into one closed trail that uses every edge.",
+      "proof_beats": [
+        [
+          "every degree is even",
+          1
+        ],
+        [
+          "it contains a cycle C",
+          2
+        ],
+        [
+          "Deleting the edges of C",
+          3
+        ],
+        [
+          "detour around that component's circuit",
+          6
+        ],
+        [
+          "one closed trail that uses every edge.",
+          5
+        ]
+      ],
+      "animation_script": {
+        "steps": [
+          {
+            "index": 0,
+            "duration_ms": 4200,
+            "canvas_actions": [
+              {
+                "op": "add_vertex",
+                "ref": "a",
+                "x": 0,
+                "y": 40,
+                "label": "a"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "b",
+                "x": 110,
+                "y": 40,
+                "label": "b"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "c",
+                "x": 110,
+                "y": 150,
+                "label": "c"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "d",
+                "x": 0,
+                "y": 150,
+                "label": "d"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "e",
+                "x": -110,
+                "y": 0,
+                "label": "e"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "f",
+                "x": -40,
+                "y": -90,
+                "label": "f"
+              },
+              {
+                "op": "add_edge",
+                "ref": "ab",
+                "u": "a",
+                "v": "b",
+                "directed": false
+              },
+              {
+                "op": "add_edge",
+                "ref": "bc",
+                "u": "b",
+                "v": "c",
+                "directed": false
+              },
+              {
+                "op": "add_edge",
+                "ref": "cd",
+                "u": "c",
+                "v": "d",
+                "directed": false
+              },
+              {
+                "op": "add_edge",
+                "ref": "da",
+                "u": "d",
+                "v": "a",
+                "directed": false
+              },
+              {
+                "op": "add_edge",
+                "ref": "ae",
+                "u": "a",
+                "v": "e",
+                "directed": false
+              },
+              {
+                "op": "add_edge",
+                "ref": "ef",
+                "u": "e",
+                "v": "f",
+                "directed": false
+              },
+              {
+                "op": "add_edge",
+                "ref": "fa",
+                "u": "f",
+                "v": "a",
+                "directed": false
+              },
+              {
+                "op": "show_textbox",
+                "ref": "cap",
+                "text": "Degrees: a is 4 and the others are 2. Every edge is in one component.",
+                "x": 10,
+                "y": -180
+              }
+            ],
+            "spans": [
+              {
+                "source": "statement",
+                "start": 0,
+                "end": 118,
+                "role": "context",
+                "group": "yellow",
+                "vertices": [
+                  "a",
+                  "b",
+                  "c",
+                  "d",
+                  "e",
+                  "f"
+                ],
+                "edges": [
+                  "ab",
+                  "bc",
+                  "cd",
+                  "da",
+                  "ae",
+                  "ef",
+                  "fa"
+                ]
+              },
+              {
+                "source": "statement",
+                "start": 67,
+                "end": 76,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [],
+                "edges": [
+                  "ab",
+                  "bc",
+                  "cd",
+                  "da",
+                  "ae",
+                  "ef",
+                  "fa"
+                ]
+              },
+              {
+                "source": "statement",
+                "start": 92,
+                "end": 100,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [
+                  "a",
+                  "b",
+                  "c",
+                  "d",
+                  "e",
+                  "f"
+                ],
+                "edges": []
+              },
+              {
+                "source": "statement",
+                "start": 106,
+                "end": 117,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [
+                  "a",
+                  "b",
+                  "c",
+                  "d",
+                  "e",
+                  "f"
+                ],
+                "edges": [
+                  "ab",
+                  "bc",
+                  "cd",
+                  "da",
+                  "ae",
+                  "ef",
+                  "fa"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "duration_ms": 4200,
+            "canvas_actions": [
+              {
+                "op": "remove_edge",
+                "edge": "ab"
+              },
+              {
+                "op": "remove_edge",
+                "edge": "bc"
+              },
+              {
+                "op": "remove_edge",
+                "edge": "cd"
+              },
+              {
+                "op": "remove_edge",
+                "edge": "da"
+              },
+              {
+                "op": "show_textbox",
+                "ref": "cap",
+                "text": "Delete E(C). The remaining circuit a–e–f–a is still even.",
+                "x": 10,
+                "y": -180
+              }
+            ],
+            "spans": [
+              {
+                "source": "proof",
+                "start": 0,
+                "end": 125,
+                "role": "context",
+                "group": "yellow",
+                "vertices": [],
+                "edges": [
+                  "ae",
+                  "ef",
+                  "fa"
+                ]
+              },
+              {
+                "source": "proof",
+                "start": 12,
+                "end": 19,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [],
+                "edges": [
+                  "ae",
+                  "ef",
+                  "fa"
+                ]
+              },
+              {
+                "source": "proof",
+                "start": 29,
+                "end": 34,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [],
+                "edges": [
+                  "ae",
+                  "ef",
+                  "fa"
+                ]
+              },
+              {
+                "source": "proof",
+                "start": 98,
+                "end": 102,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [],
+                "edges": [
+                  "ae",
+                  "ef",
+                  "fa"
+                ]
+              },
+              {
+                "source": "proof",
+                "start": 115,
+                "end": 124,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [],
+                "edges": [
+                  "ae",
+                  "ef",
+                  "fa"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "duration_ms": 4200,
+            "canvas_actions": [
+              {
+                "op": "show_textbox",
+                "ref": "cap",
+                "text": "Cycle C is a–b–c–d–a.",
+                "x": 10,
+                "y": -180
+              }
+            ],
+            "spans": [
+              {
+                "source": "proof",
+                "start": 170,
+                "end": 254,
+                "role": "context",
+                "group": "yellow",
+                "vertices": [
+                  "c",
+                  "b",
+                  "d",
+                  "e",
+                  "a",
+                  "f"
+                ],
+                "edges": [
+                  "ae",
+                  "fa",
+                  "ef"
+                ]
+              },
+              {
+                "source": "proof",
+                "start": 188,
+                "end": 197,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [],
+                "edges": [
+                  "ae",
+                  "fa",
+                  "ef"
+                ]
+              },
+              {
+                "source": "proof",
+                "start": 210,
+                "end": 216,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [
+                  "c",
+                  "b",
+                  "d",
+                  "e",
+                  "a",
+                  "f"
+                ],
+                "edges": []
+              },
+              {
+                "source": "proof",
+                "start": 246,
+                "end": 251,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [
+                  "c",
+                  "b",
+                  "d",
+                  "e",
+                  "a",
+                  "f"
+                ],
+                "edges": [
+                  "ae",
+                  "fa",
+                  "ef"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "duration_ms": 4200,
+            "canvas_actions": [],
+            "spans": [
+              {
+                "source": "proof",
+                "start": 255,
+                "end": 368,
+                "role": "context",
+                "group": "yellow",
+                "vertices": [
+                  "c",
+                  "b",
+                  "d",
+                  "e",
+                  "a",
+                  "f"
+                ],
+                "edges": [
+                  "ae",
+                  "fa",
+                  "ef"
+                ]
+              },
+              {
+                "source": "proof",
+                "start": 268,
+                "end": 273,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [],
+                "edges": [
+                  "ae",
+                  "fa",
+                  "ef"
+                ]
+              },
+              {
+                "source": "proof",
+                "start": 279,
+                "end": 285,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [
+                  "c",
+                  "b",
+                  "d",
+                  "e",
+                  "a",
+                  "f"
+                ],
+                "edges": []
+              },
+              {
+                "source": "proof",
+                "start": 311,
+                "end": 316,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [],
+                "edges": [
+                  "ae",
+                  "fa",
+                  "ef"
+                ]
+              },
+              {
+                "source": "proof",
+                "start": 333,
+                "end": 343,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [],
+                "edges": [
+                  "ae",
+                  "fa",
+                  "ef"
+                ]
+              },
+              {
+                "source": "proof",
+                "start": 360,
+                "end": 367,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [],
+                "edges": [
+                  "ae",
+                  "fa",
+                  "ef"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 4,
+            "duration_ms": 4200,
+            "canvas_actions": [
+              {
+                "op": "clear_board"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "a2",
+                "x": 0,
+                "y": 40,
+                "label": "a"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "b2",
+                "x": 110,
+                "y": 40,
+                "label": "b"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "c2",
+                "x": 110,
+                "y": 150,
+                "label": "c"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "d2",
+                "x": 0,
+                "y": 150,
+                "label": "d"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "e2",
+                "x": -110,
+                "y": 0,
+                "label": "e"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "f2",
+                "x": -40,
+                "y": -90,
+                "label": "f"
+              },
+              {
+                "op": "add_edge",
+                "ref": "ab2",
+                "u": "a2",
+                "v": "b2",
+                "directed": false
+              },
+              {
+                "op": "add_edge",
+                "ref": "bc2",
+                "u": "b2",
+                "v": "c2",
+                "directed": false
+              },
+              {
+                "op": "add_edge",
+                "ref": "cd2",
+                "u": "c2",
+                "v": "d2",
+                "directed": false
+              },
+              {
+                "op": "add_edge",
+                "ref": "da2",
+                "u": "d2",
+                "v": "a2",
+                "directed": false
+              },
+              {
+                "op": "add_edge",
+                "ref": "ae2",
+                "u": "a2",
+                "v": "e2",
+                "directed": false
+              },
+              {
+                "op": "add_edge",
+                "ref": "ef2",
+                "u": "e2",
+                "v": "f2",
+                "directed": false
+              },
+              {
+                "op": "add_edge",
+                "ref": "fa2",
+                "u": "f2",
+                "v": "a2",
+                "directed": false
+              },
+              {
+                "op": "show_textbox",
+                "ref": "cap",
+                "text": "Splice: walk around C, and at a detour around the other circuit.",
+                "x": 10,
+                "y": -180
+              },
+              {
+                "op": "show_textbox",
+                "ref": "cap",
+                "text": "Back at a. Detour onto a–e–f–a.",
+                "x": 10,
+                "y": -180
+              }
+            ],
+            "spans": [
+              {
+                "source": "proof",
+                "start": 0,
+                "end": 125,
+                "role": "context",
+                "group": "yellow",
+                "vertices": [
+                  "a2",
+                  "b2",
+                  "c2",
+                  "d2",
+                  "e2",
+                  "f2"
+                ],
+                "edges": [
+                  "ab2",
+                  "bc2",
+                  "cd2",
+                  "da2",
+                  "ae2",
+                  "ef2",
+                  "fa2"
+                ]
+              },
+              {
+                "source": "proof",
+                "start": 12,
+                "end": 19,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [
+                  "a2",
+                  "b2",
+                  "c2",
+                  "d2",
+                  "e2",
+                  "f2"
+                ],
+                "edges": [
+                  "ab2",
+                  "bc2",
+                  "cd2",
+                  "da2",
+                  "ae2",
+                  "ef2",
+                  "fa2"
+                ]
+              },
+              {
+                "source": "proof",
+                "start": 29,
+                "end": 34,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [],
+                "edges": [
+                  "ab2",
+                  "bc2",
+                  "cd2",
+                  "da2",
+                  "ae2",
+                  "ef2",
+                  "fa2"
+                ]
+              },
+              {
+                "source": "proof",
+                "start": 55,
+                "end": 61,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [
+                  "a2",
+                  "b2",
+                  "c2",
+                  "d2",
+                  "e2",
+                  "f2"
+                ],
+                "edges": []
+              },
+              {
+                "source": "proof",
+                "start": 72,
+                "end": 78,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [
+                  "a2",
+                  "b2",
+                  "c2",
+                  "d2",
+                  "e2",
+                  "f2"
+                ],
+                "edges": []
+              },
+              {
+                "source": "proof",
+                "start": 98,
+                "end": 102,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [],
+                "edges": [
+                  "ab2",
+                  "bc2",
+                  "cd2",
+                  "da2",
+                  "ae2",
+                  "ef2",
+                  "fa2"
+                ]
+              },
+              {
+                "source": "proof",
+                "start": 115,
+                "end": 124,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [],
+                "edges": [
+                  "ab2",
+                  "bc2",
+                  "cd2",
+                  "da2",
+                  "ae2",
+                  "ef2",
+                  "fa2"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 5,
+            "duration_ms": 4200,
+            "canvas_actions": [
+              {
+                "op": "show_textbox",
+                "ref": "cap",
+                "text": "One closed trail uses every edge.",
+                "x": 10,
+                "y": -180
+              }
+            ],
+            "spans": [
+              {
+                "source": "proof",
+                "start": 500,
+                "end": 575,
+                "role": "context",
+                "group": "yellow",
+                "vertices": [],
+                "edges": [
+                  "ab2",
+                  "bc2",
+                  "cd2",
+                  "da2",
+                  "ae2",
+                  "ef2",
+                  "fa2"
+                ]
+              },
+              {
+                "source": "proof",
+                "start": 523,
+                "end": 531,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [],
+                "edges": [
+                  "ab2",
+                  "bc2",
+                  "cd2",
+                  "da2",
+                  "ae2",
+                  "ef2",
+                  "fa2"
+                ]
+              },
+              {
+                "source": "proof",
+                "start": 548,
+                "end": 553,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [],
+                "edges": [
+                  "ab2",
+                  "bc2",
+                  "cd2",
+                  "da2",
+                  "ae2",
+                  "ef2",
+                  "fa2"
+                ]
+              },
+              {
+                "source": "proof",
+                "start": 570,
+                "end": 574,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [],
+                "edges": [
+                  "ab2",
+                  "bc2",
+                  "cd2",
+                  "da2",
+                  "ae2",
+                  "ef2",
+                  "fa2"
+                ]
+              }
+            ]
+          },
+          {
+            "index": 6,
+            "duration_ms": 4200,
+            "canvas_actions": [],
+            "spans": [
+              {
+                "source": "proof",
+                "start": 369,
+                "end": 499,
+                "role": "context",
+                "group": "yellow",
+                "vertices": [],
+                "edges": [
+                  "ae2"
+                ]
+              },
+              {
+                "source": "proof",
+                "start": 404,
+                "end": 409,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [],
+                "edges": [
+                  "ae2"
+                ]
+              },
+              {
+                "source": "proof",
+                "start": 430,
+                "end": 480,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [],
+                "edges": [
+                  "ae2"
+                ]
+              }
+            ],
+            "picture": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "prop_1_3_3",
+      "type": "proposition",
+      "name": "Degree-sum formula",
+      "statement_text": "If G is a graph, then the sum over all vertices v of d(v) equals 2e(G).",
+      "proof_text": "Proof. Each edge contributes 2 to the sum of the degrees. A non-loop edge uv contributes 1 to d(u) and 1 to d(v). A loop at v contributes 2 to d(v).",
+      "proof_beats": [
+        [
+          "Each edge contributes 2",
+          1
+        ],
+        [
+          "A loop at v contributes 2",
+          1
+        ]
+      ],
+      "animation_script": {
+        "steps": [
+          {
+            "index": 0,
+            "duration_ms": 4200,
+            "canvas_actions": [
+              {
+                "op": "add_vertex",
+                "ref": "A",
+                "x": -100,
+                "y": 20,
+                "label": "A"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "B",
+                "x": 0,
+                "y": 20,
+                "label": "B"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "C",
+                "x": 100,
+                "y": 20,
+                "label": "C"
+              },
+              {
+                "op": "add_edge",
+                "ref": "AB",
+                "u": "A",
+                "v": "B",
+                "directed": false
+              },
+              {
+                "op": "add_edge",
+                "ref": "BC",
+                "u": "B",
+                "v": "C",
+                "directed": false
+              },
+              {
+                "op": "add_edge",
+                "ref": "loopA",
+                "u": "A",
+                "v": "A",
+                "directed": false
+              },
+              {
+                "op": "show_textbox",
+                "ref": "note",
+                "text": "Two ordinary edges and one loop. The loop counts twice at A.",
+                "x": 0,
+                "y": -100
+              },
+              {
+                "op": "set_label",
+                "vertex": "A",
+                "label": "A:3"
+              },
+              {
+                "op": "set_label",
+                "vertex": "B",
+                "label": "B:2"
+              },
+              {
+                "op": "set_label",
+                "vertex": "C",
+                "label": "C:1"
+              },
+              {
+                "op": "show_textbox",
+                "ref": "note",
+                "text": "3 + 2 + 1 = 6 = 2 × 3.",
+                "x": 0,
+                "y": -100
+              }
+            ],
+            "spans": [
+              {
+                "source": "statement",
+                "start": 0,
+                "end": 71,
+                "role": "context",
+                "group": "yellow",
+                "vertices": [
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "edges": [
+                  "AB",
+                  "BC",
+                  "loopA"
+                ]
+              },
+              {
+                "source": "statement",
+                "start": 39,
+                "end": 47,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "edges": []
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "duration_ms": 4200,
+            "canvas_actions": [],
+            "spans": [
+              {
+                "source": "proof",
+                "start": 0,
+                "end": 50,
+                "role": "context",
+                "group": "yellow",
+                "vertices": [
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "edges": [
+                  "AB",
+                  "BC",
+                  "loopA"
+                ]
+              },
+              {
+                "source": "proof",
+                "start": 0,
+                "end": 23,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "edges": [
+                  "AB",
+                  "BC",
+                  "loopA"
+                ]
+              },
+              {
+                "source": "proof",
+                "start": 42,
+                "end": 49,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "edges": []
+              }
+            ],
+            "picture": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "cor_1_3_5",
+      "type": "corollary",
+      "name": "Even number of odd-degree vertices",
+      "statement_text": "Every graph has an even number of vertices of odd degree.",
+      "proof_text": "Proof. The degree-sum formula says the sum of all degrees is even. Vertices of even degree contribute even amounts, so the number of odd-degree vertices is even. In particular, no graph of odd order is regular of odd degree.",
+      "proof_beats": [
+        [
+          "the number of odd-degree vertices is even",
+          1
+        ],
+        [
+          "no graph of odd order is regular of odd degree",
+          2
+        ]
+      ],
+      "animation_script": {
+        "steps": [
+          {
+            "index": 0,
+            "duration_ms": 4200,
+            "canvas_actions": [
+              {
+                "op": "add_vertex",
+                "ref": "a",
+                "x": -70,
+                "y": 60,
+                "label": "a"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "b",
+                "x": 70,
+                "y": 60,
+                "label": "b"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "c",
+                "x": 0,
+                "y": -20,
+                "label": "c"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "d",
+                "x": 0,
+                "y": -120,
+                "label": "d"
+              },
+              {
+                "op": "add_edge",
+                "ref": "ab",
+                "u": "a",
+                "v": "b",
+                "directed": false
+              },
+              {
+                "op": "add_edge",
+                "ref": "bc",
+                "u": "b",
+                "v": "c",
+                "directed": false
+              },
+              {
+                "op": "add_edge",
+                "ref": "ca",
+                "u": "c",
+                "v": "a",
+                "directed": false
+              },
+              {
+                "op": "add_edge",
+                "ref": "cd",
+                "u": "c",
+                "v": "d",
+                "directed": false
+              },
+              {
+                "op": "show_textbox",
+                "ref": "note",
+                "text": "A triangle with a pendant edge.",
+                "x": 0,
+                "y": -200
+              },
+              {
+                "op": "show_textbox",
+                "ref": "note",
+                "text": "c has degree 3 and d has degree 1. Two odd degrees, an even count.",
+                "x": 0,
+                "y": -200
+              }
+            ],
+            "spans": [
+              {
+                "source": "statement",
+                "start": 0,
+                "end": 57,
+                "role": "context",
+                "group": "yellow",
+                "vertices": [
+                  "a",
+                  "b",
+                  "c",
+                  "d"
+                ],
+                "edges": [
+                  "ab",
+                  "bc",
+                  "ca",
+                  "cd"
+                ]
+              },
+              {
+                "source": "statement",
+                "start": 34,
+                "end": 42,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [
+                  "a",
+                  "b",
+                  "c",
+                  "d"
+                ],
+                "edges": []
+              },
+              {
+                "source": "statement",
+                "start": 50,
+                "end": 56,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [
+                  "a",
+                  "b",
+                  "c",
+                  "d"
+                ],
+                "edges": []
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "duration_ms": 4200,
+            "canvas_actions": [],
+            "spans": [
+              {
+                "source": "proof",
+                "start": 60,
+                "end": 154,
+                "role": "context",
+                "group": "yellow",
+                "vertices": [
+                  "c",
+                  "d"
+                ],
+                "edges": []
+              },
+              {
+                "source": "proof",
+                "start": 60,
+                "end": 68,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [
+                  "c",
+                  "d"
+                ],
+                "edges": []
+              },
+              {
+                "source": "proof",
+                "start": 77,
+                "end": 83,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [
+                  "c",
+                  "d"
+                ],
+                "edges": []
+              },
+              {
+                "source": "proof",
+                "start": 112,
+                "end": 153,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [
+                  "c",
+                  "d"
+                ],
+                "edges": []
+              }
+            ],
+            "picture": 0
+          },
+          {
+            "index": 2,
+            "duration_ms": 4200,
+            "canvas_actions": [],
+            "spans": [
+              {
+                "source": "proof",
+                "start": 155,
+                "end": 217,
+                "role": "context",
+                "group": "yellow",
+                "vertices": [
+                  "c",
+                  "d"
+                ],
+                "edges": []
+              },
+              {
+                "source": "proof",
+                "start": 210,
+                "end": 216,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [
+                  "c",
+                  "d"
+                ],
+                "edges": []
+              }
+            ],
+            "picture": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "def_1_3_7",
+      "type": "definition",
+      "name": "Hypercube Qk",
+      "statement_text": "The k-dimensional cube Qk is the simple graph whose vertices are the k-tuples with entries in {0,1}, two tuples being adjacent when they differ in exactly one position.",
+      "proof_text": null,
+      "animation_script": {
+        "steps": [
+          {
+            "index": 0,
+            "duration_ms": 4200,
+            "canvas_actions": [
+              {
+                "op": "add_vertex",
+                "ref": "v000",
+                "x": 0,
+                "y": -20,
+                "label": "000"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "v100",
+                "x": 160,
+                "y": -20,
+                "label": "100"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "v001",
+                "x": 45,
+                "y": 55,
+                "label": "001"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "v101",
+                "x": 205,
+                "y": 55,
+                "label": "101"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "v010",
+                "x": 0,
+                "y": 140,
+                "label": "010"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "v110",
+                "x": 160,
+                "y": 140,
+                "label": "110"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "v011",
+                "x": 45,
+                "y": 215,
+                "label": "011"
+              },
+              {
+                "op": "add_vertex",
+                "ref": "v111",
+                "x": 205,
+                "y": 215,
+                "label": "111"
+              },
+              {
+                "op": "add_edge",
+                "ref": "e0",
+                "u": "v000",
+                "v": "v100",
+                "directed": false
+              },
+              {
+                "op": "add_edge",
+                "ref": "e1",
+                "u": "v000",
+                "v": "v001",
+                "directed": false
+              },
+              {
+                "op": "add_edge",
+                "ref": "e2",
+                "u": "v000",
+                "v": "v010",
+                "directed": false
+              },
+              {
+                "op": "add_edge",
+                "ref": "e3",
+                "u": "v100",
+                "v": "v101",
+                "directed": false
+              },
+              {
+                "op": "add_edge",
+                "ref": "e4",
+                "u": "v100",
+                "v": "v110",
+                "directed": false
+              },
+              {
+                "op": "add_edge",
+                "ref": "e5",
+                "u": "v001",
+                "v": "v101",
+                "directed": false
+              },
+              {
+                "op": "add_edge",
+                "ref": "e6",
+                "u": "v001",
+                "v": "v011",
+                "directed": false
+              },
+              {
+                "op": "add_edge",
+                "ref": "e7",
+                "u": "v101",
+                "v": "v111",
+                "directed": false
+              },
+              {
+                "op": "add_edge",
+                "ref": "e8",
+                "u": "v010",
+                "v": "v110",
+                "directed": false
+              },
+              {
+                "op": "add_edge",
+                "ref": "e9",
+                "u": "v010",
+                "v": "v011",
+                "directed": false
+              },
+              {
+                "op": "add_edge",
+                "ref": "e10",
+                "u": "v110",
+                "v": "v111",
+                "directed": false
+              },
+              {
+                "op": "add_edge",
+                "ref": "e11",
+                "u": "v011",
+                "v": "v111",
+                "directed": false
+              },
+              {
+                "op": "show_textbox",
+                "ref": "note",
+                "text": "Q3. Each edge flips exactly one bit.",
+                "x": 100,
+                "y": -120
+              },
+              {
+                "op": "set_vertex_fill",
+                "vertex": "v000",
+                "color": "#4c78d8"
+              },
+              {
+                "op": "set_vertex_fill",
+                "vertex": "v100",
+                "color": "#d24b4b"
+              },
+              {
+                "op": "set_vertex_fill",
+                "vertex": "v010",
+                "color": "#d24b4b"
+              },
+              {
+                "op": "set_vertex_fill",
+                "vertex": "v110",
+                "color": "#4c78d8"
+              },
+              {
+                "op": "set_vertex_fill",
+                "vertex": "v001",
+                "color": "#d24b4b"
+              },
+              {
+                "op": "set_vertex_fill",
+                "vertex": "v101",
+                "color": "#4c78d8"
+              },
+              {
+                "op": "set_vertex_fill",
+                "vertex": "v011",
+                "color": "#4c78d8"
+              },
+              {
+                "op": "set_vertex_fill",
+                "vertex": "v111",
+                "color": "#d24b4b"
+              },
+              {
+                "op": "show_textbox",
+                "ref": "note",
+                "text": "Blue is even parity and red is odd parity, so Q3 is bipartite.",
+                "x": 100,
+                "y": -120
+              }
+            ],
+            "spans": [
+              {
+                "source": "statement",
+                "start": 0,
+                "end": 168,
+                "role": "context",
+                "group": "yellow",
+                "vertices": [
+                  "v000",
+                  "v100",
+                  "v001",
+                  "v101",
+                  "v010",
+                  "v110",
+                  "v011",
+                  "v111"
+                ],
+                "edges": [
+                  "e0",
+                  "e1",
+                  "e2",
+                  "e3",
+                  "e4",
+                  "e5",
+                  "e6",
+                  "e7",
+                  "e8",
+                  "e9",
+                  "e10",
+                  "e11"
+                ]
+              },
+              {
+                "source": "statement",
+                "start": 52,
+                "end": 60,
+                "role": "focus",
+                "group": "yellow",
+                "vertices": [
+                  "v000",
+                  "v100",
+                  "v001",
+                  "v101",
+                  "v010",
+                  "v110",
+                  "v011",
+                  "v111"
+                ],
+                "edges": []
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

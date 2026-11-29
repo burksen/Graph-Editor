@@ -1,0 +1,29 @@
+{
+  "id": "concept-c2s2-empty-extreme",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 2.1",
+  "term": "Empty code",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Empty code: ____.",
+  "blanks": [
+    "On two vertices the only tree is a single edge, and the only Prufer code is the empty list."
+  ],
+  "statement": "On two vertices the only tree is a single edge, and the only Prufer code is the empty list.",
+  "choices": [
+    "For one vertex there is one tree, and Cayley's count is taken to be 1.",
+    "If e is an edge and not a loop, the number of spanning trees is the number after deleting e plus the number after contracting e.",
+    "On two vertices the only tree is a single edge, and the only Prufer code is the empty list.",
+    "In the inductive step for Cayley's formula, the least vertex missing from the code is a leaf, and it is joined to the first code entry."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Empty code.",
+  "response_answer": "On two vertices the only tree is a single edge, and the only Prufer code is the empty list.",
+  "self_grade": true
+}

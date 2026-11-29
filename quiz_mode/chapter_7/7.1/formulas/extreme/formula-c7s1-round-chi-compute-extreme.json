@@ -1,0 +1,31 @@
+{
+  "id": "formula-c7s1-round-chi-compute-extreme",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Proposition 26.5",
+  "term": "Coloring the even complete graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "K4 has chromatic index 3, and 2 times 2 minus 1 is 3."
+  ],
+  "statement": "K4 has chromatic index 3, and 2 times 2 minus 1 is 3.",
+  "choices": [
+    "A matching of two edges gives an independent set of two vertices in the line graph.",
+    "F_1 is a triangle, with chromatic index 3 and maximum degree 2.",
+    "K4 has chromatic index 3, and 2 times 2 minus 1 is 3.",
+    "A star with three edges has chromatic index 3, equal to its maximum degree."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Coloring the even complete graph.",
+  "response_answer": "K4 has chromatic index 3, and 2 times 2 minus 1 is 3.",
+  "self_grade": true,
+  "definition_id": "def-c7s1-round-chi-extreme",
+  "compute": true
+}

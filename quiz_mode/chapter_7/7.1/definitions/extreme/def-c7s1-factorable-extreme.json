@@ -1,0 +1,30 @@
+{
+  "id": "def-c7s1-factorable-extreme",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 26.8",
+  "term": "Regular graphs and 1-factors",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A k-regular loopless graph has chromatic index k if and only if it is 1-factorable."
+  ],
+  "statement": "A k-regular loopless graph has chromatic index k if and only if it is 1-factorable.",
+  "choices": [
+    "An edge coloring is proper when edges that share a vertex receive different colors.",
+    "The line graph L(G) has a vertex for each edge of G, and two of those vertices are adjacent when the edges share an endpoint.",
+    "A k-regular loopless graph has chromatic index k if and only if it is 1-factorable.",
+    "A k-edge-coloring assigns each edge a color from a set of k colors."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Regular graphs and 1-factors.",
+  "response_answer": "A k-regular loopless graph has chromatic index k if and only if it is 1-factorable.",
+  "self_grade": true,
+  "formula_id": "formula-c7s1-factorable-extreme"
+}

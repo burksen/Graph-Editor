@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s1-leaving-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Proposition 17.22",
+  "term": "Edges leaving a set",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Edges leaving a set: ____.",
+  "blanks": [
+    "For every set S of vertices, the number of edges leaving S equals the degree sum of S minus twice the number of edges inside S."
+  ],
+  "statement": "For every set S of vertices, the number of edges leaving S equals the degree sum of S minus twice the number of edges inside S.",
+  "choices": [
+    "A separating set, or vertex cut, is a set of vertices whose deletion leaves more than one component.",
+    "The connectivity kappa(G) is the minimum size of a vertex set S such that G - S is disconnected or has only one vertex, and G is k-connected when that number is at least k.",
+    "For a set S of vertices, G - S is the subgraph induced by the vertices that remain, and a cut-vertex is a vertex whose deletion increases the number of components.",
+    "For every set S of vertices, the number of edges leaving S equals the degree sum of S minus twice the number of edges inside S."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: Edges leaving a set.",
+  "response_answer": "For every set S of vertices, the number of edges leaving S equals the degree sum of S minus twice the number of edges inside S.",
+  "self_grade": true,
+  "formula_id": "formula-c4s1-leaving-extreme"
+}

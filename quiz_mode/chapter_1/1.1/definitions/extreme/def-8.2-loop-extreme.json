@@ -1,0 +1,29 @@
+{
+  "id": "def-8.2-loop-extreme",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Convention 8.2",
+  "term": "Loop degree",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Loop degree: ____.",
+  "blanks": [
+    "A loop contributes 2 to the degree of its vertex."
+  ],
+  "statement": "A loop contributes 2 to the degree of its vertex.",
+  "choices": [
+    "In a union, an edge may belong to more than one of the graphs. In a decomposition, every edge lies in exactly one subgraph of the list.",
+    "A loop contributes 2 to the degree of its vertex.",
+    "The union of graphs G1, ..., Gk is the graph whose vertex set is the union of their vertex sets and whose edge set is the union of their edge sets.",
+    "A vertex is odd or even according to the parity of its degree."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Loop degree.",
+  "response_answer": "A loop contributes 2 to the degree of its vertex.",
+  "self_grade": true
+}

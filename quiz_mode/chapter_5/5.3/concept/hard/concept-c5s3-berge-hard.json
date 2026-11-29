@@ -1,0 +1,31 @@
+{
+  "id": "concept-c5s3-berge-hard",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Theorem 22.26",
+  "term": "Chordal graphs are perfect",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "Chordal graphs",
+    "greedy coloring",
+    "clique number"
+  ],
+  "statement": "Chordal graphs are perfect because greedy coloring in the reverse of a simplicial elimination ordering uses only the clique number of colors.",
+  "choices": [
+    "Chordal graphs | greedy coloring | clique number",
+    "loop | greedy coloring | clique number",
+    "digraph | matching | cover",
+    "Chordal graphs | greedy coloring | chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "Chordal graphs are perfect because greedy coloring in the reverse of a simplicial elimination ordering uses only the clique number of colors.",
+  "self_grade": true
+}

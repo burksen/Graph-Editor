@@ -1,0 +1,217 @@
+{
+  "id": "ident-c4s3-mincut-extreme",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "identification",
+  "difficulty": "extreme",
+  "source": "Example 19.9",
+  "term": "Min cut edge",
+  "prompt": ".",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "s",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "u",
+        "x": 160,
+        "y": -110
+      },
+      {
+        "id": "v",
+        "x": 340,
+        "y": -110
+      },
+      {
+        "id": "t",
+        "x": 520,
+        "y": 0
+      },
+      {
+        "id": "x",
+        "x": 160,
+        "y": 110
+      },
+      {
+        "id": "y",
+        "x": 340,
+        "y": 110
+      },
+      {
+        "id": "q0",
+        "x": 700,
+        "y": -120
+      },
+      {
+        "id": "q1",
+        "x": 700,
+        "y": -30
+      },
+      {
+        "id": "q2",
+        "x": 700,
+        "y": 60
+      },
+      {
+        "id": "q3",
+        "x": 700,
+        "y": 150
+      }
+    ],
+    "edges": [
+      {
+        "id": "su",
+        "u": "s",
+        "v": "u",
+        "directed": true,
+        "capacity": 2,
+        "flow": 1,
+        "label": "1/2"
+      },
+      {
+        "id": "uv",
+        "u": "u",
+        "v": "v",
+        "directed": true,
+        "capacity": 1,
+        "flow": 1,
+        "label": "1/1"
+      },
+      {
+        "id": "vt",
+        "u": "v",
+        "v": "t",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      },
+      {
+        "id": "sx",
+        "u": "s",
+        "v": "x",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      },
+      {
+        "id": "vx",
+        "u": "v",
+        "v": "x",
+        "directed": true,
+        "capacity": 2,
+        "flow": 1,
+        "label": "1/2"
+      },
+      {
+        "id": "xy",
+        "u": "x",
+        "v": "y",
+        "directed": true,
+        "capacity": 1,
+        "flow": 1,
+        "label": "1/1"
+      },
+      {
+        "id": "yt",
+        "u": "y",
+        "v": "t",
+        "directed": true,
+        "capacity": 2,
+        "flow": 1,
+        "label": "1/2"
+      },
+      {
+        "id": "yq0",
+        "u": "y",
+        "v": "q0",
+        "directed": true,
+        "capacity": 5,
+        "flow": 0,
+        "label": "0/5"
+      },
+      {
+        "id": "qt0",
+        "u": "q0",
+        "v": "t",
+        "directed": true,
+        "capacity": 5,
+        "flow": 0,
+        "label": "0/5"
+      },
+      {
+        "id": "yq1",
+        "u": "y",
+        "v": "q1",
+        "directed": true,
+        "capacity": 5,
+        "flow": 0,
+        "label": "0/5"
+      },
+      {
+        "id": "qt1",
+        "u": "q1",
+        "v": "t",
+        "directed": true,
+        "capacity": 5,
+        "flow": 0,
+        "label": "0/5"
+      },
+      {
+        "id": "yq2",
+        "u": "y",
+        "v": "q2",
+        "directed": true,
+        "capacity": 5,
+        "flow": 0,
+        "label": "0/5"
+      },
+      {
+        "id": "qt2",
+        "u": "q2",
+        "v": "t",
+        "directed": true,
+        "capacity": 5,
+        "flow": 0,
+        "label": "0/5"
+      },
+      {
+        "id": "yq3",
+        "u": "y",
+        "v": "q3",
+        "directed": true,
+        "capacity": 5,
+        "flow": 0,
+        "label": "0/5"
+      },
+      {
+        "id": "qt3",
+        "u": "q3",
+        "v": "t",
+        "directed": true,
+        "capacity": 5,
+        "flow": 0,
+        "label": "0/5"
+      }
+    ]
+  },
+  "correct": [
+    "uv",
+    "xy"
+  ],
+  "count": 2,
+  "found_limit": 1,
+  "reason": "Four sink-side detours make that cut a smaller share of the edges. Each detour has capacity 5, so it is not a cheaper cut.",
+  "marked": [
+    "s",
+    "t"
+  ],
+  "board": {
+    "arrows": true,
+    "labels": true
+  }
+}

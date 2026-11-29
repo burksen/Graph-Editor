@@ -1,0 +1,31 @@
+{
+  "id": "def-c4s1-five-medium",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Example 17.28",
+  "term": "Five blocks",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The block example has ____: three copies of K2, one copy of K3, and one copy of ____.",
+  "blanks": [
+    "five blocks",
+    "K4 minus an edge"
+  ],
+  "statement": "The block example has five blocks: three copies of K2, one copy of K3, and one copy of K4 minus an edge.",
+  "choices": [
+    "five blocks | chord",
+    "digraph | matching",
+    "five blocks | K4 minus an edge",
+    "loop | K4 minus an edge"
+  ],
+  "choice_index": 2,
+  "response_prompt": "The block example has ____: three copies of K2, one copy of K3, and one copy of ____.",
+  "response_answer": "The block example has five blocks: three copies of K2, one copy of K3, and one copy of K4 minus an edge.",
+  "self_grade": true,
+  "formula_id": "formula-c4s1-five-medium"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "def-c4s2-ear-dec-medium",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 18.6",
+  "term": "Ear decomposition",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "An ear decomposition starts with a ____, and each later path has ____ in the graph already built and has its internal vertices outside that graph.",
+  "blanks": [
+    "cycle",
+    "two distinct endpoints"
+  ],
+  "statement": "An ear decomposition starts with a cycle, and each later path has two distinct endpoints in the graph already built and has its internal vertices outside that graph.",
+  "choices": [
+    "digraph | matching",
+    "loop | two distinct endpoints",
+    "cycle | chord",
+    "cycle | two distinct endpoints"
+  ],
+  "choice_index": 3,
+  "response_prompt": "An ear decomposition starts with a ____, and each later path has ____ in the graph already built and has its internal vertices outside that graph.",
+  "response_answer": "An ear decomposition starts with a cycle, and each later path has two distinct endpoints in the graph already built and has its internal vertices outside that graph.",
+  "self_grade": true,
+  "cited": "West's literal wording admits a pendant edge. These notes require both endpoints to lie in the graph already built."
+}

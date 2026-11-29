@@ -1,0 +1,30 @@
+{
+  "id": "concept-c2s3-select-hard",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Theorem 2.4",
+  "term": "Dijkstra selection",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Adding ____ freezes the distance ____.",
+  "blanks": [
+    "v",
+    "d(u, v)"
+  ],
+  "statement": "When Dijkstra's algorithm adds v, the tentative value t(v) equals the distance d(u, v).",
+  "choices": [
+    "loop | d(u, v)",
+    "digraph | matching",
+    "v | d(u, v)",
+    "v | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Adding ____ freezes the distance ____.",
+  "response_answer": "When Dijkstra's algorithm adds v, the tentative value t(v) equals the distance d(u, v).",
+  "self_grade": true
+}

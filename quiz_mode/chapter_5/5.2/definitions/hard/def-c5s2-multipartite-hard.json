@@ -1,0 +1,31 @@
+{
+  "id": "def-c5s2-multipartite-hard",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 21.5",
+  "term": "Complete multipartite",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "complete multipartite",
+    "vertex partition",
+    "different parts"
+  ],
+  "statement": "A complete multipartite graph joins two vertices exactly when they lie in different parts of a vertex partition.",
+  "choices": [
+    "loop | vertex partition | different parts",
+    "complete multipartite | vertex partition | different parts",
+    "complete multipartite | vertex partition | chord",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "A complete multipartite graph joins two vertices exactly when they lie in different parts of a vertex partition.",
+  "self_grade": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "formula-c7s1-fat-chi-extreme",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Example 26.3",
+  "term": "Chromatic index of a fat triangle",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "F_k has chromatic index 3k, maximum degree 2k and multiplicity k, so the index equals 3 Delta over 2 and also Delta plus mu."
+  ],
+  "statement": "F_k has chromatic index 3k, maximum degree 2k and multiplicity k, so the index equals 3 Delta over 2 and also Delta plus mu.",
+  "choices": [
+    "The chromatic index of G equals the chromatic number of L(G), and that number is at least the maximum degree of G.",
+    "F_k has chromatic index 3k, maximum degree 2k and multiplicity k, so the index equals 3 Delta over 2 and also Delta plus mu.",
+    "The matching number of G equals the independence number of L(G).",
+    "The chromatic index of K_{2n} is 2n minus 1."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the result: Chromatic index of a fat triangle.",
+  "response_answer": "F_k has chromatic index 3k, maximum degree 2k and multiplicity k, so the index equals 3 Delta over 2 and also Delta plus mu.",
+  "self_grade": true,
+  "definition_id": "def-c7s1-fat-chi-extreme"
+}

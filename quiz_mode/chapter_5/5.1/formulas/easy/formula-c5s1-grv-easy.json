@@ -1,0 +1,30 @@
+{
+  "id": "formula-c5s1-grv-easy",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Theorem 20.19",
+  "term": "Gallai-Roy-Vitaver",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If D is an orientation of a loopless graph G, then the chromatic number of G is at most 1 plus ____, and some orientation attains equality.",
+  "blanks": [
+    "ell(D)"
+  ],
+  "statement": "If D is an orientation of a loopless graph G, then the chromatic number of G is at most 1 plus ell(D), and some orientation attains equality.",
+  "choices": [
+    "digraph",
+    "chord",
+    "ell(D)",
+    "loop"
+  ],
+  "choice_index": 2,
+  "response_prompt": "If D is an orientation of a loopless graph G, then the chromatic number of G is at most 1 plus ____, and some orientation attains equality.",
+  "response_answer": "If D is an orientation of a loopless graph G, then the chromatic number of G is at most 1 plus ell(D), and some orientation attains equality.",
+  "self_grade": true,
+  "definition_id": "def-c5s1-grv-easy"
+}

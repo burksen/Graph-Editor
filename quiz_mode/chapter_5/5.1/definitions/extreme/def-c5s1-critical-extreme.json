@@ -1,0 +1,29 @@
+{
+  "id": "def-c5s1-critical-extreme",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 20.2",
+  "term": "k-critical",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A graph is k-critical when its chromatic number is k and every proper subgraph has a strictly smaller chromatic number."
+  ],
+  "statement": "A graph is k-critical when its chromatic number is k and every proper subgraph has a strictly smaller chromatic number.",
+  "choices": [
+    "A coloring is proper when adjacent vertices receive different colors.",
+    "A k-coloring is a map from the vertices to a set of k colors, and the vertices of one color form a color class.",
+    "A graph is k-critical when its chromatic number is k and every proper subgraph has a strictly smaller chromatic number.",
+    "A graph is k-colorable when it has a proper k-coloring, and the chromatic number chi(G) is the least such k."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: k-critical.",
+  "response_answer": "A graph is k-critical when its chromatic number is k and every proper subgraph has a strictly smaller chromatic number.",
+  "self_grade": true
+}

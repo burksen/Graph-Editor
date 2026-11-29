@@ -1,0 +1,59 @@
+{
+  "id": "ident-havel-degree-easy",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Theorem 1.3.31",
+  "term": "First entry",
+  "prompt": "Identify a vertex whose degree is the first entry of 2, 2, 1, 1.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "w",
+        "x": 40,
+        "y": 0
+      },
+      {
+        "id": "a",
+        "x": 0,
+        "y": 90
+      },
+      {
+        "id": "r",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "id": "b",
+        "x": 40,
+        "y": 180
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-w",
+        "u": "w",
+        "v": "a"
+      },
+      {
+        "id": "r-w",
+        "u": "w",
+        "v": "r"
+      },
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      }
+    ]
+  },
+  "correct": [
+    "a",
+    "w"
+  ],
+  "count": 2,
+  "found_limit": 1,
+  "reason": "The degrees are w 2, a 2, b 1, and r 1. The first entry is 2."
+}

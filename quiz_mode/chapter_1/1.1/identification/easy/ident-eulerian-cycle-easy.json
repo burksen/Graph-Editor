@@ -1,0 +1,71 @@
+{
+  "id": "ident-eulerian-cycle-easy",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Theorem 8.5",
+  "term": "Eulerian circuit",
+  "prompt": "Identify a vertex on the Eulerian circuit.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 80,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 160,
+        "y": 0
+      },
+      {
+        "id": "d",
+        "x": 240,
+        "y": 0
+      },
+      {
+        "id": "z",
+        "x": 160,
+        "y": 90
+      }
+    ],
+    "edges": [
+      {
+        "id": "ab",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "bc",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "cd",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "da",
+        "u": "d",
+        "v": "a"
+      }
+    ]
+  },
+  "correct": [
+    "a",
+    "b",
+    "c",
+    "d"
+  ],
+  "count": 4,
+  "found_limit": 1,
+  "reason": "The 4-cycle is one nontrivial component and every degree is even. The circuit uses a, b, c, and d. The isolated vertex z stays off it."
+}

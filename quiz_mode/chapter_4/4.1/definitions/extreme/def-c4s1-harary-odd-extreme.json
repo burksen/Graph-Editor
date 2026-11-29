@@ -1,0 +1,29 @@
+{
+  "id": "def-c4s1-harary-odd-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 17.7",
+  "term": "Odd Harary graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Odd Harary graph: ____.",
+  "blanks": [
+    "When k and n are both odd and h = (n - 1)/2, the Harary graph is the previous even graph plus the edges that join i to i + h for every i from 0 through h."
+  ],
+  "statement": "When k and n are both odd and h = (n - 1)/2, the Harary graph is the previous even graph plus the edges that join i to i + h for every i from 0 through h.",
+  "choices": [
+    "For a set S of vertices, G - S is the subgraph induced by the vertices that remain, and a cut-vertex is a vertex whose deletion increases the number of components.",
+    "The connectivity kappa(G) is the minimum size of a vertex set S such that G - S is disconnected or has only one vertex, and G is k-connected when that number is at least k.",
+    "A separating set, or vertex cut, is a set of vertices whose deletion leaves more than one component.",
+    "When k and n are both odd and h = (n - 1)/2, the Harary graph is the previous even graph plus the edges that join i to i + h for every i from 0 through h."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: Odd Harary graph.",
+  "response_answer": "When k and n are both odd and h = (n - 1)/2, the Harary graph is the previous even graph plus the edges that join i to i + h for every i from 0 through h.",
+  "self_grade": true
+}

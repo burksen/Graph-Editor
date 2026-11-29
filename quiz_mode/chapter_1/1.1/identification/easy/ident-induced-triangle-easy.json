@@ -1,0 +1,65 @@
+{
+  "id": "ident-induced-triangle-easy",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Definition 5.1",
+  "term": "Induced subgraph",
+  "prompt": "Identify an edge of the subgraph induced by a, b, and c.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 80,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 40,
+        "y": 70
+      },
+      {
+        "id": "d",
+        "x": 40,
+        "y": 150
+      }
+    ],
+    "edges": [
+      {
+        "id": "ab",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "bc",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "ac",
+        "u": "a",
+        "v": "c"
+      },
+      {
+        "id": "cd",
+        "u": "c",
+        "v": "d"
+      }
+    ]
+  },
+  "correct": [
+    "ab",
+    "bc",
+    "ac"
+  ],
+  "count": 3,
+  "found_limit": 1,
+  "reason": "G[{a,b,c}] contains the three triangle edges. The pendant edge cd leaves the set."
+}
