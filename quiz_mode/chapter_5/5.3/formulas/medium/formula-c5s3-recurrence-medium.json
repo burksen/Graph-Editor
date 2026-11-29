@@ -1,0 +1,31 @@
+{
+  "id": "formula-c5s3-recurrence-medium",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Theorem 22.6",
+  "term": "Deletion-contraction",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If G is ____ and e is an edge, then chi(G; k) = chi(G - e; k) - ____.",
+  "blanks": [
+    "simple",
+    "chi(G dot e; k)"
+  ],
+  "statement": "If G is simple and e is an edge, then chi(G; k) = chi(G - e; k) - chi(G dot e; k).",
+  "choices": [
+    "loop | chi(G dot e; k)",
+    "simple | chi(G dot e; k)",
+    "simple | chord",
+    "digraph | matching"
+  ],
+  "choice_index": 1,
+  "response_prompt": "If G is ____ and e is an edge, then chi(G; k) = chi(G - e; k) - ____.",
+  "response_answer": "If G is simple and e is an edge, then chi(G; k) = chi(G - e; k) - chi(G dot e; k).",
+  "self_grade": true,
+  "definition_id": "def-c5s3-recurrence-medium"
+}

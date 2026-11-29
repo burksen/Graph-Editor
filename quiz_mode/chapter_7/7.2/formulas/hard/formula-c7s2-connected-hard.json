@@ -1,0 +1,32 @@
+{
+  "id": "formula-c7s2-connected-hard",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Definition 27.1",
+  "term": "Necessary connectivity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "at least 3 vertices",
+    "2-connected",
+    "equal size"
+  ],
+  "statement": "A Hamiltonian graph on at least 3 vertices is 2-connected. A Hamiltonian bipartite graph has its two parts of equal size.",
+  "choices": [
+    "loop | 2-connected | equal size",
+    "digraph | matching | cover",
+    "at least 3 vertices | 2-connected | chord",
+    "at least 3 vertices | 2-connected | equal size"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "A Hamiltonian graph on at least 3 vertices is 2-connected. A Hamiltonian bipartite graph has its two parts of equal size.",
+  "self_grade": true,
+  "definition_id": "def-c7s2-connected-hard"
+}

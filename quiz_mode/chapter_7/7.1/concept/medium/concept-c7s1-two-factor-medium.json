@@ -1,0 +1,30 @@
+{
+  "id": "concept-c7s1-two-factor-medium",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Example 26.9",
+  "term": "Even cycles from a 3-edge-coloring",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A proper 3-edge-coloring of the Petersen graph would leave, after one color is deleted, a 2-factor of ____. Every 2-factor is ____, so no such coloring exists.",
+  "blanks": [
+    "even cycles",
+    "two 5-cycles"
+  ],
+  "statement": "A proper 3-edge-coloring of the Petersen graph would leave, after one color is deleted, a 2-factor of even cycles. Every 2-factor is two 5-cycles, so no such coloring exists.",
+  "choices": [
+    "loop | two 5-cycles",
+    "even cycles | two 5-cycles",
+    "digraph | matching",
+    "even cycles | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A proper 3-edge-coloring of the Petersen graph would leave, after one color is deleted, a 2-factor of ____. Every 2-factor is ____, so no such coloring exists.",
+  "response_answer": "A proper 3-edge-coloring of the Petersen graph would leave, after one color is deleted, a 2-factor of even cycles. Every 2-factor is two 5-cycles, so no such coloring exists.",
+  "self_grade": true
+}

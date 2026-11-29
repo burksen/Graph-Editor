@@ -1,0 +1,30 @@
+{
+  "id": "def-c2s3-ecc-extreme",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Theorem 2.10",
+  "term": "Search eccentricity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Search eccentricity: ____.",
+  "blanks": [
+    "In a connected graph, the largest finite breadth-first distance from u is the eccentricity of u."
+  ],
+  "statement": "In a connected graph, the largest finite breadth-first distance from u is the eccentricity of u.",
+  "choices": [
+    "From the shortest-path section on, every weight is nonnegative. The distance is the least length of a path, or infinite if none exists, and the distance from a vertex to itself is 0.",
+    "In a connected graph, the largest finite breadth-first distance from u is the eccentricity of u.",
+    "Kruskal's algorithm sorts edges into nondecreasing order of weight and accepts the next edge exactly when its endpoints lie in different components.",
+    "A minimum spanning tree of a connected weighted graph is a spanning tree whose total weight is least."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Search eccentricity.",
+  "response_answer": "In a connected graph, the largest finite breadth-first distance from u is the eccentricity of u.",
+  "self_grade": true,
+  "formula_id": "formula-c2s3-ecc-extreme"
+}

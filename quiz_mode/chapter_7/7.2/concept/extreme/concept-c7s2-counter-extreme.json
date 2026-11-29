@@ -1,0 +1,29 @@
+{
+  "id": "concept-c7s2-counter-extreme",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 27.6",
+  "term": "From Ore to Dirac",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A non-Hamiltonian graph of minimum degree at least n over 2 can be edged up to a maximal counterexample. That graph is not complete, and some nonadjacent pair has degree sum at least n, so Ore's lemma applies."
+  ],
+  "statement": "A non-Hamiltonian graph of minimum degree at least n over 2 can be edged up to a maximal counterexample. That graph is not complete, and some nonadjacent pair has degree sum at least n, so Ore's lemma applies.",
+  "choices": [
+    "A Hamiltonian cycle of the Petersen graph would be a 2-factor isomorphic to a 10-cycle. Every 2-factor is two 5-cycles, by the edge-coloring argument of Lecture 26.",
+    "A non-Hamiltonian graph of minimum degree at least n over 2 can be edged up to a maximal counterexample. That graph is not complete, and some nonadjacent pair has degree sum at least n, so Ore's lemma applies.",
+    "Three vertices of degree 2 can force all six of their edges into every Hamiltonian cycle, and three of those edges can meet one vertex. The component condition can hold and the graph can still fail to be Hamiltonian.",
+    "Deleting S from a Hamiltonian cycle leaves at most as many paths as the size of S, and every component of G minus S contains one of those paths."
+  ],
+  "choice_index": 1,
+  "response_prompt": "Explain: From Ore to Dirac.",
+  "response_answer": "A non-Hamiltonian graph of minimum degree at least n over 2 can be edged up to a maximal counterexample. That graph is not complete, and some nonadjacent pair has degree sum at least n, so Ore's lemma applies.",
+  "self_grade": true
+}

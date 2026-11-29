@@ -1,0 +1,29 @@
+{
+  "id": "concept-c3s3-switch-extreme",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 16.4",
+  "term": "Two factors",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Two factors: ____.",
+  "blanks": [
+    "If some component outside the universal set is not complete, the proof adds one missing edge to get a 1-factor and adds another missing edge to get a second 1-factor, then recombines their symmetric difference."
+  ],
+  "statement": "If some component outside the universal set is not complete, the proof adds one missing edge to get a 1-factor and adds another missing edge to get a second 1-factor, then recombines their symmetric difference.",
+  "choices": [
+    "A 1-factor certifies that one exists. A set S with more odd components in G - S than vertices certifies that none exists.",
+    "Adding an edge does not increase o(G - S). The maximal simple graph with no 1-factor still satisfies Tutte's condition.",
+    "Deleting loops, and all but one edge from each parallel class, changes neither the odd components of G - S nor the existence of a 1-factor.",
+    "If some component outside the universal set is not complete, the proof adds one missing edge to get a 1-factor and adds another missing edge to get a second 1-factor, then recombines their symmetric difference."
+  ],
+  "choice_index": 3,
+  "response_prompt": "Explain: Two factors.",
+  "response_answer": "If some component outside the universal set is not complete, the proof adds one missing edge to get a 1-factor and adds another missing edge to get a second 1-factor, then recombines their symmetric difference.",
+  "self_grade": true
+}

@@ -1,0 +1,128 @@
+{
+  "id": "ident-c4s1-neighbor-easy",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Theorem 17.10",
+  "term": "Neighbor cut",
+  "prompt": "Identify the neighbors of the marked vertex. They form a minimum separating set.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "v0",
+        "x": 0,
+        "y": -90
+      },
+      {
+        "id": "v1",
+        "x": 64,
+        "y": -64
+      },
+      {
+        "id": "v2",
+        "x": 90,
+        "y": 0
+      },
+      {
+        "id": "v3",
+        "x": 64,
+        "y": 64
+      },
+      {
+        "id": "v4",
+        "x": 0,
+        "y": 90
+      },
+      {
+        "id": "v5",
+        "x": -64,
+        "y": 64
+      },
+      {
+        "id": "v6",
+        "x": -90,
+        "y": 0
+      },
+      {
+        "id": "v7",
+        "x": -64,
+        "y": -64
+      }
+    ],
+    "edges": [
+      {
+        "id": "v0-v1",
+        "u": "v0",
+        "v": "v1"
+      },
+      {
+        "id": "v1-v2",
+        "u": "v1",
+        "v": "v2"
+      },
+      {
+        "id": "v2-v3",
+        "u": "v2",
+        "v": "v3"
+      },
+      {
+        "id": "v3-v4",
+        "u": "v3",
+        "v": "v4"
+      },
+      {
+        "id": "v4-v5",
+        "u": "v4",
+        "v": "v5"
+      },
+      {
+        "id": "v5-v6",
+        "u": "v5",
+        "v": "v6"
+      },
+      {
+        "id": "v6-v7",
+        "u": "v6",
+        "v": "v7"
+      },
+      {
+        "id": "v0-v7",
+        "u": "v0",
+        "v": "v7"
+      },
+      {
+        "id": "v0-v4",
+        "u": "v0",
+        "v": "v4"
+      },
+      {
+        "id": "v1-v5",
+        "u": "v1",
+        "v": "v5"
+      },
+      {
+        "id": "v2-v6",
+        "u": "v2",
+        "v": "v6"
+      },
+      {
+        "id": "v3-v7",
+        "u": "v3",
+        "v": "v7"
+      }
+    ]
+  },
+  "correct": [
+    "v1",
+    "v4",
+    "v7"
+  ],
+  "count": 3,
+  "found_limit": 1,
+  "reason": "The marked vertex of the cube Q3, which is the Harary graph H3,8, has three neighbors, and they form a minimum separating set.",
+  "marked": [
+    "v0"
+  ]
+}

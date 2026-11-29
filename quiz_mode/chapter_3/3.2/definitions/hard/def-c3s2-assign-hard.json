@@ -1,0 +1,30 @@
+{
+  "id": "def-c3s2-assign-hard",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 15.8",
+  "term": "Assignment",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ sum is a ____ matching of maximum weight.",
+  "blanks": [
+    "maximum",
+    "perfect"
+  ],
+  "statement": "The assignment problem asks for a transversal of maximum sum, which is a perfect matching of maximum weight in the complete bipartite graph.",
+  "choices": [
+    "maximum | perfect",
+    "maximum | chord",
+    "loop | perfect",
+    "digraph | matching"
+  ],
+  "choice_index": 0,
+  "response_prompt": "A ____ sum is a ____ matching of maximum weight.",
+  "response_answer": "The assignment problem asks for a transversal of maximum sum, which is a perfect matching of maximum weight in the complete bipartite graph.",
+  "self_grade": true
+}

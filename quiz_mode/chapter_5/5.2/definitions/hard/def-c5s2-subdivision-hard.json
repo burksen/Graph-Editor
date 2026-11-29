@@ -1,0 +1,31 @@
+{
+  "id": "def-c5s2-subdivision-hard",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 21.15",
+  "term": "Subdivision of a graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "H-subdivision",
+    "edges of H",
+    "internally disjoint paths"
+  ],
+  "statement": "An H-subdivision is obtained by replacing the edges of H with pairwise internally disjoint paths.",
+  "choices": [
+    "loop | edges of H | internally disjoint paths",
+    "H-subdivision | edges of H | internally disjoint paths",
+    "digraph | matching | cover",
+    "H-subdivision | edges of H | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "An H-subdivision is obtained by replacing the edges of H with pairwise internally disjoint paths.",
+  "self_grade": true
+}

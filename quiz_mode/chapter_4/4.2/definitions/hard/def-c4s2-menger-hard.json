@@ -1,0 +1,32 @@
+{
+  "id": "def-c4s2-menger-hard",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Theorem 18.19",
+  "term": "Menger",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Distinct ____ vertices have kappa(x, y) ____ ____.",
+  "blanks": [
+    "nonadjacent",
+    "equals",
+    "lambda(x, y)"
+  ],
+  "statement": "If x and y are distinct and nonadjacent, then kappa(x, y) equals lambda(x, y).",
+  "choices": [
+    "digraph | matching | cover",
+    "nonadjacent | equals | lambda(x, y)",
+    "loop | equals | lambda(x, y)",
+    "nonadjacent | equals | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Distinct ____ vertices have kappa(x, y) ____ ____.",
+  "response_answer": "If x and y are distinct and nonadjacent, then kappa(x, y) equals lambda(x, y).",
+  "self_grade": true,
+  "formula_id": "formula-c4s2-menger-hard"
+}

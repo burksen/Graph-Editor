@@ -1,0 +1,29 @@
+{
+  "id": "def-4.4-trivial-easy",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 4.4",
+  "term": "Trivial component",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A component is trivial if it has no ____.",
+  "blanks": [
+    "edges"
+  ],
+  "statement": "A component is trivial if it has no edges, and nontrivial otherwise.",
+  "choices": [
+    "vertices",
+    "edges",
+    "cut-vertices",
+    "cycles"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A component is trivial if it has no ____.",
+  "response_answer": "A component is trivial if it has no edges, and nontrivial otherwise.",
+  "self_grade": true
+}

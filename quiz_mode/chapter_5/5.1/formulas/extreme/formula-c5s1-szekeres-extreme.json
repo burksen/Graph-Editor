@@ -1,0 +1,30 @@
+{
+  "id": "formula-c5s1-szekeres-extreme",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 20.18",
+  "term": "Szekeres-Wilf bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The chromatic number is at most 1 plus the largest minimum degree of a subgraph."
+  ],
+  "statement": "The chromatic number is at most 1 plus the largest minimum degree of a subgraph.",
+  "choices": [
+    "The 5-cycle and the Petersen graph both have chromatic number 3.",
+    "The chromatic number is at most 1 plus the largest minimum degree of a subgraph.",
+    "K1 is the only 1-critical graph, and K2 is the only 2-critical graph.",
+    "For every graph with at least one vertex, the chromatic number is at least the clique number and at least n(G) divided by the independence number."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the result: Szekeres-Wilf bound.",
+  "response_answer": "The chromatic number is at most 1 plus the largest minimum degree of a subgraph.",
+  "self_grade": true,
+  "definition_id": "def-c5s1-szekeres-extreme"
+}

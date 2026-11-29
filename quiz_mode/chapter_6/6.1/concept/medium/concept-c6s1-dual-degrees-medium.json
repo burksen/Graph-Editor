@@ -1,0 +1,30 @@
+{
+  "id": "concept-c6s1-dual-degrees-medium",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Theorem 23.11",
+  "term": "Dual degrees",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The degree of a dual vertex is the ____, with a loop counted twice, so the dual is Eulerian exactly when ____.",
+  "blanks": [
+    "length of the corresponding face",
+    "every face length is even"
+  ],
+  "statement": "The degree of a dual vertex is the length of the corresponding face, with a loop counted twice, so the dual is Eulerian exactly when every face length is even.",
+  "choices": [
+    "loop | every face length is even",
+    "length of the corresponding face | chord",
+    "length of the corresponding face | every face length is even",
+    "digraph | matching"
+  ],
+  "choice_index": 2,
+  "response_prompt": "The degree of a dual vertex is the ____, with a loop counted twice, so the dual is Eulerian exactly when ____.",
+  "response_answer": "The degree of a dual vertex is the length of the corresponding face, with a loop counted twice, so the dual is Eulerian exactly when every face length is even.",
+  "self_grade": true
+}

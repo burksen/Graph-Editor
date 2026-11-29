@@ -1,0 +1,29 @@
+{
+  "id": "concept-switch-reversal-easy",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Definition 1.3.32",
+  "term": "Switch reversal",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A 2-switch preserves every ____.",
+  "blanks": [
+    "degree"
+  ],
+  "statement": "A 2-switch preserves every degree, and it is reversible by a 2-switch on the same four vertices. The swap in the proof of Theorem 1.3.31 is a 2-switch on the edges wz and xy.",
+  "choices": [
+    "cycle",
+    "degree",
+    "component",
+    "part"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A 2-switch preserves every ____.",
+  "response_answer": "A 2-switch preserves every degree, and it is reversible by a 2-switch on the same four vertices. The swap in the proof of Theorem 1.3.31 is a 2-switch on the edges wz and xy.",
+  "self_grade": true
+}

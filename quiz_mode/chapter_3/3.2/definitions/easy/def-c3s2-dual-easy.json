@@ -1,0 +1,30 @@
+{
+  "id": "def-c3s2-dual-easy",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Lemma 15.9",
+  "term": "Weighted duality",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "For every perfect matching and every weighted cover, the ____ of the cover is at least the weight of the matching.",
+  "blanks": [
+    "cost"
+  ],
+  "statement": "For every perfect matching and every weighted cover, the cost of the cover is at least the weight of the matching.",
+  "choices": [
+    "digraph",
+    "loop",
+    "cost",
+    "chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "For every perfect matching and every weighted cover, the ____ of the cover is at least the weight of the matching.",
+  "response_answer": "For every perfect matching and every weighted cover, the cost of the cover is at least the weight of the matching.",
+  "self_grade": true,
+  "formula_id": "formula-c3s2-dual-easy"
+}

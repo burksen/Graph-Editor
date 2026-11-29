@@ -1,0 +1,29 @@
+{
+  "id": "def-c5s3-chord-easy",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 22.17",
+  "term": "Chord",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A chord of a cycle is an edge that is ____ and joins two vertices of the cycle.",
+  "blanks": [
+    "not on the cycle"
+  ],
+  "statement": "A chord of a cycle is an edge that is not on the cycle and joins two vertices of the cycle.",
+  "choices": [
+    "not on the cycle",
+    "loop",
+    "chord",
+    "digraph"
+  ],
+  "choice_index": 0,
+  "response_prompt": "A chord of a cycle is an edge that is ____ and joins two vertices of the cycle.",
+  "response_answer": "A chord of a cycle is an edge that is not on the cycle and joins two vertices of the cycle.",
+  "self_grade": true
+}

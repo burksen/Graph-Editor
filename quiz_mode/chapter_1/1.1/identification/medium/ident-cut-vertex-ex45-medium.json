@@ -1,0 +1,124 @@
+{
+  "id": "ident-cut-vertex-ex45-medium",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Example 5.2",
+  "term": "Cut-vertex",
+  "prompt": "Cut-vertex.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "r",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "q",
+        "x": 40,
+        "y": 90
+      },
+      {
+        "id": "s",
+        "x": 160,
+        "y": 0
+      },
+      {
+        "id": "u",
+        "x": 240,
+        "y": 0
+      },
+      {
+        "id": "v",
+        "x": 320,
+        "y": 0
+      },
+      {
+        "id": "w",
+        "x": 400,
+        "y": 0
+      },
+      {
+        "id": "t",
+        "x": 200,
+        "y": 90
+      },
+      {
+        "id": "p",
+        "x": 320,
+        "y": 90
+      },
+      {
+        "id": "y",
+        "x": 500,
+        "y": 0
+      },
+      {
+        "id": "z",
+        "x": 580,
+        "y": 0
+      },
+      {
+        "id": "x",
+        "x": 490,
+        "y": 90
+      }
+    ],
+    "edges": [
+      {
+        "id": "qr",
+        "u": "q",
+        "v": "r"
+      },
+      {
+        "id": "su",
+        "u": "s",
+        "v": "u"
+      },
+      {
+        "id": "uv",
+        "u": "u",
+        "v": "v"
+      },
+      {
+        "id": "vw",
+        "u": "v",
+        "v": "w"
+      },
+      {
+        "id": "st",
+        "u": "s",
+        "v": "t"
+      },
+      {
+        "id": "tu",
+        "u": "t",
+        "v": "u"
+      },
+      {
+        "id": "tv",
+        "u": "t",
+        "v": "v"
+      },
+      {
+        "id": "xy",
+        "u": "x",
+        "v": "y"
+      },
+      {
+        "id": "yz",
+        "u": "y",
+        "v": "z"
+      }
+    ]
+  },
+  "correct": [
+    "v",
+    "y"
+  ],
+  "count": 2,
+  "found_limit": 1,
+  "reason": "In Example 4.5 the cut-vertices are v and y."
+}

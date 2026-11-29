@@ -1,0 +1,31 @@
+{
+  "id": "formula-c5s1-szekeres-compute-easy",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Theorem 20.18",
+  "term": "Szekeres-Wilf bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "For the Petersen graph the Szekeres-Wilf bound ____, while the chromatic number is 3.",
+  "blanks": [
+    "equals 4"
+  ],
+  "statement": "For the Petersen graph the Szekeres-Wilf bound equals 4, while the chromatic number is 3.",
+  "choices": [
+    "equals 4",
+    "digraph",
+    "loop",
+    "chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "For the Petersen graph the Szekeres-Wilf bound ____, while the chromatic number is 3.",
+  "response_answer": "For the Petersen graph the Szekeres-Wilf bound equals 4, while the chromatic number is 3.",
+  "self_grade": true,
+  "definition_id": "def-c5s1-szekeres-easy",
+  "compute": true
+}

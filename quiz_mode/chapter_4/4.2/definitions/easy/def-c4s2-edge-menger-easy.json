@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s2-edge-menger-easy",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Theorem 18.22",
+  "term": "Edge Menger",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "For distinct vertices x and y of a graph or a digraph, kappa'(x, y) equals ____.",
+  "blanks": [
+    "lambda'(x, y)"
+  ],
+  "statement": "For distinct vertices x and y of a graph or a digraph, kappa'(x, y) equals lambda'(x, y).",
+  "choices": [
+    "digraph",
+    "lambda'(x, y)",
+    "loop",
+    "chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "For distinct vertices x and y of a graph or a digraph, kappa'(x, y) equals ____.",
+  "response_answer": "For distinct vertices x and y of a graph or a digraph, kappa'(x, y) equals lambda'(x, y).",
+  "self_grade": true,
+  "formula_id": "formula-c4s2-edge-menger-easy"
+}

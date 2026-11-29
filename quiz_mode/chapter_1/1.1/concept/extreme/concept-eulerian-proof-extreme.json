@@ -1,0 +1,29 @@
+{
+  "id": "concept-eulerian-proof-extreme",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 8.5",
+  "term": "Eulerian characterization",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Eulerian characterization: ____.",
+  "blanks": [
+    "A graph is Eulerian exactly when it has at most one nontrivial component and every degree is even. Necessity pairs the edge ends along the circuit. Sufficiency deletes the edges of a cycle and detours through Eulerian circuits of the even pieces."
+  ],
+  "statement": "A graph is Eulerian exactly when it has at most one nontrivial component and every degree is even. Necessity pairs the edge ends along the circuit. Sufficiency deletes the edges of a cycle and detours through Eulerian circuits of the even pieces.",
+  "choices": [
+    "Every even graph decomposes into cycles by induction on the number of edges. A nontrivial piece has minimum degree at least 2, so Lemma 8.3 gives a cycle, and deleting its edges leaves a smaller even graph.",
+    "Every nontrivial component of G-E(C) meets the cycle C. A path from that component to C has a first vertex on C, and the edges before it survive in G-E(C), so that vertex lies in both.",
+    "A graph is Eulerian exactly when it has at most one nontrivial component and every degree is even. Necessity pairs the edge ends along the circuit. Sufficiency deletes the edges of a cycle and detours through Eulerian circuits of the even pieces.",
+    "TONCAS means the obvious necessary conditions are also sufficient. The notes name it for Theorem 8.5 and Theorem 6.4, where necessity is the easy direction."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Eulerian characterization.",
+  "response_answer": "A graph is Eulerian exactly when it has at most one nontrivial component and every degree is even. Necessity pairs the edge ends along the circuit. Sufficiency deletes the edges of a cycle and detours through Eulerian circuits of the even pieces.",
+  "self_grade": true
+}

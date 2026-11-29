@@ -1,0 +1,96 @@
+{
+  "id": "ident-c6s1-inside-hard",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "identification",
+  "difficulty": "hard",
+  "source": "Definition 23.1",
+  "term": "Inside point",
+  "prompt": "Inside point.",
+  "target": "point",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 420,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 420,
+        "y": 420
+      },
+      {
+        "id": "d",
+        "x": 0,
+        "y": 420
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "c-d",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "a-d",
+        "u": "d",
+        "v": "a"
+      }
+    ]
+  },
+  "correct": [
+    "i0",
+    "i1"
+  ],
+  "count": 2,
+  "found_limit": 1,
+  "reason": "The cycle is a closed polygonal curve. A marked point is inside when it lies in the unique bounded face.",
+  "points": [
+    {
+      "id": "i0",
+      "x": 210,
+      "y": 210
+    },
+    {
+      "id": "i1",
+      "x": 210,
+      "y": 80
+    },
+    {
+      "id": "o0",
+      "x": -100,
+      "y": 210
+    },
+    {
+      "id": "o1",
+      "x": 520,
+      "y": 210
+    },
+    {
+      "id": "o2",
+      "x": 210,
+      "y": -100
+    },
+    {
+      "id": "o3",
+      "x": 210,
+      "y": 520
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "concept-c2s3-outside-easy",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Theorem 2.4",
+  "term": "Unreached vertices",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "When Dijkstra's algorithm stops, the vertices left outside S are exactly those at ____ distance from u.",
+  "blanks": [
+    "infinite"
+  ],
+  "statement": "When Dijkstra's algorithm stops, the vertices left outside S are exactly those at infinite distance from u.",
+  "choices": [
+    "infinite",
+    "digraph",
+    "chord",
+    "loop"
+  ],
+  "choice_index": 0,
+  "response_prompt": "When Dijkstra's algorithm stops, the vertices left outside S are exactly those at ____ distance from u.",
+  "response_answer": "When Dijkstra's algorithm stops, the vertices left outside S are exactly those at infinite distance from u.",
+  "self_grade": true
+}

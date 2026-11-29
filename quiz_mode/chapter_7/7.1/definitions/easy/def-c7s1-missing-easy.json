@@ -1,0 +1,29 @@
+{
+  "id": "def-c7s1-missing-easy",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Theorem 26.10",
+  "term": "Missing colors",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "In a partial edge coloring, ____ is the set of colors that appear on no edge at x.",
+  "blanks": [
+    "M(x)"
+  ],
+  "statement": "In a partial edge coloring, M(x) is the set of colors that appear on no edge at x.",
+  "choices": [
+    "chord",
+    "digraph",
+    "M(x)",
+    "loop"
+  ],
+  "choice_index": 2,
+  "response_prompt": "In a partial edge coloring, ____ is the set of colors that appear on no edge at x.",
+  "response_answer": "In a partial edge coloring, M(x) is the set of colors that appear on no edge at x.",
+  "self_grade": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "concept-c2s1-erdos-easy",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Remark 6.4",
+  "term": "Erdos-Sos conjecture",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The Erdos-Sos ____ asserts that more than n(k - 1)/2 edges force every tree with k edges, and these notes leave that conjecture open.",
+  "blanks": [
+    "conjecture"
+  ],
+  "statement": "The Erdos-Sos conjecture asserts that more than n(k - 1)/2 edges force every tree with k edges, and these notes leave that conjecture open.",
+  "choices": [
+    "digraph",
+    "chord",
+    "conjecture",
+    "loop"
+  ],
+  "choice_index": 2,
+  "response_prompt": "The Erdos-Sos ____ asserts that more than n(k - 1)/2 edges force every tree with k edges, and these notes leave that conjecture open.",
+  "response_answer": "The Erdos-Sos conjecture asserts that more than n(k - 1)/2 edges force every tree with k edges, and these notes leave that conjecture open.",
+  "self_grade": true,
+  "cited": "Erdős–Sós conjecture. Open in these notes. The notes also flag an unchecked attribution involving Ajtai, Komlós, and Szemerédi."
+}

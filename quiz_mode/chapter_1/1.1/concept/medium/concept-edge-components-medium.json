@@ -1,0 +1,30 @@
+{
+  "id": "concept-edge-components-medium",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Remark 4.6",
+  "term": "Edge and components",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Adding an edge changes the component count by ____ or ____. Deleting an edge does the same.",
+  "blanks": [
+    "0",
+    "1"
+  ],
+  "statement": "Adding an edge changes the number of components by 0 or by 1. Deleting an edge changes that number by 0 or by 1 as well.",
+  "choices": [
+    "0 | m",
+    "2 | 0",
+    "1 | 2",
+    "0 | 1"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Adding an edge changes the component count by ____ or ____. Deleting an edge does the same.",
+  "response_answer": "Adding an edge changes the number of components by 0 or by 1. Deleting an edge changes that number by 0 or by 1 as well.",
+  "self_grade": true
+}

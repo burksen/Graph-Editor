@@ -1,0 +1,33 @@
+{
+  "id": "formula-c2s2-cofactor3-compute-hard",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Theorem 4.6",
+  "term": "Spoiled cofactor",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Spoiled cofactor ____, true count ____.",
+  "blanks": [
+    "3",
+    "1"
+  ],
+  "statement": "With the loop left in the degree, the cofactor is 3 rather than 1.",
+  "choices": [
+    "loop | 1",
+    "digraph | matching",
+    "3 | 1",
+    "3 | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Spoiled cofactor ____, true count ____.",
+  "response_answer": "With the loop left in the degree, the cofactor is 3 rather than 1.",
+  "self_grade": true,
+  "definition_id": "def-c2s2-cofactor3-hard",
+  "cited": "The Matrix Tree Theorem is proved in these notes. West lists the section as optional.",
+  "compute": true
+}

@@ -1,0 +1,34 @@
+{
+  "id": "formula-c4s1-examples-compute-hard",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Example 17.18",
+  "term": "Whitney examples",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Disjoint copies of ____ have ____, and a shared vertex gives ____ and ____.",
+  "blanks": [
+    "K4",
+    "connectivity 0",
+    "connectivity 1",
+    "kappa' equal to 3"
+  ],
+  "statement": "Two disjoint copies of K4 have connectivity 0 and kappa' equal to 0, with minimum degree 3, while two copies of K4 that share one vertex have connectivity 1, kappa' equal to 3, and minimum degree 3.",
+  "choices": [
+    "loop | connectivity 0 | connectivity 1 | kappa' equal to 3",
+    "digraph | matching | cover | flow",
+    "K4 | connectivity 0 | connectivity 1 | kappa' equal to 3",
+    "K4 | connectivity 0 | connectivity 1 | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Disjoint copies of ____ have ____, and a shared vertex gives ____ and ____.",
+  "response_answer": "Two disjoint copies of K4 have connectivity 0 and kappa' equal to 0, with minimum degree 3, while two copies of K4 that share one vertex have connectivity 1, kappa' equal to 3, and minimum degree 3.",
+  "self_grade": true,
+  "definition_id": "def-c4s1-examples-hard",
+  "compute": true
+}

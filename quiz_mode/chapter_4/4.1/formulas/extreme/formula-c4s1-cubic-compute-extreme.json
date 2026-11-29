@@ -1,0 +1,31 @@
+{
+  "id": "formula-c4s1-cubic-compute-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 17.20",
+  "term": "Cubic connectivity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Cubic connectivity: ____.",
+  "blanks": [
+    "The complete graph K4 is simple and 3-regular, so its connectivity and its edge-connectivity are equal and both equal 3."
+  ],
+  "statement": "The complete graph K4 is simple and 3-regular, so its connectivity and its edge-connectivity are equal and both equal 3.",
+  "choices": [
+    "The complete bipartite graph K3,3 has connectivity 3, so it is 3-connected and not 4-connected.",
+    "A graph on 6 vertices has connectivity at most 5, and if it has two nonadjacent vertices then its connectivity is at most 4.",
+    "The complete graph K4 is simple and 3-regular, so its connectivity and its edge-connectivity are equal and both equal 3.",
+    "The complete graph on 5 vertices has connectivity 4."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Cubic connectivity.",
+  "response_answer": "The complete graph K4 is simple and 3-regular, so its connectivity and its edge-connectivity are equal and both equal 3.",
+  "self_grade": true,
+  "definition_id": "def-c4s1-cubic-extreme",
+  "compute": true
+}

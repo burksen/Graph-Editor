@@ -1,0 +1,63 @@
+{
+  "id": "ident-cut-edge-pendant-easy",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Definition 5.1",
+  "term": "Cut-edge",
+  "prompt": "Identify a cut-edge.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 80,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 40,
+        "y": 70
+      },
+      {
+        "id": "d",
+        "x": 40,
+        "y": 150
+      }
+    ],
+    "edges": [
+      {
+        "id": "ab",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "bc",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "ac",
+        "u": "a",
+        "v": "c"
+      },
+      {
+        "id": "cd",
+        "u": "c",
+        "v": "d"
+      }
+    ]
+  },
+  "correct": [
+    "cd"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "The pendant edge cd lies on no cycle. The three triangle edges lie on a cycle."
+}

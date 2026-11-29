@@ -1,0 +1,29 @@
+{
+  "id": "concept-c2s1-exchange-extreme",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Proposition 5.5",
+  "term": "Spanning exchange",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Spanning exchange: ____.",
+  "blanks": [
+    "If e lies in spanning tree T but not in spanning tree T', then some edge e' lies in T' but not in T, and both T - e + e' and T' + e - e' are spanning trees."
+  ],
+  "statement": "If e lies in spanning tree T but not in spanning tree T', then some edge e' lies in T' but not in T, and both T - e + e' and T' + e - e' are spanning trees.",
+  "choices": [
+    "If e lies in spanning tree T but not in spanning tree T', then some edge e' lies in T' but not in T, and both T - e + e' and T' + e - e' are spanning trees.",
+    "For an n-vertex graph, any two of the properties connected, acyclic, and n - 1 edges imply the third.",
+    "Deleting a leaf from an n-vertex tree produces a tree with n - 1 vertices.",
+    "In an acyclic graph, the two endpoints of a maximal nontrivial path are leaves."
+  ],
+  "choice_index": 0,
+  "response_prompt": "Explain: Spanning exchange.",
+  "response_answer": "If e lies in spanning tree T but not in spanning tree T', then some edge e' lies in T' but not in T, and both T - e + e' and T' + e - e' are spanning trees.",
+  "self_grade": true
+}

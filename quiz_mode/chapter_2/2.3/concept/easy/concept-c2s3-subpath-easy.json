@@ -1,0 +1,29 @@
+{
+  "id": "concept-c2s3-subpath-easy",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Lemma 2.2",
+  "term": "Shortest subpath",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If P is a ____ u, z-path and v lies on P, then the u, v-portion of P is a shortest u, v-path.",
+  "blanks": [
+    "shortest"
+  ],
+  "statement": "If P is a shortest u, z-path and v lies on P, then the u, v-portion of P is a shortest u, v-path.",
+  "choices": [
+    "chord",
+    "digraph",
+    "shortest",
+    "loop"
+  ],
+  "choice_index": 2,
+  "response_prompt": "If P is a ____ u, z-path and v lies on P, then the u, v-portion of P is a shortest u, v-path.",
+  "response_answer": "If P is a shortest u, z-path and v lies on P, then the u, v-portion of P is a shortest u, v-path.",
+  "self_grade": true
+}

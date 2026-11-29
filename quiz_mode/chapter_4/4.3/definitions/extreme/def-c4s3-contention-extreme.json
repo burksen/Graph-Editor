@@ -1,0 +1,29 @@
+{
+  "id": "def-c4s3-contention-extreme",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 19.18",
+  "term": "In contention",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "In contention: ____.",
+  "blanks": [
+    "Team X is in contention when the remaining games among the other teams can be decided so that every other team finishes with at most W wins."
+  ],
+  "statement": "Team X is in contention when the remaining games among the other teams can be decided so that every other team finishes with at most W wins.",
+  "choices": [
+    "For a vertex v, f+(v) is the total flow on edges leaving v and f-(v) is the total flow on edges entering v.",
+    "A network is a loopless digraph with a nonnegative capacity on each edge, a source s, and a sink t distinct from s.",
+    "A flow assigns a real number to each edge of the network.",
+    "Team X is in contention when the remaining games among the other teams can be decided so that every other team finishes with at most W wins."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: In contention.",
+  "response_answer": "Team X is in contention when the remaining games among the other teams can be decided so that every other team finishes with at most W wins.",
+  "self_grade": true
+}

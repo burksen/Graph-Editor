@@ -1,0 +1,29 @@
+{
+  "id": "concept-c3s2-excess0-extreme",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Definition 15.10",
+  "term": "Zero excess",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Zero excess: ____.",
+  "blanks": [
+    "A perfect matching in the equality subgraph is a maximum-weight matching, because every matched edge has excess 0 and the cover cost equals the weight."
+  ],
+  "statement": "A perfect matching in the equality subgraph is a maximum-weight matching, because every matched edge has excess 0 and the cover cost equals the weight.",
+  "choices": [
+    "If the search returns no path, the set it returns is a vertex cover of the same size as the current matching.",
+    "A path returned by the augmenting-path search is an augmenting path for the current matching.",
+    "A perfect matching in the equality subgraph is a maximum-weight matching, because every matched edge has excess 0 and the cover cost equals the weight.",
+    "Start from any matching and repeat the search. At most one more search than the matching number is used, and the final matching is maximum."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Zero excess.",
+  "response_answer": "A perfect matching in the equality subgraph is a maximum-weight matching, because every matched edge has excess 0 and the cover cost equals the weight.",
+  "self_grade": true
+}

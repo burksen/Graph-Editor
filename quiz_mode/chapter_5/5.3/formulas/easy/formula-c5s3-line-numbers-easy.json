@@ -1,0 +1,30 @@
+{
+  "id": "formula-c5s3-line-numbers-easy",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Example 22.25",
+  "term": "Line graph of a bipartite graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If G is bipartite, then the clique number of L(G) equals the ____, and the clique cover number of L(G) equals the vertex-cover number of G.",
+  "blanks": [
+    "maximum degree of G"
+  ],
+  "statement": "If G is bipartite, then the clique number of L(G) equals the maximum degree of G, and the clique cover number of L(G) equals the vertex-cover number of G.",
+  "choices": [
+    "maximum degree of G",
+    "digraph",
+    "chord",
+    "loop"
+  ],
+  "choice_index": 0,
+  "response_prompt": "If G is bipartite, then the clique number of L(G) equals the ____, and the clique cover number of L(G) equals the vertex-cover number of G.",
+  "response_answer": "If G is bipartite, then the clique number of L(G) equals the maximum degree of G, and the clique cover number of L(G) equals the vertex-cover number of G.",
+  "self_grade": true,
+  "definition_id": "def-c5s3-line-numbers-easy"
+}

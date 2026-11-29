@@ -1,0 +1,31 @@
+{
+  "id": "formula-c3s3-parity-compute-easy",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Remark 16.7",
+  "term": "Tutte parity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If the order is even and there is no 1-factor, some value o(G - S) minus the size of S is at least ____.",
+  "blanks": [
+    "2"
+  ],
+  "statement": "If the order is even and there is no 1-factor, some value o(G - S) minus the size of S is at least 2.",
+  "choices": [
+    "2",
+    "digraph",
+    "chord",
+    "loop"
+  ],
+  "choice_index": 0,
+  "response_prompt": "If the order is even and there is no 1-factor, some value o(G - S) minus the size of S is at least ____.",
+  "response_answer": "If the order is even and there is no 1-factor, some value o(G - S) minus the size of S is at least 2.",
+  "self_grade": true,
+  "definition_id": "def-c3s3-parity-easy",
+  "compute": true
+}

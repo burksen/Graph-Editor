@@ -1,0 +1,31 @@
+{
+  "id": "concept-c7s1-not-enough-hard",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Example 26.3",
+  "term": "More than Delta plus 1",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "fat triangle",
+    "maximum degree is 2k",
+    "3k colors"
+  ],
+  "statement": "With multiple edges, Delta plus 1 colors need not suffice: the fat triangle F_k needs 3k colors and its maximum degree is 2k.",
+  "choices": [
+    "loop | maximum degree is 2k | 3k colors",
+    "digraph | matching | cover",
+    "fat triangle | maximum degree is 2k | 3k colors",
+    "fat triangle | maximum degree is 2k | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "With multiple edges, Delta plus 1 colors need not suffice: the fat triangle F_k needs 3k colors and its maximum degree is 2k.",
+  "self_grade": true
+}

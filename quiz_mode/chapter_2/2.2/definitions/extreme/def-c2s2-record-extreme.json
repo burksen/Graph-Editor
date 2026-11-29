@@ -1,0 +1,29 @@
+{
+  "id": "def-c2s2-record-extreme",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 1.1",
+  "term": "Recorded neighbor",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recorded neighbor: ____.",
+  "blanks": [
+    "The code records the neighbor of the deleted leaf, not the leaf itself."
+  ],
+  "statement": "The code records the neighbor of the deleted leaf, not the leaf itself.",
+  "choices": [
+    "The code records the neighbor of the deleted leaf, not the leaf itself.",
+    "The Prufer code of a tree on n at least 2 labeled vertices is the list of n - 2 neighbors recorded by repeatedly deleting the least remaining leaf.",
+    "The leaves are exactly the vertices that do not appear in the Prufer code.",
+    "Contracting an edge that joins two distinct vertices deletes that edge and replaces its ends by one new vertex. An edge parallel to the contracted edge becomes a loop."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Recorded neighbor.",
+  "response_answer": "The code records the neighbor of the deleted leaf, not the leaf itself.",
+  "self_grade": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "formula-c5s3-double-compute-easy",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Pitfall 22.9",
+  "term": "A double edge",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "For two colors that ____, the same count as a single edge.",
+  "blanks": [
+    "count is 2"
+  ],
+  "statement": "For two colors that count is 2, the same count as a single edge.",
+  "choices": [
+    "digraph",
+    "loop",
+    "chord",
+    "count is 2"
+  ],
+  "choice_index": 3,
+  "response_prompt": "For two colors that ____, the same count as a single edge.",
+  "response_answer": "For two colors that count is 2, the same count as a single edge.",
+  "self_grade": true,
+  "definition_id": "def-c5s3-double-easy",
+  "compute": true
+}

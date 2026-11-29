@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s2-no-isolate-easy",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Remark 21.9",
+  "term": "No isolated vertices",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Without isolated vertices, color-critical means that every ____ lowers the chromatic number, because a proper subgraph that keeps every edge would have to drop a vertex and that vertex would be isolated.",
+  "blanks": [
+    "edge deletion"
+  ],
+  "statement": "Without isolated vertices, color-critical means that every edge deletion lowers the chromatic number, because a proper subgraph that keeps every edge would have to drop a vertex and that vertex would be isolated.",
+  "choices": [
+    "edge deletion",
+    "chord",
+    "loop",
+    "digraph"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Without isolated vertices, color-critical means that every ____ lowers the chromatic number, because a proper subgraph that keeps every edge would have to drop a vertex and that vertex would be isolated.",
+  "response_answer": "Without isolated vertices, color-critical means that every edge deletion lowers the chromatic number, because a proper subgraph that keeps every edge would have to drop a vertex and that vertex would be isolated.",
+  "self_grade": true
+}

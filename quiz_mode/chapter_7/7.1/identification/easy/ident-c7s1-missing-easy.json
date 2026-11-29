@@ -1,0 +1,74 @@
+{
+  "id": "ident-c7s1-missing-easy",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Theorem 26.10",
+  "term": "Missing color",
+  "prompt": "Identify the vertex that misses the most colors.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 200,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 100,
+        "y": 180
+      },
+      {
+        "id": "p",
+        "x": -180,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b",
+        "label": "red",
+        "color": "#c23b3b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c",
+        "label": "blue",
+        "color": "#2f6fdb"
+      },
+      {
+        "id": "a-c",
+        "u": "c",
+        "v": "a",
+        "label": "green",
+        "color": "#2f9e44"
+      },
+      {
+        "id": "a-p",
+        "u": "a",
+        "v": "p",
+        "label": "gold",
+        "color": "#d4a017"
+      }
+    ]
+  },
+  "correct": [
+    "p"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "The pendant vertex sees only gold. Every other vertex sees more of the palette.",
+  "board": {
+    "labels": true
+  }
+}

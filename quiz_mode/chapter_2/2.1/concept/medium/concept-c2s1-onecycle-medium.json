@@ -1,0 +1,30 @@
+{
+  "id": "concept-c2s1-onecycle-medium",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Corollary 4.1",
+  "term": "One new cycle",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Adding one ____ to a tree creates exactly ____ cycle.",
+  "blanks": [
+    "edge",
+    "one"
+  ],
+  "statement": "Adding one edge to a tree creates exactly one cycle.",
+  "choices": [
+    "loop | one",
+    "edge | one",
+    "digraph | matching",
+    "edge | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Adding one ____ to a tree creates exactly ____ cycle.",
+  "response_answer": "Adding one edge to a tree creates exactly one cycle.",
+  "self_grade": true
+}

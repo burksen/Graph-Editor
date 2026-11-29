@@ -1,0 +1,29 @@
+{
+  "id": "concept-c4s3-from-menger-extreme",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Proposition 19.16",
+  "term": "Flows from Menger",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Flows from Menger: ____.",
+  "blanks": [
+    "The digraph edge form of Menger's theorem implies the max-flow min-cut theorem for rational capacities, by replacing each edge with as many parallel copies as its capacity."
+  ],
+  "statement": "The digraph edge form of Menger's theorem implies the max-flow min-cut theorem for rational capacities, by replacing each edge with as many parallel copies as its capacity.",
+  "choices": [
+    "The digraph edge form of Menger's theorem implies the max-flow min-cut theorem for rational capacities, by replacing each edge with as many parallel copies as its capacity.",
+    "The value equals the net flow out of the source side, and that quantity is at most the total capacity of the edges that enter the sink side.",
+    "A feasible flow can be maximal without being a maximum flow: the lecture flow of value 1 has that property, and another feasible flow has value 2.",
+    "An augmenting path may traverse an edge backward, and the update then decreases the flow on that edge."
+  ],
+  "choice_index": 0,
+  "response_prompt": "Explain: Flows from Menger.",
+  "response_answer": "The digraph edge form of Menger's theorem implies the max-flow min-cut theorem for rational capacities, by replacing each edge with as many parallel copies as its capacity.",
+  "self_grade": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "def-c7s1-class-extreme",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 26.13",
+  "term": "Class 1 and Class 2",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A simple graph is Class 1 when its chromatic index equals its maximum degree, and Class 2 when the index is one larger."
+  ],
+  "statement": "A simple graph is Class 1 when its chromatic index equals its maximum degree, and Class 2 when the index is one larger.",
+  "choices": [
+    "A simple graph is Class 1 when its chromatic index equals its maximum degree, and Class 2 when the index is one larger.",
+    "The line graph L(G) has a vertex for each edge of G, and two of those vertices are adjacent when the edges share an endpoint.",
+    "An edge coloring is proper when edges that share a vertex receive different colors.",
+    "A k-edge-coloring assigns each edge a color from a set of k colors."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Class 1 and Class 2.",
+  "response_answer": "A simple graph is Class 1 when its chromatic index equals its maximum degree, and Class 2 when the index is one larger.",
+  "self_grade": true
+}

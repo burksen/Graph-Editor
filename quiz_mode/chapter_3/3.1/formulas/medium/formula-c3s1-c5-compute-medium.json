@@ -1,0 +1,32 @@
+{
+  "id": "formula-c3s1-c5-compute-medium",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Lemma 13.23",
+  "term": "Cycle gap",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "On the 5-cycle the two optimal sizes are ____ and ____.",
+  "blanks": [
+    "2",
+    "3"
+  ],
+  "statement": "On the 5-cycle the two optimal sizes are 2 and 3.",
+  "choices": [
+    "2 | 3",
+    "digraph | matching",
+    "2 | chord",
+    "loop | 3"
+  ],
+  "choice_index": 0,
+  "response_prompt": "On the 5-cycle the two optimal sizes are ____ and ____.",
+  "response_answer": "On the 5-cycle the two optimal sizes are 2 and 3.",
+  "self_grade": true,
+  "definition_id": "def-c3s1-c5-medium",
+  "compute": true
+}

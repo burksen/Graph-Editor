@@ -1,0 +1,29 @@
+{
+  "id": "concept-c6s1-kn-extreme",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Proposition 23.22",
+  "term": "Handshakes for polyhedra",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "For a k-regular plane graph with every face of length l, the degree sum and the face-length sum give k n equals 2e equals l f."
+  ],
+  "statement": "For a k-regular plane graph with every face of length l, the degree sum and the face-length sum give k n equals 2e equals l f.",
+  "choices": [
+    "For a k-regular plane graph with every face of length l, the degree sum and the face-length sum give k n equals 2e equals l f.",
+    "Conflicting chords of a cycle in a plane graph do not both lie in the interior, and they do not both lie in the exterior.",
+    "Euler's formula gives a second proof that K5 and K3,3 are nonplanar: 10 exceeds 3 times 5 minus 6, and 9 exceeds 2 times 6 minus 4.",
+    "The five chords of K5 have conflict graph a 5-cycle, so at most two go inside a spanning cycle and at most two go outside. The three chords of K3,3 pairwise conflict, so they cannot all be placed."
+  ],
+  "choice_index": 0,
+  "response_prompt": "Explain: Handshakes for polyhedra.",
+  "response_answer": "For a k-regular plane graph with every face of length l, the degree sum and the face-length sum give k n equals 2e equals l f.",
+  "self_grade": true
+}

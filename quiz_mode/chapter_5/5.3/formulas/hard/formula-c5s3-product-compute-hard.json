@@ -1,0 +1,33 @@
+{
+  "id": "formula-c5s3-product-compute-hard",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Proposition 22.15",
+  "term": "Elimination product",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "tree",
+    "leaf-deletion ordering",
+    "n - 1"
+  ],
+  "statement": "A tree's leaf-deletion ordering gives the product k(k - 1) to the power n - 1.",
+  "choices": [
+    "loop | leaf-deletion ordering | n - 1",
+    "tree | leaf-deletion ordering | n - 1",
+    "tree | leaf-deletion ordering | chord",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "A tree's leaf-deletion ordering gives the product k(k - 1) to the power n - 1.",
+  "self_grade": true,
+  "definition_id": "def-c5s3-product-hard",
+  "compute": true
+}

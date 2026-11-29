@@ -1,0 +1,30 @@
+{
+  "id": "concept-extremal-test-medium",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Remark 1.3.14",
+  "term": "Extremal test",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The lower bound must hold for ____ object in the class, and some ____ object attains it.",
+  "blanks": [
+    "every",
+    "one"
+  ],
+  "statement": "A minimum has two parts: the value is at least the claimed number for every object in the class, and some one object attains it. A maximum reverses the inequality. One example does not prove the bound. A bound with no example may fail to be sharp.",
+  "choices": [
+    "every | no",
+    "one | every",
+    "some | one",
+    "every | one"
+  ],
+  "choice_index": 3,
+  "response_prompt": "The lower bound must hold for ____ object in the class, and some ____ object attains it.",
+  "response_answer": "A minimum has two parts: the value is at least the claimed number for every object in the class, and some one object attains it. A maximum reverses the inequality. One example does not prove the bound. A bound with no example may fail to be sharp.",
+  "self_grade": true
+}

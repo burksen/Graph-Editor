@@ -1,0 +1,30 @@
+{
+  "id": "def-c7s1-fat-chi-extreme",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Example 26.3",
+  "term": "Chromatic index of a fat triangle",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "F_k has chromatic index 3k, maximum degree 2k and multiplicity k, so the index equals 3 Delta over 2 and also Delta plus mu."
+  ],
+  "statement": "F_k has chromatic index 3k, maximum degree 2k and multiplicity k, so the index equals 3 Delta over 2 and also Delta plus mu.",
+  "choices": [
+    "An edge coloring is proper when edges that share a vertex receive different colors.",
+    "F_k has chromatic index 3k, maximum degree 2k and multiplicity k, so the index equals 3 Delta over 2 and also Delta plus mu.",
+    "A k-edge-coloring assigns each edge a color from a set of k colors.",
+    "The line graph L(G) has a vertex for each edge of G, and two of those vertices are adjacent when the edges share an endpoint."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Chromatic index of a fat triangle.",
+  "response_answer": "F_k has chromatic index 3k, maximum degree 2k and multiplicity k, so the index equals 3 Delta over 2 and also Delta plus mu.",
+  "self_grade": true,
+  "formula_id": "formula-c7s1-fat-chi-extreme"
+}

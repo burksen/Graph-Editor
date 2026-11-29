@@ -1,0 +1,30 @@
+{
+  "id": "formula-c5s1-interval-chi-easy",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Proposition 20.15",
+  "term": "Interval chromatic number",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "An interval graph has chromatic number equal to its ____, and greedy coloring by left endpoints is optimal.",
+  "blanks": [
+    "clique number"
+  ],
+  "statement": "An interval graph has chromatic number equal to its clique number, and greedy coloring by left endpoints is optimal.",
+  "choices": [
+    "clique number",
+    "chord",
+    "loop",
+    "digraph"
+  ],
+  "choice_index": 0,
+  "response_prompt": "An interval graph has chromatic number equal to its ____, and greedy coloring by left endpoints is optimal.",
+  "response_answer": "An interval graph has chromatic number equal to its clique number, and greedy coloring by left endpoints is optimal.",
+  "self_grade": true,
+  "definition_id": "def-c5s1-interval-chi-easy"
+}

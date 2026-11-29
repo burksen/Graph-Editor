@@ -1,0 +1,31 @@
+{
+  "id": "formula-c5s2-edges-compute-extreme",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Proposition 21.4",
+  "term": "Edges in a k-chromatic graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Every 3-chromatic graph has at least 3 edges, and K3 meets the bound."
+  ],
+  "statement": "Every 3-chromatic graph has at least 3 edges, and K3 meets the bound.",
+  "choices": [
+    "The Mycielski graph of K2 is the 5-cycle, which has 5 vertices and 5 edges.",
+    "Starting from K2, the Mycielski iterates have 5, 11, and 23 vertices and chromatic numbers 3, 4, and 5.",
+    "Every 3-chromatic graph has at least 3 edges, and K3 meets the bound.",
+    "Among bipartite simple graphs on 5 vertices, the unique graph with the most edges is K2,3, which has 6 edges."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Edges in a k-chromatic graph.",
+  "response_answer": "Every 3-chromatic graph has at least 3 edges, and K3 meets the bound.",
+  "self_grade": true,
+  "definition_id": "def-c5s2-edges-extreme",
+  "compute": true
+}

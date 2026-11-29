@@ -1,0 +1,30 @@
+{
+  "id": "formula-c5s2-mycielski-chi-extreme",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 21.2",
+  "term": "Mycielski chromatic number",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "If G is a k-chromatic triangle-free simple graph, then the Mycielski graph G' is (k + 1)-chromatic, still has no triangle, and has 2n(G) + 1 vertices."
+  ],
+  "statement": "If G is a k-chromatic triangle-free simple graph, then the Mycielski graph G' is (k + 1)-chromatic, still has no triangle, and has 2n(G) + 1 vertices.",
+  "choices": [
+    "Among r-colorable simple graphs on n vertices, the Turan graph is the unique graph with the most edges.",
+    "If G is a k-chromatic triangle-free simple graph, then the Mycielski graph G' is (k + 1)-chromatic, still has no triangle, and has 2n(G) + 1 vertices.",
+    "Every k-chromatic graph has at least k(k - 1)/2 edges, with equality for Kk plus isolated vertices.",
+    "The Grotzsch graph has 11 vertices and 20 edges."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the result: Mycielski chromatic number.",
+  "response_answer": "If G is a k-chromatic triangle-free simple graph, then the Mycielski graph G' is (k + 1)-chromatic, still has no triangle, and has 2n(G) + 1 vertices.",
+  "self_grade": true,
+  "definition_id": "def-c5s2-mycielski-chi-extreme"
+}

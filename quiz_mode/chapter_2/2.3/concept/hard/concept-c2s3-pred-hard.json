@@ -1,0 +1,30 @@
+{
+  "id": "concept-c2s3-pred-hard",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Corollary 2.8",
+  "term": "Predecessor tree",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The ____ edges form a tree of ____ paths.",
+  "blanks": [
+    "predecessor",
+    "shortest"
+  ],
+  "statement": "If every vertex is reachable from u, the predecessor edges form a spanning tree, and the tree path from u to z is a shortest u, z-path.",
+  "choices": [
+    "predecessor | chord",
+    "loop | shortest",
+    "digraph | matching",
+    "predecessor | shortest"
+  ],
+  "choice_index": 3,
+  "response_prompt": "The ____ edges form a tree of ____ paths.",
+  "response_answer": "If every vertex is reachable from u, the predecessor edges form a spanning tree, and the tree path from u to z is a shortest u, z-path.",
+  "self_grade": true
+}

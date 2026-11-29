@@ -1,0 +1,31 @@
+{
+  "id": "def-6.3-bipartition-hard",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 6.3",
+  "term": "Bipartition",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Bipartition: two ____ ____ sets, union ____.",
+  "blanks": [
+    "disjoint",
+    "independent",
+    "V(G)"
+  ],
+  "statement": "A bipartition of G is two disjoint independent sets whose union is V(G).",
+  "choices": [
+    "adjacent | nonempty | the edges",
+    "maximal | connected | one component",
+    "disjoint | independent | V(G)",
+    "odd | even | the cut-vertices"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Bipartition: two ____ ____ sets, union ____.",
+  "response_answer": "A bipartition of G is two disjoint independent sets whose union is V(G).",
+  "self_grade": true
+}

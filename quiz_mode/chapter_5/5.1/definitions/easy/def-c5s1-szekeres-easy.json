@@ -1,0 +1,30 @@
+{
+  "id": "def-c5s1-szekeres-easy",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Theorem 20.18",
+  "term": "Szekeres-Wilf bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The chromatic number is at most 1 plus the largest ____ of a subgraph.",
+  "blanks": [
+    "minimum degree"
+  ],
+  "statement": "The chromatic number is at most 1 plus the largest minimum degree of a subgraph.",
+  "choices": [
+    "minimum degree",
+    "chord",
+    "loop",
+    "digraph"
+  ],
+  "choice_index": 0,
+  "response_prompt": "The chromatic number is at most 1 plus the largest ____ of a subgraph.",
+  "response_answer": "The chromatic number is at most 1 plus the largest minimum degree of a subgraph.",
+  "self_grade": true,
+  "formula_id": "formula-c5s1-szekeres-easy"
+}

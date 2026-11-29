@@ -1,0 +1,29 @@
+{
+  "id": "def-c2s2-laplacian-extreme",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 4.3",
+  "term": "Laplacian",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Laplacian: ____.",
+  "blanks": [
+    "The Laplacian of a loopless graph has vertex degrees on the diagonal, and the off-diagonal entry of two vertices is minus the number of edges between them."
+  ],
+  "statement": "The Laplacian of a loopless graph has vertex degrees on the diagonal, and the off-diagonal entry of two vertices is minus the number of edges between them.",
+  "choices": [
+    "The code records the neighbor of the deleted leaf, not the leaf itself.",
+    "The Laplacian of a loopless graph has vertex degrees on the diagonal, and the off-diagonal entry of two vertices is minus the number of edges between them.",
+    "The leaves are exactly the vertices that do not appear in the Prufer code.",
+    "The Prufer code of a tree on n at least 2 labeled vertices is the list of n - 2 neighbors recorded by repeatedly deleting the least remaining leaf."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Laplacian.",
+  "response_answer": "The Laplacian of a loopless graph has vertex degrees on the diagonal, and the off-diagonal entry of two vertices is minus the number of edges between them.",
+  "self_grade": true
+}

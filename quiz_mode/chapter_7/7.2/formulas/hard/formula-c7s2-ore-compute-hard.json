@@ -1,0 +1,33 @@
+{
+  "id": "formula-c7s2-ore-compute-hard",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Lemma 27.7",
+  "term": "Ore's lemma",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "4 vertices",
+    "degree 2",
+    "degree sum 4"
+  ],
+  "statement": "On 4 vertices, two nonadjacent vertices of degree 2 have degree sum 4.",
+  "choices": [
+    "4 vertices | degree 2 | degree sum 4",
+    "4 vertices | degree 2 | chord",
+    "loop | degree 2 | degree sum 4",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "On 4 vertices, two nonadjacent vertices of degree 2 have degree sum 4.",
+  "self_grade": true,
+  "definition_id": "def-c7s2-ore-hard",
+  "compute": true
+}

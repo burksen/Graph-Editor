@@ -1,0 +1,31 @@
+{
+  "id": "formula-c5s2-unique-turan-compute-extreme",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Lemma 21.7",
+  "term": "Unique r-colorable maximum",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Among bipartite simple graphs on 5 vertices, the unique graph with the most edges is K2,3, which has 6 edges."
+  ],
+  "statement": "Among bipartite simple graphs on 5 vertices, the unique graph with the most edges is K2,3, which has 6 edges.",
+  "choices": [
+    "Every 3-chromatic graph has at least 3 edges, and K3 meets the bound.",
+    "Starting from K2, the Mycielski iterates have 5, 11, and 23 vertices and chromatic numbers 3, 4, and 5.",
+    "Among bipartite simple graphs on 5 vertices, the unique graph with the most edges is K2,3, which has 6 edges.",
+    "The Mycielski graph of K2 is the 5-cycle, which has 5 vertices and 5 edges."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Unique r-colorable maximum.",
+  "response_answer": "Among bipartite simple graphs on 5 vertices, the unique graph with the most edges is K2,3, which has 6 edges.",
+  "self_grade": true,
+  "definition_id": "def-c5s2-unique-turan-extreme",
+  "compute": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "concept-c5s2-two-cut-hard",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Theorem 21.16",
+  "term": "Replacing the added edge",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "4-critical",
+    "connectivity 2",
+    "another lobe"
+  ],
+  "statement": "When the 4-critical subgraph has connectivity 2, a K4-subdivision that uses the added edge xy is repaired by a path through another lobe.",
+  "choices": [
+    "loop | connectivity 2 | another lobe",
+    "4-critical | connectivity 2 | chord",
+    "digraph | matching | cover",
+    "4-critical | connectivity 2 | another lobe"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "When the 4-critical subgraph has connectivity 2, a K4-subdivision that uses the added edge xy is repaired by a path through another lobe.",
+  "self_grade": true
+}

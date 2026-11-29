@@ -1,0 +1,30 @@
+{
+  "id": "concept-mantel-bound-medium",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Theorem 1.3.23",
+  "term": "Mantel upper bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Every edge meets the vertices outside N(x), so the size is at most ____. The maximum value is ____.",
+  "blanks": [
+    "(n-k)k",
+    "floor(n^2/4)"
+  ],
+  "statement": "In a triangle-free simple graph, no two neighbors of a maximum-degree vertex x are adjacent, so every edge meets the n-k vertices outside N(x), where k = d(x). The size is at most (n-k)k. Moving one vertex from the part of size k to the other part changes the biclique size by 2k-1-n. The maximum is floor(n^2/4), at k = floor(n/2) or k = ceil(n/2).",
+  "choices": [
+    "(n-k)k | floor(n^2/4)",
+    "(n-k) | floor(n^2/4)",
+    "(n-k)k | n-1",
+    "nk/2 | floor(n^2/4)"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Every edge meets the vertices outside N(x), so the size is at most ____. The maximum value is ____.",
+  "response_answer": "In a triangle-free simple graph, no two neighbors of a maximum-degree vertex x are adjacent, so every edge meets the n-k vertices outside N(x), where k = d(x). The size is at most (n-k)k. Moving one vertex from the part of size k to the other part changes the biclique size by 2k-1-n. The maximum is floor(n^2/4), at k = floor(n/2) or k = ceil(n/2).",
+  "self_grade": true
+}

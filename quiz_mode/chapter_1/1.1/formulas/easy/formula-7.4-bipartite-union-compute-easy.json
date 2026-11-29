@@ -1,0 +1,31 @@
+{
+  "id": "formula-7.4-bipartite-union-compute-easy",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Theorem 7.4",
+  "term": "Bipartite union bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "K_n is a union of k bipartite graphs if and only if n is at most 2^k. For k=3, the largest such n is ____.",
+  "blanks": [
+    "8"
+  ],
+  "statement": "For k=3, the largest n such that K_n is a union of k bipartite graphs is 8.",
+  "choices": [
+    "6",
+    "3",
+    "8",
+    "9"
+  ],
+  "choice_index": 2,
+  "response_prompt": "K_n is a union of k bipartite graphs if and only if n is at most 2^k. For k=3, the largest such n is ____.",
+  "response_answer": "For k=3, the largest n such that K_n is a union of k bipartite graphs is 8.",
+  "self_grade": true,
+  "definition_id": "def-7.4-bipartite-union-easy",
+  "compute": true
+}

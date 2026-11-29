@@ -1,0 +1,29 @@
+{
+  "id": "def-c4s3-setflow-extreme",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 19.5",
+  "term": "Flow across a set",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Flow across a set: ____.",
+  "blanks": [
+    "For a vertex set U, f+(U) is the total flow on edges leaving U and f-(U) is the total flow on edges entering U."
+  ],
+  "statement": "For a vertex set U, f+(U) is the total flow on edges leaving U and f-(U) is the total flow on edges entering U.",
+  "choices": [
+    "A network is a loopless digraph with a nonnegative capacity on each edge, a source s, and a sink t distinct from s.",
+    "For a vertex v, f+(v) is the total flow on edges leaving v and f-(v) is the total flow on edges entering v.",
+    "For a vertex set U, f+(U) is the total flow on edges leaving U and f-(U) is the total flow on edges entering U.",
+    "A flow assigns a real number to each edge of the network."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Flow across a set.",
+  "response_answer": "For a vertex set U, f+(U) is the total flow on edges leaving U and f-(U) is the total flow on edges entering U.",
+  "self_grade": true
+}

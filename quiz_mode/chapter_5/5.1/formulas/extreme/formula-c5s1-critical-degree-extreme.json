@@ -1,0 +1,30 @@
+{
+  "id": "formula-c5s1-critical-degree-extreme",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Lemma 20.17",
+  "term": "Critical minimum degree",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Every k-critical graph has minimum degree at least k - 1."
+  ],
+  "statement": "Every k-critical graph has minimum degree at least k - 1.",
+  "choices": [
+    "K1 is the only 1-critical graph, and K2 is the only 2-critical graph.",
+    "Every k-critical graph has minimum degree at least k - 1.",
+    "The 5-cycle and the Petersen graph both have chromatic number 3.",
+    "For every graph with at least one vertex, the chromatic number is at least the clique number and at least n(G) divided by the independence number."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the result: Critical minimum degree.",
+  "response_answer": "Every k-critical graph has minimum degree at least k - 1.",
+  "self_grade": true,
+  "definition_id": "def-c5s1-critical-degree-extreme"
+}

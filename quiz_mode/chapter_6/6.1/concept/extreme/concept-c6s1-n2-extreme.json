@@ -1,0 +1,29 @@
+{
+  "id": "concept-c6s1-n2-extreme",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Pitfall 23.21",
+  "term": "Two vertices",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The equivalence of 3n minus 6 edges with being a triangulation needs at least 3 vertices. On 2 vertices the empty graph has 3n minus 6 edges and is not a triangulation."
+  ],
+  "statement": "The equivalence of 3n minus 6 edges with being a triangulation needs at least 3 vertices. On 2 vertices the empty graph has 3n minus 6 edges and is not a triangulation.",
+  "choices": [
+    "Euler's formula gives a second proof that K5 and K3,3 are nonplanar: 10 exceeds 3 times 5 minus 6, and 9 exceeds 2 times 6 minus 4.",
+    "The five chords of K5 have conflict graph a 5-cycle, so at most two go inside a spanning cycle and at most two go outside. The three chords of K3,3 pairwise conflict, so they cannot all be placed.",
+    "Conflicting chords of a cycle in a plane graph do not both lie in the interior, and they do not both lie in the exterior.",
+    "The equivalence of 3n minus 6 edges with being a triangulation needs at least 3 vertices. On 2 vertices the empty graph has 3n minus 6 edges and is not a triangulation."
+  ],
+  "choice_index": 3,
+  "response_prompt": "Explain: Two vertices.",
+  "response_answer": "The equivalence of 3n minus 6 edges with being a triangulation needs at least 3 vertices. On 2 vertices the empty graph has 3n minus 6 edges and is not a triangulation.",
+  "self_grade": true
+}

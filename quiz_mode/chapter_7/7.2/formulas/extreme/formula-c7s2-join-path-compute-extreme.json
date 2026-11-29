@@ -1,0 +1,31 @@
+{
+  "id": "formula-c7s2-join-path-compute-extreme",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Remark 27.15",
+  "term": "Paths and a new vertex",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A single edge, joined to a new vertex adjacent to both ends, becomes a triangle."
+  ],
+  "statement": "A single edge, joined to a new vertex adjacent to both ends, becomes a triangle.",
+  "choices": [
+    "Deleting one vertex of a cycle leaves a path, which is one component.",
+    "Deleting the two vertices a and b of that bipartite example leaves three components.",
+    "A bipartite graph with parts of sizes 2 and 3 has no spanning cycle.",
+    "A single edge, joined to a new vertex adjacent to both ends, becomes a triangle."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the result: Paths and a new vertex.",
+  "response_answer": "A single edge, joined to a new vertex adjacent to both ends, becomes a triangle.",
+  "self_grade": true,
+  "definition_id": "def-c7s2-join-path-extreme",
+  "compute": true
+}

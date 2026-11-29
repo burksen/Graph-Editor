@@ -1,0 +1,31 @@
+{
+  "id": "formula-c3s3-berge-compute-easy",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Corollary 16.9",
+  "term": "Berge-Tutte",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The path on 5 vertices has matching number ____.",
+  "blanks": [
+    "2"
+  ],
+  "statement": "The path on 5 vertices has matching number 2.",
+  "choices": [
+    "chord",
+    "loop",
+    "2",
+    "digraph"
+  ],
+  "choice_index": 2,
+  "response_prompt": "The path on 5 vertices has matching number ____.",
+  "response_answer": "The path on 5 vertices has matching number 2.",
+  "self_grade": true,
+  "definition_id": "def-c3s3-berge-easy",
+  "compute": true
+}

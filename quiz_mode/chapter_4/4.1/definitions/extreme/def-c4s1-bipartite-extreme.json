@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s1-bipartite-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Example 17.3",
+  "term": "Bipartite connectivity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Bipartite connectivity: ____.",
+  "blanks": [
+    "The complete bipartite graph with part sizes m and n has connectivity equal to the minimum of m and n."
+  ],
+  "statement": "The complete bipartite graph with part sizes m and n has connectivity equal to the minimum of m and n.",
+  "choices": [
+    "The complete bipartite graph with part sizes m and n has connectivity equal to the minimum of m and n.",
+    "The connectivity kappa(G) is the minimum size of a vertex set S such that G - S is disconnected or has only one vertex, and G is k-connected when that number is at least k.",
+    "For a set S of vertices, G - S is the subgraph induced by the vertices that remain, and a cut-vertex is a vertex whose deletion increases the number of components.",
+    "A separating set, or vertex cut, is a set of vertices whose deletion leaves more than one component."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Bipartite connectivity.",
+  "response_answer": "The complete bipartite graph with part sizes m and n has connectivity equal to the minimum of m and n.",
+  "self_grade": true,
+  "formula_id": "formula-c4s1-bipartite-extreme"
+}

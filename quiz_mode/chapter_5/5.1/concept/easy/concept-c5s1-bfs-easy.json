@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s1-bfs-easy",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Algorithm 20.1",
+  "term": "Bipartiteness test",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Breadth-first search 2-colors a component by the parity of distance from a root, and equal parity on an edge produces an ____.",
+  "blanks": [
+    "odd cycle"
+  ],
+  "statement": "Breadth-first search 2-colors a component by the parity of distance from a root, and equal parity on an edge produces an odd cycle.",
+  "choices": [
+    "loop",
+    "chord",
+    "odd cycle",
+    "digraph"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Breadth-first search 2-colors a component by the parity of distance from a root, and equal parity on an edge produces an ____.",
+  "response_answer": "Breadth-first search 2-colors a component by the parity of distance from a root, and equal parity on an edge produces an odd cycle.",
+  "self_grade": true
+}

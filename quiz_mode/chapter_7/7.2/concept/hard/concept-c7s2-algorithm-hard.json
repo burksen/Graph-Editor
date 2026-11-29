@@ -1,0 +1,31 @@
+{
+  "id": "concept-c7s2-algorithm-hard",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Algorithm 27.3",
+  "term": "Cycle or certificate",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "extension algorithm",
+    "separating set U",
+    "independence number"
+  ],
+  "statement": "The extension algorithm lengthens a cycle or stops with a separating set U and an independent set of size one more than the size of U. In the second case the connectivity is less than the independence number.",
+  "choices": [
+    "digraph | matching | cover",
+    "extension algorithm | separating set U | independence number",
+    "extension algorithm | separating set U | chord",
+    "loop | separating set U | independence number"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "The extension algorithm lengthens a cycle or stops with a separating set U and an independent set of size one more than the size of U. In the second case the connectivity is less than the independence number.",
+  "self_grade": true
+}

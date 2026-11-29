@@ -1,0 +1,31 @@
+{
+  "id": "def-c7s1-multiplicity-hard",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 26.3",
+  "term": "Multiplicity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "multiplicity",
+    "mu(xy)",
+    "mu(G)"
+  ],
+  "statement": "The multiplicity mu(xy) is the number of edges with endpoints x and y, and mu(G) is the largest of those numbers.",
+  "choices": [
+    "multiplicity | mu(xy) | mu(G)",
+    "digraph | matching | cover",
+    "multiplicity | mu(xy) | chord",
+    "loop | mu(xy) | mu(G)"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "The multiplicity mu(xy) is the number of edges with endpoints x and y, and mu(G) is the largest of those numbers.",
+  "self_grade": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "def-c4s2-lambda-easy",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 18.17",
+  "term": "Path packing",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The path number lambda(x, y) is the maximum number of pairwise ____ x,y-paths.",
+  "blanks": [
+    "internally disjoint"
+  ],
+  "statement": "The path number lambda(x, y) is the maximum number of pairwise internally disjoint x,y-paths.",
+  "choices": [
+    "internally disjoint",
+    "chord",
+    "digraph",
+    "loop"
+  ],
+  "choice_index": 0,
+  "response_prompt": "The path number lambda(x, y) is the maximum number of pairwise ____ x,y-paths.",
+  "response_answer": "The path number lambda(x, y) is the maximum number of pairwise internally disjoint x,y-paths.",
+  "self_grade": true
+}

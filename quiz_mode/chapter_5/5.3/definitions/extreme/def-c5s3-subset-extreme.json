@@ -1,0 +1,30 @@
+{
+  "id": "def-c5s3-subset-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Theorem 22.11",
+  "term": "Subset expansion",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "For every loopless graph, chi(G; k) equals the sum over edge sets S of (-1) to the size of S times k to the number of components of the spanning subgraph S."
+  ],
+  "statement": "For every loopless graph, chi(G; k) equals the sum over edge sets S of (-1) to the size of S times k to the number of components of the spanning subgraph S.",
+  "choices": [
+    "The falling factorial k_(r) is the product k(k - 1) through (k - r + 1), and k_(0) equals 1.",
+    "For every loopless graph, chi(G; k) equals the sum over edge sets S of (-1) to the size of S times k to the number of components of the spanning subgraph S.",
+    "For a positive integer k, chi(G; k) is the number of proper colorings of the vertices with colors from 1 through k.",
+    "p_r(G) is the number of partitions of the vertex set into r nonempty independent sets."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Subset expansion.",
+  "response_answer": "For every loopless graph, chi(G; k) equals the sum over edge sets S of (-1) to the size of S times k to the number of components of the spanning subgraph S.",
+  "self_grade": true,
+  "formula_id": "formula-c5s3-subset-extreme"
+}

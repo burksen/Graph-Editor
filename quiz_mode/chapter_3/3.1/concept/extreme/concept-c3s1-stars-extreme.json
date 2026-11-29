@@ -1,0 +1,29 @@
+{
+  "id": "concept-c3s1-stars-extreme",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Lemma 13.32",
+  "term": "Star components",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Star components: ____.",
+  "blanks": [
+    "A loopless graph with no isolated vertex and with no edge joining two vertices of degree at least 2 has star components."
+  ],
+  "statement": "A loopless graph with no isolated vertex and with no edge joining two vertices of degree at least 2 has star components.",
+  "choices": [
+    "A single unsaturated vertex is not an augmenting path. An augmenting path has at least one edge.",
+    "The path on four vertices is the smallest graph with a maximal matching that is not maximum. Its middle edge is maximal of size 1, and the two end edges form a matching of size 2.",
+    "Switching along an augmenting path deletes the matching edges on the path, adds the other edges, and raises the matching size by 1.",
+    "A loopless graph with no isolated vertex and with no edge joining two vertices of degree at least 2 has star components."
+  ],
+  "choice_index": 3,
+  "response_prompt": "Explain: Star components.",
+  "response_answer": "A loopless graph with no isolated vertex and with no edge joining two vertices of degree at least 2 has star components.",
+  "self_grade": true
+}

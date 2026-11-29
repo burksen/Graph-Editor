@@ -1,0 +1,29 @@
+{
+  "id": "concept-c4s1-whitney-proof-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Remark 17.17",
+  "term": "Whitney cases",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Whitney cases: ____.",
+  "blanks": [
+    "Whitney's inequality needs only a loopless graph: fully joined shores give a cut of at least n - 1 edges, and a nonadjacent pair across the cut yields a separating set no larger than the cut."
+  ],
+  "statement": "Whitney's inequality needs only a loopless graph: fully joined shores give a cut of at least n - 1 edges, and a nonadjacent pair across the cut yields a separating set no larger than the cut.",
+  "choices": [
+    "Whitney's inequality needs only a loopless graph: fully joined shores give a cut of at least n - 1 edges, and a nonadjacent pair across the cut yields a separating set no larger than the cut.",
+    "The empty set shows that the connectivity of K1 is 0, and multiple edges never change the connectivity.",
+    "For k at least 2 the cube is two copies of the previous cube joined by a perfect matching, and every separating set has at least k vertices.",
+    "In a complete bipartite graph, deleting the smaller part leaves an independent set, and every disconnecting vertex set contains one entire part."
+  ],
+  "choice_index": 0,
+  "response_prompt": "Explain: Whitney cases.",
+  "response_answer": "Whitney's inequality needs only a loopless graph: fully joined shores give a cut of at least n - 1 edges, and a nonadjacent pair across the cut yields a separating set no larger than the cut.",
+  "self_grade": true
+}

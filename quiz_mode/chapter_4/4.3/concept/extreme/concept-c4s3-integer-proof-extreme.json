@@ -1,0 +1,29 @@
+{
+  "id": "concept-c4s3-integer-proof-extreme",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Proposition 19.11",
+  "term": "Integrality steps",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Integrality steps: ____.",
+  "blanks": [
+    "With integer capacities the tolerance of every augmenting path is a positive integer, so the algorithm stays on integral flows and returns an integral maximum flow."
+  ],
+  "statement": "With integer capacities the tolerance of every augmenting path is a positive integer, so the algorithm stays on integral flows and returns an integral maximum flow.",
+  "choices": [
+    "An augmenting path may traverse an edge backward, and the update then decreases the flow on that edge.",
+    "A feasible flow can be maximal without being a maximum flow: the lecture flow of value 1 has that property, and another feasible flow has value 2.",
+    "With integer capacities the tolerance of every augmenting path is a positive integer, so the algorithm stays on integral flows and returns an integral maximum flow.",
+    "The value equals the net flow out of the source side, and that quantity is at most the total capacity of the edges that enter the sink side."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Integrality steps.",
+  "response_answer": "With integer capacities the tolerance of every augmenting path is a positive integer, so the algorithm stays on integral flows and returns an integral maximum flow.",
+  "self_grade": true
+}

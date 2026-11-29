@@ -1,0 +1,32 @@
+{
+  "id": "def-1.3.15-degree-medium",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Proposition 1.3.15",
+  "term": "Degree connectivity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A simple graph on ____ vertices with minimum degree at least ____ is connected.",
+  "blanks": [
+    "n",
+    "(n-1)/2"
+  ],
+  "statement": "A simple n-vertex graph with minimum degree at least (n-1)/2 is connected.",
+  "choices": [
+    "n-1 | (n-1)/2",
+    "n | n-1",
+    "n | (n-1)/2",
+    "n | n/2"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A simple graph on ____ vertices with minimum degree at least ____ is connected.",
+  "response_answer": "A simple n-vertex graph with minimum degree at least (n-1)/2 is connected.",
+  "self_grade": true,
+  "formula_id": "formula-1.3.15-degree-medium",
+  "cited": "The proof uses the size of a union: |A union B| = |A| + |B| - |A intersect B|. That fact is Remark A.13 and is not proved in section 1.2."
+}

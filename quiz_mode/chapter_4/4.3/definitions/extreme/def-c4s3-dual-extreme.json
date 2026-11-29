@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s3-dual-extreme",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Corollary 19.7",
+  "term": "Weak duality",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Weak duality: ____.",
+  "blanks": [
+    "The value of a feasible flow is at most the capacity of every source/sink cut."
+  ],
+  "statement": "The value of a feasible flow is at most the capacity of every source/sink cut.",
+  "choices": [
+    "A network is a loopless digraph with a nonnegative capacity on each edge, a source s, and a sink t distinct from s.",
+    "A flow assigns a real number to each edge of the network.",
+    "For a vertex v, f+(v) is the total flow on edges leaving v and f-(v) is the total flow on edges entering v.",
+    "The value of a feasible flow is at most the capacity of every source/sink cut."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: Weak duality.",
+  "response_answer": "The value of a feasible flow is at most the capacity of every source/sink cut.",
+  "self_grade": true,
+  "formula_id": "formula-c4s3-dual-extreme"
+}

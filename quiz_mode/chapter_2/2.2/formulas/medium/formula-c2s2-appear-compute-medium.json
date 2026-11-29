@@ -1,0 +1,32 @@
+{
+  "id": "formula-c2s2-appear-compute-medium",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Lemma 1.4",
+  "term": "Code degree",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A vertex of degree ____ appears ____ times in the Prufer code.",
+  "blanks": [
+    "4",
+    "3"
+  ],
+  "statement": "A vertex of degree 4 appears 3 times in the Prufer code.",
+  "choices": [
+    "loop | 3",
+    "4 | chord",
+    "4 | 3",
+    "digraph | matching"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A vertex of degree ____ appears ____ times in the Prufer code.",
+  "response_answer": "A vertex of degree 4 appears 3 times in the Prufer code.",
+  "self_grade": true,
+  "definition_id": "def-c2s2-appear-medium",
+  "compute": true
+}

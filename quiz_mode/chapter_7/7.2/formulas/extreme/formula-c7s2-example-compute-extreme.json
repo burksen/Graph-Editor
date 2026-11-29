@@ -1,0 +1,31 @@
+{
+  "id": "formula-c7s2-example-compute-extreme",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Example 27.3",
+  "term": "The condition is not sufficient",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Deleting the two vertices a and b of that bipartite example leaves three components."
+  ],
+  "statement": "Deleting the two vertices a and b of that bipartite example leaves three components.",
+  "choices": [
+    "Deleting one vertex of a cycle leaves a path, which is one component.",
+    "A bipartite graph with parts of sizes 2 and 3 has no spanning cycle.",
+    "Deleting the two vertices a and b of that bipartite example leaves three components.",
+    "For odd n, the complete bipartite graph with parts (n minus 1) over 2 and (n plus 1) over 2 is another non-Hamiltonian example."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: The condition is not sufficient.",
+  "response_answer": "Deleting the two vertices a and b of that bipartite example leaves three components.",
+  "self_grade": true,
+  "definition_id": "def-c7s2-example-extreme",
+  "compute": true
+}

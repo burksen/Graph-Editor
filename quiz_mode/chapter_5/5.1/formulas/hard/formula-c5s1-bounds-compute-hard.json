@@ -1,0 +1,33 @@
+{
+  "id": "formula-c5s1-bounds-compute-hard",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Proposition 20.6",
+  "term": "Clique and cover bounds",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "K4",
+    "chromatic number 4",
+    "independence number 1"
+  ],
+  "statement": "The complete graph K4 meets both bounds with chromatic number 4, clique number 4, and independence number 1.",
+  "choices": [
+    "digraph | matching | cover",
+    "K4 | chromatic number 4 | independence number 1",
+    "K4 | chromatic number 4 | chord",
+    "loop | chromatic number 4 | independence number 1"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "The complete graph K4 meets both bounds with chromatic number 4, clique number 4, and independence number 1.",
+  "self_grade": true,
+  "definition_id": "def-c5s1-bounds-hard",
+  "compute": true
+}

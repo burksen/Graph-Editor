@@ -1,0 +1,30 @@
+{
+  "id": "formula-c7s2-join-path-extreme",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Remark 27.15",
+  "term": "Paths and a new vertex",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "For a graph on at least 2 vertices, G has a Hamiltonian path if and only if the join of G with K1 is Hamiltonian."
+  ],
+  "statement": "For a graph on at least 2 vertices, G has a Hamiltonian path if and only if the join of G with K1 is Hamiltonian.",
+  "choices": [
+    "A Hamiltonian graph on at least 3 vertices is 2-connected. A Hamiltonian bipartite graph has its two parts of equal size.",
+    "If G is Hamiltonian, then for every nonempty set S of vertices the graph G minus S has at most as many components as the size of S.",
+    "For a graph on at least 2 vertices, G has a Hamiltonian path if and only if the join of G with K1 is Hamiltonian.",
+    "A bipartite graph with two parts of size 10 can fail the component condition at a set of two vertices and therefore is not Hamiltonian. The Petersen graph meets the condition and is non-Hamiltonian as well."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Paths and a new vertex.",
+  "response_answer": "For a graph on at least 2 vertices, G has a Hamiltonian path if and only if the join of G with K1 is Hamiltonian.",
+  "self_grade": true,
+  "definition_id": "def-c7s2-join-path-extreme"
+}

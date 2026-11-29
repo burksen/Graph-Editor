@@ -1,0 +1,31 @@
+{
+  "id": "concept-c4s2-four-hard",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Theorem 18.3",
+  "term": "Four conditions",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Fill ____ ____ ____.",
+  "blanks": [
+    "2-connected",
+    "pair of edges",
+    "at least 3 vertices"
+  ],
+  "statement": "For a graph on at least 3 vertices, being 2-connected, having two internally disjoint paths between every pair, having a cycle through every pair of vertices, and having a cycle through every pair of edges are equivalent.",
+  "choices": [
+    "loop | pair of edges | at least 3 vertices",
+    "digraph | matching | cover",
+    "2-connected | pair of edges | chord",
+    "2-connected | pair of edges | at least 3 vertices"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Fill ____ ____ ____.",
+  "response_answer": "For a graph on at least 3 vertices, being 2-connected, having two internally disjoint paths between every pair, having a cycle through every pair of vertices, and having a cycle through every pair of edges are equivalent.",
+  "self_grade": true
+}

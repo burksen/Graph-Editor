@@ -1,0 +1,30 @@
+{
+  "id": "concept-c4s1-bond-two-medium",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Proposition 17.25",
+  "term": "Bond components",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "In a connected graph, an edge cut is a ____ exactly when deleting it leaves ____.",
+  "blanks": [
+    "bond",
+    "two components"
+  ],
+  "statement": "In a connected graph, an edge cut is a bond exactly when deleting it leaves two components.",
+  "choices": [
+    "digraph | matching",
+    "loop | two components",
+    "bond | two components",
+    "bond | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "In a connected graph, an edge cut is a ____ exactly when deleting it leaves ____.",
+  "response_answer": "In a connected graph, an edge cut is a bond exactly when deleting it leaves two components.",
+  "self_grade": true
+}

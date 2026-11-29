@@ -1,0 +1,155 @@
+{
+  "id": "ident-c5s3-clique-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "identification",
+  "difficulty": "extreme",
+  "source": "Theorem 22.26",
+  "term": "Maximum clique",
+  "prompt": ".",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "k0",
+        "x": 0,
+        "y": -110
+      },
+      {
+        "id": "k1",
+        "x": 95,
+        "y": 55
+      },
+      {
+        "id": "k2",
+        "x": -95,
+        "y": 55
+      },
+      {
+        "id": "t0",
+        "x": -280,
+        "y": 0
+      },
+      {
+        "id": "t1",
+        "x": -380,
+        "y": 0
+      },
+      {
+        "id": "t2",
+        "x": -480,
+        "y": 0
+      },
+      {
+        "id": "t3",
+        "x": -580,
+        "y": 0
+      },
+      {
+        "id": "t4",
+        "x": -680,
+        "y": 0
+      },
+      {
+        "id": "t5",
+        "x": -780,
+        "y": 0
+      },
+      {
+        "id": "t6",
+        "x": -880,
+        "y": 0
+      },
+      {
+        "id": "t7",
+        "x": -980,
+        "y": 0
+      },
+      {
+        "id": "t8",
+        "x": -1080,
+        "y": 0
+      },
+      {
+        "id": "t9",
+        "x": -1180,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "k0-k1",
+        "u": "k0",
+        "v": "k1"
+      },
+      {
+        "id": "k0-k2",
+        "u": "k0",
+        "v": "k2"
+      },
+      {
+        "id": "k1-k2",
+        "u": "k1",
+        "v": "k2"
+      },
+      {
+        "id": "k0-t0",
+        "u": "k0",
+        "v": "t0"
+      },
+      {
+        "id": "t0-t1",
+        "u": "t0",
+        "v": "t1"
+      },
+      {
+        "id": "t1-t2",
+        "u": "t1",
+        "v": "t2"
+      },
+      {
+        "id": "t2-t3",
+        "u": "t2",
+        "v": "t3"
+      },
+      {
+        "id": "t3-t4",
+        "u": "t3",
+        "v": "t4"
+      },
+      {
+        "id": "t4-t5",
+        "u": "t4",
+        "v": "t5"
+      },
+      {
+        "id": "t5-t6",
+        "u": "t5",
+        "v": "t6"
+      },
+      {
+        "id": "t6-t7",
+        "u": "t6",
+        "v": "t7"
+      },
+      {
+        "id": "t7-t8",
+        "u": "t7",
+        "v": "t8"
+      },
+      {
+        "id": "t8-t9",
+        "u": "t8",
+        "v": "t9"
+      }
+    ]
+  },
+  "correct": [
+    "k0",
+    "k1",
+    "k2"
+  ],
+  "count": 3,
+  "found_limit": 1,
+  "reason": "The triangle is the unique maximum clique. A tree attached at one vertex does not create a larger clique."
+}

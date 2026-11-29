@@ -1,0 +1,29 @@
+{
+  "id": "def-c3s1-edgecover-extreme",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 13.30",
+  "term": "Edge cover",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Edge cover: ____.",
+  "blanks": [
+    "An edge cover is a set of edges that together meet every vertex. One exists exactly when the graph has no isolated vertex."
+  ],
+  "statement": "An edge cover is a set of edges that together meet every vertex. One exists exactly when the graph has no isolated vertex.",
+  "choices": [
+    "A perfect matching saturates every vertex.",
+    "An edge cover is a set of edges that together meet every vertex. One exists exactly when the graph has no isolated vertex.",
+    "The vertices on the edges of a matching are saturated, and the other vertices are unsaturated.",
+    "A matching is a set of non-loop edges, no two of which share an endpoint."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Edge cover.",
+  "response_answer": "An edge cover is a set of edges that together meet every vertex. One exists exactly when the graph has no isolated vertex.",
+  "self_grade": true
+}

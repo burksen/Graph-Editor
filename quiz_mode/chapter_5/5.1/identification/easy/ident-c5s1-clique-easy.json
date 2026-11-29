@@ -1,0 +1,86 @@
+{
+  "id": "ident-c5s1-clique-easy",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Definition 20.5",
+  "term": "Maximum clique",
+  "prompt": "Identify the vertices of the unique maximum clique.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "k0",
+        "x": 0,
+        "y": -110
+      },
+      {
+        "id": "k1",
+        "x": 110,
+        "y": 0
+      },
+      {
+        "id": "k2",
+        "x": 0,
+        "y": 110
+      },
+      {
+        "id": "k3",
+        "x": -110,
+        "y": 0
+      },
+      {
+        "id": "t0",
+        "x": -280,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "k0-k1",
+        "u": "k0",
+        "v": "k1"
+      },
+      {
+        "id": "k0-k2",
+        "u": "k0",
+        "v": "k2"
+      },
+      {
+        "id": "k0-k3",
+        "u": "k0",
+        "v": "k3"
+      },
+      {
+        "id": "k1-k2",
+        "u": "k1",
+        "v": "k2"
+      },
+      {
+        "id": "k1-k3",
+        "u": "k1",
+        "v": "k3"
+      },
+      {
+        "id": "k2-k3",
+        "u": "k2",
+        "v": "k3"
+      },
+      {
+        "id": "k0-t0",
+        "u": "k0",
+        "v": "t0"
+      }
+    ]
+  },
+  "correct": [
+    "k0",
+    "k1",
+    "k2",
+    "k3"
+  ],
+  "count": 4,
+  "found_limit": 1,
+  "reason": "The unique maximum clique is the complete block. The tail vertices lie outside it."
+}

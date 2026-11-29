@@ -1,0 +1,32 @@
+{
+  "id": "formula-c7s1-overfull-chi-hard",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Proposition 26.15",
+  "term": "Overfull graphs are Class 2",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "simple graph",
+    "overfull subgraph",
+    "Class 2"
+  ],
+  "statement": "A simple graph that has an overfull subgraph is Class 2.",
+  "choices": [
+    "digraph | matching | cover",
+    "loop | overfull subgraph | Class 2",
+    "simple graph | overfull subgraph | chord",
+    "simple graph | overfull subgraph | Class 2"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "A simple graph that has an overfull subgraph is Class 2.",
+  "self_grade": true,
+  "definition_id": "def-c7s1-overfull-chi-hard"
+}

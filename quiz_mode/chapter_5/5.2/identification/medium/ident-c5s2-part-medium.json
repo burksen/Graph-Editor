@@ -1,0 +1,121 @@
+{
+  "id": "ident-c5s2-part-medium",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Example 21.6",
+  "term": "Partite set large",
+  "prompt": "Find the vertices of the unique largest part.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "p0v0",
+        "x": 0,
+        "y": -106
+      },
+      {
+        "id": "p0v1",
+        "x": 92,
+        "y": 53
+      },
+      {
+        "id": "p0v2",
+        "x": -92,
+        "y": 53
+      },
+      {
+        "id": "p1v0",
+        "x": 420,
+        "y": -118
+      },
+      {
+        "id": "p1v1",
+        "x": 538,
+        "y": 0
+      },
+      {
+        "id": "p1v2",
+        "x": 420,
+        "y": 118
+      },
+      {
+        "id": "p1v3",
+        "x": 302,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "p0v0-p1v0",
+        "u": "p0v0",
+        "v": "p1v0"
+      },
+      {
+        "id": "p0v0-p1v1",
+        "u": "p0v0",
+        "v": "p1v1"
+      },
+      {
+        "id": "p0v0-p1v2",
+        "u": "p0v0",
+        "v": "p1v2"
+      },
+      {
+        "id": "p0v0-p1v3",
+        "u": "p0v0",
+        "v": "p1v3"
+      },
+      {
+        "id": "p0v1-p1v0",
+        "u": "p0v1",
+        "v": "p1v0"
+      },
+      {
+        "id": "p0v1-p1v1",
+        "u": "p0v1",
+        "v": "p1v1"
+      },
+      {
+        "id": "p0v1-p1v2",
+        "u": "p0v1",
+        "v": "p1v2"
+      },
+      {
+        "id": "p0v1-p1v3",
+        "u": "p0v1",
+        "v": "p1v3"
+      },
+      {
+        "id": "p0v2-p1v0",
+        "u": "p0v2",
+        "v": "p1v0"
+      },
+      {
+        "id": "p0v2-p1v1",
+        "u": "p0v2",
+        "v": "p1v1"
+      },
+      {
+        "id": "p0v2-p1v2",
+        "u": "p0v2",
+        "v": "p1v2"
+      },
+      {
+        "id": "p0v2-p1v3",
+        "u": "p0v2",
+        "v": "p1v3"
+      }
+    ]
+  },
+  "correct": [
+    "p1v0",
+    "p1v1",
+    "p1v2",
+    "p1v3"
+  ],
+  "count": 4,
+  "found_limit": 1,
+  "reason": "The graph is complete multipartite, so the parts are the maximal independent sets. One part is strictly largest."
+}

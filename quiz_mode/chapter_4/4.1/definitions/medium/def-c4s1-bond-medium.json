@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s1-bond-medium",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 17.24",
+  "term": "Bond",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ is a ____, so no proper nonempty subset of it is an edge cut.",
+  "blanks": [
+    "bond",
+    "minimal nonempty edge cut"
+  ],
+  "statement": "A bond is a minimal nonempty edge cut, so no proper nonempty subset of it is an edge cut.",
+  "choices": [
+    "bond | minimal nonempty edge cut",
+    "loop | minimal nonempty edge cut",
+    "digraph | matching",
+    "bond | chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "A ____ is a ____, so no proper nonempty subset of it is an edge cut.",
+  "response_answer": "A bond is a minimal nonempty edge cut, so no proper nonempty subset of it is an edge cut.",
+  "self_grade": true
+}

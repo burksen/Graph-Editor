@@ -1,0 +1,96 @@
+{
+  "id": "ident-c5s3-next-hard",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "identification",
+  "difficulty": "hard",
+  "source": "Algorithm 22.2",
+  "term": "Next simplicial",
+  "prompt": "Next simplicial.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "p0",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "p1",
+        "x": 90,
+        "y": 0
+      },
+      {
+        "id": "p2",
+        "x": 180,
+        "y": 0
+      },
+      {
+        "id": "p3",
+        "x": 270,
+        "y": 0
+      },
+      {
+        "id": "p4",
+        "x": 360,
+        "y": 0
+      },
+      {
+        "id": "p5",
+        "x": 450,
+        "y": 0
+      },
+      {
+        "id": "p6",
+        "x": 540,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "p0-p1",
+        "u": "p0",
+        "v": "p1"
+      },
+      {
+        "id": "p1-p2",
+        "u": "p1",
+        "v": "p2"
+      },
+      {
+        "id": "p2-p3",
+        "u": "p2",
+        "v": "p3"
+      },
+      {
+        "id": "p3-p4",
+        "u": "p3",
+        "v": "p4"
+      },
+      {
+        "id": "p4-p5",
+        "u": "p4",
+        "v": "p5"
+      },
+      {
+        "id": "p5-p6",
+        "u": "p5",
+        "v": "p6"
+      }
+    ]
+  },
+  "correct": [
+    "p6"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "One vertex remains. Its neighborhood in the remaining subgraph is empty, which is a clique, so it is simplicial.",
+  "marked": [
+    "p0",
+    "p1",
+    "p2",
+    "p3",
+    "p4",
+    "p5"
+  ]
+}

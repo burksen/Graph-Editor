@@ -1,0 +1,30 @@
+{
+  "id": "formula-4.7-components-extreme",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Proposition 4.7",
+  "term": "Component bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Component bound: ____.",
+  "blanks": [
+    "Every graph with n vertices and k edges has at least n-k components."
+  ],
+  "statement": "Every graph with n vertices and k edges has at least n-k components.",
+  "choices": [
+    "For k=3, the largest n such that K_n is a union of k bipartite graphs is 8.",
+    "A simple graph with minimum degree at least k has a path of length at least k.",
+    "For a connected nontrivial graph with exactly 2k odd vertices, the minimum number of trails in a decomposition is max{k, 1}.",
+    "Every graph with n vertices and k edges has at least n-k components."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the result: Component bound.",
+  "response_answer": "Every graph with n vertices and k edges has at least n-k components.",
+  "self_grade": true,
+  "definition_id": "def-4.7-components-extreme"
+}

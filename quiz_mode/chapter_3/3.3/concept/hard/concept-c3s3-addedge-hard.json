@@ -1,0 +1,30 @@
+{
+  "id": "concept-c3s3-addedge-hard",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Lemma 16.3",
+  "term": "Adding an edge",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A new edge does not ____ the odd-component count. The maximal counterexample is ____.",
+  "blanks": [
+    "increase",
+    "simple"
+  ],
+  "statement": "Adding an edge does not increase o(G - S). The maximal simple graph with no 1-factor still satisfies Tutte's condition.",
+  "choices": [
+    "loop | simple",
+    "increase | chord",
+    "increase | simple",
+    "digraph | matching"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A new edge does not ____ the odd-component count. The maximal counterexample is ____.",
+  "response_answer": "Adding an edge does not increase o(G - S). The maximal simple graph with no 1-factor still satisfies Tutte's condition.",
+  "self_grade": true
+}

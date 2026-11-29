@@ -1,0 +1,31 @@
+{
+  "id": "formula-c5s2-delete-edge-compute-easy",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Proposition 21.10",
+  "term": "Deleting an edge",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Deleting one edge of K4 leaves a graph of ____, one less than 4.",
+  "blanks": [
+    "chromatic number 3"
+  ],
+  "statement": "Deleting one edge of K4 leaves a graph of chromatic number 3, one less than 4.",
+  "choices": [
+    "chromatic number 3",
+    "digraph",
+    "loop",
+    "chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Deleting one edge of K4 leaves a graph of ____, one less than 4.",
+  "response_answer": "Deleting one edge of K4 leaves a graph of chromatic number 3, one less than 4.",
+  "self_grade": true,
+  "definition_id": "def-c5s2-delete-edge-easy",
+  "compute": true
+}

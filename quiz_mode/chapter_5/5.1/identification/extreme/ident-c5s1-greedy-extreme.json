@@ -1,0 +1,113 @@
+{
+  "id": "ident-c5s1-greedy-extreme",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "identification",
+  "difficulty": "extreme",
+  "source": "Algorithm 20.2",
+  "term": "Greedy vertex",
+  "prompt": ".",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "g0",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1",
+        "x": 100,
+        "y": 0
+      },
+      {
+        "id": "g2",
+        "x": 200,
+        "y": 0
+      },
+      {
+        "id": "g3",
+        "x": 300,
+        "y": 0
+      },
+      {
+        "id": "g4",
+        "x": 400,
+        "y": 0
+      },
+      {
+        "id": "g5",
+        "x": 500,
+        "y": 0
+      },
+      {
+        "id": "g6",
+        "x": 600,
+        "y": 0
+      },
+      {
+        "id": "g7",
+        "x": 700,
+        "y": 0
+      },
+      {
+        "id": "g8",
+        "x": 800,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "g0-g1",
+        "u": "g0",
+        "v": "g1"
+      },
+      {
+        "id": "g1-g2",
+        "u": "g1",
+        "v": "g2"
+      },
+      {
+        "id": "g2-g3",
+        "u": "g2",
+        "v": "g3"
+      },
+      {
+        "id": "g3-g4",
+        "u": "g3",
+        "v": "g4"
+      },
+      {
+        "id": "g4-g5",
+        "u": "g4",
+        "v": "g5"
+      },
+      {
+        "id": "g5-g6",
+        "u": "g5",
+        "v": "g6"
+      },
+      {
+        "id": "g6-g7",
+        "u": "g6",
+        "v": "g7"
+      },
+      {
+        "id": "g7-g8",
+        "u": "g7",
+        "v": "g8"
+      },
+      {
+        "id": "g0-g8",
+        "u": "g8",
+        "v": "g0"
+      }
+    ]
+  },
+  "correct": [
+    "g8"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "Vertices are colored in increasing x-order. The answer is every vertex that receives the largest color used."
+}

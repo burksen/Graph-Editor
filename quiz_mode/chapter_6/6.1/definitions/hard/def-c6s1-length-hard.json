@@ -1,0 +1,31 @@
+{
+  "id": "def-c6s1-length-hard",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 23.6",
+  "term": "Face length",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "length of a face",
+    "closed walks",
+    "contributes 2"
+  ],
+  "statement": "The length of a face is the total length of the closed walks bounding it, and a cut-edge on the boundary contributes 2.",
+  "choices": [
+    "loop | closed walks | contributes 2",
+    "digraph | matching | cover",
+    "length of a face | closed walks | chord",
+    "length of a face | closed walks | contributes 2"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "The length of a face is the total length of the closed walks bounding it, and a cut-edge on the boundary contributes 2.",
+  "self_grade": true
+}

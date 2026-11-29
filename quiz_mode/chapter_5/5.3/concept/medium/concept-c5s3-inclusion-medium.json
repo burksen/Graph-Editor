@@ -1,0 +1,30 @@
+{
+  "id": "concept-c5s3-inclusion-medium",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Remark 22.12",
+  "term": "Inclusion-exclusion",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The subset expansion is proved by ____ on the maps that give the two ends of an edge the same color, and this argument allows ____.",
+  "blanks": [
+    "inclusion-exclusion",
+    "multiple edges"
+  ],
+  "statement": "The subset expansion is proved by inclusion-exclusion on the maps that give the two ends of an edge the same color, and this argument allows multiple edges.",
+  "choices": [
+    "inclusion-exclusion | chord",
+    "digraph | matching",
+    "loop | multiple edges",
+    "inclusion-exclusion | multiple edges"
+  ],
+  "choice_index": 3,
+  "response_prompt": "The subset expansion is proved by ____ on the maps that give the two ends of an edge the same color, and this argument allows ____.",
+  "response_answer": "The subset expansion is proved by inclusion-exclusion on the maps that give the two ends of an edge the same color, and this argument allows multiple edges.",
+  "self_grade": true
+}

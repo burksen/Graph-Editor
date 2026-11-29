@@ -1,0 +1,30 @@
+{
+  "id": "formula-c2s3-ecc-extreme",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 2.10",
+  "term": "Search eccentricity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Search eccentricity: ____.",
+  "blanks": [
+    "In a connected graph, the largest finite breadth-first distance from u is the eccentricity of u."
+  ],
+  "statement": "In a connected graph, the largest finite breadth-first distance from u is the eccentricity of u.",
+  "choices": [
+    "In a connected graph, the largest finite breadth-first distance from u is the eccentricity of u.",
+    "On the triangle with weights w(ua) = 2, w(ub) = 3, and w(ab) = -2, Dijkstra's algorithm sets t(a) = 2, but the path u, b, a has length 1.",
+    "If a connected graph has exactly two odd vertices, a shortest postman tour has length w(G) plus the distance between those vertices.",
+    "Kruskal's algorithm returns a spanning tree, so on n vertices the tree it returns has n - 1 edges."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the result: Search eccentricity.",
+  "response_answer": "In a connected graph, the largest finite breadth-first distance from u is the eccentricity of u.",
+  "self_grade": true,
+  "definition_id": "def-c2s3-ecc-extreme"
+}

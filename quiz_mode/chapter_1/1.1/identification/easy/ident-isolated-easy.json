@@ -1,0 +1,43 @@
+{
+  "id": "ident-isolated-easy",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Definition 4.4",
+  "term": "Isolated vertex",
+  "prompt": "Identify an isolated vertex.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 80,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 180,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "ab",
+        "u": "a",
+        "v": "b"
+      }
+    ]
+  },
+  "correct": [
+    "c"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "c has degree 0 and is a trivial component. a and b are joined by an edge."
+}

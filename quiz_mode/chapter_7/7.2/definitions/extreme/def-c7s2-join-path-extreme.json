@@ -1,0 +1,30 @@
+{
+  "id": "def-c7s2-join-path-extreme",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Remark 27.15",
+  "term": "Paths and a new vertex",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "For a graph on at least 2 vertices, G has a Hamiltonian path if and only if the join of G with K1 is Hamiltonian."
+  ],
+  "statement": "For a graph on at least 2 vertices, G has a Hamiltonian path if and only if the join of G with K1 is Hamiltonian.",
+  "choices": [
+    "A Hamiltonian cycle is a spanning cycle, and a graph that has one is Hamiltonian.",
+    "For a graph on at least 2 vertices, G has a Hamiltonian path if and only if the join of G with K1 is Hamiltonian.",
+    "The closure C(G) is obtained by repeatedly adding an edge between nonadjacent vertices whose current degrees sum to at least n, until no such pair remains.",
+    "A Hamiltonian path is a spanning path through every vertex."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Paths and a new vertex.",
+  "response_answer": "For a graph on at least 2 vertices, G has a Hamiltonian path if and only if the join of G with K1 is Hamiltonian.",
+  "self_grade": true,
+  "formula_id": "formula-c7s2-join-path-extreme"
+}

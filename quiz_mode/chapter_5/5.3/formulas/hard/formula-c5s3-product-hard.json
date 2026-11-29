@@ -1,0 +1,32 @@
+{
+  "id": "formula-c5s3-product-hard",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Proposition 22.15",
+  "term": "Elimination product",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "simplicial elimination ordering",
+    "earlier neighbors",
+    "k - d(i)"
+  ],
+  "statement": "Along a simplicial elimination ordering, chi(G; k) equals the product of (k - d(i)), where d(i) is the number of earlier neighbors of the ith vertex.",
+  "choices": [
+    "simplicial elimination ordering | earlier neighbors | chord",
+    "simplicial elimination ordering | earlier neighbors | k - d(i)",
+    "loop | earlier neighbors | k - d(i)",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "Along a simplicial elimination ordering, chi(G; k) equals the product of (k - d(i)), where d(i) is the number of earlier neighbors of the ith vertex.",
+  "self_grade": true,
+  "definition_id": "def-c5s3-product-hard"
+}

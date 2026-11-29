@@ -1,0 +1,31 @@
+{
+  "id": "concept-petersen-order-hard",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Remark S1.3",
+  "term": "Petersen order",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "At the ____ vertex. Edges are ____. Repeat yields a ____.",
+  "blanks": [
+    "tenth",
+    "distinct",
+    "4-cycle"
+  ],
+  "statement": "The tenth vertex is where the order 10 enters the direction from a 6-cycle to a claw. The six edges leaving a claw reach distinct vertices, because a repeated neighbor would make a 4-cycle or a multiple edge.",
+  "choices": [
+    "tenth | distinct | 4-cycle",
+    "third | distinct | loop",
+    "sixth | distinct | 3-cycle",
+    "tenth | adjacent | 4-cycle"
+  ],
+  "choice_index": 0,
+  "response_prompt": "At the ____ vertex. Edges are ____. Repeat yields a ____.",
+  "response_answer": "The tenth vertex is where the order 10 enters the direction from a 6-cycle to a claw. The six edges leaving a claw reach distinct vertices, because a repeated neighbor would make a 4-cycle or a multiple edge.",
+  "self_grade": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "formula-c4s2-leave-compute-easy",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Remark 18.13",
+  "term": "Leaving edges",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A tree on 4 vertices is not 2-edge-connected, because some nonempty proper vertex set has ____ leaving it.",
+  "blanks": [
+    "only 1 edge"
+  ],
+  "statement": "A tree on 4 vertices is not 2-edge-connected, because some nonempty proper vertex set has only 1 edge leaving it.",
+  "choices": [
+    "loop",
+    "only 1 edge",
+    "digraph",
+    "chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A tree on 4 vertices is not 2-edge-connected, because some nonempty proper vertex set has ____ leaving it.",
+  "response_answer": "A tree on 4 vertices is not 2-edge-connected, because some nonempty proper vertex set has only 1 edge leaving it.",
+  "self_grade": true,
+  "definition_id": "def-c4s2-leave-easy",
+  "compute": true
+}

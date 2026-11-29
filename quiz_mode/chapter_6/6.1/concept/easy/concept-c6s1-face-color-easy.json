@@ -1,0 +1,29 @@
+{
+  "id": "concept-c6s1-face-color-easy",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Definition 23.4",
+  "term": "Coloring faces",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A proper coloring of the dual is a coloring of the faces in which faces that share an edge receive ____.",
+  "blanks": [
+    "different colors"
+  ],
+  "statement": "A proper coloring of the dual is a coloring of the faces in which faces that share an edge receive different colors.",
+  "choices": [
+    "different colors",
+    "loop",
+    "digraph",
+    "chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "A proper coloring of the dual is a coloring of the faces in which faces that share an edge receive ____.",
+  "response_answer": "A proper coloring of the dual is a coloring of the faces in which faces that share an edge receive different colors.",
+  "self_grade": true
+}

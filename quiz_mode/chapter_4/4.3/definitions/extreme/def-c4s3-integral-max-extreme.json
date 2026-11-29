@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s3-integral-max-extreme",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Proposition 19.11",
+  "term": "Integral maximum",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Integral maximum: ____.",
+  "blanks": [
+    "If every capacity is an integer, then some maximum flow is integral."
+  ],
+  "statement": "If every capacity is an integer, then some maximum flow is integral.",
+  "choices": [
+    "If every capacity is an integer, then some maximum flow is integral.",
+    "For a vertex v, f+(v) is the total flow on edges leaving v and f-(v) is the total flow on edges entering v.",
+    "A flow assigns a real number to each edge of the network.",
+    "A network is a loopless digraph with a nonnegative capacity on each edge, a source s, and a sink t distinct from s."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Integral maximum.",
+  "response_answer": "If every capacity is an integer, then some maximum flow is integral.",
+  "self_grade": true,
+  "formula_id": "formula-c4s3-integral-max-extreme"
+}

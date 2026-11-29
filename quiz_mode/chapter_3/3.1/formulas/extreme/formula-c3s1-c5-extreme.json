@@ -1,0 +1,30 @@
+{
+  "id": "formula-c3s1-c5-extreme",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Lemma 13.23",
+  "term": "Cycle gap",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Cycle gap: ____.",
+  "blanks": [
+    "On the 5-cycle the maximum matching has 2 edges and a minimum vertex cover has 3 vertices."
+  ],
+  "statement": "On the 5-cycle the maximum matching has 2 edges and a minimum vertex cover has 3 vertices.",
+  "choices": [
+    "On the 5-cycle the maximum matching has 2 edges and a minimum vertex cover has 3 vertices.",
+    "The complete graph on 2n vertices has (2n)! / (2^n n!) perfect matchings.",
+    "A complete graph of odd order has no perfect matching, because a matching meets an even number of vertices.",
+    "The complete bipartite graph with n vertices in each part has n! perfect matchings."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the result: Cycle gap.",
+  "response_answer": "On the 5-cycle the maximum matching has 2 edges and a minimum vertex cover has 3 vertices.",
+  "self_grade": true,
+  "definition_id": "def-c3s1-c5-extreme"
+}

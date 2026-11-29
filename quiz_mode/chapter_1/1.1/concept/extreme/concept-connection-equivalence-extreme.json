@@ -1,0 +1,29 @@
+{
+  "id": "concept-connection-equivalence-extreme",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Remark 4.3",
+  "term": "Connection equivalence",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Connection equivalence: ____.",
+  "blanks": [
+    "Connection is an equivalence relation: reflexive by the u,u-path of length 0, symmetric by reversing a path, and transitive because two paths in series form a walk that contains a path by Lemma 3.1. A graph is connected when every vertex has a walk to one fixed vertex."
+  ],
+  "statement": "Connection is an equivalence relation: reflexive by the u,u-path of length 0, symmetric by reversing a path, and transitive because two paths in series form a walk that contains a path by Lemma 3.1. A graph is connected when every vertex has a walk to one fixed vertex.",
+  "choices": [
+    "These notes do not prove that strong induction and ordinary induction are equivalent. Ordinary induction uses only P(n-1). Strong induction may use several earlier cases.",
+    "Lemma 3.1 inducts on the length of the walk. The length-0 walk is a path. If a vertex repeats, the edges and vertices strictly between two appearances are deleted, leaving a shorter u,v-walk, and the induction hypothesis supplies a u,v-path inside it.",
+    "Connection is an equivalence relation: reflexive by the u,u-path of length 0, symmetric by reversing a path, and transitive because two paths in series form a walk that contains a path by Lemma 3.1. A graph is connected when every vertex has a walk to one fixed vertex.",
+    "In strong induction, the induction step assumes P(k) for every k with 1 ≤ k < n and concludes P(n). The basis step is P(1). That assumption is the induction hypothesis, and n is the induction parameter."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Connection equivalence.",
+  "response_answer": "Connection is an equivalence relation: reflexive by the u,u-path of length 0, symmetric by reversing a path, and transitive because two paths in series form a walk that contains a path by Lemma 3.1. A graph is connected when every vertex has a walk to one fixed vertex.",
+  "self_grade": true
+}

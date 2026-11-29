@@ -1,0 +1,30 @@
+{
+  "id": "def-c6s1-plane-medium",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 23.1",
+  "term": "Plane graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ is one particular ____.",
+  "blanks": [
+    "plane graph",
+    "planar embedding"
+  ],
+  "statement": "A plane graph is one particular planar embedding.",
+  "choices": [
+    "plane graph | planar embedding",
+    "digraph | matching",
+    "loop | planar embedding",
+    "plane graph | chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "A ____ is one particular ____.",
+  "response_answer": "A plane graph is one particular planar embedding.",
+  "self_grade": true
+}

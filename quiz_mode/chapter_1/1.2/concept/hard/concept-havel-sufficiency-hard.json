@@ -1,0 +1,31 @@
+{
+  "id": "concept-havel-sufficiency-hard",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Theorem 1.3.31",
+  "term": "Havel sufficiency",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Remove ____. Touch the next ____ entries. Length 1 leaves ____.",
+  "blanks": [
+    "d_1",
+    "Delta",
+    "(0)"
+  ],
+  "statement": "For n > 1, delete d_1 = Delta and subtract 1 from the next Delta largest entries. A realization of the new list, plus a vertex joined to the vertices that came from those entries, realizes the old list. The only graphic list of length 1 is (0).",
+  "choices": [
+    "d_1 | n | (0)",
+    "Delta | d_1 | (1)",
+    "d_n | Delta | (0, 0)",
+    "d_1 | Delta | (0)"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Remove ____. Touch the next ____ entries. Length 1 leaves ____.",
+  "response_answer": "For n > 1, delete d_1 = Delta and subtract 1 from the next Delta largest entries. A realization of the new list, plus a vertex joined to the vertices that came from those entries, realizes the old list. The only graphic list of length 1 is (0).",
+  "self_grade": true
+}

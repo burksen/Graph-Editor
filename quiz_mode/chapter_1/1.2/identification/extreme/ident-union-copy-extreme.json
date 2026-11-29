@@ -1,0 +1,123 @@
+{
+  "id": "ident-union-copy-extreme",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "identification",
+  "difficulty": "extreme",
+  "source": "Definition 1.3.17",
+  "term": "Disjoint union",
+  "prompt": ".",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 100,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 50,
+        "y": 90
+      },
+      {
+        "id": "d",
+        "x": 280,
+        "y": 0
+      },
+      {
+        "id": "e",
+        "x": 400,
+        "y": 0
+      },
+      {
+        "id": "f",
+        "x": 280,
+        "y": 120
+      },
+      {
+        "id": "g",
+        "x": 400,
+        "y": 120
+      },
+      {
+        "id": "h",
+        "x": 560,
+        "y": 40
+      },
+      {
+        "id": "i",
+        "x": 680,
+        "y": 40
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "a-c",
+        "u": "c",
+        "v": "a"
+      },
+      {
+        "id": "h-i",
+        "u": "h",
+        "v": "i"
+      },
+      {
+        "id": "d-e",
+        "u": "d",
+        "v": "e"
+      },
+      {
+        "id": "d-f",
+        "u": "d",
+        "v": "f"
+      },
+      {
+        "id": "d-g",
+        "u": "d",
+        "v": "g"
+      },
+      {
+        "id": "e-f",
+        "u": "e",
+        "v": "f"
+      },
+      {
+        "id": "e-g",
+        "u": "e",
+        "v": "g"
+      },
+      {
+        "id": "f-g",
+        "u": "f",
+        "v": "g"
+      }
+    ]
+  },
+  "correct": [
+    "a-b",
+    "a-c",
+    "b-c"
+  ],
+  "count": 3,
+  "found_limit": 1,
+  "reason": "The copy containing a is the triangle. The other component on four vertices and the disjoint edge are other copies.",
+  "marked": [
+    "a"
+  ]
+}

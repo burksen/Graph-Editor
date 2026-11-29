@@ -1,0 +1,29 @@
+{
+  "id": "def-2.1-trail-extreme",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 2.1",
+  "term": "Trail",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Trail: ____.",
+  "blanks": [
+    "A trail is a walk with no repeated edge."
+  ],
+  "statement": "A trail is a walk with no repeated edge.",
+  "choices": [
+    "An isolated vertex is a vertex of degree 0. An isolated vertex forms a trivial component.",
+    "A trail is a walk with no repeated edge.",
+    "G-e is G with the edge e deleted. G-M deletes a set M of edges. G-v deletes the vertex v. G-S deletes a set S of vertices.",
+    "A cut-edge is an edge whose deletion increases the number of components."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Trail.",
+  "response_answer": "A trail is a walk with no repeated edge.",
+  "self_grade": true
+}

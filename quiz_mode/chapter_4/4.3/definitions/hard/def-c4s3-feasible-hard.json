@@ -1,0 +1,31 @@
+{
+  "id": "def-c4s3-feasible-hard",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 19.1",
+  "term": "Feasible flow",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Stay in ____, match ____, off the ____.",
+  "blanks": [
+    "0 and its capacity",
+    "flow out",
+    "source and the sink"
+  ],
+  "statement": "A flow is feasible when the flow on each edge lies between 0 and its capacity and every vertex other than the source and the sink has flow in equal to flow out.",
+  "choices": [
+    "loop | flow out | source and the sink",
+    "0 and its capacity | flow out | source and the sink",
+    "0 and its capacity | flow out | chord",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Stay in ____, match ____, off the ____.",
+  "response_answer": "A flow is feasible when the flow on each edge lies between 0 and its capacity and every vertex other than the source and the sink has flow in equal to flow out.",
+  "self_grade": true
+}

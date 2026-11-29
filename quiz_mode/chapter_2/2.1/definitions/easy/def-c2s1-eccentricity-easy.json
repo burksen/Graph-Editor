@@ -1,0 +1,29 @@
+{
+  "id": "def-c2s1-eccentricity-easy",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 7.1",
+  "term": "Eccentricity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The eccentricity of a vertex is the ____ distance from that vertex to another vertex.",
+  "blanks": [
+    "greatest"
+  ],
+  "statement": "The eccentricity of a vertex is the greatest distance from that vertex to another vertex.",
+  "choices": [
+    "loop",
+    "greatest",
+    "digraph",
+    "chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "The eccentricity of a vertex is the ____ distance from that vertex to another vertex.",
+  "response_answer": "The eccentricity of a vertex is the greatest distance from that vertex to another vertex.",
+  "self_grade": true
+}

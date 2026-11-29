@@ -1,0 +1,29 @@
+{
+  "id": "def-6.3-bipartition-extreme",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 6.3",
+  "term": "Bipartition",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Bipartition: ____.",
+  "blanks": [
+    "A bipartition of G is two disjoint independent sets whose union is V(G)."
+  ],
+  "statement": "A bipartition of G is two disjoint independent sets whose union is V(G).",
+  "choices": [
+    "A walk is a list v0, e1, v1, ..., ek, vk of vertices and edges such that, for each i, the edge ei has endpoints v(i-1) and vi.",
+    "The subgraph induced by a vertex set T, written G[T], consists of T together with every edge of G that has both endpoints in T.",
+    "A u,v-path is a path whose vertices of degree 1, its endpoints, are u and v. The other vertices are internal.",
+    "A bipartition of G is two disjoint independent sets whose union is V(G)."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: Bipartition.",
+  "response_answer": "A bipartition of G is two disjoint independent sets whose union is V(G).",
+  "self_grade": true
+}

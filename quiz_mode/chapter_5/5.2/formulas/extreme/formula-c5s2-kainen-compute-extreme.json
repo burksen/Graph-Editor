@@ -1,0 +1,31 @@
+{
+  "id": "formula-c5s2-kainen-compute-extreme",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Lemma 21.11",
+  "term": "Kainen cut",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "On the 5-cycle, two adjacent vertices and the complementary path have exactly 2 edges between them."
+  ],
+  "statement": "On the 5-cycle, two adjacent vertices and the complementary path have exactly 2 edges between them.",
+  "choices": [
+    "Starting from K2, the Mycielski iterates have 5, 11, and 23 vertices and chromatic numbers 3, 4, and 5.",
+    "On the 5-cycle, two adjacent vertices and the complementary path have exactly 2 edges between them.",
+    "The Mycielski graph of K2 is the 5-cycle, which has 5 vertices and 5 edges.",
+    "Every 3-chromatic graph has at least 3 edges, and K3 meets the bound."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the result: Kainen cut.",
+  "response_answer": "On the 5-cycle, two adjacent vertices and the complementary path have exactly 2 edges between them.",
+  "self_grade": true,
+  "definition_id": "def-c5s2-kainen-extreme",
+  "compute": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "formula-c3s3-petersen-medium",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Corollary 16.11",
+  "term": "Petersen count",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The Petersen graph is 3-regular and has no cut-edge. It has ____ perfect matchings, and any two of them share an ____.",
+  "blanks": [
+    "6",
+    "edge"
+  ],
+  "statement": "The Petersen graph is 3-regular and has no cut-edge. It has 6 perfect matchings, and any two of them share an edge.",
+  "choices": [
+    "6 | edge",
+    "digraph | matching",
+    "loop | edge",
+    "6 | chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "The Petersen graph is 3-regular and has no cut-edge. It has ____ perfect matchings, and any two of them share an ____.",
+  "response_answer": "The Petersen graph is 3-regular and has no cut-edge. It has 6 perfect matchings, and any two of them share an edge.",
+  "self_grade": true,
+  "definition_id": "def-c3s3-petersen-medium",
+  "cited": "The count of 6 perfect matchings, and that any two share an edge, is verified by enumeration in the notes rather than by a written counting proof."
+}

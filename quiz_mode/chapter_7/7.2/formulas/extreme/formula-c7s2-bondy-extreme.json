@@ -1,0 +1,30 @@
+{
+  "id": "formula-c7s2-bondy-extreme",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 27.10",
+  "term": "Bondy–Chvátal",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A simple graph is Hamiltonian if and only if its closure is Hamiltonian."
+  ],
+  "statement": "A simple graph is Hamiltonian if and only if its closure is Hamiltonian.",
+  "choices": [
+    "A simple graph is Hamiltonian if and only if its closure is Hamiltonian.",
+    "If G is Hamiltonian, then for every nonempty set S of vertices the graph G minus S has at most as many components as the size of S.",
+    "A Hamiltonian graph on at least 3 vertices is 2-connected. A Hamiltonian bipartite graph has its two parts of equal size.",
+    "A bipartite graph with two parts of size 10 can fail the component condition at a set of two vertices and therefore is not Hamiltonian. The Petersen graph meets the condition and is non-Hamiltonian as well."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the result: Bondy–Chvátal.",
+  "response_answer": "A simple graph is Hamiltonian if and only if its closure is Hamiltonian.",
+  "self_grade": true,
+  "definition_id": "def-c7s2-bondy-extreme"
+}

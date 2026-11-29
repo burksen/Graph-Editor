@@ -1,0 +1,30 @@
+{
+  "id": "def-c5s3-product-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Proposition 22.15",
+  "term": "Elimination product",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Along a simplicial elimination ordering, chi(G; k) equals the product of (k - d(i)), where d(i) is the number of earlier neighbors of the ith vertex."
+  ],
+  "statement": "Along a simplicial elimination ordering, chi(G; k) equals the product of (k - d(i)), where d(i) is the number of earlier neighbors of the ith vertex.",
+  "choices": [
+    "For a positive integer k, chi(G; k) is the number of proper colorings of the vertices with colors from 1 through k.",
+    "The falling factorial k_(r) is the product k(k - 1) through (k - r + 1), and k_(0) equals 1.",
+    "p_r(G) is the number of partitions of the vertex set into r nonempty independent sets.",
+    "Along a simplicial elimination ordering, chi(G; k) equals the product of (k - d(i)), where d(i) is the number of earlier neighbors of the ith vertex."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: Elimination product.",
+  "response_answer": "Along a simplicial elimination ordering, chi(G; k) equals the product of (k - d(i)), where d(i) is the number of earlier neighbors of the ith vertex.",
+  "self_grade": true,
+  "formula_id": "formula-c5s3-product-extreme"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "concept-c2s1-components-easy",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Example 1.2",
+  "term": "Forest components",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Every component of a forest is a ____.",
+  "blanks": [
+    "tree"
+  ],
+  "statement": "Every component of a forest is a tree.",
+  "choices": [
+    "tree",
+    "loop",
+    "digraph",
+    "chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Every component of a forest is a ____.",
+  "response_answer": "Every component of a forest is a tree.",
+  "self_grade": true
+}

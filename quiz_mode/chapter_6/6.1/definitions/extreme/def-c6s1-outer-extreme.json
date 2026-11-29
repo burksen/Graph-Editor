@@ -1,0 +1,29 @@
+{
+  "id": "def-c6s1-outer-extreme",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 23.1",
+  "term": "Outer face",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The outer face is the unique unbounded face of a plane graph."
+  ],
+  "statement": "The outer face is the unique unbounded face of a plane graph.",
+  "choices": [
+    "The outer face is the unique unbounded face of a plane graph.",
+    "A crossing is a point common to two edges that is not a common endpoint.",
+    "A drawing assigns distinct points to the vertices and a polygonal curve to each edge.",
+    "A curve is the image of a continuous map from the unit interval into the plane. A polygonal curve is made of finitely many line segments."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Outer face.",
+  "response_answer": "The outer face is the unique unbounded face of a plane graph.",
+  "self_grade": true
+}

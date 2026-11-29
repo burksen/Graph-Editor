@@ -1,0 +1,29 @@
+{
+  "id": "concept-c3s3-petersen-extreme",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Corollary 16.11",
+  "term": "No cut-edge",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "No cut-edge: ____.",
+  "blanks": [
+    "Every 3-regular graph with no cut-edge has a 1-factor. A loop cannot occur, because the other edge at its vertex would be a cut-edge."
+  ],
+  "statement": "Every 3-regular graph with no cut-edge has a 1-factor. A loop cannot occur, because the other edge at its vertex would be a cut-edge.",
+  "choices": [
+    "A 1-factor certifies that one exists. A set S with more odd components in G - S than vertices certifies that none exists.",
+    "Every 3-regular graph with no cut-edge has a 1-factor. A loop cannot occur, because the other edge at its vertex would be a cut-edge.",
+    "Adding an edge does not increase o(G - S). The maximal simple graph with no 1-factor still satisfies Tutte's condition.",
+    "Deleting loops, and all but one edge from each parallel class, changes neither the odd components of G - S nor the existence of a 1-factor."
+  ],
+  "choice_index": 1,
+  "response_prompt": "Explain: No cut-edge.",
+  "response_answer": "Every 3-regular graph with no cut-edge has a 1-factor. A loop cannot occur, because the other edge at its vertex would be a cut-edge.",
+  "self_grade": true
+}

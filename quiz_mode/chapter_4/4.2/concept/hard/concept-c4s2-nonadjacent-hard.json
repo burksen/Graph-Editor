@@ -1,0 +1,31 @@
+{
+  "id": "concept-c4s2-nonadjacent-hard",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Definition 18.17",
+  "term": "Nonadjacent pair",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ needs xy ____, else ____ remain.",
+  "blanks": [
+    "kappa(x, y)",
+    "not an edge",
+    "other vertices"
+  ],
+  "statement": "The local connectivity kappa(x, y) is defined only when xy is not an edge, because deleting other vertices cannot destroy the path that is the edge xy.",
+  "choices": [
+    "kappa(x, y) | not an edge | chord",
+    "digraph | matching | cover",
+    "kappa(x, y) | not an edge | other vertices",
+    "loop | not an edge | other vertices"
+  ],
+  "choice_index": 2,
+  "response_prompt": "____ needs xy ____, else ____ remain.",
+  "response_answer": "The local connectivity kappa(x, y) is defined only when xy is not an edge, because deleting other vertices cannot destroy the path that is the edge xy.",
+  "self_grade": true
+}

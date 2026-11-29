@@ -1,0 +1,30 @@
+{
+  "id": "concept-odd-closed-walk-medium",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Lemma 6.1",
+  "term": "Odd closed walk",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Splitting a repeated vertex on a closed odd walk produces two closed walks whose lengths sum to an ____ number, so exactly one piece is ____.",
+  "blanks": [
+    "odd",
+    "odd"
+  ],
+  "statement": "Every closed odd walk contains an odd cycle. If a vertex repeats, the walk splits into two closed walks whose lengths sum to an odd number, so exactly one piece is odd and shorter.",
+  "choices": [
+    "even | shorter and even",
+    "odd | odd",
+    "odd | a cut-edge",
+    "even | even"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Splitting a repeated vertex on a closed odd walk produces two closed walks whose lengths sum to an ____ number, so exactly one piece is ____.",
+  "response_answer": "Every closed odd walk contains an odd cycle. If a vertex repeats, the walk splits into two closed walks whose lengths sum to an odd number, so exactly one piece is odd and shorter.",
+  "self_grade": true
+}

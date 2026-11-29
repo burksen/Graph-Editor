@@ -1,0 +1,29 @@
+{
+  "id": "concept-c4s2-robbins-extreme",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 18.15",
+  "term": "Robbins",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Robbins: ____.",
+  "blanks": [
+    "A graph has a strong orientation exactly when it is 2-edge-connected, and the orientation algorithm directs a closed-ear decomposition."
+  ],
+  "statement": "A graph has a strong orientation exactly when it is 2-edge-connected, and the orientation algorithm directs a closed-ear decomposition.",
+  "choices": [
+    "If the new vertex lies in a separating set, the rest of that set separates the old graph, and if the new vertex keeps a neighbor outside the set, the set has at least k vertices.",
+    "A graph on at least 3 vertices is 2-connected exactly when every two vertices are joined by two internally disjoint paths.",
+    "For a graph on at least 3 vertices, being 2-connected, having two internally disjoint paths between every pair, having a cycle through every pair of vertices, and having a cycle through every pair of edges are equivalent.",
+    "A graph has a strong orientation exactly when it is 2-edge-connected, and the orientation algorithm directs a closed-ear decomposition."
+  ],
+  "choice_index": 3,
+  "response_prompt": "Explain: Robbins.",
+  "response_answer": "A graph has a strong orientation exactly when it is 2-edge-connected, and the orientation algorithm directs a closed-ear decomposition.",
+  "self_grade": true
+}

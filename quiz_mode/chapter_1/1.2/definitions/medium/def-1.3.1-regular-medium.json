@@ -1,0 +1,30 @@
+{
+  "id": "def-1.3.1-regular-medium",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 1.3.1",
+  "term": "Regular",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A graph is ____ if Delta(G) = delta(G), and ____ if the common degree is k.",
+  "blanks": [
+    "regular",
+    "k-regular"
+  ],
+  "statement": "A graph G is regular if Delta(G) = delta(G), and k-regular if the common degree is k.",
+  "choices": [
+    "connected | regular",
+    "k-regular | regular",
+    "regular | k-regular",
+    "simple | k-regular"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A graph is ____ if Delta(G) = delta(G), and ____ if the common degree is k.",
+  "response_answer": "A graph G is regular if Delta(G) = delta(G), and k-regular if the common degree is k.",
+  "self_grade": true
+}

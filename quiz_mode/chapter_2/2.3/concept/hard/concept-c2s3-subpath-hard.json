@@ -1,0 +1,30 @@
+{
+  "id": "concept-c2s3-subpath-hard",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Lemma 2.2",
+  "term": "Shortest subpath",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ u, z-path restricts to a shortest path as far as ____.",
+  "blanks": [
+    "shortest",
+    "v"
+  ],
+  "statement": "If P is a shortest u, z-path and v lies on P, then the u, v-portion of P is a shortest u, v-path.",
+  "choices": [
+    "shortest | chord",
+    "shortest | v",
+    "loop | v",
+    "digraph | matching"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A ____ u, z-path restricts to a shortest path as far as ____.",
+  "response_answer": "If P is a shortest u, z-path and v lies on P, then the u, v-portion of P is a shortest u, v-path.",
+  "self_grade": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "def-1.3.17-copies-extreme",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 1.3.17",
+  "term": "mG",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "mG: ____.",
+  "blanks": [
+    "The graph mG consists of m pairwise disjoint copies of G."
+  ],
+  "statement": "The graph mG consists of m pairwise disjoint copies of G.",
+  "choices": [
+    "The degree of a vertex v, written d(v), is the number of edges incident to v, except that each loop at v counts twice.",
+    "The graph mG consists of m pairwise disjoint copies of G.",
+    "The maximum degree of G, written Delta(G), is the largest degree of a vertex, and the minimum degree, written delta(G), is the smallest degree of a vertex.",
+    "A graph G is regular if Delta(G) = delta(G), and k-regular if the common degree is k."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: mG.",
+  "response_answer": "The graph mG consists of m pairwise disjoint copies of G.",
+  "self_grade": true
+}

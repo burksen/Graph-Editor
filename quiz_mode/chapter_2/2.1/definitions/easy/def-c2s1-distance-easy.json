@@ -1,0 +1,29 @@
+{
+  "id": "def-c2s1-distance-easy",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 7.1",
+  "term": "Distance",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If G has a u, v-path, the distance d(u, v) is the ____ length of such a path. If it has none, the distance is infinite.",
+  "blanks": [
+    "least"
+  ],
+  "statement": "If G has a u, v-path, the distance d(u, v) is the least length of such a path. If it has none, the distance is infinite.",
+  "choices": [
+    "least",
+    "chord",
+    "loop",
+    "digraph"
+  ],
+  "choice_index": 0,
+  "response_prompt": "If G has a u, v-path, the distance d(u, v) is the ____ length of such a path. If it has none, the distance is infinite.",
+  "response_answer": "If G has a u, v-path, the distance d(u, v) is the least length of such a path. If it has none, the distance is infinite.",
+  "self_grade": true
+}

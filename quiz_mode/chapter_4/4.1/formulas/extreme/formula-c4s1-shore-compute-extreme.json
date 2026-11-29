@@ -1,0 +1,31 @@
+{
+  "id": "formula-c4s1-shore-compute-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Corollary 17.23",
+  "term": "Shore size",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Shore size: ____.",
+  "blanks": [
+    "If a simple graph of minimum degree 3 has a nonempty proper set with fewer than 3 edges leaving it, then that set has more than 3 vertices."
+  ],
+  "statement": "If a simple graph of minimum degree 3 has a nonempty proper set with fewer than 3 edges leaving it, then that set has more than 3 vertices.",
+  "choices": [
+    "The complete graph on 5 vertices has connectivity 4.",
+    "If a simple graph of minimum degree 3 has a nonempty proper set with fewer than 3 edges leaving it, then that set has more than 3 vertices.",
+    "The complete bipartite graph K3,3 has connectivity 3, so it is 3-connected and not 4-connected.",
+    "A graph on 6 vertices has connectivity at most 5, and if it has two nonadjacent vertices then its connectivity is at most 4."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the result: Shore size.",
+  "response_answer": "If a simple graph of minimum degree 3 has a nonempty proper set with fewer than 3 edges leaving it, then that set has more than 3 vertices.",
+  "self_grade": true,
+  "definition_id": "def-c4s1-shore-extreme",
+  "compute": true
+}

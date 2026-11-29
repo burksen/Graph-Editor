@@ -1,0 +1,31 @@
+{
+  "id": "formula-c7s2-ore-compute-extreme",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Lemma 27.7",
+  "term": "Ore's lemma",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "On 4 vertices, two nonadjacent vertices of degree 2 have degree sum 4."
+  ],
+  "statement": "On 4 vertices, two nonadjacent vertices of degree 2 have degree sum 4.",
+  "choices": [
+    "Deleting one vertex of a cycle leaves a path, which is one component.",
+    "On 4 vertices, two nonadjacent vertices of degree 2 have degree sum 4.",
+    "Deleting the two vertices a and b of that bipartite example leaves three components.",
+    "A bipartite graph with parts of sizes 2 and 3 has no spanning cycle."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the result: Ore's lemma.",
+  "response_answer": "On 4 vertices, two nonadjacent vertices of degree 2 have degree sum 4.",
+  "self_grade": true,
+  "definition_id": "def-c7s2-ore-extreme",
+  "compute": true
+}

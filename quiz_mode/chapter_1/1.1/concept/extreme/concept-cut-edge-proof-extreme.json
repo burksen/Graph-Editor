@@ -1,0 +1,29 @@
+{
+  "id": "concept-cut-edge-proof-extreme",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 5.3",
+  "term": "Cut-edge proof",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Cut-edge proof: ____.",
+  "blanks": [
+    "An edge e is a cut-edge if and only if it lies on no cycle. If its component stays connected after e is deleted, a path between its endpoints plus e is a cycle. If e lies on a cycle, a path that used e can be rerouted along the rest of the cycle."
+  ],
+  "statement": "An edge e is a cut-edge if and only if it lies on no cycle. If its component stays connected after e is deleted, a path between its endpoints plus e is a cycle. If e lies on a cycle, a path that used e can be rerouted along the rest of the cycle.",
+  "choices": [
+    "Lemma 3.1 inducts on the length of the walk. The length-0 walk is a path. If a vertex repeats, the edges and vertices strictly between two appearances are deleted, leaving a shorter u,v-walk, and the induction hypothesis supplies a u,v-path inside it.",
+    "Adding an edge changes the number of components by 0 or by 1. Deleting an edge changes that number by 0 or by 1 as well.",
+    "The notes state that a connected bipartite graph has only one bipartition, up to swapping the two sets. The proof is Exercise 6.4 and is not written in the section.",
+    "An edge e is a cut-edge if and only if it lies on no cycle. If its component stays connected after e is deleted, a path between its endpoints plus e is a cycle. If e lies on a cycle, a path that used e can be rerouted along the rest of the cycle."
+  ],
+  "choice_index": 3,
+  "response_prompt": "Explain: Cut-edge proof.",
+  "response_answer": "An edge e is a cut-edge if and only if it lies on no cycle. If its component stays connected after e is deleted, a path between its endpoints plus e is a cycle. If e lies on a cycle, a path that used e can be rerouted along the rest of the cycle.",
+  "self_grade": true
+}

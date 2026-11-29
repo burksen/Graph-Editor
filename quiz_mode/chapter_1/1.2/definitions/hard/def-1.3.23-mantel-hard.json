@@ -1,0 +1,32 @@
+{
+  "id": "def-1.3.23-mantel-hard",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Theorem 1.3.23",
+  "term": "Mantel bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____-vertex, ____-free, simple: at most ____ edges.",
+  "blanks": [
+    "n",
+    "triangle",
+    "floor(n^2/4)"
+  ],
+  "statement": "The maximum number of edges in an n-vertex triangle-free simple graph is floor(n^2/4).",
+  "choices": [
+    "k | triangle | n-1",
+    "n | triangle | 2^n",
+    "n | cycle | floor(n/2)",
+    "n | triangle | floor(n^2/4)"
+  ],
+  "choice_index": 3,
+  "response_prompt": "____-vertex, ____-free, simple: at most ____ edges.",
+  "response_answer": "The maximum number of edges in an n-vertex triangle-free simple graph is floor(n^2/4).",
+  "self_grade": true,
+  "formula_id": "formula-1.3.23-mantel-hard"
+}

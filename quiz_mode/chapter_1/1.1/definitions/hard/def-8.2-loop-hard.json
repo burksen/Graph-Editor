@@ -1,0 +1,31 @@
+{
+  "id": "def-8.2-loop-hard",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Convention 8.2",
+  "term": "Loop degree",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Loop: adds ____ to the ____ of its ____.",
+  "blanks": [
+    "2",
+    "degree",
+    "vertex"
+  ],
+  "statement": "A loop contributes 2 to the degree of its vertex.",
+  "choices": [
+    "0 | order | component",
+    "2 | degree | vertex",
+    "1 | length | cycle",
+    "2 | size | edge"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Loop: adds ____ to the ____ of its ____.",
+  "response_answer": "A loop contributes 2 to the degree of its vertex.",
+  "self_grade": true
+}

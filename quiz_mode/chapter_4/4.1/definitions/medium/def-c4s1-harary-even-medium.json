@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s1-harary-even-medium",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 17.7",
+  "term": "Even Harary graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "When k = 2r is ____, the Harary graph joins i and j exactly when the ____ is an integer from 1 through r.",
+  "blanks": [
+    "even",
+    "circular distance"
+  ],
+  "statement": "When k = 2r is even, the Harary graph joins i and j exactly when the circular distance is an integer from 1 through r.",
+  "choices": [
+    "loop | circular distance",
+    "digraph | matching",
+    "even | circular distance",
+    "even | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "When k = 2r is ____, the Harary graph joins i and j exactly when the ____ is an integer from 1 through r.",
+  "response_answer": "When k = 2r is even, the Harary graph joins i and j exactly when the circular distance is an integer from 1 through r.",
+  "self_grade": true
+}

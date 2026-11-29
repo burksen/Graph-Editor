@@ -1,0 +1,30 @@
+{
+  "id": "concept-c3s1-delta-medium",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Lemma 13.13",
+  "term": "Symmetric components",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The symmetric difference of two matchings has components that are ____ or cycles of ____ length, and the edges alternate between the two matchings.",
+  "blanks": [
+    "paths",
+    "even"
+  ],
+  "statement": "The symmetric difference of two matchings has components that are paths or cycles of even length, and the edges alternate between the two matchings.",
+  "choices": [
+    "paths | even",
+    "paths | chord",
+    "loop | even",
+    "digraph | matching"
+  ],
+  "choice_index": 0,
+  "response_prompt": "The symmetric difference of two matchings has components that are ____ or cycles of ____ length, and the edges alternate between the two matchings.",
+  "response_answer": "The symmetric difference of two matchings has components that are paths or cycles of even length, and the edges alternate between the two matchings.",
+  "self_grade": true
+}

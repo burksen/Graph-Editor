@@ -1,0 +1,32 @@
+{
+  "id": "def-1.3.1-max-min-hard",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 1.3.1",
+  "term": "Maximum and minimum degree",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ degree, written ____, is the ____ degree; minimum, written delta(G), is the ____.",
+  "blanks": [
+    "maximum",
+    "Delta(G)",
+    "largest",
+    "smallest"
+  ],
+  "statement": "The maximum degree of G, written Delta(G), is the largest degree of a vertex, and the minimum degree, written delta(G), is the smallest degree of a vertex.",
+  "choices": [
+    "maximum | Delta(G) | largest | smallest",
+    "maximum | n(G) | average | even",
+    "regular | Delta(G) | common | smallest",
+    "minimum | delta(G) | smallest | largest"
+  ],
+  "choice_index": 0,
+  "response_prompt": "____ degree, written ____, is the ____ degree; minimum, written delta(G), is the ____.",
+  "response_answer": "The maximum degree of G, written Delta(G), is the largest degree of a vertex, and the minimum degree, written delta(G), is the smallest degree of a vertex.",
+  "self_grade": true
+}

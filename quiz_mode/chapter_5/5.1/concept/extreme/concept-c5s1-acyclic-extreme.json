@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s1-acyclic-extreme",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 20.19",
+  "term": "Acyclic subdigraph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Gallai-Roy-Vitaver colors a vertex by one plus the longest path that ends there in a maximal acyclic spanning subdigraph, and that color increases along every arc of the subdigraph."
+  ],
+  "statement": "Gallai-Roy-Vitaver colors a vertex by one plus the longest path that ends there in a maximal acyclic spanning subdigraph, and that color increases along every arc of the subdigraph.",
+  "choices": [
+    "Breadth-first search 2-colors a component by the parity of distance from a root, and equal parity on an edge produces an odd cycle.",
+    "For r at least 2 the join of a cycle of length 2r + 1 with a clique has chromatic number one larger than its clique number.",
+    "Gallai-Roy-Vitaver colors a vertex by one plus the longest path that ends there in a maximal acyclic spanning subdigraph, and that color increases along every arc of the subdigraph.",
+    "The 3-critical graphs are exactly the odd cycles, and a pair of parallel edges is not critical."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Acyclic subdigraph.",
+  "response_answer": "Gallai-Roy-Vitaver colors a vertex by one plus the longest path that ends there in a maximal acyclic spanning subdigraph, and that color increases along every arc of the subdigraph.",
+  "self_grade": true
+}

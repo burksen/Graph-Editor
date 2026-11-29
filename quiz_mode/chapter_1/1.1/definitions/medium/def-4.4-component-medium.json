@@ -1,0 +1,30 @@
+{
+  "id": "def-4.4-component-medium",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 4.4",
+  "term": "Component",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The components of G are its ____ ____ subgraphs.",
+  "blanks": [
+    "maximal",
+    "connected"
+  ],
+  "statement": "The components of a graph G are its maximal connected subgraphs. Maximal means contained in no larger connected subgraph of G.",
+  "choices": [
+    "maximal | connected",
+    "maximal | empty",
+    "maximum | bipartite",
+    "minimal | nonempty"
+  ],
+  "choice_index": 0,
+  "response_prompt": "The components of G are its ____ ____ subgraphs.",
+  "response_answer": "The components of a graph G are its maximal connected subgraphs. Maximal means contained in no larger connected subgraph of G.",
+  "self_grade": true
+}

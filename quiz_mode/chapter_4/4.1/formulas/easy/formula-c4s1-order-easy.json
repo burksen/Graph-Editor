@@ -1,0 +1,30 @@
+{
+  "id": "formula-c4s1-order-easy",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Remark 17.2",
+  "term": "Order bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The connectivity kappa(G) is at most ____, and if two vertices are nonadjacent then kappa(G) is at most n(G) - 2.",
+  "blanks": [
+    "n(G) - 1"
+  ],
+  "statement": "The connectivity kappa(G) is at most n(G) - 1, and if two vertices are nonadjacent then kappa(G) is at most n(G) - 2.",
+  "choices": [
+    "chord",
+    "n(G) - 1",
+    "digraph",
+    "loop"
+  ],
+  "choice_index": 1,
+  "response_prompt": "The connectivity kappa(G) is at most ____, and if two vertices are nonadjacent then kappa(G) is at most n(G) - 2.",
+  "response_answer": "The connectivity kappa(G) is at most n(G) - 1, and if two vertices are nonadjacent then kappa(G) is at most n(G) - 2.",
+  "self_grade": true,
+  "definition_id": "def-c4s1-order-easy"
+}

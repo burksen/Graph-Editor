@@ -1,0 +1,29 @@
+{
+  "id": "def-c7s2-path-extreme",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 27.1",
+  "term": "Hamiltonian path",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A Hamiltonian path is a spanning path through every vertex."
+  ],
+  "statement": "A Hamiltonian path is a spanning path through every vertex.",
+  "choices": [
+    "A Hamiltonian cycle is a spanning cycle, and a graph that has one is Hamiltonian.",
+    "The closure C(G) is obtained by repeatedly adding an edge between nonadjacent vertices whose current degrees sum to at least n, until no such pair remains.",
+    "A Hamiltonian path is a spanning path through every vertex.",
+    "A graph is closed when it equals its Hamiltonian closure."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Hamiltonian path.",
+  "response_answer": "A Hamiltonian path is a spanning path through every vertex.",
+  "self_grade": true
+}

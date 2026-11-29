@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s1-has-critical-extreme",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Lemma 20.17",
+  "term": "Critical subgraph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Every k-chromatic graph has a k-critical subgraph, obtained by taking a minimal subgraph that still needs k colors."
+  ],
+  "statement": "Every k-chromatic graph has a k-critical subgraph, obtained by taking a minimal subgraph that still needs k colors.",
+  "choices": [
+    "Every k-chromatic graph has a k-critical subgraph, obtained by taking a minimal subgraph that still needs k colors.",
+    "The 3-critical graphs are exactly the odd cycles, and a pair of parallel edges is not critical.",
+    "Breadth-first search 2-colors a component by the parity of distance from a root, and equal parity on an edge produces an odd cycle.",
+    "For r at least 2 the join of a cycle of length 2r + 1 with a clique has chromatic number one larger than its clique number."
+  ],
+  "choice_index": 0,
+  "response_prompt": "Explain: Critical subgraph.",
+  "response_answer": "Every k-chromatic graph has a k-critical subgraph, obtained by taking a minimal subgraph that still needs k colors.",
+  "self_grade": true
+}

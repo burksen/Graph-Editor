@@ -1,0 +1,31 @@
+{
+  "id": "formula-c5s1-welsh-compute-easy",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Proposition 20.12",
+  "term": "Welsh-Powell bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "On the 5-cycle every degree is 2, and the Welsh-Powell bound ____.",
+  "blanks": [
+    "equals 3"
+  ],
+  "statement": "On the 5-cycle every degree is 2, and the Welsh-Powell bound equals 3.",
+  "choices": [
+    "loop",
+    "equals 3",
+    "digraph",
+    "chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "On the 5-cycle every degree is 2, and the Welsh-Powell bound ____.",
+  "response_answer": "On the 5-cycle every degree is 2, and the Welsh-Powell bound equals 3.",
+  "self_grade": true,
+  "definition_id": "def-c5s1-welsh-easy",
+  "compute": true
+}

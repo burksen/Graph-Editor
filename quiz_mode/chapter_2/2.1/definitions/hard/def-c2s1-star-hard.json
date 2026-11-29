@@ -1,0 +1,31 @@
+{
+  "id": "def-c2s1-star-hard",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Theorem 10.3",
+  "term": "Star Wiener index",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The ____ alone minimizes it, at ____.",
+  "blanks": [
+    "star",
+    "(n - 1)^2"
+  ],
+  "statement": "Among trees on n vertices, the star alone minimizes the Wiener index, and that minimum is (n - 1)^2.",
+  "choices": [
+    "star | chord",
+    "star | (n - 1)^2",
+    "loop | (n - 1)^2",
+    "digraph | matching"
+  ],
+  "choice_index": 1,
+  "response_prompt": "The ____ alone minimizes it, at ____.",
+  "response_answer": "Among trees on n vertices, the star alone minimizes the Wiener index, and that minimum is (n - 1)^2.",
+  "self_grade": true,
+  "formula_id": "formula-c2s1-star-hard"
+}

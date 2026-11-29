@@ -1,0 +1,29 @@
+{
+  "id": "def-c4s2-line-extreme",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 18.21",
+  "term": "Line graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The line graph has a vertex for each edge of G, and two of those vertices are adjacent when the corresponding edges share an endpoint."
+  ],
+  "statement": "The line graph has a vertex for each edge of G, and two of those vertices are adjacent when the corresponding edges share an endpoint.",
+  "choices": [
+    "An ear is a maximal path whose internal vertices have degree 2 in the graph.",
+    "Two paths are internally disjoint when they share no internal vertex.",
+    "The line graph has a vertex for each edge of G, and two of those vertices are adjacent when the corresponding edges share an endpoint.",
+    "Subdividing an edge uv replaces that edge by a path through a new vertex w from u to v."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Line graph.",
+  "response_answer": "The line graph has a vertex for each edge of G, and two of those vertices are adjacent when the corresponding edges share an endpoint.",
+  "self_grade": true
+}

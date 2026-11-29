@@ -1,0 +1,30 @@
+{
+  "id": "def-c3s1-k2n-extreme",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Example 13.3",
+  "term": "Complete matchings",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Complete matchings: ____.",
+  "blanks": [
+    "The complete graph on 2n vertices has (2n)! / (2^n n!) perfect matchings."
+  ],
+  "statement": "The complete graph on 2n vertices has (2n)! / (2^n n!) perfect matchings.",
+  "choices": [
+    "A perfect matching saturates every vertex.",
+    "The complete graph on 2n vertices has (2n)! / (2^n n!) perfect matchings.",
+    "The vertices on the edges of a matching are saturated, and the other vertices are unsaturated.",
+    "A matching is a set of non-loop edges, no two of which share an endpoint."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Complete matchings.",
+  "response_answer": "The complete graph on 2n vertices has (2n)! / (2^n n!) perfect matchings.",
+  "self_grade": true,
+  "formula_id": "formula-c3s1-k2n-extreme"
+}

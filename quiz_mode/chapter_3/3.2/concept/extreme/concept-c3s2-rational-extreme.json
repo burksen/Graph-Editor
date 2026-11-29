@@ -1,0 +1,30 @@
+{
+  "id": "concept-c3s2-rational-extreme",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 15.12",
+  "term": "Rational weights",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Rational weights: ____.",
+  "blanks": [
+    "If every weight is rational, the Hungarian algorithm stops and returns a maximum-weight perfect matching and a minimum-cost weighted cover."
+  ],
+  "statement": "If every weight is rational, the Hungarian algorithm stops and returns a maximum-weight perfect matching and a minimum-cost weighted cover.",
+  "choices": [
+    "A path returned by the augmenting-path search is an augmenting path for the current matching.",
+    "Start from any matching and repeat the search. At most one more search than the matching number is used, and the final matching is maximum.",
+    "If every weight is rational, the Hungarian algorithm stops and returns a maximum-weight perfect matching and a minimum-cost weighted cover.",
+    "If the search returns no path, the set it returns is a vertex cover of the same size as the current matching."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Rational weights.",
+  "response_answer": "If every weight is rational, the Hungarian algorithm stops and returns a maximum-weight perfect matching and a minimum-cost weighted cover.",
+  "self_grade": true,
+  "cited": "Real weights, and any opening cover other than the row maxima, lie outside this argument."
+}

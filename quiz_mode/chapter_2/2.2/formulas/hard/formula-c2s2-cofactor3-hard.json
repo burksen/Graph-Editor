@@ -1,0 +1,32 @@
+{
+  "id": "formula-c2s2-cofactor3-hard",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Theorem 4.6",
+  "term": "Spoiled cofactor",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "There is ____ spanning tree, but the spoiled cofactor is ____.",
+  "blanks": [
+    "one",
+    "3"
+  ],
+  "statement": "One edge with a loop at one end has one spanning tree, but if the loop is left in the degree then a cofactor becomes 3.",
+  "choices": [
+    "digraph | matching",
+    "loop | 3",
+    "one | chord",
+    "one | 3"
+  ],
+  "choice_index": 3,
+  "response_prompt": "There is ____ spanning tree, but the spoiled cofactor is ____.",
+  "response_answer": "One edge with a loop at one end has one spanning tree, but if the loop is left in the degree then a cofactor becomes 3.",
+  "self_grade": true,
+  "definition_id": "def-c2s2-cofactor3-hard",
+  "cited": "The Matrix Tree Theorem is proved in these notes. West lists the section as optional."
+}

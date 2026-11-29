@@ -1,0 +1,30 @@
+{
+  "id": "formula-c5s2-kainen-extreme",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Lemma 21.11",
+  "term": "Kainen cut",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "If the chromatic number exceeds k and the two sides of a partition are k-colorable, then at least k edges cross the partition."
+  ],
+  "statement": "If the chromatic number exceeds k and the two sides of a partition are k-colorable, then at least k edges cross the partition.",
+  "choices": [
+    "The Grotzsch graph has 11 vertices and 20 edges.",
+    "If the chromatic number exceeds k and the two sides of a partition are k-colorable, then at least k edges cross the partition.",
+    "If G is a k-chromatic triangle-free simple graph, then the Mycielski graph G' is (k + 1)-chromatic, still has no triangle, and has 2n(G) + 1 vertices.",
+    "Every k-chromatic graph has at least k(k - 1)/2 edges, with equality for Kk plus isolated vertices."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the result: Kainen cut.",
+  "response_answer": "If the chromatic number exceeds k and the two sides of a partition are k-colorable, then at least k edges cross the partition.",
+  "self_grade": true,
+  "definition_id": "def-c5s2-kainen-extreme"
+}

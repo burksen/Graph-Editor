@@ -1,0 +1,31 @@
+{
+  "id": "formula-c5s1-critical-degree-compute-extreme",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Lemma 20.17",
+  "term": "Critical minimum degree",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Every 3-critical graph has minimum degree at least 2, and an odd cycle meets the bound."
+  ],
+  "statement": "Every 3-critical graph has minimum degree at least 2, and an odd cycle meets the bound.",
+  "choices": [
+    "The complete graph K4 meets both bounds with chromatic number 4, clique number 4, and independence number 1.",
+    "Each of the 5-cycle and the Petersen graph has an odd cycle, and each has a proper coloring with 3 colors.",
+    "Every 3-critical graph has minimum degree at least 2, and an odd cycle meets the bound.",
+    "A second edge parallel to the single edge of K2 keeps the chromatic number at 2, so that multigraph is not 2-critical."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Critical minimum degree.",
+  "response_answer": "Every 3-critical graph has minimum degree at least 2, and an odd cycle meets the bound.",
+  "self_grade": true,
+  "definition_id": "def-c5s1-critical-degree-extreme",
+  "compute": true
+}

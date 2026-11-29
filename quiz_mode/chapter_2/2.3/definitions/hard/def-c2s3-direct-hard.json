@@ -1,0 +1,30 @@
+{
+  "id": "def-c2s3-direct-hard",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 2.1",
+  "term": "S-direct path",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "An ____-direct path meets S except at its ____.",
+  "blanks": [
+    "S",
+    "end"
+  ],
+  "statement": "An S-direct path meets S in every vertex except its end.",
+  "choices": [
+    "loop | end",
+    "S | chord",
+    "S | end",
+    "digraph | matching"
+  ],
+  "choice_index": 2,
+  "response_prompt": "An ____-direct path meets S except at its ____.",
+  "response_answer": "An S-direct path meets S in every vertex except its end.",
+  "self_grade": true
+}

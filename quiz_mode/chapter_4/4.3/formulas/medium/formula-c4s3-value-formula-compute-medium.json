@@ -1,0 +1,32 @@
+{
+  "id": "formula-c4s3-value-formula-compute-medium",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Definition 19.1",
+  "term": "Value formula",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "In the lecture flow of ____, the sink has ____ entering and 0 units leaving.",
+  "blanks": [
+    "value 1",
+    "1 unit"
+  ],
+  "statement": "In the lecture flow of value 1, the sink has 1 unit entering and 0 units leaving.",
+  "choices": [
+    "value 1 | 1 unit",
+    "loop | 1 unit",
+    "digraph | matching",
+    "value 1 | chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "In the lecture flow of ____, the sink has ____ entering and 0 units leaving.",
+  "response_answer": "In the lecture flow of value 1, the sink has 1 unit entering and 0 units leaving.",
+  "self_grade": true,
+  "definition_id": "def-c4s3-value-formula-medium",
+  "compute": true
+}

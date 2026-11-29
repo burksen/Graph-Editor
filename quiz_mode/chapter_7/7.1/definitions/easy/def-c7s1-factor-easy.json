@@ -1,0 +1,29 @@
+{
+  "id": "def-c7s1-factor-easy",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 26.8",
+  "term": "1-factorization",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A 1-factorization is a decomposition of a regular graph into 1-factors, and a graph that has one is ____.",
+  "blanks": [
+    "1-factorable"
+  ],
+  "statement": "A 1-factorization is a decomposition of a regular graph into 1-factors, and a graph that has one is 1-factorable.",
+  "choices": [
+    "chord",
+    "digraph",
+    "1-factorable",
+    "loop"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A 1-factorization is a decomposition of a regular graph into 1-factors, and a graph that has one is ____.",
+  "response_answer": "A 1-factorization is a decomposition of a regular graph into 1-factors, and a graph that has one is 1-factorable.",
+  "self_grade": true
+}

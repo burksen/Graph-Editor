@@ -1,0 +1,29 @@
+{
+  "id": "def-5.1-cut-vertex-extreme",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 5.1",
+  "term": "Cut-vertex",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Cut-vertex: ____.",
+  "blanks": [
+    "A cut-vertex is a vertex whose deletion increases the number of components."
+  ],
+  "statement": "A cut-vertex is a vertex whose deletion increases the number of components.",
+  "choices": [
+    "A graph G is connected if it has a u,v-path whenever u and v are vertices of G. Otherwise G is disconnected.",
+    "The subgraph induced by a vertex set T, written G[T], consists of T together with every edge of G that has both endpoints in T.",
+    "A cut-vertex is a vertex whose deletion increases the number of components.",
+    "A trail is a walk with no repeated edge."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Cut-vertex.",
+  "response_answer": "A cut-vertex is a vertex whose deletion increases the number of components.",
+  "self_grade": true
+}

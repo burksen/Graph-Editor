@@ -1,0 +1,32 @@
+{
+  "id": "formula-c4s2-local-ineq-compute-medium",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Definition 18.17",
+  "term": "Local inequality",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If xy is ____ and there are 2 internally disjoint x,y-paths, then kappa(x, y) is ____.",
+  "blanks": [
+    "not an edge",
+    "at least 2"
+  ],
+  "statement": "If xy is not an edge and there are 2 internally disjoint x,y-paths, then kappa(x, y) is at least 2.",
+  "choices": [
+    "loop | at least 2",
+    "digraph | matching",
+    "not an edge | at least 2",
+    "not an edge | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "If xy is ____ and there are 2 internally disjoint x,y-paths, then kappa(x, y) is ____.",
+  "response_answer": "If xy is not an edge and there are 2 internally disjoint x,y-paths, then kappa(x, y) is at least 2.",
+  "self_grade": true,
+  "definition_id": "def-c4s2-local-ineq-medium",
+  "compute": true
+}

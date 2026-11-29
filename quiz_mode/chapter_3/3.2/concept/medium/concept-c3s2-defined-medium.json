@@ -1,0 +1,31 @@
+{
+  "id": "concept-c3s2-defined-medium",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Lemma 15.18",
+  "term": "Proposal defined",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "No man is rejected by ____ woman, so a proposal is always ____.",
+  "blanks": [
+    "every",
+    "defined"
+  ],
+  "statement": "No man is rejected by every woman, so a proposal is always defined.",
+  "choices": [
+    "loop | defined",
+    "digraph | matching",
+    "every | chord",
+    "every | defined"
+  ],
+  "choice_index": 3,
+  "response_prompt": "No man is rejected by ____ woman, so a proposal is always ____.",
+  "response_answer": "No man is rejected by every woman, so a proposal is always defined.",
+  "self_grade": true,
+  "cited": "West's proof of termination does not show this. The notes supply the argument."
+}

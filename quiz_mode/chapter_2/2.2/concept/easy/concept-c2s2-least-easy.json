@@ -1,0 +1,29 @@
+{
+  "id": "concept-c2s2-least-easy",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Theorem 2.1",
+  "term": "Least missing vertex",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "In the inductive step for Cayley's formula, the least vertex missing from the code is a ____, and it is joined to the first code entry.",
+  "blanks": [
+    "leaf"
+  ],
+  "statement": "In the inductive step for Cayley's formula, the least vertex missing from the code is a leaf, and it is joined to the first code entry.",
+  "choices": [
+    "chord",
+    "digraph",
+    "leaf",
+    "loop"
+  ],
+  "choice_index": 2,
+  "response_prompt": "In the inductive step for Cayley's formula, the least vertex missing from the code is a ____, and it is joined to the first code entry.",
+  "response_answer": "In the inductive step for Cayley's formula, the least vertex missing from the code is a leaf, and it is joined to the first code entry.",
+  "self_grade": true
+}

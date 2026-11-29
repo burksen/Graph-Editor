@@ -1,0 +1,32 @@
+{
+  "id": "formula-c3s2-runtime-compute-easy",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Proposition 15.5",
+  "term": "Bipartite time",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The bound ____ uses the vertex count and the edge count.",
+  "blanks": [
+    "O(nm)"
+  ],
+  "statement": "The bound O(nm) uses the vertex count and the edge count.",
+  "choices": [
+    "O(nm)",
+    "chord",
+    "loop",
+    "digraph"
+  ],
+  "choice_index": 0,
+  "response_prompt": "The bound ____ uses the vertex count and the edge count.",
+  "response_answer": "The bound O(nm) uses the vertex count and the edge count.",
+  "self_grade": true,
+  "definition_id": "def-c3s2-runtime-easy",
+  "cited": "The count asks for at least one edge. A faster algorithm is left in an omitted section.",
+  "compute": true
+}

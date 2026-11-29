@@ -1,0 +1,31 @@
+{
+  "id": "concept-c4s3-cycles-hard",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Remark 19.14",
+  "term": "Cancel cycles",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Cancel a ____ that sends flow ____ along ____.",
+  "blanks": [
+    "directed cycle",
+    "out of the sink",
+    "positive edges"
+  ],
+  "statement": "Flow decomposition first decreases the flow around each directed cycle of positive edges, because a feasible flow may send a unit out of the sink around a cycle.",
+  "choices": [
+    "digraph | matching | cover",
+    "loop | out of the sink | positive edges",
+    "directed cycle | out of the sink | chord",
+    "directed cycle | out of the sink | positive edges"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Cancel a ____ that sends flow ____ along ____.",
+  "response_answer": "Flow decomposition first decreases the flow around each directed cycle of positive edges, because a feasible flow may send a unit out of the sink around a cycle.",
+  "self_grade": true
+}

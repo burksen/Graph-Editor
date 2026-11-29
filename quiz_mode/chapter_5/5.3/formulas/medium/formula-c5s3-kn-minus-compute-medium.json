@@ -1,0 +1,32 @@
+{
+  "id": "formula-c5s3-kn-minus-compute-medium",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Example 22.10",
+  "term": "Complete graph minus an edge",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "K3 minus an edge is a ____, and the count is ____.",
+  "blanks": [
+    "path on 3 vertices",
+    "k(k - 1) squared"
+  ],
+  "statement": "K3 minus an edge is a path on 3 vertices, and the count is k(k - 1) squared.",
+  "choices": [
+    "path on 3 vertices | chord",
+    "path on 3 vertices | k(k - 1) squared",
+    "loop | k(k - 1) squared",
+    "digraph | matching"
+  ],
+  "choice_index": 1,
+  "response_prompt": "K3 minus an edge is a ____, and the count is ____.",
+  "response_answer": "K3 minus an edge is a path on 3 vertices, and the count is k(k - 1) squared.",
+  "self_grade": true,
+  "definition_id": "def-c5s3-kn-minus-medium",
+  "compute": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "formula-c4s1-degree-hard",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Proposition 17.6",
+  "term": "Degree bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Connectivity is ____, so a ____ graph has at least ____ edges.",
+  "blanks": [
+    "at most the minimum degree",
+    "k-connected",
+    "ceil(kn/2)"
+  ],
+  "statement": "For every graph, the connectivity is at most the minimum degree, so a k-connected graph on n vertices has at least ceil(kn/2) edges.",
+  "choices": [
+    "loop | k-connected | ceil(kn/2)",
+    "at most the minimum degree | k-connected | ceil(kn/2)",
+    "at most the minimum degree | k-connected | chord",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Connectivity is ____, so a ____ graph has at least ____ edges.",
+  "response_answer": "For every graph, the connectivity is at most the minimum degree, so a k-connected graph on n vertices has at least ceil(kn/2) edges.",
+  "self_grade": true,
+  "definition_id": "def-c4s1-degree-hard"
+}

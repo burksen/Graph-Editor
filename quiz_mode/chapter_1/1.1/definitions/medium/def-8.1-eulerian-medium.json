@@ -1,0 +1,30 @@
+{
+  "id": "def-8.1-eulerian-medium",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 8.1",
+  "term": "Eulerian graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A graph is ____ if it has a ____ trail containing all its edges.",
+  "blanks": [
+    "Eulerian",
+    "closed"
+  ],
+  "statement": "A graph is Eulerian if it has a closed trail containing all its edges.",
+  "choices": [
+    "Eulerian | closed",
+    "bipartite | odd",
+    "even | open",
+    "connected | shortest"
+  ],
+  "choice_index": 0,
+  "response_prompt": "A graph is ____ if it has a ____ trail containing all its edges.",
+  "response_answer": "A graph is Eulerian if it has a closed trail containing all its edges.",
+  "self_grade": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "def-1.3.13-connected-medium",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Proposition 1.3.13",
+  "term": "Connected size",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A connected graph with ____ vertices has at least ____ edges.",
+  "blanks": [
+    "n",
+    "n-1"
+  ],
+  "statement": "The minimum number of edges in a connected graph with n vertices is n-1.",
+  "choices": [
+    "n-1 | n",
+    "n | n-2",
+    "n | n",
+    "n | n-1"
+  ],
+  "choice_index": 3,
+  "response_prompt": "A connected graph with ____ vertices has at least ____ edges.",
+  "response_answer": "The minimum number of edges in a connected graph with n vertices is n-1.",
+  "self_grade": true,
+  "formula_id": "formula-1.3.13-connected-medium",
+  "cited": "The lower bound uses that an n-vertex graph with k edges has at least n-k components. That fact is Proposition 4.7 in section 1.1."
+}

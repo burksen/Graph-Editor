@@ -1,0 +1,29 @@
+{
+  "id": "def-c3s1-symdiff-extreme",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 13.11",
+  "term": "Symmetric difference",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Symmetric difference: ____.",
+  "blanks": [
+    "The symmetric difference of two graphs on the same vertices keeps every edge that lies in exactly one of them."
+  ],
+  "statement": "The symmetric difference of two graphs on the same vertices keeps every edge that lies in exactly one of them.",
+  "choices": [
+    "The symmetric difference of two graphs on the same vertices keeps every edge that lies in exactly one of them.",
+    "A matching is a set of non-loop edges, no two of which share an endpoint.",
+    "A perfect matching saturates every vertex.",
+    "The vertices on the edges of a matching are saturated, and the other vertices are unsaturated."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Symmetric difference.",
+  "response_answer": "The symmetric difference of two graphs on the same vertices keeps every edge that lies in exactly one of them.",
+  "self_grade": true
+}

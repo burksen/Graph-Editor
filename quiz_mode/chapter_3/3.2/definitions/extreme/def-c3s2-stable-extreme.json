@@ -1,0 +1,29 @@
+{
+  "id": "def-c3s2-stable-extreme",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 15.16",
+  "term": "Stable matching",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Stable matching: ____.",
+  "blanks": [
+    "An unmatched man and woman form an unstable pair when each prefers the other to his or her partner. A matching is stable when it has no unstable pair."
+  ],
+  "statement": "An unmatched man and woman form an unstable pair when each prefers the other to his or her partner. A matching is stable when it has no unstable pair.",
+  "choices": [
+    "In an X, Y-bigraph the augmenting-path search starts from every unsaturated vertex of X at once and grows a set S in X and a set T in Y.",
+    "An unmatched man and woman form an unstable pair when each prefers the other to his or her partner. A matching is stable when it has no unstable pair.",
+    "A transversal of an n by n matrix is n positions with one in each row and each column.",
+    "The running time of an algorithm is the greatest number of steps it uses, as a function of the input size. A good algorithm has running time bounded by a polynomial."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Stable matching.",
+  "response_answer": "An unmatched man and woman form an unstable pair when each prefers the other to his or her partner. A matching is stable when it has no unstable pair.",
+  "self_grade": true
+}

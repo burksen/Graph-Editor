@@ -1,0 +1,29 @@
+{
+  "id": "concept-c6s1-sum-inside-easy",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Theorem 23.11",
+  "term": "Lengths inside a cycle",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If every face has even length, a cycle is even: the sum of the lengths of the faces inside the cycle counts ____ and each interior edge twice.",
+  "blanks": [
+    "each cycle edge once"
+  ],
+  "statement": "If every face has even length, a cycle is even: the sum of the lengths of the faces inside the cycle counts each cycle edge once and each interior edge twice.",
+  "choices": [
+    "each cycle edge once",
+    "chord",
+    "digraph",
+    "loop"
+  ],
+  "choice_index": 0,
+  "response_prompt": "If every face has even length, a cycle is even: the sum of the lengths of the faces inside the cycle counts ____ and each interior edge twice.",
+  "response_answer": "If every face has even length, a cycle is even: the sum of the lengths of the faces inside the cycle counts each cycle edge once and each interior edge twice.",
+  "self_grade": true
+}

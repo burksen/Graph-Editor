@@ -1,0 +1,33 @@
+{
+  "id": "formula-S1.4-sharp-compute-hard",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Remark S1.4",
+  "term": "Sharp degree",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ vertices: degree ____ forces connected, and degree ____ need not.",
+  "blanks": [
+    "6",
+    "3",
+    "2"
+  ],
+  "statement": "On 6 vertices, minimum degree 3 forces a simple graph to be connected, and a disconnected simple graph can have minimum degree 2.",
+  "choices": [
+    "6 | 2 | 3",
+    "5 | 3 | 2",
+    "6 | 3 | 1",
+    "6 | 3 | 2"
+  ],
+  "choice_index": 3,
+  "response_prompt": "____ vertices: degree ____ forces connected, and degree ____ need not.",
+  "response_answer": "On 6 vertices, minimum degree 3 forces a simple graph to be connected, and a disconnected simple graph can have minimum degree 2.",
+  "self_grade": true,
+  "definition_id": "def-S1.4-sharp-hard",
+  "compute": true
+}

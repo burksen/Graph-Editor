@@ -1,0 +1,31 @@
+{
+  "id": "def-c4s1-examples-medium",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Example 17.18",
+  "term": "Whitney examples",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Two disjoint copies of K_m have ____ and kappa' equal to 0, with minimum degree m - 1, while two copies of K_m that share one vertex have ____ and have both kappa' and the minimum degree equal to m - 1. Separately, some loopless graph has those three numbers equal to 1, 2, and 3 in that order, and no minimum edge cut isolates a vertex.",
+  "blanks": [
+    "connectivity 0",
+    "connectivity 1"
+  ],
+  "statement": "Two disjoint copies of K_m have connectivity 0 and kappa' equal to 0, with minimum degree m - 1, while two copies of K_m that share one vertex have connectivity 1 and have both kappa' and the minimum degree equal to m - 1. Separately, some loopless graph has those three numbers equal to 1, 2, and 3 in that order, and no minimum edge cut isolates a vertex.",
+  "choices": [
+    "digraph | matching",
+    "connectivity 0 | connectivity 1",
+    "connectivity 0 | chord",
+    "loop | connectivity 1"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Two disjoint copies of K_m have ____ and kappa' equal to 0, with minimum degree m - 1, while two copies of K_m that share one vertex have ____ and have both kappa' and the minimum degree equal to m - 1. Separately, some loopless graph has those three numbers equal to 1, 2, and 3 in that order, and no minimum edge cut isolates a vertex.",
+  "response_answer": "Two disjoint copies of K_m have connectivity 0 and kappa' equal to 0, with minimum degree m - 1, while two copies of K_m that share one vertex have connectivity 1 and have both kappa' and the minimum degree equal to m - 1. Separately, some loopless graph has those three numbers equal to 1, 2, and 3 in that order, and no minimum edge cut isolates a vertex.",
+  "self_grade": true,
+  "formula_id": "formula-c4s1-examples-medium"
+}

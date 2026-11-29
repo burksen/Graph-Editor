@@ -1,0 +1,29 @@
+{
+  "id": "concept-c6s1-why-not-outer-extreme",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Proposition 23.14",
+  "term": "Why K4 and K2,3 fail",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "K2,3 has no spanning cycle, because that cycle would have length 5. In K4 the two chords of a spanning 4-cycle would both have to lie inside it."
+  ],
+  "statement": "K2,3 has no spanning cycle, because that cycle would have length 5. In K4 the two chords of a spanning 4-cycle would both have to lie inside it.",
+  "choices": [
+    "The five chords of K5 have conflict graph a 5-cycle, so at most two go inside a spanning cycle and at most two go outside. The three chords of K3,3 pairwise conflict, so they cannot all be placed.",
+    "Conflicting chords of a cycle in a plane graph do not both lie in the interior, and they do not both lie in the exterior.",
+    "K2,3 has no spanning cycle, because that cycle would have length 5. In K4 the two chords of a spanning 4-cycle would both have to lie inside it.",
+    "Euler's formula gives a second proof that K5 and K3,3 are nonplanar: 10 exceeds 3 times 5 minus 6, and 9 exceeds 2 times 6 minus 4."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Why K4 and K2,3 fail.",
+  "response_answer": "K2,3 has no spanning cycle, because that cycle would have length 5. In K4 the two chords of a spanning 4-cycle would both have to lie inside it.",
+  "self_grade": true
+}

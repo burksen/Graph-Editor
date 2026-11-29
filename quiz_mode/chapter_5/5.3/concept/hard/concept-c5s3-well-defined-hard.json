@@ -1,0 +1,31 @@
+{
+  "id": "concept-c5s3-well-defined-hard",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Proposition 22.4",
+  "term": "One polynomial",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "polynomial",
+    "infinitely many integers",
+    "well defined"
+  ],
+  "statement": "A polynomial is determined by its values at infinitely many integers, so the chromatic polynomial is well defined.",
+  "choices": [
+    "polynomial | infinitely many integers | chord",
+    "polynomial | infinitely many integers | well defined",
+    "loop | infinitely many integers | well defined",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "A polynomial is determined by its values at infinitely many integers, so the chromatic polynomial is well defined.",
+  "self_grade": true
+}

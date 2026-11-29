@@ -1,0 +1,30 @@
+{
+  "id": "concept-c2s1-erdos-extreme",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Remark 6.4",
+  "term": "Erdos-Sos conjecture",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Erdos-Sos conjecture: ____.",
+  "blanks": [
+    "The Erdos-Sos conjecture asserts that more than n(k - 1)/2 edges force every tree with k edges, and these notes leave that conjecture open."
+  ],
+  "statement": "The Erdos-Sos conjecture asserts that more than n(k - 1)/2 edges force every tree with k edges, and these notes leave that conjecture open.",
+  "choices": [
+    "For an n-vertex graph, any two of the properties connected, acyclic, and n - 1 edges imply the third.",
+    "The Erdos-Sos conjecture asserts that more than n(k - 1)/2 edges force every tree with k edges, and these notes leave that conjecture open.",
+    "Deleting a leaf from an n-vertex tree produces a tree with n - 1 vertices.",
+    "In an acyclic graph, the two endpoints of a maximal nontrivial path are leaves."
+  ],
+  "choice_index": 1,
+  "response_prompt": "Explain: Erdos-Sos conjecture.",
+  "response_answer": "The Erdos-Sos conjecture asserts that more than n(k - 1)/2 edges force every tree with k edges, and these notes leave that conjecture open.",
+  "self_grade": true,
+  "cited": "Erdős–Sós conjecture. Open in these notes. The notes also flag an unchecked attribution involving Ajtai, Komlós, and Szemerédi."
+}

@@ -1,0 +1,65 @@
+{
+  "id": "ident-c4s1-block-easy",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Example 17.28",
+  "term": "Block vertex",
+  "prompt": "Identify the vertices that lie in a block on at least three vertices.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 120,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 60,
+        "y": 110
+      },
+      {
+        "id": "d",
+        "x": 220,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "a-c",
+        "u": "c",
+        "v": "a"
+      },
+      {
+        "id": "c-d",
+        "u": "c",
+        "v": "d"
+      }
+    ]
+  },
+  "correct": [
+    "a",
+    "b",
+    "c"
+  ],
+  "count": 3,
+  "found_limit": 1,
+  "reason": "The triangle is the only block on three or more vertices. The leaf lies only in a bridge block."
+}

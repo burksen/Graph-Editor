@@ -1,0 +1,70 @@
+{
+  "id": "ident-union-copy-easy",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Definition 1.3.17",
+  "term": "Disjoint union",
+  "prompt": "Identify an edge of the copy that contains a.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 90,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 45,
+        "y": 80
+      },
+      {
+        "id": "d",
+        "x": 220,
+        "y": 0
+      },
+      {
+        "id": "e",
+        "x": 310,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "a-c",
+        "u": "c",
+        "v": "a"
+      },
+      {
+        "id": "d-e",
+        "u": "d",
+        "v": "e"
+      }
+    ]
+  },
+  "correct": [
+    "a-b",
+    "a-c",
+    "b-c"
+  ],
+  "count": 3,
+  "found_limit": 1,
+  "reason": "The component containing a is the triangle. The edge de belongs to the other copy."
+}

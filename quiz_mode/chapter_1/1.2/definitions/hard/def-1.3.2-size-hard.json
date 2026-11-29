@@ -1,0 +1,31 @@
+{
+  "id": "def-1.3.2-size-hard",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 1.3.2",
+  "term": "Size",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ of G, written ____, is the number of ____.",
+  "blanks": [
+    "size",
+    "e(G)",
+    "edges"
+  ],
+  "statement": "The size of a graph G, written e(G), is the number of edges of G.",
+  "choices": [
+    "size | n(G) | vertices",
+    "order | n(G) | vertices",
+    "size | e(G) | edges",
+    "degree | d(v) | loops"
+  ],
+  "choice_index": 2,
+  "response_prompt": "____ of G, written ____, is the number of ____.",
+  "response_answer": "The size of a graph G, written e(G), is the number of edges of G.",
+  "self_grade": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "def-c5s2-lobe-easy",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 21.13",
+  "term": "S-lobe",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "An S-lobe is the subgraph induced by S together with the vertices of one component of ____.",
+  "blanks": [
+    "G - S"
+  ],
+  "statement": "An S-lobe is the subgraph induced by S together with the vertices of one component of G - S.",
+  "choices": [
+    "digraph",
+    "chord",
+    "G - S",
+    "loop"
+  ],
+  "choice_index": 2,
+  "response_prompt": "An S-lobe is the subgraph induced by S together with the vertices of one component of ____.",
+  "response_answer": "An S-lobe is the subgraph induced by S together with the vertices of one component of G - S.",
+  "self_grade": true
+}

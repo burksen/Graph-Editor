@@ -1,0 +1,33 @@
+{
+  "id": "formula-c5s3-chordal-chi-compute-hard",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Theorem 22.26",
+  "term": "Chordal coloring",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "chordal graph",
+    "a triangle",
+    "chromatic number 3"
+  ],
+  "statement": "A chordal graph with a triangle and no larger clique therefore has chromatic number 3.",
+  "choices": [
+    "chordal graph | a triangle | chromatic number 3",
+    "digraph | matching | cover",
+    "chordal graph | a triangle | chord",
+    "loop | a triangle | chromatic number 3"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "A chordal graph with a triangle and no larger clique therefore has chromatic number 3.",
+  "self_grade": true,
+  "definition_id": "def-c5s3-chordal-chi-hard",
+  "compute": true
+}

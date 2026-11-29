@@ -1,0 +1,30 @@
+{
+  "id": "concept-c4s2-directed-ear-medium",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Proposition 18.14",
+  "term": "Directed ear",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Adding a ____ between two vertices, or a directed closed ear through one vertex, keeps the digraph ____.",
+  "blanks": [
+    "directed open ear",
+    "strong"
+  ],
+  "statement": "Adding a directed open ear between two vertices, or a directed closed ear through one vertex, keeps the digraph strong.",
+  "choices": [
+    "directed open ear | strong",
+    "loop | strong",
+    "directed open ear | chord",
+    "digraph | matching"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Adding a ____ between two vertices, or a directed closed ear through one vertex, keeps the digraph ____.",
+  "response_answer": "Adding a directed open ear between two vertices, or a directed closed ear through one vertex, keeps the digraph strong.",
+  "self_grade": true
+}

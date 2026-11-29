@@ -1,0 +1,31 @@
+{
+  "id": "formula-c4s3-net-compute-extreme",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Lemma 19.6",
+  "term": "Net flow",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "On the lecture flow of value 1, the net flow out of the source side of a minimum cut equals 1."
+  ],
+  "statement": "On the lecture flow of value 1, the net flow out of the source side of a minimum cut equals 1.",
+  "choices": [
+    "In the lecture flow of value 1, the sink has 1 unit entering and 0 units leaving.",
+    "On the lecture flow of value 1, the net flow out of the source side of a minimum cut equals 1.",
+    "Augmenting the lecture flow of value 1 along a path of tolerance 1 produces a flow of value 2.",
+    "The lecture flow of value 1 is at most the source/sink cut of capacity 2."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the result: Net flow.",
+  "response_answer": "On the lecture flow of value 1, the net flow out of the source side of a minimum cut equals 1.",
+  "self_grade": true,
+  "definition_id": "def-c4s3-net-extreme",
+  "compute": true
+}

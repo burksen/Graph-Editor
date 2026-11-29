@@ -1,0 +1,31 @@
+{
+  "id": "concept-c2s2-equal-hard",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Theorem 4.6",
+  "term": "Equal cofactors",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Row and column sums ____ make the cofactors ____.",
+  "blanks": [
+    "0",
+    "equal"
+  ],
+  "statement": "A matrix whose rows and columns all sum to 0 has equal cofactors, so every Laplacian cofactor equals the spanning-tree count.",
+  "choices": [
+    "digraph | matching",
+    "0 | equal",
+    "0 | chord",
+    "loop | equal"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Row and column sums ____ make the cofactors ____.",
+  "response_answer": "A matrix whose rows and columns all sum to 0 has equal cofactors, so every Laplacian cofactor equals the spanning-tree count.",
+  "self_grade": true,
+  "cited": "The Matrix Tree Theorem is proved in these notes. West lists the section as optional."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "def-c2s3-euler-extreme",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Theorem 3.4",
+  "term": "Eulerian tour",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Eulerian tour: ____.",
+  "blanks": [
+    "If there is no odd vertex, the graph is Eulerian and a shortest postman tour has length w(G)."
+  ],
+  "statement": "If there is no odd vertex, the graph is Eulerian and a shortest postman tour has length w(G).",
+  "choices": [
+    "From the shortest-path section on, every weight is nonnegative. The distance is the least length of a path, or infinite if none exists, and the distance from a vertex to itself is 0.",
+    "A minimum spanning tree of a connected weighted graph is a spanning tree whose total weight is least.",
+    "If there is no odd vertex, the graph is Eulerian and a shortest postman tour has length w(G).",
+    "Kruskal's algorithm sorts edges into nondecreasing order of weight and accepts the next edge exactly when its endpoints lie in different components."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Eulerian tour.",
+  "response_answer": "If there is no odd vertex, the graph is Eulerian and a shortest postman tour has length w(G).",
+  "self_grade": true,
+  "formula_id": "formula-c2s3-euler-extreme",
+  "cited": "Even degrees yield an Eulerian circuit only when the graph is connected."
+}

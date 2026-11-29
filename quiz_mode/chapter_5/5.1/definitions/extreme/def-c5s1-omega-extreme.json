@@ -1,0 +1,29 @@
+{
+  "id": "def-c5s1-omega-extreme",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 20.5",
+  "term": "Clique number",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The clique number omega(G) is the maximum size of a set of pairwise adjacent vertices."
+  ],
+  "statement": "The clique number omega(G) is the maximum size of a set of pairwise adjacent vertices.",
+  "choices": [
+    "A k-coloring is a map from the vertices to a set of k colors, and the vertices of one color form a color class.",
+    "A graph is k-colorable when it has a proper k-coloring, and the chromatic number chi(G) is the least such k.",
+    "The clique number omega(G) is the maximum size of a set of pairwise adjacent vertices.",
+    "A coloring is proper when adjacent vertices receive different colors."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Clique number.",
+  "response_answer": "The clique number omega(G) is the maximum size of a set of pairwise adjacent vertices.",
+  "self_grade": true
+}

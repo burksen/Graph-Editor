@@ -1,0 +1,29 @@
+{
+  "id": "concept-c6s1-pitfall-bond-easy",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Pitfall 23.10",
+  "term": "The acyclic case",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The cycle-bond proof counts faces of the spanning subgraph by Euler's formula. West left the acyclic case as ____; the notes replace that appeal by the same count.",
+  "blanks": [
+    "an exercise"
+  ],
+  "statement": "The cycle-bond proof counts faces of the spanning subgraph by Euler's formula. West left the acyclic case as an exercise; the notes replace that appeal by the same count.",
+  "choices": [
+    "digraph",
+    "loop",
+    "an exercise",
+    "chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "The cycle-bond proof counts faces of the spanning subgraph by Euler's formula. West left the acyclic case as ____; the notes replace that appeal by the same count.",
+  "response_answer": "The cycle-bond proof counts faces of the spanning subgraph by Euler's formula. West left the acyclic case as an exercise; the notes replace that appeal by the same count.",
+  "self_grade": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "def-c6s1-crossing-extreme",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 23.1",
+  "term": "Crossing",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A crossing is a point common to two edges that is not a common endpoint."
+  ],
+  "statement": "A crossing is a point common to two edges that is not a common endpoint.",
+  "choices": [
+    "A crossing is a point common to two edges that is not a common endpoint.",
+    "A curve is the image of a continuous map from the unit interval into the plane. A polygonal curve is made of finitely many line segments.",
+    "A drawing assigns distinct points to the vertices and a polygonal curve to each edge.",
+    "A graph is planar when it has a drawing without crossings, and that drawing is a planar embedding."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Crossing.",
+  "response_answer": "A crossing is a point common to two edges that is not a common endpoint.",
+  "self_grade": true
+}

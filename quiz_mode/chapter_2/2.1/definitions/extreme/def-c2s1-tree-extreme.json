@@ -1,0 +1,29 @@
+{
+  "id": "def-c2s1-tree-extreme",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 1.1",
+  "term": "Tree",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Tree: ____.",
+  "blanks": [
+    "A tree is a connected acyclic graph."
+  ],
+  "statement": "A tree is a connected acyclic graph.",
+  "choices": [
+    "A tree is a connected acyclic graph.",
+    "A leaf is a vertex of degree 1.",
+    "A forest is an acyclic graph.",
+    "A graph with no cycle is acyclic."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Tree.",
+  "response_answer": "A tree is a connected acyclic graph.",
+  "self_grade": true
+}

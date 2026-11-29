@@ -1,0 +1,29 @@
+{
+  "id": "concept-c2s1-deleteleaf-extreme",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Lemma 2.1",
+  "term": "Leaf deletion",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Leaf deletion: ____.",
+  "blanks": [
+    "Deleting a leaf from an n-vertex tree produces a tree with n - 1 vertices."
+  ],
+  "statement": "Deleting a leaf from an n-vertex tree produces a tree with n - 1 vertices.",
+  "choices": [
+    "Unique paths between every pair characterize trees only among loopless graphs, because a loop is not a path.",
+    "Deleting a leaf from an n-vertex tree produces a tree with n - 1 vertices.",
+    "In an acyclic graph, the two endpoints of a maximal nontrivial path are leaves.",
+    "For an n-vertex graph, any two of the properties connected, acyclic, and n - 1 edges imply the third."
+  ],
+  "choice_index": 1,
+  "response_prompt": "Explain: Leaf deletion.",
+  "response_answer": "Deleting a leaf from an n-vertex tree produces a tree with n - 1 vertices.",
+  "self_grade": true
+}

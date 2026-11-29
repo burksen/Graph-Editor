@@ -1,0 +1,30 @@
+{
+  "id": "concept-c7s1-euler-medium",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Definition 26.1",
+  "term": "An Eulerian circuit in the line graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "An ____ of G gives a ____ of L(G), by reading the edges in the order of the circuit.",
+  "blanks": [
+    "Eulerian circuit",
+    "spanning cycle"
+  ],
+  "statement": "An Eulerian circuit of G gives a spanning cycle of L(G), by reading the edges in the order of the circuit.",
+  "choices": [
+    "digraph | matching",
+    "Eulerian circuit | spanning cycle",
+    "loop | spanning cycle",
+    "Eulerian circuit | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "An ____ of G gives a ____ of L(G), by reading the edges in the order of the circuit.",
+  "response_answer": "An Eulerian circuit of G gives a spanning cycle of L(G), by reading the edges in the order of the circuit.",
+  "self_grade": true
+}

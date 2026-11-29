@@ -1,0 +1,77 @@
+{
+  "id": "ident-c5s2-cut-easy",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Theorem 21.12",
+  "term": "Incident cut",
+  "prompt": "Identify the edges of the minimum edge cut that isolates the marked vertex.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "c0",
+        "x": 0,
+        "y": -130
+      },
+      {
+        "id": "c1",
+        "x": 124,
+        "y": -40
+      },
+      {
+        "id": "c2",
+        "x": 76,
+        "y": 105
+      },
+      {
+        "id": "c3",
+        "x": -76,
+        "y": 105
+      },
+      {
+        "id": "c4",
+        "x": -124,
+        "y": -40
+      }
+    ],
+    "edges": [
+      {
+        "id": "c0-c1",
+        "u": "c0",
+        "v": "c1"
+      },
+      {
+        "id": "c1-c2",
+        "u": "c1",
+        "v": "c2"
+      },
+      {
+        "id": "c2-c3",
+        "u": "c2",
+        "v": "c3"
+      },
+      {
+        "id": "c3-c4",
+        "u": "c3",
+        "v": "c4"
+      },
+      {
+        "id": "c0-c4",
+        "u": "c4",
+        "v": "c0"
+      }
+    ]
+  },
+  "correct": [
+    "c0-c1",
+    "c0-c4"
+  ],
+  "count": 2,
+  "found_limit": 1,
+  "reason": "An odd cycle is 3-critical and 2-edge-connected. The two edges at the marked vertex form a minimum edge cut.",
+  "marked": [
+    "c0"
+  ]
+}

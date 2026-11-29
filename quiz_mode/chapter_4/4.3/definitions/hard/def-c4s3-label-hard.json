@@ -1,0 +1,31 @@
+{
+  "id": "def-c4s3-label-hard",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Algorithm 19.1",
+  "term": "Labeling sets",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Grow the ____, then the ____, from the ____.",
+  "blanks": [
+    "reached set",
+    "searched set",
+    "source alone"
+  ],
+  "statement": "Ford-Fulkerson labeling grows a reached set that starts as the source alone, and it moves a reached vertex into the searched set after scanning the edges at that vertex.",
+  "choices": [
+    "digraph | matching | cover",
+    "loop | searched set | source alone",
+    "reached set | searched set | chord",
+    "reached set | searched set | source alone"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Grow the ____, then the ____, from the ____.",
+  "response_answer": "Ford-Fulkerson labeling grows a reached set that starts as the source alone, and it moves a reached vertex into the searched set after scanning the edges at that vertex.",
+  "self_grade": true
+}

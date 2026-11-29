@@ -1,0 +1,32 @@
+{
+  "id": "formula-c7s2-dirac-compute-medium",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Theorem 27.6",
+  "term": "Dirac's theorem",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "K3 has ____, and 2 is at least ____.",
+  "blanks": [
+    "minimum degree 2",
+    "3 over 2"
+  ],
+  "statement": "K3 has minimum degree 2, and 2 is at least 3 over 2.",
+  "choices": [
+    "loop | 3 over 2",
+    "digraph | matching",
+    "minimum degree 2 | chord",
+    "minimum degree 2 | 3 over 2"
+  ],
+  "choice_index": 3,
+  "response_prompt": "K3 has ____, and 2 is at least ____.",
+  "response_answer": "K3 has minimum degree 2, and 2 is at least 3 over 2.",
+  "self_grade": true,
+  "definition_id": "def-c7s2-dirac-medium",
+  "compute": true
+}

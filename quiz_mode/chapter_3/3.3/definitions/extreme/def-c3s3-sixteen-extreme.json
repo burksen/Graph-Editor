@@ -1,0 +1,31 @@
+{
+  "id": "def-c3s3-sixteen-extreme",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Remark 16.12",
+  "term": "Sixteen vertices",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Sixteen vertices: ____.",
+  "blanks": [
+    "Joining a central vertex to three copies of K4 minus an edge, each copy through a new vertex adjacent to both ends of the missing edge, gives a 3-regular graph on 16 vertices with no 1-factor."
+  ],
+  "statement": "Joining a central vertex to three copies of K4 minus an edge, each copy through a new vertex adjacent to both ends of the missing edge, gives a 3-regular graph on 16 vertices with no 1-factor.",
+  "choices": [
+    "An odd component is a component of odd order, and o(H) is the number of odd components of H.",
+    "Joining a central vertex to three copies of K4 minus an edge, each copy through a new vertex adjacent to both ends of the missing edge, gives a 3-regular graph on 16 vertices with no 1-factor.",
+    "A 1-factor is a spanning 1-regular subgraph, and a perfect matching is its set of edges. A loop contributes 2 to the degree, so a 1-factor contains no loop.",
+    "A factor of a graph is a spanning subgraph. A k-factor is a spanning k-regular subgraph."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Sixteen vertices.",
+  "response_answer": "Joining a central vertex to three copies of K4 minus an edge, each copy through a new vertex adjacent to both ends of the missing edge, gives a 3-regular graph on 16 vertices with no 1-factor.",
+  "self_grade": true,
+  "formula_id": "formula-c3s3-sixteen-extreme",
+  "cited": "The notes give this 16-vertex graph to show that the no-cut-edge hypothesis cannot simply be dropped."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "formula-c7s2-sequence-compute-extreme",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Example 27.13",
+  "term": "The extreme sequence",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "For n = 5 and i = 1, deleting the one universal vertex leaves 2 components."
+  ],
+  "statement": "For n = 5 and i = 1, deleting the one universal vertex leaves 2 components.",
+  "choices": [
+    "Deleting the two vertices a and b of that bipartite example leaves three components.",
+    "A bipartite graph with parts of sizes 2 and 3 has no spanning cycle.",
+    "For n = 5 and i = 1, deleting the one universal vertex leaves 2 components.",
+    "Deleting one vertex of a cycle leaves a path, which is one component."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: The extreme sequence.",
+  "response_answer": "For n = 5 and i = 1, deleting the one universal vertex leaves 2 components.",
+  "self_grade": true,
+  "definition_id": "def-c7s2-sequence-extreme",
+  "compute": true
+}

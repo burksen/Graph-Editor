@@ -1,0 +1,33 @@
+{
+  "id": "formula-c3s3-twofactor-compute-medium",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Theorem 16.13",
+  "term": "Two-factor",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "K5 is ____, so it has a ____.",
+  "blanks": [
+    "4-regular",
+    "2-factor"
+  ],
+  "statement": "K5 is 4-regular, so it has a 2-factor.",
+  "choices": [
+    "loop | 2-factor",
+    "4-regular | chord",
+    "digraph | matching",
+    "4-regular | 2-factor"
+  ],
+  "choice_index": 3,
+  "response_prompt": "K5 is ____, so it has a ____.",
+  "response_answer": "K5 is 4-regular, so it has a 2-factor.",
+  "self_grade": true,
+  "definition_id": "def-c3s3-twofactor-medium",
+  "cited": "Degree 0 is even, but the theorem requires a positive even degree. West's unrestricted statement is corrected in the notes.",
+  "compute": true
+}

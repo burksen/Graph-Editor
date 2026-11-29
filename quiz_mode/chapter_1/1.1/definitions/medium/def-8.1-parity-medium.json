@@ -1,0 +1,30 @@
+{
+  "id": "def-8.1-parity-medium",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 8.1",
+  "term": "Odd or even vertex",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A vertex is ____ or ____ according to the parity of its degree.",
+  "blanks": [
+    "odd",
+    "even"
+  ],
+  "statement": "A vertex is odd or even according to the parity of its degree.",
+  "choices": [
+    "trivial | nontrivial",
+    "odd | even",
+    "initial | internal",
+    "maximal | maximum"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A vertex is ____ or ____ according to the parity of its degree.",
+  "response_answer": "A vertex is odd or even according to the parity of its degree.",
+  "self_grade": true
+}

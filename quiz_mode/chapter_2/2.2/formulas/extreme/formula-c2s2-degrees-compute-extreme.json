@@ -1,0 +1,31 @@
+{
+  "id": "formula-c2s2-degrees-compute-extreme",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Corollary 2.4",
+  "term": "Degree count",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The degrees 3, 1, 1, 1 are realized by exactly 1 tree on vertices 1 through 4."
+  ],
+  "statement": "The degrees 3, 1, 1, 1 are realized by exactly 1 tree on vertices 1 through 4.",
+  "choices": [
+    "A vertex of degree 4 appears 3 times in the Prufer code.",
+    "The Prufer code of a tree on 6 vertices has length 4.",
+    "The degrees 3, 1, 1, 1 are realized by exactly 1 tree on vertices 1 through 4.",
+    "There are exactly 16 trees on a fixed set of 4 vertices."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Degree count.",
+  "response_answer": "The degrees 3, 1, 1, 1 are realized by exactly 1 tree on vertices 1 through 4.",
+  "self_grade": true,
+  "definition_id": "def-c2s2-degrees-extreme",
+  "compute": true
+}

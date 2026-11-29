@@ -1,0 +1,29 @@
+{
+  "id": "concept-k4-trails-extreme",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Example 11.2",
+  "term": "K_4 trails",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "K_4 trails: ____.",
+  "blanks": [
+    "K_4 has four odd vertices, so it decomposes into two trails and not one. One decomposition is the trail 1,2,3,4,1,3 together with the edge 24."
+  ],
+  "statement": "K_4 has four odd vertices, so it decomposes into two trails and not one. One decomposition is the trail 1,2,3,4,1,3 together with the edge 24.",
+  "choices": [
+    "With k airlines, service between every pair of cities, and no odd airline cycle, each airline graph is bipartite and the union is K_n. The largest possible number of cities is 2^k.",
+    "Both directions of Theorem 7.4 are proved by induction on k. A bipartition X,Y of the last bipartite graph makes each of X and Y induce a union of k-1 bipartite graphs, so each has at most 2^(k-1) vertices. In the other direction the edges inside two such sets are covered by k-1 bipartite graphs, and the edges between the sets form one biclique.",
+    "Minimum degree at least 2 forces a cycle in a finite graph: an endpoint of a maximal path has another neighbor on the path, and that edge closes a cycle. The infinite path has degree 2 at every vertex, no cycle, and no maximal path, so finiteness is required.",
+    "K_4 has four odd vertices, so it decomposes into two trails and not one. One decomposition is the trail 1,2,3,4,1,3 together with the edge 24."
+  ],
+  "choice_index": 3,
+  "response_prompt": "Explain: K_4 trails.",
+  "response_answer": "K_4 has four odd vertices, so it decomposes into two trails and not one. One decomposition is the trail 1,2,3,4,1,3 together with the edge 24.",
+  "self_grade": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "def-c5s1-interval-chi-extreme",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Proposition 20.15",
+  "term": "Interval chromatic number",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "An interval graph has chromatic number equal to its clique number, and greedy coloring by left endpoints is optimal."
+  ],
+  "statement": "An interval graph has chromatic number equal to its clique number, and greedy coloring by left endpoints is optimal.",
+  "choices": [
+    "A coloring is proper when adjacent vertices receive different colors.",
+    "A graph is k-colorable when it has a proper k-coloring, and the chromatic number chi(G) is the least such k.",
+    "An interval graph has chromatic number equal to its clique number, and greedy coloring by left endpoints is optimal.",
+    "A k-coloring is a map from the vertices to a set of k colors, and the vertices of one color form a color class."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Interval chromatic number.",
+  "response_answer": "An interval graph has chromatic number equal to its clique number, and greedy coloring by left endpoints is optimal.",
+  "self_grade": true,
+  "formula_id": "formula-c5s1-interval-chi-extreme"
+}

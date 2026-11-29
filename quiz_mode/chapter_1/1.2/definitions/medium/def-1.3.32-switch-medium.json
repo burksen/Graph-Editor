@@ -1,0 +1,30 @@
+{
+  "id": "def-1.3.32-switch-medium",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 1.3.32",
+  "term": "2-switch",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A 2-switch in a simple graph replaces the edges ____ and ____ by the edges yz and wx.",
+  "blanks": [
+    "xy",
+    "zw"
+  ],
+  "statement": "A 2-switch in a simple graph replaces the edges xy and zw by the edges yz and wx, and it is available only when yz and wx are absent. The result stays simple.",
+  "choices": [
+    "yz | wx",
+    "xw | zy",
+    "xy | yz",
+    "xy | zw"
+  ],
+  "choice_index": 3,
+  "response_prompt": "A 2-switch in a simple graph replaces the edges ____ and ____ by the edges yz and wx.",
+  "response_answer": "A 2-switch in a simple graph replaces the edges xy and zw by the edges yz and wx, and it is available only when yz and wx are absent. The result stays simple.",
+  "self_grade": true
+}

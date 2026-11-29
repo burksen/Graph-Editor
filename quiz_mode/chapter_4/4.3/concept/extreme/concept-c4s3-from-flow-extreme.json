@@ -1,0 +1,29 @@
+{
+  "id": "concept-c4s3-from-flow-extreme",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Proposition 19.15",
+  "term": "Menger from flows",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Menger from flows: ____.",
+  "blanks": [
+    "Giving every edge capacity 1 makes an integral maximum flow a packing of edge-disjoint directed paths and a minimum cut a minimum edge cut, so the two Menger edge numbers agree for a digraph."
+  ],
+  "statement": "Giving every edge capacity 1 makes an integral maximum flow a packing of edge-disjoint directed paths and a minimum cut a minimum edge cut, so the two Menger edge numbers agree for a digraph.",
+  "choices": [
+    "An augmenting path may traverse an edge backward, and the update then decreases the flow on that edge.",
+    "A feasible flow can be maximal without being a maximum flow: the lecture flow of value 1 has that property, and another feasible flow has value 2.",
+    "The value equals the net flow out of the source side, and that quantity is at most the total capacity of the edges that enter the sink side.",
+    "Giving every edge capacity 1 makes an integral maximum flow a packing of edge-disjoint directed paths and a minimum cut a minimum edge cut, so the two Menger edge numbers agree for a digraph."
+  ],
+  "choice_index": 3,
+  "response_prompt": "Explain: Menger from flows.",
+  "response_answer": "Giving every edge capacity 1 makes an integral maximum flow a packing of edge-disjoint directed paths and a minimum cut a minimum edge cut, so the two Menger edge numbers agree for a digraph.",
+  "self_grade": true
+}

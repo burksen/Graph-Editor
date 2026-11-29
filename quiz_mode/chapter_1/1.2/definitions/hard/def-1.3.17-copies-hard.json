@@ -1,0 +1,31 @@
+{
+  "id": "def-1.3.17-copies-hard",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 1.3.17",
+  "term": "mG",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ consists of m pairwise ____ ____ of G.",
+  "blanks": [
+    "mG",
+    "disjoint",
+    "copies"
+  ],
+  "statement": "The graph mG consists of m pairwise disjoint copies of G.",
+  "choices": [
+    "Q_k | equal | tuples",
+    "mG | disjoint | copies",
+    "mG | adjacent | neighbors",
+    "G+H | shared | edges"
+  ],
+  "choice_index": 1,
+  "response_prompt": "____ consists of m pairwise ____ ____ of G.",
+  "response_answer": "The graph mG consists of m pairwise disjoint copies of G.",
+  "self_grade": true
+}

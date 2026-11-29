@@ -1,0 +1,31 @@
+{
+  "id": "concept-k4-trails-hard",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Example 11.2",
+  "term": "K_4 trails",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Four odd vertices give ____ trails: 1,2,3,4,1,3 and edge ____, rather than ____ trail.",
+  "blanks": [
+    "two",
+    "24",
+    "one"
+  ],
+  "statement": "K_4 has four odd vertices, so it decomposes into two trails and not one. One decomposition is the trail 1,2,3,4,1,3 together with the edge 24.",
+  "choices": [
+    "four | 13 | two",
+    "two | 12 | four",
+    "two | 24 | one",
+    "one | 24 | two"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Four odd vertices give ____ trails: 1,2,3,4,1,3 and edge ____, rather than ____ trail.",
+  "response_answer": "K_4 has four odd vertices, so it decomposes into two trails and not one. One decomposition is the trail 1,2,3,4,1,3 together with the edge 24.",
+  "self_grade": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "formula-c6s1-maximal-compute-medium",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Proposition 23.20",
+  "term": "Triangulations",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "K4 has 4 vertices, 6 edges and ____, and 2 times 4 minus 4 ____.",
+  "blanks": [
+    "4 faces",
+    "is 4"
+  ],
+  "statement": "K4 has 4 vertices, 6 edges and 4 faces, and 2 times 4 minus 4 is 4.",
+  "choices": [
+    "digraph | matching",
+    "loop | is 4",
+    "4 faces | is 4",
+    "4 faces | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "K4 has 4 vertices, 6 edges and ____, and 2 times 4 minus 4 ____.",
+  "response_answer": "K4 has 4 vertices, 6 edges and 4 faces, and 2 times 4 minus 4 is 4.",
+  "self_grade": true,
+  "definition_id": "def-c6s1-maximal-medium",
+  "compute": true
+}

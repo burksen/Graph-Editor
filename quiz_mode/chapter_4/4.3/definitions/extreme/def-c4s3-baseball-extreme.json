@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s3-baseball-extreme",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Theorem 19.19",
+  "term": "Elimination inequality",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Elimination inequality: ____.",
+  "blanks": [
+    "Team X is in contention exactly when every nonempty set of the other teams has the sum of W minus wi at least the sum of the remaining games inside that set."
+  ],
+  "statement": "Team X is in contention exactly when every nonempty set of the other teams has the sum of W minus wi at least the sum of the remaining games inside that set.",
+  "choices": [
+    "A flow assigns a real number to each edge of the network.",
+    "A network is a loopless digraph with a nonnegative capacity on each edge, a source s, and a sink t distinct from s.",
+    "For a vertex v, f+(v) is the total flow on edges leaving v and f-(v) is the total flow on edges entering v.",
+    "Team X is in contention exactly when every nonempty set of the other teams has the sum of W minus wi at least the sum of the remaining games inside that set."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: Elimination inequality.",
+  "response_answer": "Team X is in contention exactly when every nonempty set of the other teams has the sum of W minus wi at least the sum of the remaining games inside that set.",
+  "self_grade": true,
+  "formula_id": "formula-c4s3-baseball-extreme"
+}

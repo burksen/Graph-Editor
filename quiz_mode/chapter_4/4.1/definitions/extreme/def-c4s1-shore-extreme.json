@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s1-shore-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Corollary 17.23",
+  "term": "Shore size",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Shore size: ____.",
+  "blanks": [
+    "If a simple graph has a nonempty proper vertex set with fewer than delta edges leaving it, then that set has more than delta vertices."
+  ],
+  "statement": "If a simple graph has a nonempty proper vertex set with fewer than delta edges leaving it, then that set has more than delta vertices.",
+  "choices": [
+    "A separating set, or vertex cut, is a set of vertices whose deletion leaves more than one component.",
+    "If a simple graph has a nonempty proper vertex set with fewer than delta edges leaving it, then that set has more than delta vertices.",
+    "For a set S of vertices, G - S is the subgraph induced by the vertices that remain, and a cut-vertex is a vertex whose deletion increases the number of components.",
+    "The connectivity kappa(G) is the minimum size of a vertex set S such that G - S is disconnected or has only one vertex, and G is k-connected when that number is at least k."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Shore size.",
+  "response_answer": "If a simple graph has a nonempty proper vertex set with fewer than delta edges leaving it, then that set has more than delta vertices.",
+  "self_grade": true,
+  "formula_id": "formula-c4s1-shore-extreme"
+}

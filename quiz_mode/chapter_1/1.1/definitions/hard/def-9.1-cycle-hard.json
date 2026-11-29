@@ -1,0 +1,32 @@
+{
+  "id": "def-9.1-cycle-hard",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Proposition 9.1",
+  "term": "Cycle length bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "k at least ____, ____ graph, min degree at least k: cycle length at least ____.",
+  "blanks": [
+    "2",
+    "simple",
+    "k+1"
+  ],
+  "statement": "If k is at least 2, a simple graph with minimum degree at least k has a cycle of length at least k+1.",
+  "choices": [
+    "1 | even | k",
+    "2 | simple | k",
+    "2 | simple | k+1",
+    "0 | bipartite | 2k"
+  ],
+  "choice_index": 2,
+  "response_prompt": "k at least ____, ____ graph, min degree at least k: cycle length at least ____.",
+  "response_answer": "If k is at least 2, a simple graph with minimum degree at least k has a cycle of length at least k+1.",
+  "self_grade": true,
+  "formula_id": "formula-9.1-cycle-hard"
+}

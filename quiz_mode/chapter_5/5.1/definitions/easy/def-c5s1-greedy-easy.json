@@ -1,0 +1,29 @@
+{
+  "id": "def-c5s1-greedy-easy",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Algorithm 20.2",
+  "term": "Greedy coloring",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Greedy coloring along an ordering gives each vertex the least positive integer that is not a color of an ____.",
+  "blanks": [
+    "earlier neighbor"
+  ],
+  "statement": "Greedy coloring along an ordering gives each vertex the least positive integer that is not a color of an earlier neighbor.",
+  "choices": [
+    "chord",
+    "loop",
+    "earlier neighbor",
+    "digraph"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Greedy coloring along an ordering gives each vertex the least positive integer that is not a color of an ____.",
+  "response_answer": "Greedy coloring along an ordering gives each vertex the least positive integer that is not a color of an earlier neighbor.",
+  "self_grade": true
+}

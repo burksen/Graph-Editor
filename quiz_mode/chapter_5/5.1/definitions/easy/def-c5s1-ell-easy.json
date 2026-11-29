@@ -1,0 +1,29 @@
+{
+  "id": "def-c5s1-ell-easy",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Theorem 20.19",
+  "term": "Longest path length",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "For a digraph D, ell(D) is the number of edges in a ____.",
+  "blanks": [
+    "longest directed path"
+  ],
+  "statement": "For a digraph D, ell(D) is the number of edges in a longest directed path.",
+  "choices": [
+    "loop",
+    "chord",
+    "longest directed path",
+    "digraph"
+  ],
+  "choice_index": 2,
+  "response_prompt": "For a digraph D, ell(D) is the number of edges in a ____.",
+  "response_answer": "For a digraph D, ell(D) is the number of edges in a longest directed path.",
+  "self_grade": true
+}

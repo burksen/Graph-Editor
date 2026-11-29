@@ -1,0 +1,31 @@
+{
+  "id": "concept-even-cycle-decomposition-hard",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Proposition 8.7",
+  "term": "Even cycle decomposition",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Induct on ____. Lemma ____ yields a cycle. The remainder stays ____.",
+  "blanks": [
+    "edges",
+    "8.3",
+    "even"
+  ],
+  "statement": "Every even graph decomposes into cycles by induction on the number of edges. A nontrivial piece has minimum degree at least 2, so Lemma 8.3 gives a cycle, and deleting its edges leaves a smaller even graph.",
+  "choices": [
+    "components | 10.1 | connected",
+    "vertices | 8.5 | odd",
+    "edges | 6.1 | bipartite",
+    "edges | 8.3 | even"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Induct on ____. Lemma ____ yields a cycle. The remainder stays ____.",
+  "response_answer": "Every even graph decomposes into cycles by induction on the number of edges. A nontrivial piece has minimum degree at least 2, so Lemma 8.3 gives a cycle, and deleting its edges leaves a smaller even graph.",
+  "self_grade": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "concept-c5s3-characterize-hard",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Theorem 22.21",
+  "term": "Elimination characterizes chordal graphs",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "simple graph",
+    "simplicial elimination ordering",
+    "chordal"
+  ],
+  "statement": "A simple graph has a simplicial elimination ordering exactly when it is chordal, and the recognition algorithm deletes any simplicial vertex at each step.",
+  "choices": [
+    "loop | simplicial elimination ordering | chordal",
+    "digraph | matching | cover",
+    "simple graph | simplicial elimination ordering | chord",
+    "simple graph | simplicial elimination ordering | chordal"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "A simple graph has a simplicial elimination ordering exactly when it is chordal, and the recognition algorithm deletes any simplicial vertex at each step.",
+  "self_grade": true
+}

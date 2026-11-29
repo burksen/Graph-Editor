@@ -1,0 +1,32 @@
+{
+  "id": "formula-c5s2-dirac-edge-compute-medium",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Theorem 21.12",
+  "term": "Dirac edge-connectivity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "K4 is ____ and ____.",
+  "blanks": [
+    "4-critical",
+    "3-edge-connected"
+  ],
+  "statement": "K4 is 4-critical and 3-edge-connected.",
+  "choices": [
+    "loop | 3-edge-connected",
+    "4-critical | chord",
+    "4-critical | 3-edge-connected",
+    "digraph | matching"
+  ],
+  "choice_index": 2,
+  "response_prompt": "K4 is ____ and ____.",
+  "response_answer": "K4 is 4-critical and 3-edge-connected.",
+  "self_grade": true,
+  "definition_id": "def-c5s2-dirac-edge-medium",
+  "compute": true
+}

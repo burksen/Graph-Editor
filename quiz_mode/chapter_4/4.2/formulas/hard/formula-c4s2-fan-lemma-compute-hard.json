@@ -1,0 +1,33 @@
+{
+  "id": "formula-c4s2-fan-lemma-compute-hard",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Theorem 18.28",
+  "term": "Fan Lemma",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The ____ is ____ on 5 vertices and therefore has fans of ____.",
+  "blanks": [
+    "5-cycle",
+    "2-connected",
+    "size 2"
+  ],
+  "statement": "The 5-cycle is 2-connected and has 5 vertices, so every vertex has a fan of size 2 into every set of 2 other vertices.",
+  "choices": [
+    "digraph | matching | cover",
+    "5-cycle | 2-connected | size 2",
+    "5-cycle | 2-connected | chord",
+    "loop | 2-connected | size 2"
+  ],
+  "choice_index": 1,
+  "response_prompt": "The ____ is ____ on 5 vertices and therefore has fans of ____.",
+  "response_answer": "The 5-cycle is 2-connected and has 5 vertices, so every vertex has a fan of size 2 into every set of 2 other vertices.",
+  "self_grade": true,
+  "definition_id": "def-c4s2-fan-lemma-hard",
+  "compute": true
+}

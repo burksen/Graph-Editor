@@ -1,0 +1,29 @@
+{
+  "id": "concept-c7s1-two-factor-extreme",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Example 26.9",
+  "term": "Even cycles from a 3-edge-coloring",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A proper 3-edge-coloring of the Petersen graph would leave, after one color is deleted, a 2-factor of even cycles. Every 2-factor is two 5-cycles, so no such coloring exists."
+  ],
+  "statement": "A proper 3-edge-coloring of the Petersen graph would leave, after one color is deleted, a 2-factor of even cycles. Every 2-factor is two 5-cycles, so no such coloring exists.",
+  "choices": [
+    "An Eulerian circuit of G gives a spanning cycle of L(G), by reading the edges in the order of the circuit.",
+    "With multiple edges, Delta plus 1 colors need not suffice: the fat triangle F_k needs 3k colors and its maximum degree is 2k.",
+    "A loop has no proper edge coloring, because it meets itself at its vertex. Parallel edges are adjacent in the line graph.",
+    "A proper 3-edge-coloring of the Petersen graph would leave, after one color is deleted, a 2-factor of even cycles. Every 2-factor is two 5-cycles, so no such coloring exists."
+  ],
+  "choice_index": 3,
+  "response_prompt": "Explain: Even cycles from a 3-edge-coloring.",
+  "response_answer": "A proper 3-edge-coloring of the Petersen graph would leave, after one color is deleted, a 2-factor of even cycles. Every 2-factor is two 5-cycles, so no such coloring exists.",
+  "self_grade": true
+}

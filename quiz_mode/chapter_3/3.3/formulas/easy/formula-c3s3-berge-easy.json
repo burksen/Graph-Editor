@@ -1,0 +1,30 @@
+{
+  "id": "formula-c3s3-berge-easy",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Corollary 16.9",
+  "term": "Berge-Tutte",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Twice the matching number equals n(G) minus the ____ of o(G - S) minus the size of S.",
+  "blanks": [
+    "maximum"
+  ],
+  "statement": "Twice the matching number equals n(G) minus the maximum of o(G - S) minus the size of S.",
+  "choices": [
+    "maximum",
+    "digraph",
+    "loop",
+    "chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Twice the matching number equals n(G) minus the ____ of o(G - S) minus the size of S.",
+  "response_answer": "Twice the matching number equals n(G) minus the maximum of o(G - S) minus the size of S.",
+  "self_grade": true,
+  "definition_id": "def-c3s3-berge-easy"
+}

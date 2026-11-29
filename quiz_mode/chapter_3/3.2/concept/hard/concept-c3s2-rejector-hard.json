@@ -1,0 +1,30 @@
+{
+  "id": "concept-c3s2-rejector-hard",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Theorem 15.19",
+  "term": "Rejection blocks",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If he ____ her, then she ____ him earlier.",
+  "blanks": [
+    "prefers",
+    "rejected"
+  ],
+  "statement": "If a man prefers a woman to his final partner, she rejected him for someone she ranks higher, so the pair is not unstable.",
+  "choices": [
+    "digraph | matching",
+    "prefers | rejected",
+    "prefers | chord",
+    "loop | rejected"
+  ],
+  "choice_index": 1,
+  "response_prompt": "If he ____ her, then she ____ him earlier.",
+  "response_answer": "If a man prefers a woman to his final partner, she rejected him for someone she ranks higher, so the pair is not unstable.",
+  "self_grade": true
+}

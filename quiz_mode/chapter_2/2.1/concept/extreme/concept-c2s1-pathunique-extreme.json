@@ -1,0 +1,29 @@
+{
+  "id": "concept-c2s1-pathunique-extreme",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 10.3",
+  "term": "Unique path",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Unique path: ____.",
+  "blanks": [
+    "The path is the only tree on n vertices that maximizes the Wiener index."
+  ],
+  "statement": "The path is the only tree on n vertices that maximizes the Wiener index.",
+  "choices": [
+    "In an acyclic graph, the two endpoints of a maximal nontrivial path are leaves.",
+    "For an n-vertex graph, any two of the properties connected, acyclic, and n - 1 edges imply the third.",
+    "Deleting a leaf from an n-vertex tree produces a tree with n - 1 vertices.",
+    "The path is the only tree on n vertices that maximizes the Wiener index."
+  ],
+  "choice_index": 3,
+  "response_prompt": "Explain: Unique path.",
+  "response_answer": "The path is the only tree on n vertices that maximizes the Wiener index.",
+  "self_grade": true
+}

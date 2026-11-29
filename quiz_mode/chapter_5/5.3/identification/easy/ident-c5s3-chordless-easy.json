@@ -1,0 +1,76 @@
+{
+  "id": "ident-c5s3-chordless-easy",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Definition 22.17",
+  "term": "Chordless cycle",
+  "prompt": "Identify the vertices of the unique chordless cycle of length at least 4.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "c0",
+        "x": 0,
+        "y": -120
+      },
+      {
+        "id": "c1",
+        "x": 120,
+        "y": 0
+      },
+      {
+        "id": "c2",
+        "x": 0,
+        "y": 120
+      },
+      {
+        "id": "c3",
+        "x": -120,
+        "y": 0
+      },
+      {
+        "id": "t0",
+        "x": -280,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "c0-c1",
+        "u": "c0",
+        "v": "c1"
+      },
+      {
+        "id": "c1-c2",
+        "u": "c1",
+        "v": "c2"
+      },
+      {
+        "id": "c2-c3",
+        "u": "c2",
+        "v": "c3"
+      },
+      {
+        "id": "c0-c3",
+        "u": "c3",
+        "v": "c0"
+      },
+      {
+        "id": "c0-t0",
+        "u": "c0",
+        "v": "t0"
+      }
+    ]
+  },
+  "correct": [
+    "c0",
+    "c1",
+    "c2",
+    "c3"
+  ],
+  "count": 4,
+  "found_limit": 1,
+  "reason": "The attached path creates no second cycle, so the original cycle is the unique chordless cycle."
+}

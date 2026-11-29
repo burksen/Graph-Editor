@@ -1,0 +1,30 @@
+{
+  "id": "formula-c4s3-net-easy",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Lemma 19.6",
+  "term": "Net flow",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "For a feasible flow and a source/sink cut, the net flow out of the ____ equals the value of the flow.",
+  "blanks": [
+    "source side"
+  ],
+  "statement": "For a feasible flow and a source/sink cut, the net flow out of the source side equals the value of the flow.",
+  "choices": [
+    "digraph",
+    "source side",
+    "chord",
+    "loop"
+  ],
+  "choice_index": 1,
+  "response_prompt": "For a feasible flow and a source/sink cut, the net flow out of the ____ equals the value of the flow.",
+  "response_answer": "For a feasible flow and a source/sink cut, the net flow out of the source side equals the value of the flow.",
+  "self_grade": true,
+  "definition_id": "def-c4s3-net-easy"
+}

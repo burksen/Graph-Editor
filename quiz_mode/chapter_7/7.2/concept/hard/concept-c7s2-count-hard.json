@@ -1,0 +1,31 @@
+{
+  "id": "concept-c7s2-count-hard",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Proposition 27.2",
+  "term": "Counting segments",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "Deleting S",
+    "Hamiltonian cycle",
+    "the size of S"
+  ],
+  "statement": "Deleting S from a Hamiltonian cycle leaves at most as many paths as the size of S, and every component of G minus S contains one of those paths.",
+  "choices": [
+    "loop | Hamiltonian cycle | the size of S",
+    "digraph | matching | cover",
+    "Deleting S | Hamiltonian cycle | chord",
+    "Deleting S | Hamiltonian cycle | the size of S"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "Deleting S from a Hamiltonian cycle leaves at most as many paths as the size of S, and every component of G minus S contains one of those paths.",
+  "self_grade": true
+}

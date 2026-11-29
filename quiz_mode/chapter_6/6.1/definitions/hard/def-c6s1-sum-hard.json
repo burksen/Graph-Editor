@@ -1,0 +1,32 @@
+{
+  "id": "def-c6s1-sum-hard",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Proposition 23.8",
+  "term": "Sum of face lengths",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "plane graph",
+    "face lengths",
+    "twice the number of edges"
+  ],
+  "statement": "In every plane graph the face lengths sum to twice the number of edges.",
+  "choices": [
+    "loop | face lengths | twice the number of edges",
+    "plane graph | face lengths | chord",
+    "digraph | matching | cover",
+    "plane graph | face lengths | twice the number of edges"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "In every plane graph the face lengths sum to twice the number of edges.",
+  "self_grade": true,
+  "formula_id": "formula-c6s1-sum-hard"
+}

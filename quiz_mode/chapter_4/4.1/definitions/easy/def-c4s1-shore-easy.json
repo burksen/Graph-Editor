@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s1-shore-easy",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Corollary 17.23",
+  "term": "Shore size",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If a simple graph has a nonempty proper vertex set with fewer than delta edges leaving it, then that set has ____ vertices.",
+  "blanks": [
+    "more than delta"
+  ],
+  "statement": "If a simple graph has a nonempty proper vertex set with fewer than delta edges leaving it, then that set has more than delta vertices.",
+  "choices": [
+    "loop",
+    "chord",
+    "more than delta",
+    "digraph"
+  ],
+  "choice_index": 2,
+  "response_prompt": "If a simple graph has a nonempty proper vertex set with fewer than delta edges leaving it, then that set has ____ vertices.",
+  "response_answer": "If a simple graph has a nonempty proper vertex set with fewer than delta edges leaving it, then that set has more than delta vertices.",
+  "self_grade": true,
+  "formula_id": "formula-c4s1-shore-easy"
+}

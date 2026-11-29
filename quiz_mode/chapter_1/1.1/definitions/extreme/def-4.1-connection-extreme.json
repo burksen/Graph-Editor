@@ -1,0 +1,29 @@
+{
+  "id": "def-4.1-connection-extreme",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 4.1",
+  "term": "Connection relation",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Connection relation: ____.",
+  "blanks": [
+    "The connection relation on V(G) consists of the ordered pairs (u, v) such that u is connected to v, that is, such that G has a u,v-path."
+  ],
+  "statement": "The connection relation on V(G) consists of the ordered pairs (u, v) such that u is connected to v, that is, such that G has a u,v-path.",
+  "choices": [
+    "The path with one vertex and no edges is the u,u-path of length 0.",
+    "A walk is a list v0, e1, v1, ..., ek, vk of vertices and edges such that, for each i, the edge ei has endpoints v(i-1) and vi.",
+    "The connection relation on V(G) consists of the ordered pairs (u, v) such that u is connected to v, that is, such that G has a u,v-path.",
+    "A walk or trail is closed if its endpoints are equal."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Connection relation.",
+  "response_answer": "The connection relation on V(G) consists of the ordered pairs (u, v) such that u is connected to v, that is, such that G has a u,v-path.",
+  "self_grade": true
+}

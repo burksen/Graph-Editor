@@ -1,0 +1,31 @@
+{
+  "id": "formula-c5s1-szekeres-compute-extreme",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 20.18",
+  "term": "Szekeres-Wilf bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "For the Petersen graph the Szekeres-Wilf bound equals 4, while the chromatic number is 3."
+  ],
+  "statement": "For the Petersen graph the Szekeres-Wilf bound equals 4, while the chromatic number is 3.",
+  "choices": [
+    "A second edge parallel to the single edge of K2 keeps the chromatic number at 2, so that multigraph is not 2-critical.",
+    "Each of the 5-cycle and the Petersen graph has an odd cycle, and each has a proper coloring with 3 colors.",
+    "For the Petersen graph the Szekeres-Wilf bound equals 4, while the chromatic number is 3.",
+    "The complete graph K4 meets both bounds with chromatic number 4, clique number 4, and independence number 1."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Szekeres-Wilf bound.",
+  "response_answer": "For the Petersen graph the Szekeres-Wilf bound equals 4, while the chromatic number is 3.",
+  "self_grade": true,
+  "definition_id": "def-c5s1-szekeres-extreme",
+  "compute": true
+}

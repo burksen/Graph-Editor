@@ -1,0 +1,30 @@
+{
+  "id": "def-c6s1-dual-examples-extreme",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Example 23.5",
+  "term": "Duals of small graphs",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Every embedding of K4 has dual isomorphic to K4, the dual of the cube is K2,2,2, and the dual of the paw has 2 vertices and 4 edges."
+  ],
+  "statement": "Every embedding of K4 has dual isomorphic to K4, the dual of the cube is K2,2,2, and the dual of the paw has 2 vertices and 4 edges.",
+  "choices": [
+    "A crossing is a point common to two edges that is not a common endpoint.",
+    "A drawing assigns distinct points to the vertices and a polygonal curve to each edge.",
+    "Every embedding of K4 has dual isomorphic to K4, the dual of the cube is K2,2,2, and the dual of the paw has 2 vertices and 4 edges.",
+    "A curve is the image of a continuous map from the unit interval into the plane. A polygonal curve is made of finitely many line segments."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Duals of small graphs.",
+  "response_answer": "Every embedding of K4 has dual isomorphic to K4, the dual of the cube is K2,2,2, and the dual of the paw has 2 vertices and 4 edges.",
+  "self_grade": true,
+  "formula_id": "formula-c6s1-dual-examples-extreme"
+}

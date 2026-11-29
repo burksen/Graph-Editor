@@ -1,0 +1,29 @@
+{
+  "id": "concept-c4s2-directed-ear-extreme",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Proposition 18.14",
+  "term": "Directed ear",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Directed ear: ____.",
+  "blanks": [
+    "Adding a directed open ear between two vertices, or a directed closed ear through one vertex, keeps the digraph strong."
+  ],
+  "statement": "Adding a directed open ear between two vertices, or a directed closed ear through one vertex, keeps the digraph strong.",
+  "choices": [
+    "If the new vertex lies in a separating set, the rest of that set separates the old graph, and if the new vertex keeps a neighbor outside the set, the set has at least k vertices.",
+    "For a graph on at least 3 vertices, being 2-connected, having two internally disjoint paths between every pair, having a cycle through every pair of vertices, and having a cycle through every pair of edges are equivalent.",
+    "Adding a directed open ear between two vertices, or a directed closed ear through one vertex, keeps the digraph strong.",
+    "A graph on at least 3 vertices is 2-connected exactly when every two vertices are joined by two internally disjoint paths."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Directed ear.",
+  "response_answer": "Adding a directed open ear between two vertices, or a directed closed ear through one vertex, keeps the digraph strong.",
+  "self_grade": true
+}

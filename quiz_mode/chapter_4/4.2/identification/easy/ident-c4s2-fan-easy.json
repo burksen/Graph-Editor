@@ -1,0 +1,59 @@
+{
+  "id": "ident-c4s2-fan-easy",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Theorem 18.28",
+  "term": "Fan edge",
+  "prompt": "Identify the edges of the x,U-fan. The marked vertices are x and then U.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "x",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "u",
+        "x": 180,
+        "y": -120
+      },
+      {
+        "id": "w",
+        "x": 180,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "u-x",
+        "u": "x",
+        "v": "u"
+      },
+      {
+        "id": "w-x",
+        "u": "x",
+        "v": "w"
+      },
+      {
+        "id": "u-w",
+        "u": "u",
+        "v": "w"
+      }
+    ]
+  },
+  "correct": [
+    "u-x",
+    "w-x"
+  ],
+  "count": 2,
+  "found_limit": 1,
+  "reason": "The two edges from x to U form a fan of size 2. The extra edge inside U is not part of the fan.",
+  "marked": [
+    "x",
+    "u",
+    "w"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "def-c2s1-forest-easy",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 1.1",
+  "term": "Forest",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A forest is an ____ graph.",
+  "blanks": [
+    "acyclic"
+  ],
+  "statement": "A forest is an acyclic graph.",
+  "choices": [
+    "loop",
+    "chord",
+    "digraph",
+    "acyclic"
+  ],
+  "choice_index": 3,
+  "response_prompt": "A forest is an ____ graph.",
+  "response_answer": "A forest is an acyclic graph.",
+  "self_grade": true
+}

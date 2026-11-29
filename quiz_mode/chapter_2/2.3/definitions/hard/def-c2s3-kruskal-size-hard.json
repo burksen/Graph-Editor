@@ -1,0 +1,31 @@
+{
+  "id": "def-c2s3-kruskal-size-hard",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Theorem 1.4",
+  "term": "Kruskal size",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The output is a ____ tree with ____ edges.",
+  "blanks": [
+    "spanning",
+    "n - 1"
+  ],
+  "statement": "Kruskal's algorithm returns a spanning tree, so on n vertices the tree it returns has n - 1 edges.",
+  "choices": [
+    "digraph | matching",
+    "spanning | n - 1",
+    "spanning | chord",
+    "loop | n - 1"
+  ],
+  "choice_index": 1,
+  "response_prompt": "The output is a ____ tree with ____ edges.",
+  "response_answer": "Kruskal's algorithm returns a spanning tree, so on n vertices the tree it returns has n - 1 edges.",
+  "self_grade": true,
+  "formula_id": "formula-c2s3-kruskal-size-hard"
+}

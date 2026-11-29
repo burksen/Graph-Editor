@@ -1,0 +1,32 @@
+{
+  "id": "formula-c4s2-global-vertex-compute-easy",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Theorem 18.25",
+  "term": "Global connectivity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The 5-cycle is simple and has connectivity 2, so the minimum of lambda(x, y) ____.",
+  "blanks": [
+    "is 2"
+  ],
+  "statement": "The 5-cycle is simple and has connectivity 2, so the minimum of lambda(x, y) is 2.",
+  "choices": [
+    "chord",
+    "digraph",
+    "is 2",
+    "loop"
+  ],
+  "choice_index": 2,
+  "response_prompt": "The 5-cycle is simple and has connectivity 2, so the minimum of lambda(x, y) ____.",
+  "response_answer": "The 5-cycle is simple and has connectivity 2, so the minimum of lambda(x, y) is 2.",
+  "self_grade": true,
+  "definition_id": "def-c4s2-global-vertex-easy",
+  "cited": "The equality can fail for a multigraph whose underlying simple graph is complete. The 3-dipole has lambda 3 and connectivity 1.",
+  "compute": true
+}

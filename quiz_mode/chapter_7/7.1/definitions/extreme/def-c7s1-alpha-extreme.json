@@ -1,0 +1,30 @@
+{
+  "id": "def-c7s1-alpha-extreme",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 26.1",
+  "term": "Matching number of the line graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The matching number of G equals the independence number of L(G)."
+  ],
+  "statement": "The matching number of G equals the independence number of L(G).",
+  "choices": [
+    "A k-edge-coloring assigns each edge a color from a set of k colors.",
+    "The matching number of G equals the independence number of L(G).",
+    "An edge coloring is proper when edges that share a vertex receive different colors.",
+    "The line graph L(G) has a vertex for each edge of G, and two of those vertices are adjacent when the edges share an endpoint."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Matching number of the line graph.",
+  "response_answer": "The matching number of G equals the independence number of L(G).",
+  "self_grade": true,
+  "formula_id": "formula-c7s1-alpha-extreme"
+}

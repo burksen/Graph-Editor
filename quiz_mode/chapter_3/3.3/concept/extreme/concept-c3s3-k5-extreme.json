@@ -1,0 +1,29 @@
+{
+  "id": "concept-c3s3-k5-extreme",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Example 16.15",
+  "term": "K5 circuit",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "K5 circuit: ____.",
+  "blanks": [
+    "In K5 the Eulerian circuit 1, 2, 3, 1, 4, 2, 5, 4, 3, 5, 1 produces a 2-factor."
+  ],
+  "statement": "In K5 the Eulerian circuit 1, 2, 3, 1, 4, 2, 5, 4, 3, 5, 1 produces a 2-factor.",
+  "choices": [
+    "Deleting loops, and all but one edge from each parallel class, changes neither the odd components of G - S nor the existence of a 1-factor.",
+    "A 1-factor certifies that one exists. A set S with more odd components in G - S than vertices certifies that none exists.",
+    "In K5 the Eulerian circuit 1, 2, 3, 1, 4, 2, 5, 4, 3, 5, 1 produces a 2-factor.",
+    "Adding an edge does not increase o(G - S). The maximal simple graph with no 1-factor still satisfies Tutte's condition."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: K5 circuit.",
+  "response_answer": "In K5 the Eulerian circuit 1, 2, 3, 1, 4, 2, 5, 4, 3, 5, 1 produces a 2-factor.",
+  "self_grade": true
+}

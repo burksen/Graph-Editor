@@ -1,0 +1,31 @@
+{
+  "id": "concept-c4s2-subdivide-keep-hard",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Corollary 18.5",
+  "term": "Subdivision keeps connectivity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ ____ preserves being ____.",
+  "blanks": [
+    "Subdividing",
+    "an edge",
+    "2-connected"
+  ],
+  "statement": "Subdividing an edge preserves the property of being 2-connected.",
+  "choices": [
+    "Subdividing | an edge | 2-connected",
+    "Subdividing | an edge | chord",
+    "digraph | matching | cover",
+    "loop | an edge | 2-connected"
+  ],
+  "choice_index": 0,
+  "response_prompt": "____ ____ preserves being ____.",
+  "response_answer": "Subdividing an edge preserves the property of being 2-connected.",
+  "self_grade": true
+}

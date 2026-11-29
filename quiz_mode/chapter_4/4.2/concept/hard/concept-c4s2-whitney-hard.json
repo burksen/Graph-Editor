@@ -1,0 +1,31 @@
+{
+  "id": "concept-c4s2-whitney-hard",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Theorem 18.1",
+  "term": "Whitney characterization",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "On ____, ____ means two ____.",
+  "blanks": [
+    "at least 3 vertices",
+    "2-connected",
+    "internally disjoint paths"
+  ],
+  "statement": "A graph on at least 3 vertices is 2-connected exactly when every two vertices are joined by two internally disjoint paths.",
+  "choices": [
+    "at least 3 vertices | 2-connected | chord",
+    "loop | 2-connected | internally disjoint paths",
+    "digraph | matching | cover",
+    "at least 3 vertices | 2-connected | internally disjoint paths"
+  ],
+  "choice_index": 3,
+  "response_prompt": "On ____, ____ means two ____.",
+  "response_answer": "A graph on at least 3 vertices is 2-connected exactly when every two vertices are joined by two internally disjoint paths.",
+  "self_grade": true
+}

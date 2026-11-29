@@ -1,0 +1,29 @@
+{
+  "id": "def-5.1-deletion-extreme",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 5.1",
+  "term": "Deletion notation",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Deletion notation: ____.",
+  "blanks": [
+    "G-e is G with the edge e deleted. G-M deletes a set M of edges. G-v deletes the vertex v. G-S deletes a set S of vertices."
+  ],
+  "statement": "G-e is G with the edge e deleted. G-M deletes a set M of edges. G-v deletes the vertex v. G-S deletes a set S of vertices.",
+  "choices": [
+    "The subgraph induced by a vertex set T, written G[T], consists of T together with every edge of G that has both endpoints in T.",
+    "G-e is G with the edge e deleted. G-M deletes a set M of edges. G-v deletes the vertex v. G-S deletes a set S of vertices.",
+    "A set S of vertices is independent if and only if G[S] has no edges.",
+    "The path with one vertex and no edges is the u,u-path of length 0."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Deletion notation.",
+  "response_answer": "G-e is G with the edge e deleted. G-M deletes a set M of edges. G-v deletes the vertex v. G-S deletes a set S of vertices.",
+  "self_grade": true
+}

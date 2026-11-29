@@ -1,0 +1,30 @@
+{
+  "id": "def-c5s3-kn-minus-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Example 22.10",
+  "term": "Complete graph minus an edge",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "For n at least 2, chi(Kn - e; k) = k_(n - 1) times (k - n + 2)."
+  ],
+  "statement": "For n at least 2, chi(Kn - e; k) = k_(n - 1) times (k - n + 2).",
+  "choices": [
+    "For a positive integer k, chi(G; k) is the number of proper colorings of the vertices with colors from 1 through k.",
+    "p_r(G) is the number of partitions of the vertex set into r nonempty independent sets.",
+    "For n at least 2, chi(Kn - e; k) = k_(n - 1) times (k - n + 2).",
+    "The falling factorial k_(r) is the product k(k - 1) through (k - r + 1), and k_(0) equals 1."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Complete graph minus an edge.",
+  "response_answer": "For n at least 2, chi(Kn - e; k) = k_(n - 1) times (k - n + 2).",
+  "self_grade": true,
+  "formula_id": "formula-c5s3-kn-minus-extreme"
+}

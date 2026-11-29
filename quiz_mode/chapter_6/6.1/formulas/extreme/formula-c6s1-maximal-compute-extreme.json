@@ -1,0 +1,31 @@
+{
+  "id": "formula-c6s1-maximal-compute-extreme",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Proposition 23.20",
+  "term": "Triangulations",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "K4 has 4 vertices, 6 edges and 4 faces, and 2 times 4 minus 4 is 4."
+  ],
+  "statement": "K4 has 4 vertices, 6 edges and 4 faces, and 2 times 4 minus 4 is 4.",
+  "choices": [
+    "The pendant edge of the paw is a cut-edge, so the corresponding dual edge is a loop.",
+    "Those two embeddings have 8 edges, so twice the number of edges is 16.",
+    "K4 has 4 vertices, 6 edges and 4 faces, and 2 times 4 minus 4 is 4.",
+    "At most two of the five chords of K5 can lie inside a spanning cycle, and at most two can lie outside."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Triangulations.",
+  "response_answer": "K4 has 4 vertices, 6 edges and 4 faces, and 2 times 4 minus 4 is 4.",
+  "self_grade": true,
+  "definition_id": "def-c6s1-maximal-extreme",
+  "compute": true
+}

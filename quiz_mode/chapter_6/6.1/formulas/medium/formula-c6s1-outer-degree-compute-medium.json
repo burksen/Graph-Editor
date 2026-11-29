@@ -1,0 +1,32 @@
+{
+  "id": "formula-c6s1-outer-degree-compute-medium",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Proposition 23.15",
+  "term": "Outerplanar degree",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ is outerplanar and its ____.",
+  "blanks": [
+    "A cycle",
+    "minimum degree is 2"
+  ],
+  "statement": "A cycle is outerplanar and its minimum degree is 2.",
+  "choices": [
+    "A cycle | minimum degree is 2",
+    "digraph | matching",
+    "A cycle | chord",
+    "loop | minimum degree is 2"
+  ],
+  "choice_index": 0,
+  "response_prompt": "____ is outerplanar and its ____.",
+  "response_answer": "A cycle is outerplanar and its minimum degree is 2.",
+  "self_grade": true,
+  "definition_id": "def-c6s1-outer-degree-medium",
+  "compute": true
+}

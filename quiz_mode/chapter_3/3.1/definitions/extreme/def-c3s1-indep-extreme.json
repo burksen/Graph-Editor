@@ -1,0 +1,29 @@
+{
+  "id": "def-c3s1-indep-extreme",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 13.30",
+  "term": "Independent set",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Independent set: ____.",
+  "blanks": [
+    "A set of vertices is independent when no edge has all of its ends in the set. A loop forbids its vertex."
+  ],
+  "statement": "A set of vertices is independent when no edge has all of its ends in the set. A loop forbids its vertex.",
+  "choices": [
+    "A perfect matching saturates every vertex.",
+    "A set of vertices is independent when no edge has all of its ends in the set. A loop forbids its vertex.",
+    "The vertices on the edges of a matching are saturated, and the other vertices are unsaturated.",
+    "A matching is a set of non-loop edges, no two of which share an endpoint."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Independent set.",
+  "response_answer": "A set of vertices is independent when no edge has all of its ends in the set. A loop forbids its vertex.",
+  "self_grade": true
+}

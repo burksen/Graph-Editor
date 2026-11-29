@@ -1,0 +1,30 @@
+{
+  "id": "formula-c5s3-line-numbers-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Example 22.25",
+  "term": "Line graph of a bipartite graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "If G is bipartite, then the clique number of L(G) equals the maximum degree of G, and the clique cover number of L(G) equals the vertex-cover number of G."
+  ],
+  "statement": "If G is bipartite, then the clique number of L(G) equals the maximum degree of G, and the clique cover number of L(G) equals the vertex-cover number of G.",
+  "choices": [
+    "The edgeless graph on n vertices has chi(G; k) = k to the n, and the complete graph on n vertices has chi(G; k) = k_(n).",
+    "A tree on n vertices, with n at least 1, has chi(T; k) = k(k - 1) to the power n - 1.",
+    "chi(G; k) equals the sum over r of p_r(G) times the falling factorial k_(r).",
+    "If G is bipartite, then the clique number of L(G) equals the maximum degree of G, and the clique cover number of L(G) equals the vertex-cover number of G."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the result: Line graph of a bipartite graph.",
+  "response_answer": "If G is bipartite, then the clique number of L(G) equals the maximum degree of G, and the clique cover number of L(G) equals the vertex-cover number of G.",
+  "self_grade": true,
+  "definition_id": "def-c5s3-line-numbers-extreme"
+}

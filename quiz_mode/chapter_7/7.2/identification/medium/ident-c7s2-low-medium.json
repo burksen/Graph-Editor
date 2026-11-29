@@ -1,0 +1,108 @@
+{
+  "id": "ident-c7s2-low-medium",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Example 27.13",
+  "term": "Low degree",
+  "prompt": "Find the unique vertex of minimum degree in G_{n,1}.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "h",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "low",
+        "x": -240,
+        "y": 0
+      },
+      {
+        "id": "m0",
+        "x": 220,
+        "y": -180
+      },
+      {
+        "id": "m1",
+        "x": 400,
+        "y": 0
+      },
+      {
+        "id": "m2",
+        "x": 220,
+        "y": 180
+      },
+      {
+        "id": "m3",
+        "x": 40,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "h-low",
+        "u": "h",
+        "v": "low"
+      },
+      {
+        "id": "h-m0",
+        "u": "h",
+        "v": "m0"
+      },
+      {
+        "id": "h-m1",
+        "u": "h",
+        "v": "m1"
+      },
+      {
+        "id": "h-m2",
+        "u": "h",
+        "v": "m2"
+      },
+      {
+        "id": "h-m3",
+        "u": "h",
+        "v": "m3"
+      },
+      {
+        "id": "m0-m1",
+        "u": "m0",
+        "v": "m1"
+      },
+      {
+        "id": "m0-m2",
+        "u": "m0",
+        "v": "m2"
+      },
+      {
+        "id": "m0-m3",
+        "u": "m0",
+        "v": "m3"
+      },
+      {
+        "id": "m1-m2",
+        "u": "m1",
+        "v": "m2"
+      },
+      {
+        "id": "m1-m3",
+        "u": "m1",
+        "v": "m3"
+      },
+      {
+        "id": "m2-m3",
+        "u": "m2",
+        "v": "m3"
+      }
+    ]
+  },
+  "correct": [
+    "low"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "G_{n,1} joins K1 to a disjoint K1 plus a clique. The disjoint vertex has degree 1, and every other degree is larger."
+}

@@ -1,0 +1,30 @@
+{
+  "id": "def-c5s2-grotzsch-size-extreme",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Theorem 21.2",
+  "term": "Grotzsch order",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The Grotzsch graph has 11 vertices and 20 edges."
+  ],
+  "statement": "The Grotzsch graph has 11 vertices and 20 edges.",
+  "choices": [
+    "Mycielski's construction adds a copy ui of each vertex vi and one further vertex w, joins ui to the neighbors of vi and to w, and produces a graph on 2n + 1 vertices.",
+    "A graph is triangle-free when it contains no clique of three vertices.",
+    "The Grotzsch graph has 11 vertices and 20 edges.",
+    "The Grotzsch graph is the Mycielski graph of the 5-cycle."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Grotzsch order.",
+  "response_answer": "The Grotzsch graph has 11 vertices and 20 edges.",
+  "self_grade": true,
+  "formula_id": "formula-c5s2-grotzsch-size-extreme"
+}

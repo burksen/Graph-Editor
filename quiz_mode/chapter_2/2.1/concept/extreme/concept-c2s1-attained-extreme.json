@@ -1,0 +1,29 @@
+{
+  "id": "concept-c2s1-attained-extreme",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Remark 8.2",
+  "term": "Bound attained",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Bound attained: ____.",
+  "blanks": [
+    "The complement-diameter bound of 3 is attained by the path on 4 vertices."
+  ],
+  "statement": "The complement-diameter bound of 3 is attained by the path on 4 vertices.",
+  "choices": [
+    "For an n-vertex graph, any two of the properties connected, acyclic, and n - 1 edges imply the third.",
+    "In an acyclic graph, the two endpoints of a maximal nontrivial path are leaves.",
+    "The complement-diameter bound of 3 is attained by the path on 4 vertices.",
+    "Deleting a leaf from an n-vertex tree produces a tree with n - 1 vertices."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Bound attained.",
+  "response_answer": "The complement-diameter bound of 3 is attained by the path on 4 vertices.",
+  "self_grade": true
+}

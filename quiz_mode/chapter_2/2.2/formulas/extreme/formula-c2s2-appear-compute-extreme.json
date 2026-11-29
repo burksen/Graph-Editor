@@ -1,0 +1,31 @@
+{
+  "id": "formula-c2s2-appear-compute-extreme",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Lemma 1.4",
+  "term": "Code degree",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Code degree: ____.",
+  "blanks": [
+    "A vertex of degree 4 appears 3 times in the Prufer code."
+  ],
+  "statement": "A vertex of degree 4 appears 3 times in the Prufer code.",
+  "choices": [
+    "The degrees 3, 1, 1, 1 are realized by exactly 1 tree on vertices 1 through 4.",
+    "There are exactly 16 trees on a fixed set of 4 vertices.",
+    "The Prufer code of a tree on 6 vertices has length 4.",
+    "A vertex of degree 4 appears 3 times in the Prufer code."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the result: Code degree.",
+  "response_answer": "A vertex of degree 4 appears 3 times in the Prufer code.",
+  "self_grade": true,
+  "definition_id": "def-c2s2-appear-extreme",
+  "compute": true
+}

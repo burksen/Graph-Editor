@@ -1,0 +1,30 @@
+{
+  "id": "concept-c2s1-two-of-three-medium",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Theorem 3.1",
+  "term": "Two of three",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "For an n-vertex graph, any two of the properties ____, acyclic, and n - 1 edges imply the ____.",
+  "blanks": [
+    "connected",
+    "third"
+  ],
+  "statement": "For an n-vertex graph, any two of the properties connected, acyclic, and n - 1 edges imply the third.",
+  "choices": [
+    "connected | third",
+    "connected | chord",
+    "loop | third",
+    "digraph | matching"
+  ],
+  "choice_index": 0,
+  "response_prompt": "For an n-vertex graph, any two of the properties ____, acyclic, and n - 1 edges imply the ____.",
+  "response_answer": "For an n-vertex graph, any two of the properties connected, acyclic, and n - 1 edges imply the third.",
+  "self_grade": true
+}

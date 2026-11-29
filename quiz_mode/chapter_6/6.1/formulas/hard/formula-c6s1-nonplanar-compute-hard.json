@@ -1,0 +1,33 @@
+{
+  "id": "formula-c6s1-nonplanar-compute-hard",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Proposition 23.3",
+  "term": "K5 and K3,3",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "five chords",
+    "inside",
+    "at most two"
+  ],
+  "statement": "At most two of the five chords of K5 can lie inside a spanning cycle, and at most two can lie outside.",
+  "choices": [
+    "five chords | inside | chord",
+    "five chords | inside | at most two",
+    "loop | inside | at most two",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "At most two of the five chords of K5 can lie inside a spanning cycle, and at most two can lie outside.",
+  "self_grade": true,
+  "definition_id": "def-c6s1-nonplanar-hard",
+  "compute": true
+}

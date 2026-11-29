@@ -1,0 +1,30 @@
+{
+  "id": "formula-9.1-cycle-easy",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Proposition 9.1",
+  "term": "Cycle length bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If k is at least 2 and the minimum degree is at least k, the graph has a cycle of length at least ____.",
+  "blanks": [
+    "k+1"
+  ],
+  "statement": "If k is at least 2, a simple graph with minimum degree at least k has a cycle of length at least k+1.",
+  "choices": [
+    "k+1",
+    "k",
+    "k-1",
+    "2k"
+  ],
+  "choice_index": 0,
+  "response_prompt": "If k is at least 2 and the minimum degree is at least k, the graph has a cycle of length at least ____.",
+  "response_answer": "If k is at least 2, a simple graph with minimum degree at least k has a cycle of length at least k+1.",
+  "self_grade": true,
+  "definition_id": "def-9.1-cycle-easy"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s1-harary-half-medium",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 17.7",
+  "term": "Even-order Harary graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "When k is ____, the Harary graph is the even graph on those vertices plus the edges that join i to ____.",
+  "blanks": [
+    "odd and n is even",
+    "i + n/2"
+  ],
+  "statement": "When k is odd and n is even, the Harary graph is the even graph on those vertices plus the edges that join i to i + n/2.",
+  "choices": [
+    "odd and n is even | i + n/2",
+    "loop | i + n/2",
+    "digraph | matching",
+    "odd and n is even | chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "When k is ____, the Harary graph is the even graph on those vertices plus the edges that join i to ____.",
+  "response_answer": "When k is odd and n is even, the Harary graph is the even graph on those vertices plus the edges that join i to i + n/2.",
+  "self_grade": true
+}

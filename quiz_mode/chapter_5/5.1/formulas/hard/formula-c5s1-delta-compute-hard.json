@@ -1,0 +1,33 @@
+{
+  "id": "formula-c5s1-delta-compute-hard",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Proposition 20.11",
+  "term": "Degree plus one",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "3-regular",
+    "loopless graph",
+    "at most 4"
+  ],
+  "statement": "A 3-regular loopless graph has chromatic number at most 4.",
+  "choices": [
+    "3-regular | loopless graph | chord",
+    "3-regular | loopless graph | at most 4",
+    "loop | loopless graph | at most 4",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "A 3-regular loopless graph has chromatic number at most 4.",
+  "self_grade": true,
+  "definition_id": "def-c5s1-delta-hard",
+  "compute": true
+}

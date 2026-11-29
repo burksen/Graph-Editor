@@ -1,0 +1,32 @@
+{
+  "id": "formula-c5s3-complete-empty-hard",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Example 22.2",
+  "term": "Empty and complete counts",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "edgeless graph",
+    "k to the n",
+    "k_(n)"
+  ],
+  "statement": "The edgeless graph on n vertices has chi(G; k) = k to the n, and the complete graph on n vertices has chi(G; k) = k_(n).",
+  "choices": [
+    "edgeless graph | k to the n | chord",
+    "loop | k to the n | k_(n)",
+    "edgeless graph | k to the n | k_(n)",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "The edgeless graph on n vertices has chi(G; k) = k to the n, and the complete graph on n vertices has chi(G; k) = k_(n).",
+  "self_grade": true,
+  "definition_id": "def-c5s3-complete-empty-hard"
+}

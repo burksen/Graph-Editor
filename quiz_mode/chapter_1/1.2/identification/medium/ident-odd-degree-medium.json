@@ -1,0 +1,66 @@
+{
+  "id": "ident-odd-degree-medium",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Corollary 1.3.5",
+  "term": "Odd degree",
+  "prompt": "Odd degree.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 80
+      },
+      {
+        "id": "b",
+        "x": 80,
+        "y": 80
+      },
+      {
+        "id": "c",
+        "x": 160,
+        "y": 80
+      },
+      {
+        "id": "d",
+        "x": 240,
+        "y": 80
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-loop",
+        "u": "a",
+        "v": "a",
+        "loop_hx": 0,
+        "loop_hy": 10
+      },
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "c-d",
+        "u": "c",
+        "v": "d"
+      }
+    ]
+  },
+  "correct": [
+    "a",
+    "d"
+  ],
+  "count": 2,
+  "found_limit": 1,
+  "reason": "The loop contributes 2, so a has degree 3. d has degree 1. b and c have degree 2."
+}

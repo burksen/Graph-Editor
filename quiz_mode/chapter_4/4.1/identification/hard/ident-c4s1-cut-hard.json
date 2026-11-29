@@ -1,0 +1,78 @@
+{
+  "id": "ident-c4s1-cut-hard",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "identification",
+  "difficulty": "hard",
+  "source": "Definition 17.1",
+  "term": "Cut-vertex",
+  "prompt": "Cut-vertex.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 80
+      },
+      {
+        "id": "b",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 0,
+        "y": -80
+      },
+      {
+        "id": "d",
+        "x": 140,
+        "y": 70
+      },
+      {
+        "id": "e",
+        "x": 140,
+        "y": -70
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "a-c",
+        "u": "c",
+        "v": "a"
+      },
+      {
+        "id": "b-d",
+        "u": "b",
+        "v": "d"
+      },
+      {
+        "id": "d-e",
+        "u": "d",
+        "v": "e"
+      },
+      {
+        "id": "b-e",
+        "u": "e",
+        "v": "b"
+      }
+    ]
+  },
+  "correct": [
+    "b"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "The shared vertex of the bowtie is the only cut-vertex."
+}

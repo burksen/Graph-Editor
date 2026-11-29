@@ -1,0 +1,30 @@
+{
+  "id": "concept-c6s1-euler-induct-medium",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Theorem 23.16",
+  "term": "Induction for Euler",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Euler's formula is proved by induction on ____. Deleting a cycle edge keeps the graph connected and ____. West's contraction proof also needs the fact that contraction does not change the number of faces.",
+  "blanks": [
+    "e minus n plus 1",
+    "drops the number of faces by 1"
+  ],
+  "statement": "Euler's formula is proved by induction on e minus n plus 1. Deleting a cycle edge keeps the graph connected and drops the number of faces by 1. West's contraction proof also needs the fact that contraction does not change the number of faces.",
+  "choices": [
+    "e minus n plus 1 | chord",
+    "digraph | matching",
+    "loop | drops the number of faces by 1",
+    "e minus n plus 1 | drops the number of faces by 1"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Euler's formula is proved by induction on ____. Deleting a cycle edge keeps the graph connected and ____. West's contraction proof also needs the fact that contraction does not change the number of faces.",
+  "response_answer": "Euler's formula is proved by induction on e minus n plus 1. Deleting a cycle edge keeps the graph connected and drops the number of faces by 1. West's contraction proof also needs the fact that contraction does not change the number of faces.",
+  "self_grade": true
+}

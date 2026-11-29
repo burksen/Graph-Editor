@@ -1,0 +1,147 @@
+{
+  "id": "ident-c5s1-critical-extreme",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "identification",
+  "difficulty": "extreme",
+  "source": "Definition 20.2",
+  "term": "Critical subgraph",
+  "prompt": ".",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "c0",
+        "x": 0,
+        "y": -120
+      },
+      {
+        "id": "c1",
+        "x": 114,
+        "y": -37
+      },
+      {
+        "id": "c2",
+        "x": 71,
+        "y": 97
+      },
+      {
+        "id": "c3",
+        "x": -71,
+        "y": 97
+      },
+      {
+        "id": "c4",
+        "x": -114,
+        "y": -37
+      },
+      {
+        "id": "t0",
+        "x": -280,
+        "y": 0
+      },
+      {
+        "id": "t1",
+        "x": -380,
+        "y": 0
+      },
+      {
+        "id": "t2",
+        "x": -480,
+        "y": 0
+      },
+      {
+        "id": "t3",
+        "x": -580,
+        "y": 0
+      },
+      {
+        "id": "t4",
+        "x": -680,
+        "y": 0
+      },
+      {
+        "id": "t5",
+        "x": -780,
+        "y": 0
+      },
+      {
+        "id": "t6",
+        "x": -880,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "c0-c1",
+        "u": "c0",
+        "v": "c1"
+      },
+      {
+        "id": "c1-c2",
+        "u": "c1",
+        "v": "c2"
+      },
+      {
+        "id": "c2-c3",
+        "u": "c2",
+        "v": "c3"
+      },
+      {
+        "id": "c3-c4",
+        "u": "c3",
+        "v": "c4"
+      },
+      {
+        "id": "c0-c4",
+        "u": "c4",
+        "v": "c0"
+      },
+      {
+        "id": "c0-t0",
+        "u": "c0",
+        "v": "t0"
+      },
+      {
+        "id": "t0-t1",
+        "u": "t0",
+        "v": "t1"
+      },
+      {
+        "id": "t1-t2",
+        "u": "t1",
+        "v": "t2"
+      },
+      {
+        "id": "t2-t3",
+        "u": "t2",
+        "v": "t3"
+      },
+      {
+        "id": "t3-t4",
+        "u": "t3",
+        "v": "t4"
+      },
+      {
+        "id": "t4-t5",
+        "u": "t4",
+        "v": "t5"
+      },
+      {
+        "id": "t5-t6",
+        "u": "t5",
+        "v": "t6"
+      }
+    ]
+  },
+  "correct": [
+    "c0",
+    "c1",
+    "c2",
+    "c3",
+    "c4"
+  ],
+  "count": 5,
+  "found_limit": 1,
+  "reason": "The odd cycle is the unique 3-critical induced subgraph. The tail is not needed for the chromatic number."
+}

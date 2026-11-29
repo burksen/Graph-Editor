@@ -1,0 +1,29 @@
+{
+  "id": "concept-c3s2-zero-easy",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Definition 15.8",
+  "term": "Missing weight",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "With nonnegative weights a missing edge may be given weight ____, and some maximum-weight matching is then perfect.",
+  "blanks": [
+    "0"
+  ],
+  "statement": "With nonnegative weights a missing edge may be given weight 0, and some maximum-weight matching is then perfect.",
+  "choices": [
+    "0",
+    "chord",
+    "digraph",
+    "loop"
+  ],
+  "choice_index": 0,
+  "response_prompt": "With nonnegative weights a missing edge may be given weight ____, and some maximum-weight matching is then perfect.",
+  "response_answer": "With nonnegative weights a missing edge may be given weight 0, and some maximum-weight matching is then perfect.",
+  "self_grade": true
+}

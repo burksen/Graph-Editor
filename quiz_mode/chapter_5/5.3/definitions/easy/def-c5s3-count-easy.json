@@ -1,0 +1,29 @@
+{
+  "id": "def-c5s3-count-easy",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 22.1",
+  "term": "Counting function",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "For a positive integer k, chi(G; k) is the number of ____ of the vertices with colors from 1 through k.",
+  "blanks": [
+    "proper colorings"
+  ],
+  "statement": "For a positive integer k, chi(G; k) is the number of proper colorings of the vertices with colors from 1 through k.",
+  "choices": [
+    "proper colorings",
+    "digraph",
+    "chord",
+    "loop"
+  ],
+  "choice_index": 0,
+  "response_prompt": "For a positive integer k, chi(G; k) is the number of ____ of the vertices with colors from 1 through k.",
+  "response_answer": "For a positive integer k, chi(G; k) is the number of proper colorings of the vertices with colors from 1 through k.",
+  "self_grade": true
+}

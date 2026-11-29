@@ -1,0 +1,31 @@
+{
+  "id": "formula-c5s3-example-compute-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Example 22.16",
+  "term": "A six-vertex elimination",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Substituting k = 3 into that polynomial gives 0."
+  ],
+  "statement": "Substituting k = 3 into that polynomial gives 0.",
+  "choices": [
+    "Counting K3 gives chi(K3; 3) = 6 and also chi(K3; 4) = 24.",
+    "A tree on 4 vertices has k(k - 1) cubed proper k-colorings, which equals 2 when k = 2.",
+    "Substituting k = 3 into that polynomial gives 0.",
+    "The partition of all vertices into singletons is the unique partition into n(G) blocks, so the leading coefficient is 1."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: A six-vertex elimination.",
+  "response_answer": "Substituting k = 3 into that polynomial gives 0.",
+  "self_grade": true,
+  "definition_id": "def-c5s3-example-extreme",
+  "compute": true
+}

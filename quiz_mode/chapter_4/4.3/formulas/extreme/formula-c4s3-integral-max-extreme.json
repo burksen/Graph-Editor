@@ -1,0 +1,30 @@
+{
+  "id": "formula-c4s3-integral-max-extreme",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Proposition 19.11",
+  "term": "Integral maximum",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Integral maximum: ____.",
+  "blanks": [
+    "If every capacity is an integer, then some maximum flow is integral."
+  ],
+  "statement": "If every capacity is an integer, then some maximum flow is integral.",
+  "choices": [
+    "For a feasible flow and a source/sink cut, the net flow out of the source side equals the value of the flow.",
+    "Augmenting along a path of tolerance z raises the value of the flow by z.",
+    "If every capacity is an integer, then some maximum flow is integral.",
+    "The value of a flow equals the flow entering the sink minus the flow leaving the sink."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Integral maximum.",
+  "response_answer": "If every capacity is an integer, then some maximum flow is integral.",
+  "self_grade": true,
+  "definition_id": "def-c4s3-integral-max-extreme"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "def-c6s1-outerplane-medium",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 23.12",
+  "term": "Outerplane graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "An ____ is an ____, with every vertex already on the outer face.",
+  "blanks": [
+    "outerplane graph",
+    "outerplanar embedding"
+  ],
+  "statement": "An outerplane graph is an outerplanar embedding, with every vertex already on the outer face.",
+  "choices": [
+    "digraph | matching",
+    "outerplane graph | outerplanar embedding",
+    "loop | outerplanar embedding",
+    "outerplane graph | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "An ____ is an ____, with every vertex already on the outer face.",
+  "response_answer": "An outerplane graph is an outerplanar embedding, with every vertex already on the outer face.",
+  "self_grade": true
+}

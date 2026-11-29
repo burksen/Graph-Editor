@@ -1,0 +1,29 @@
+{
+  "id": "def-c7s2-closure-extreme",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 27.8",
+  "term": "Hamiltonian closure",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The closure C(G) is obtained by repeatedly adding an edge between nonadjacent vertices whose current degrees sum to at least n, until no such pair remains."
+  ],
+  "statement": "The closure C(G) is obtained by repeatedly adding an edge between nonadjacent vertices whose current degrees sum to at least n, until no such pair remains.",
+  "choices": [
+    "A graph is closed when it equals its Hamiltonian closure.",
+    "A Hamiltonian path is a spanning path through every vertex.",
+    "A Hamiltonian cycle is a spanning cycle, and a graph that has one is Hamiltonian.",
+    "The closure C(G) is obtained by repeatedly adding an edge between nonadjacent vertices whose current degrees sum to at least n, until no such pair remains."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: Hamiltonian closure.",
+  "response_answer": "The closure C(G) is obtained by repeatedly adding an edge between nonadjacent vertices whose current degrees sum to at least n, until no such pair remains.",
+  "self_grade": true
+}

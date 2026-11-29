@@ -1,0 +1,29 @@
+{
+  "id": "concept-even-cycle-decomposition-easy",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Proposition 8.7",
+  "term": "Even cycle decomposition",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Every even graph decomposes into ____.",
+  "blanks": [
+    "cycles"
+  ],
+  "statement": "Every even graph decomposes into cycles by induction on the number of edges. A nontrivial piece has minimum degree at least 2, so Lemma 8.3 gives a cycle, and deleting its edges leaves a smaller even graph.",
+  "choices": [
+    "bipartite graphs",
+    "paths",
+    "cycles",
+    "trails with two odd ends"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Every even graph decomposes into ____.",
+  "response_answer": "Every even graph decomposes into cycles by induction on the number of edges. A nontrivial piece has minimum degree at least 2, so Lemma 8.3 gives a cycle, and deleting its edges leaves a smaller even graph.",
+  "self_grade": true
+}

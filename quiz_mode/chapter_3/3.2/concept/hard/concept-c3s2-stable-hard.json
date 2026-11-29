@@ -1,0 +1,30 @@
+{
+  "id": "concept-c3s2-stable-hard",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Theorem 15.19",
+  "term": "Stable output",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The output is ____, so ____ preference list has one.",
+  "blanks": [
+    "stable",
+    "every"
+  ],
+  "statement": "The Gale-Shapley algorithm returns a stable matching. In particular, every list of strict preferences has a stable matching.",
+  "choices": [
+    "digraph | matching",
+    "stable | every",
+    "loop | every",
+    "stable | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "The output is ____, so ____ preference list has one.",
+  "response_answer": "The Gale-Shapley algorithm returns a stable matching. In particular, every list of strict preferences has a stable matching.",
+  "self_grade": true
+}

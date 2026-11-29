@@ -1,0 +1,30 @@
+{
+  "id": "def-c6s1-drawing-medium",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 23.1",
+  "term": "Drawing",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ assigns ____ to the vertices and a polygonal curve to each edge.",
+  "blanks": [
+    "drawing",
+    "distinct points"
+  ],
+  "statement": "A drawing assigns distinct points to the vertices and a polygonal curve to each edge.",
+  "choices": [
+    "drawing | chord",
+    "drawing | distinct points",
+    "loop | distinct points",
+    "digraph | matching"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A ____ assigns ____ to the vertices and a polygonal curve to each edge.",
+  "response_answer": "A drawing assigns distinct points to the vertices and a polygonal curve to each edge.",
+  "self_grade": true
+}

@@ -1,0 +1,33 @@
+{
+  "id": "formula-c4s1-degree-compute-hard",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Proposition 17.6",
+  "term": "Degree bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ graph on ____ has at least ____.",
+  "blanks": [
+    "3-connected",
+    "5 vertices",
+    "8 edges"
+  ],
+  "statement": "A 3-connected graph on 5 vertices has at least 8 edges.",
+  "choices": [
+    "digraph | matching | cover",
+    "3-connected | 5 vertices | 8 edges",
+    "3-connected | 5 vertices | chord",
+    "loop | 5 vertices | 8 edges"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A ____ graph on ____ has at least ____.",
+  "response_answer": "A 3-connected graph on 5 vertices has at least 8 edges.",
+  "self_grade": true,
+  "definition_id": "def-c4s1-degree-hard",
+  "compute": true
+}

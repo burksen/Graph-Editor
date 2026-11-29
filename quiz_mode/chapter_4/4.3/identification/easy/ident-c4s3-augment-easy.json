@@ -1,0 +1,79 @@
+{
+  "id": "ident-c4s3-augment-easy",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Definition 19.3",
+  "term": "Augmenting edge",
+  "prompt": "Identify the edges of the f-augmenting path.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "s",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "a0",
+        "x": 110,
+        "y": 0
+      },
+      {
+        "id": "t",
+        "x": 220,
+        "y": 0
+      },
+      {
+        "id": "z",
+        "x": 0,
+        "y": 180
+      }
+    ],
+    "edges": [
+      {
+        "id": "p0",
+        "u": "s",
+        "v": "a0",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      },
+      {
+        "id": "p1",
+        "u": "a0",
+        "v": "t",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      },
+      {
+        "id": "sz",
+        "u": "s",
+        "v": "z",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      }
+    ]
+  },
+  "correct": [
+    "p0",
+    "p1"
+  ],
+  "count": 2,
+  "found_limit": 1,
+  "reason": "The only residual s,t-path has two edges. The spur from s does not reach t.",
+  "marked": [
+    "s",
+    "t"
+  ],
+  "board": {
+    "arrows": true,
+    "labels": true
+  }
+}

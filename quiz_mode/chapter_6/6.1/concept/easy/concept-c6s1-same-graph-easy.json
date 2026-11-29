@@ -1,0 +1,29 @@
+{
+  "id": "concept-c6s1-same-graph-easy",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Example 23.7",
+  "term": "Different duals",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "One abstract graph can have two embeddings whose duals are ____, because the face-length lists 3, 6, 7 and 3, 4, 9 are different.",
+  "blanks": [
+    "not isomorphic"
+  ],
+  "statement": "One abstract graph can have two embeddings whose duals are not isomorphic, because the face-length lists 3, 6, 7 and 3, 4, 9 are different.",
+  "choices": [
+    "not isomorphic",
+    "chord",
+    "loop",
+    "digraph"
+  ],
+  "choice_index": 0,
+  "response_prompt": "One abstract graph can have two embeddings whose duals are ____, because the face-length lists 3, 6, 7 and 3, 4, 9 are different.",
+  "response_answer": "One abstract graph can have two embeddings whose duals are not isomorphic, because the face-length lists 3, 6, 7 and 3, 4, 9 are different.",
+  "self_grade": true
+}

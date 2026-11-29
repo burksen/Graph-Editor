@@ -1,0 +1,30 @@
+{
+  "id": "concept-c2s1-current-extreme",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Pitfall 3.4",
+  "term": "Current cycle",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Current cycle: ____.",
+  "blanks": [
+    "An edge deleted while reducing a connected graph to a spanning tree must lie on a cycle of the current graph."
+  ],
+  "statement": "An edge deleted while reducing a connected graph to a spanning tree must lie on a cycle of the current graph.",
+  "choices": [
+    "Deleting a leaf from an n-vertex tree produces a tree with n - 1 vertices.",
+    "In an acyclic graph, the two endpoints of a maximal nontrivial path are leaves.",
+    "An edge deleted while reducing a connected graph to a spanning tree must lie on a cycle of the current graph.",
+    "For an n-vertex graph, any two of the properties connected, acyclic, and n - 1 edges imply the third."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Current cycle.",
+  "response_answer": "An edge deleted while reducing a connected graph to a spanning tree must lie on a cycle of the current graph.",
+  "self_grade": true,
+  "cited": "Deleting an edge of a cycle of the original graph can disconnect the graph that remains."
+}

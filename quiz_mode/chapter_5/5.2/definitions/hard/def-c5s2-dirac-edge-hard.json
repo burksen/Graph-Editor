@@ -1,0 +1,32 @@
+{
+  "id": "def-c5s2-dirac-edge-hard",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Theorem 21.12",
+  "term": "Dirac edge-connectivity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "k-critical",
+    "(k - 1)-edge-connected",
+    "positive k"
+  ],
+  "statement": "A k-critical graph is (k - 1)-edge-connected for each positive k.",
+  "choices": [
+    "loop | (k - 1)-edge-connected | positive k",
+    "k-critical | (k - 1)-edge-connected | positive k",
+    "k-critical | (k - 1)-edge-connected | chord",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "A k-critical graph is (k - 1)-edge-connected for each positive k.",
+  "self_grade": true,
+  "formula_id": "formula-c5s2-dirac-edge-hard"
+}

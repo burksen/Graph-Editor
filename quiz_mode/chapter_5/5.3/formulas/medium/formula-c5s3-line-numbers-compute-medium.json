@@ -1,0 +1,32 @@
+{
+  "id": "formula-c5s3-line-numbers-compute-medium",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Example 22.25",
+  "term": "Line graph of a bipartite graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ bipartite graph has ____ in its line graph.",
+  "blanks": [
+    "3-regular",
+    "clique number 3"
+  ],
+  "statement": "A 3-regular bipartite graph has clique number 3 in its line graph.",
+  "choices": [
+    "digraph | matching",
+    "3-regular | clique number 3",
+    "3-regular | chord",
+    "loop | clique number 3"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A ____ bipartite graph has ____ in its line graph.",
+  "response_answer": "A 3-regular bipartite graph has clique number 3 in its line graph.",
+  "self_grade": true,
+  "definition_id": "def-c5s3-line-numbers-medium",
+  "compute": true
+}

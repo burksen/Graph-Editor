@@ -1,0 +1,30 @@
+{
+  "id": "def-c5s3-polynomial-medium",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Proposition 22.4",
+  "term": "Chromatic polynomial",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "For a graph with at least one vertex, chi(G; k) is given by a polynomial in k of ____ with leading coefficient 1, called the ____.",
+  "blanks": [
+    "degree n(G)",
+    "chromatic polynomial"
+  ],
+  "statement": "For a graph with at least one vertex, chi(G; k) is given by a polynomial in k of degree n(G) with leading coefficient 1, called the chromatic polynomial.",
+  "choices": [
+    "degree n(G) | chord",
+    "digraph | matching",
+    "loop | chromatic polynomial",
+    "degree n(G) | chromatic polynomial"
+  ],
+  "choice_index": 3,
+  "response_prompt": "For a graph with at least one vertex, chi(G; k) is given by a polynomial in k of ____ with leading coefficient 1, called the ____.",
+  "response_answer": "For a graph with at least one vertex, chi(G; k) is given by a polynomial in k of degree n(G) with leading coefficient 1, called the chromatic polynomial.",
+  "self_grade": true
+}

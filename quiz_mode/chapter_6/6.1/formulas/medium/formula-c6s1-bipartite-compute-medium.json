@@ -1,0 +1,32 @@
+{
+  "id": "formula-c6s1-bipartite-compute-medium",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Theorem 23.11",
+  "term": "Even faces",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A drawn ____ is bipartite and both of its faces have ____.",
+  "blanks": [
+    "4-cycle",
+    "length 4"
+  ],
+  "statement": "A drawn 4-cycle is bipartite and both of its faces have length 4.",
+  "choices": [
+    "4-cycle | length 4",
+    "loop | length 4",
+    "4-cycle | chord",
+    "digraph | matching"
+  ],
+  "choice_index": 0,
+  "response_prompt": "A drawn ____ is bipartite and both of its faces have ____.",
+  "response_answer": "A drawn 4-cycle is bipartite and both of its faces have length 4.",
+  "self_grade": true,
+  "definition_id": "def-c6s1-bipartite-medium",
+  "compute": true
+}

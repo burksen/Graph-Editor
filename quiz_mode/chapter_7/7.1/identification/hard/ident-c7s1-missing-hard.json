@@ -1,0 +1,172 @@
+{
+  "id": "ident-c7s1-missing-hard",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "identification",
+  "difficulty": "hard",
+  "source": "Theorem 26.10",
+  "term": "Missing color",
+  "prompt": "Missing color.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 200,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 200,
+        "y": 200
+      },
+      {
+        "id": "d",
+        "x": 0,
+        "y": 200
+      },
+      {
+        "id": "p",
+        "x": -180,
+        "y": 0
+      },
+      {
+        "id": "t0a",
+        "x": 500,
+        "y": 0
+      },
+      {
+        "id": "t0b",
+        "x": 700,
+        "y": 0
+      },
+      {
+        "id": "t0c",
+        "x": 600,
+        "y": 180
+      },
+      {
+        "id": "t1a",
+        "x": 820,
+        "y": 0
+      },
+      {
+        "id": "t1b",
+        "x": 1020,
+        "y": 0
+      },
+      {
+        "id": "t1c",
+        "x": 920,
+        "y": 180
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b",
+        "label": "red",
+        "color": "#c23b3b"
+      },
+      {
+        "id": "c-d",
+        "u": "c",
+        "v": "d",
+        "label": "red",
+        "color": "#c23b3b"
+      },
+      {
+        "id": "a-c",
+        "u": "a",
+        "v": "c",
+        "label": "blue",
+        "color": "#2f6fdb"
+      },
+      {
+        "id": "b-d",
+        "u": "b",
+        "v": "d",
+        "label": "blue",
+        "color": "#2f6fdb"
+      },
+      {
+        "id": "a-d",
+        "u": "a",
+        "v": "d",
+        "label": "green",
+        "color": "#2f9e44"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c",
+        "label": "green",
+        "color": "#2f9e44"
+      },
+      {
+        "id": "a-p",
+        "u": "a",
+        "v": "p",
+        "label": "gold",
+        "color": "#d4a017"
+      },
+      {
+        "id": "t0a-t0b",
+        "u": "t0a",
+        "v": "t0b",
+        "label": "red",
+        "color": "#c23b3b"
+      },
+      {
+        "id": "t0b-t0c",
+        "u": "t0b",
+        "v": "t0c",
+        "label": "blue",
+        "color": "#2f6fdb"
+      },
+      {
+        "id": "t0a-t0c",
+        "u": "t0c",
+        "v": "t0a",
+        "label": "green",
+        "color": "#2f9e44"
+      },
+      {
+        "id": "t1a-t1b",
+        "u": "t1a",
+        "v": "t1b",
+        "label": "red",
+        "color": "#c23b3b"
+      },
+      {
+        "id": "t1b-t1c",
+        "u": "t1b",
+        "v": "t1c",
+        "label": "blue",
+        "color": "#2f6fdb"
+      },
+      {
+        "id": "t1a-t1c",
+        "u": "t1c",
+        "v": "t1a",
+        "label": "green",
+        "color": "#2f9e44"
+      }
+    ]
+  },
+  "correct": [
+    "p"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "The pendant vertex sees only gold. Every other vertex sees more of the palette.",
+  "board": {
+    "labels": true
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "def-c6s1-drawing-hard",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 23.1",
+  "term": "Drawing",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "drawing",
+    "distinct points",
+    "polygonal curve"
+  ],
+  "statement": "A drawing assigns distinct points to the vertices and a polygonal curve to each edge.",
+  "choices": [
+    "drawing | distinct points | polygonal curve",
+    "loop | distinct points | polygonal curve",
+    "drawing | distinct points | chord",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "A drawing assigns distinct points to the vertices and a polygonal curve to each edge.",
+  "self_grade": true
+}

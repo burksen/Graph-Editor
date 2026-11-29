@@ -1,0 +1,29 @@
+{
+  "id": "def-2.1-closed-extreme",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 2.1",
+  "term": "Closed walk",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Closed walk: ____.",
+  "blanks": [
+    "A walk or trail is closed if its endpoints are equal."
+  ],
+  "statement": "A walk or trail is closed if its endpoints are equal.",
+  "choices": [
+    "The subgraph induced by a vertex set T, written G[T], consists of T together with every edge of G that has both endpoints in T.",
+    "A u,v-path is a path whose vertices of degree 1, its endpoints, are u and v. The other vertices are internal.",
+    "A trail is a walk with no repeated edge.",
+    "A walk or trail is closed if its endpoints are equal."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: Closed walk.",
+  "response_answer": "A walk or trail is closed if its endpoints are equal.",
+  "self_grade": true
+}

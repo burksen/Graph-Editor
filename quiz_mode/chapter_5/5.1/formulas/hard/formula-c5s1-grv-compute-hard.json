@@ -1,0 +1,33 @@
+{
+  "id": "formula-c5s1-grv-compute-hard",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Theorem 20.19",
+  "term": "Gallai-Roy-Vitaver",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "bipartite graph",
+    "one part toward the other",
+    "ell(D) = 1"
+  ],
+  "statement": "Orienting every edge of a bipartite graph that has an edge from one part toward the other gives ell(D) = 1.",
+  "choices": [
+    "loop | one part toward the other | ell(D) = 1",
+    "bipartite graph | one part toward the other | ell(D) = 1",
+    "digraph | matching | cover",
+    "bipartite graph | one part toward the other | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "Orienting every edge of a bipartite graph that has an edge from one part toward the other gives ell(D) = 1.",
+  "self_grade": true,
+  "definition_id": "def-c5s1-grv-hard",
+  "compute": true
+}

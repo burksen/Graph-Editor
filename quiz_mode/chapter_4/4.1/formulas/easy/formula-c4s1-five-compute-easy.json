@@ -1,0 +1,31 @@
+{
+  "id": "formula-c4s1-five-compute-easy",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Example 17.28",
+  "term": "Five blocks",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "That block example has exactly ____.",
+  "blanks": [
+    "5 blocks"
+  ],
+  "statement": "That block example has exactly 5 blocks.",
+  "choices": [
+    "5 blocks",
+    "digraph",
+    "loop",
+    "chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "That block example has exactly ____.",
+  "response_answer": "That block example has exactly 5 blocks.",
+  "self_grade": true,
+  "definition_id": "def-c4s1-five-easy",
+  "compute": true
+}

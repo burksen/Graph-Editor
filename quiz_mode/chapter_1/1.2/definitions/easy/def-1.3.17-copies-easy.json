@@ -1,0 +1,29 @@
+{
+  "id": "def-1.3.17-copies-easy",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 1.3.17",
+  "term": "mG",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The graph mG consists of m pairwise disjoint ____ of G.",
+  "blanks": [
+    "copies"
+  ],
+  "statement": "The graph mG consists of m pairwise disjoint copies of G.",
+  "choices": [
+    "neighbors",
+    "subcubes",
+    "edges",
+    "copies"
+  ],
+  "choice_index": 3,
+  "response_prompt": "The graph mG consists of m pairwise disjoint ____ of G.",
+  "response_answer": "The graph mG consists of m pairwise disjoint copies of G.",
+  "self_grade": true
+}

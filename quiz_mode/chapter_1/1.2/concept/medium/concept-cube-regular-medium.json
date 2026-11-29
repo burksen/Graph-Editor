@@ -1,0 +1,30 @@
+{
+  "id": "concept-cube-regular-medium",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Example 1.3.8",
+  "term": "Hypercube degree",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Different coordinates give different ____, so Q_k is ____.",
+  "blanks": [
+    "neighbors",
+    "k-regular"
+  ],
+  "statement": "A neighbor in Q_k is obtained by changing one of the k coordinates, and different coordinates give different neighbors, so Q_k is k-regular.",
+  "choices": [
+    "edges | bipartite",
+    "neighbors | disconnected",
+    "neighbors | k-regular",
+    "copies | k-regular"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Different coordinates give different ____, so Q_k is ____.",
+  "response_answer": "A neighbor in Q_k is obtained by changing one of the k coordinates, and different coordinates give different neighbors, so Q_k is k-regular.",
+  "self_grade": true
+}

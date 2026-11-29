@@ -1,0 +1,30 @@
+{
+  "id": "formula-c6s1-nonplanar-easy",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Proposition 23.3",
+  "term": "K5 and K3,3",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "K5 and K3,3 are ____. On a 5-cycle the conflict graph of the five chords is a 5-cycle, and the three chords of K3,3 pairwise conflict.",
+  "blanks": [
+    "not planar"
+  ],
+  "statement": "K5 and K3,3 are not planar. On a 5-cycle the conflict graph of the five chords is a 5-cycle, and the three chords of K3,3 pairwise conflict.",
+  "choices": [
+    "loop",
+    "chord",
+    "digraph",
+    "not planar"
+  ],
+  "choice_index": 3,
+  "response_prompt": "K5 and K3,3 are ____. On a 5-cycle the conflict graph of the five chords is a 5-cycle, and the three chords of K3,3 pairwise conflict.",
+  "response_answer": "K5 and K3,3 are not planar. On a 5-cycle the conflict graph of the five chords is a 5-cycle, and the three chords of K3,3 pairwise conflict.",
+  "self_grade": true,
+  "definition_id": "def-c6s1-nonplanar-easy"
+}

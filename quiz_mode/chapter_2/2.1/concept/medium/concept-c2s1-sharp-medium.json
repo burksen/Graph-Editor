@@ -1,0 +1,30 @@
+{
+  "id": "concept-c2s1-sharp-medium",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Remark 6.3",
+  "term": "Sharp degree",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The ____ graph on k vertices has minimum degree ____ and contains no tree with k edges.",
+  "blanks": [
+    "complete",
+    "k - 1"
+  ],
+  "statement": "The complete graph on k vertices has minimum degree k - 1 and contains no tree with k edges.",
+  "choices": [
+    "loop | k - 1",
+    "complete | k - 1",
+    "digraph | matching",
+    "complete | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "The ____ graph on k vertices has minimum degree ____ and contains no tree with k edges.",
+  "response_answer": "The complete graph on k vertices has minimum degree k - 1 and contains no tree with k edges.",
+  "self_grade": true
+}

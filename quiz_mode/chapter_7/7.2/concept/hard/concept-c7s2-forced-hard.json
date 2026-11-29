@@ -1,0 +1,31 @@
+{
+  "id": "concept-c7s2-forced-hard",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Example 27.3",
+  "term": "Degree 2 forces edges",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "degree 2",
+    "six of their edges",
+    "one vertex"
+  ],
+  "statement": "Three vertices of degree 2 can force all six of their edges into every Hamiltonian cycle, and three of those edges can meet one vertex. The component condition can hold and the graph can still fail to be Hamiltonian.",
+  "choices": [
+    "digraph | matching | cover",
+    "degree 2 | six of their edges | one vertex",
+    "degree 2 | six of their edges | chord",
+    "loop | six of their edges | one vertex"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "Three vertices of degree 2 can force all six of their edges into every Hamiltonian cycle, and three of those edges can meet one vertex. The component condition can hold and the graph can still fail to be Hamiltonian.",
+  "self_grade": true
+}

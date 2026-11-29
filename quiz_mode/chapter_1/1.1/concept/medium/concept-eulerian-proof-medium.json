@@ -1,0 +1,30 @@
+{
+  "id": "concept-eulerian-proof-medium",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Theorem 8.5",
+  "term": "Eulerian characterization",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Necessity pairs edge ends, so every degree is ____. Sufficiency deletes a ____ and detours through the even pieces.",
+  "blanks": [
+    "even",
+    "cycle"
+  ],
+  "statement": "A graph is Eulerian exactly when it has at most one nontrivial component and every degree is even. Necessity pairs the edge ends along the circuit. Sufficiency deletes the edges of a cycle and detours through Eulerian circuits of the even pieces.",
+  "choices": [
+    "odd | trail",
+    "positive | component",
+    "even | cut-edge",
+    "even | cycle"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Necessity pairs edge ends, so every degree is ____. Sufficiency deletes a ____ and detours through the even pieces.",
+  "response_answer": "A graph is Eulerian exactly when it has at most one nontrivial component and every degree is even. Necessity pairs the edge ends along the circuit. Sufficiency deletes the edges of a cycle and detours through Eulerian circuits of the even pieces.",
+  "self_grade": true
+}

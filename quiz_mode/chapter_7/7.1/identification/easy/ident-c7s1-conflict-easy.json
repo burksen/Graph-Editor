@@ -1,0 +1,78 @@
+{
+  "id": "ident-c7s1-conflict-easy",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Definition 26.2",
+  "term": "Conflicting color",
+  "prompt": "Identify the edges that share both a vertex and a color.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "p0",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "p1",
+        "x": 120,
+        "y": 0
+      },
+      {
+        "id": "p2",
+        "x": 240,
+        "y": 0
+      },
+      {
+        "id": "p3",
+        "x": 360,
+        "y": 0
+      },
+      {
+        "id": "p4",
+        "x": 480,
+        "y": 0
+      },
+      {
+        "id": "p5",
+        "x": 600,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "p0-p1",
+        "u": "p0",
+        "v": "p1",
+        "label": "red",
+        "color": "#c23b3b"
+      },
+      {
+        "id": "p1-p2",
+        "u": "p1",
+        "v": "p2",
+        "label": "red",
+        "color": "#c23b3b"
+      },
+      {
+        "id": "p3-p4",
+        "u": "p3",
+        "v": "p4",
+        "label": "blue",
+        "color": "#2f6fdb"
+      }
+    ]
+  },
+  "correct": [
+    "p0-p1",
+    "p1-p2"
+  ],
+  "count": 2,
+  "found_limit": 1,
+  "reason": "The two red edges share a vertex. Each blue edge is a matching edge of its own color class.",
+  "board": {
+    "labels": true
+  }
+}

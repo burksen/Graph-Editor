@@ -1,0 +1,29 @@
+{
+  "id": "def-c7s1-missing-extreme",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Theorem 26.10",
+  "term": "Missing colors",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "In a partial edge coloring, M(x) is the set of colors that appear on no edge at x."
+  ],
+  "statement": "In a partial edge coloring, M(x) is the set of colors that appear on no edge at x.",
+  "choices": [
+    "A k-edge-coloring assigns each edge a color from a set of k colors.",
+    "In a partial edge coloring, M(x) is the set of colors that appear on no edge at x.",
+    "An edge coloring is proper when edges that share a vertex receive different colors.",
+    "The line graph L(G) has a vertex for each edge of G, and two of those vertices are adjacent when the edges share an endpoint."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Missing colors.",
+  "response_answer": "In a partial edge coloring, M(x) is the set of colors that appear on no edge at x.",
+  "self_grade": true
+}

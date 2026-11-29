@@ -1,0 +1,29 @@
+{
+  "id": "concept-c3s2-drop-extreme",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 15.12",
+  "term": "Cost drop",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Cost drop: ____.",
+  "blanks": [
+    "Each Hungarian update lowers the cover cost by a positive integer when the weights have been scaled to integers."
+  ],
+  "statement": "Each Hungarian update lowers the cover cost by a positive integer when the weights have been scaled to integers.",
+  "choices": [
+    "If the search returns no path, the set it returns is a vertex cover of the same size as the current matching.",
+    "Start from any matching and repeat the search. At most one more search than the matching number is used, and the final matching is maximum.",
+    "A path returned by the augmenting-path search is an augmenting path for the current matching.",
+    "Each Hungarian update lowers the cover cost by a positive integer when the weights have been scaled to integers."
+  ],
+  "choice_index": 3,
+  "response_prompt": "Explain: Cost drop.",
+  "response_answer": "Each Hungarian update lowers the cover cost by a positive integer when the weights have been scaled to integers.",
+  "self_grade": true
+}

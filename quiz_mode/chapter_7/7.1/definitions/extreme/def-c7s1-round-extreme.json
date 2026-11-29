@@ -1,0 +1,29 @@
+{
+  "id": "def-c7s1-round-extreme",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Example 26.4",
+  "term": "Round-robin matching",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "In the round-robin coloring of K_{2n}, the color of the edge joining two finite vertices is 2 inverse times their sum, modulo 2n minus 1."
+  ],
+  "statement": "In the round-robin coloring of K_{2n}, the color of the edge joining two finite vertices is 2 inverse times their sum, modulo 2n minus 1.",
+  "choices": [
+    "The line graph L(G) has a vertex for each edge of G, and two of those vertices are adjacent when the edges share an endpoint.",
+    "A k-edge-coloring assigns each edge a color from a set of k colors.",
+    "In the round-robin coloring of K_{2n}, the color of the edge joining two finite vertices is 2 inverse times their sum, modulo 2n minus 1.",
+    "An edge coloring is proper when edges that share a vertex receive different colors."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Round-robin matching.",
+  "response_answer": "In the round-robin coloring of K_{2n}, the color of the edge joining two finite vertices is 2 inverse times their sum, modulo 2n minus 1.",
+  "self_grade": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s2-digraph-kappa-medium",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 18.12",
+  "term": "Digraph connectivity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The connectivity of a digraph is the minimum size of a vertex set S such that deleting S leaves a digraph that is ____ or has ____.",
+  "blanks": [
+    "not strong",
+    "only one vertex"
+  ],
+  "statement": "The connectivity of a digraph is the minimum size of a vertex set S such that deleting S leaves a digraph that is not strong or has only one vertex.",
+  "choices": [
+    "digraph | matching",
+    "not strong | chord",
+    "not strong | only one vertex",
+    "loop | only one vertex"
+  ],
+  "choice_index": 2,
+  "response_prompt": "The connectivity of a digraph is the minimum size of a vertex set S such that deleting S leaves a digraph that is ____ or has ____.",
+  "response_answer": "The connectivity of a digraph is the minimum size of a vertex set S such that deleting S leaves a digraph that is not strong or has only one vertex.",
+  "self_grade": true
+}

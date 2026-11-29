@@ -1,0 +1,30 @@
+{
+  "id": "concept-c5s3-far-medium",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Pitfall 22.20",
+  "term": "A far simplicial vertex",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "In a connected chordal graph, some vertex at ____ from a given vertex is simplicial, and West's induction can return a vertex of the ____ instead.",
+  "blanks": [
+    "maximum distance",
+    "separator"
+  ],
+  "statement": "In a connected chordal graph, some vertex at maximum distance from a given vertex is simplicial, and West's induction can return a vertex of the separator instead.",
+  "choices": [
+    "maximum distance | chord",
+    "digraph | matching",
+    "loop | separator",
+    "maximum distance | separator"
+  ],
+  "choice_index": 3,
+  "response_prompt": "In a connected chordal graph, some vertex at ____ from a given vertex is simplicial, and West's induction can return a vertex of the ____ instead.",
+  "response_answer": "In a connected chordal graph, some vertex at maximum distance from a given vertex is simplicial, and West's induction can return a vertex of the separator instead.",
+  "self_grade": true
+}

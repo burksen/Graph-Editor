@@ -1,0 +1,32 @@
+{
+  "id": "formula-c3s3-sixteen-compute-extreme",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Remark 16.12",
+  "term": "Sixteen vertices",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Sixteen vertices: ____.",
+  "blanks": [
+    "Deleting the center leaves three components of order 5, so this 16-vertex graph has no 1-factor."
+  ],
+  "statement": "Deleting the center leaves three components of order 5, so this 16-vertex graph has no 1-factor.",
+  "choices": [
+    "Deleting the center leaves three components of order 5, so this 16-vertex graph has no 1-factor.",
+    "The path on 5 vertices has matching number 2.",
+    "If the order is even and there is no 1-factor, some value o(G - S) minus the size of S is at least 2.",
+    "K5 is 4-regular, so it has a 2-factor."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the result: Sixteen vertices.",
+  "response_answer": "Deleting the center leaves three components of order 5, so this 16-vertex graph has no 1-factor.",
+  "self_grade": true,
+  "definition_id": "def-c3s3-sixteen-extreme",
+  "cited": "The notes give this 16-vertex graph to show that the no-cut-edge hypothesis cannot simply be dropped.",
+  "compute": true
+}

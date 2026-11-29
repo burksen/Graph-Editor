@@ -1,0 +1,92 @@
+{
+  "id": "ident-c2s3-pair-hard",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "identification",
+  "difficulty": "hard",
+  "source": "Lemma 2.2",
+  "term": "Path-cut edge",
+  "prompt": "Path-cut edge.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": -200,
+        "y": -90
+      },
+      {
+        "id": "b",
+        "x": -122,
+        "y": 45
+      },
+      {
+        "id": "c",
+        "x": -278,
+        "y": 45
+      },
+      {
+        "id": "d",
+        "x": 240,
+        "y": -90
+      },
+      {
+        "id": "e",
+        "x": 318,
+        "y": 45
+      },
+      {
+        "id": "f",
+        "x": 162,
+        "y": 45
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "a-c",
+        "u": "a",
+        "v": "c"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "d-e",
+        "u": "d",
+        "v": "e"
+      },
+      {
+        "id": "d-f",
+        "u": "d",
+        "v": "f"
+      },
+      {
+        "id": "e-f",
+        "u": "e",
+        "v": "f"
+      },
+      {
+        "id": "bridge",
+        "u": "c",
+        "v": "d"
+      }
+    ]
+  },
+  "correct": [
+    "bridge"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "Every a, f-path uses the single bridge between the two triangles.",
+  "marked": [
+    "a",
+    "f"
+  ]
+}

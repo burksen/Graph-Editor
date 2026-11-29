@@ -1,0 +1,29 @@
+{
+  "id": "concept-c7s2-join-proof-extreme",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 27.16",
+  "term": "Degrees of the join",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The path theorem joins G to one extra vertex. Every old degree increases by 1, and that vertex has degree n. The resulting sequence satisfies Chvátal's condition."
+  ],
+  "statement": "The path theorem joins G to one extra vertex. Every old degree increases by 1, and that vertex has degree n. The resulting sequence satisfies Chvátal's condition.",
+  "choices": [
+    "Three vertices of degree 2 can force all six of their edges into every Hamiltonian cycle, and three of those edges can meet one vertex. The component condition can hold and the graph can still fail to be Hamiltonian.",
+    "The path theorem joins G to one extra vertex. Every old degree increases by 1, and that vertex has degree n. The resulting sequence satisfies Chvátal's condition.",
+    "A Hamiltonian cycle of the Petersen graph would be a 2-factor isomorphic to a 10-cycle. Every 2-factor is two 5-cycles, by the edge-coloring argument of Lecture 26.",
+    "Deleting S from a Hamiltonian cycle leaves at most as many paths as the size of S, and every component of G minus S contains one of those paths."
+  ],
+  "choice_index": 1,
+  "response_prompt": "Explain: Degrees of the join.",
+  "response_answer": "The path theorem joins G to one extra vertex. Every old degree increases by 1, and that vertex has degree n. The resulting sequence satisfies Chvátal's condition.",
+  "self_grade": true
+}

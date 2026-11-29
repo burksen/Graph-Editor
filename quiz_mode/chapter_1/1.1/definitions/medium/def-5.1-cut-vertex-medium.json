@@ -1,0 +1,30 @@
+{
+  "id": "def-5.1-cut-vertex-medium",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 5.1",
+  "term": "Cut-vertex",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A cut-vertex is a ____ whose ____ increases the number of components.",
+  "blanks": [
+    "vertex",
+    "deletion"
+  ],
+  "statement": "A cut-vertex is a vertex whose deletion increases the number of components.",
+  "choices": [
+    "vertex | addition",
+    "vertex | deletion",
+    "edge | contraction",
+    "component | deletion"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A cut-vertex is a ____ whose ____ increases the number of components.",
+  "response_answer": "A cut-vertex is a vertex whose deletion increases the number of components.",
+  "self_grade": true
+}

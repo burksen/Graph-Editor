@@ -1,0 +1,29 @@
+{
+  "id": "concept-c7s2-closed-case-extreme",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Pitfall 27.12",
+  "term": "A closed graph that is not complete",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A closed graph other than the complete graph fails Chvátal's condition. If the minimum degree is 0, the failure is at i = 1, not at i = 0, where the condition says nothing."
+  ],
+  "statement": "A closed graph other than the complete graph fails Chvátal's condition. If the minimum degree is 0, the failure is at i = 1, not at i = 0, where the condition says nothing.",
+  "choices": [
+    "A Hamiltonian cycle of the Petersen graph would be a 2-factor isomorphic to a 10-cycle. Every 2-factor is two 5-cycles, by the edge-coloring argument of Lecture 26.",
+    "A closed graph other than the complete graph fails Chvátal's condition. If the minimum degree is 0, the failure is at i = 1, not at i = 0, where the condition says nothing.",
+    "Deleting S from a Hamiltonian cycle leaves at most as many paths as the size of S, and every component of G minus S contains one of those paths.",
+    "Three vertices of degree 2 can force all six of their edges into every Hamiltonian cycle, and three of those edges can meet one vertex. The component condition can hold and the graph can still fail to be Hamiltonian."
+  ],
+  "choice_index": 1,
+  "response_prompt": "Explain: A closed graph that is not complete.",
+  "response_answer": "A closed graph other than the complete graph fails Chvátal's condition. If the minimum degree is 0, the failure is at i = 1, not at i = 0, where the condition says nothing.",
+  "self_grade": true
+}

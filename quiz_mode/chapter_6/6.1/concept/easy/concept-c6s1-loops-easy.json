@@ -1,0 +1,29 @@
+{
+  "id": "concept-c6s1-loops-easy",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Example 23.5",
+  "term": "Loops and multiple edges in the dual",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A cut-edge of a plane graph becomes ____ in the dual, and two faces that share several edges give multiple edges in the dual.",
+  "blanks": [
+    "a loop"
+  ],
+  "statement": "A cut-edge of a plane graph becomes a loop in the dual, and two faces that share several edges give multiple edges in the dual.",
+  "choices": [
+    "chord",
+    "digraph",
+    "loop",
+    "a loop"
+  ],
+  "choice_index": 3,
+  "response_prompt": "A cut-edge of a plane graph becomes ____ in the dual, and two faces that share several edges give multiple edges in the dual.",
+  "response_answer": "A cut-edge of a plane graph becomes a loop in the dual, and two faces that share several edges give multiple edges in the dual.",
+  "self_grade": true
+}

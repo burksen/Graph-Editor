@@ -1,0 +1,30 @@
+{
+  "id": "concept-c5s1-equality-medium",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Theorem 20.19",
+  "term": "An orientation that is tight",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Orienting each edge from the smaller color to the larger color in an ____ produces an orientation whose longest directed path has ____ edges.",
+  "blanks": [
+    "optimal coloring",
+    "chi(G) - 1"
+  ],
+  "statement": "Orienting each edge from the smaller color to the larger color in an optimal coloring produces an orientation whose longest directed path has chi(G) - 1 edges.",
+  "choices": [
+    "optimal coloring | chi(G) - 1",
+    "optimal coloring | chord",
+    "loop | chi(G) - 1",
+    "digraph | matching"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Orienting each edge from the smaller color to the larger color in an ____ produces an orientation whose longest directed path has ____ edges.",
+  "response_answer": "Orienting each edge from the smaller color to the larger color in an optimal coloring produces an orientation whose longest directed path has chi(G) - 1 edges.",
+  "self_grade": true
+}

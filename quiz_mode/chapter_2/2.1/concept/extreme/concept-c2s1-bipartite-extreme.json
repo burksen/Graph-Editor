@@ -1,0 +1,30 @@
+{
+  "id": "concept-c2s1-bipartite-extreme",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Example 1.2",
+  "term": "Trees are bipartite",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Trees are bipartite: ____.",
+  "blanks": [
+    "Every tree is bipartite, because a tree has no odd cycle."
+  ],
+  "statement": "Every tree is bipartite, because a tree has no odd cycle.",
+  "choices": [
+    "In an acyclic graph, the two endpoints of a maximal nontrivial path are leaves.",
+    "For an n-vertex graph, any two of the properties connected, acyclic, and n - 1 edges imply the third.",
+    "Every tree is bipartite, because a tree has no odd cycle.",
+    "Deleting a leaf from an n-vertex tree produces a tree with n - 1 vertices."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Trees are bipartite.",
+  "response_answer": "Every tree is bipartite, because a tree has no odd cycle.",
+  "self_grade": true,
+  "cited": "Bipartite means no odd cycle, which is König's theorem from section 1.1."
+}

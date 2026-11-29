@@ -1,0 +1,30 @@
+{
+  "id": "concept-c2s2-restore-medium",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Proposition 3.4",
+  "term": "Restore the edge",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A spanning tree that ____ e contracts to a spanning tree of the contracted graph, and every spanning tree there comes back by ____ e.",
+  "blanks": [
+    "contains",
+    "restoring"
+  ],
+  "statement": "A spanning tree that contains e contracts to a spanning tree of the contracted graph, and every spanning tree there comes back by restoring e.",
+  "choices": [
+    "contains | chord",
+    "digraph | matching",
+    "loop | restoring",
+    "contains | restoring"
+  ],
+  "choice_index": 3,
+  "response_prompt": "A spanning tree that ____ e contracts to a spanning tree of the contracted graph, and every spanning tree there comes back by ____ e.",
+  "response_answer": "A spanning tree that contains e contracts to a spanning tree of the contracted graph, and every spanning tree there comes back by restoring e.",
+  "self_grade": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "concept-vertex-deletion-medium",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Pitfall 4.8",
+  "term": "Vertex deletion",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Deleting one ____ can raise the component count by more than ____.",
+  "blanks": [
+    "vertex",
+    "1"
+  ],
+  "statement": "Deleting a vertex can increase the number of components by more than 1. Deleting the center of K_{1,m} leaves m components.",
+  "choices": [
+    "vertex | 1",
+    "vertex | 0",
+    "cycle | 0",
+    "edge | 1"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Deleting one ____ can raise the component count by more than ____.",
+  "response_answer": "Deleting a vertex can increase the number of components by more than 1. Deleting the center of K_{1,m} leaves m components.",
+  "self_grade": true
+}

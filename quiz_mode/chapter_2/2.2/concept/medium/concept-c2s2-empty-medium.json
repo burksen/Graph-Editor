@@ -1,0 +1,30 @@
+{
+  "id": "concept-c2s2-empty-medium",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Theorem 2.1",
+  "term": "Empty code",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "On two vertices the only tree is a single ____, and the only Prufer code is the ____ list.",
+  "blanks": [
+    "edge",
+    "empty"
+  ],
+  "statement": "On two vertices the only tree is a single edge, and the only Prufer code is the empty list.",
+  "choices": [
+    "edge | chord",
+    "loop | empty",
+    "edge | empty",
+    "digraph | matching"
+  ],
+  "choice_index": 2,
+  "response_prompt": "On two vertices the only tree is a single ____, and the only Prufer code is the ____ list.",
+  "response_answer": "On two vertices the only tree is a single edge, and the only Prufer code is the empty list.",
+  "self_grade": true
+}

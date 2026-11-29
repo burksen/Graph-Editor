@@ -1,0 +1,30 @@
+{
+  "id": "def-c5s2-turan-thm-extreme",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Theorem 21.8",
+  "term": "Turan theorem",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Among n-vertex simple graphs with no clique of order r + 1, the Turan graph T_n,r has the most edges."
+  ],
+  "statement": "Among n-vertex simple graphs with no clique of order r + 1, the Turan graph T_n,r has the most edges.",
+  "choices": [
+    "Mycielski's construction adds a copy ui of each vertex vi and one further vertex w, joins ui to the neighbors of vi and to w, and produces a graph on 2n + 1 vertices.",
+    "Among n-vertex simple graphs with no clique of order r + 1, the Turan graph T_n,r has the most edges.",
+    "A graph is triangle-free when it contains no clique of three vertices.",
+    "The Grotzsch graph is the Mycielski graph of the 5-cycle."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Turan theorem.",
+  "response_answer": "Among n-vertex simple graphs with no clique of order r + 1, the Turan graph T_n,r has the most edges.",
+  "self_grade": true,
+  "formula_id": "formula-c5s2-turan-thm-extreme"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "concept-c4s1-partition-easy",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Corollary 17.32",
+  "term": "Edge partition",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The blocks of a loopless graph ____, and a vertex that lies in two blocks is a cut-vertex.",
+  "blanks": [
+    "partition the edges"
+  ],
+  "statement": "The blocks of a loopless graph partition the edges, and a vertex that lies in two blocks is a cut-vertex.",
+  "choices": [
+    "digraph",
+    "chord",
+    "partition the edges",
+    "loop"
+  ],
+  "choice_index": 2,
+  "response_prompt": "The blocks of a loopless graph ____, and a vertex that lies in two blocks is a cut-vertex.",
+  "response_answer": "The blocks of a loopless graph partition the edges, and a vertex that lies in two blocks is a cut-vertex.",
+  "self_grade": true
+}

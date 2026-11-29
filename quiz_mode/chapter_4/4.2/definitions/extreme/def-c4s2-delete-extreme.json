@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s2-delete-extreme",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Lemma 18.24",
+  "term": "Edge deletion",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Edge deletion: ____.",
+  "blanks": [
+    "For every edge xy, kappa(G) - 1 is at most kappa(G - xy), and kappa(G - xy) is at most kappa(G)."
+  ],
+  "statement": "For every edge xy, kappa(G) - 1 is at most kappa(G - xy), and kappa(G - xy) is at most kappa(G).",
+  "choices": [
+    "Two paths are internally disjoint when they share no internal vertex.",
+    "Subdividing an edge uv replaces that edge by a path through a new vertex w from u to v.",
+    "For every edge xy, kappa(G) - 1 is at most kappa(G - xy), and kappa(G - xy) is at most kappa(G).",
+    "An ear is a maximal path whose internal vertices have degree 2 in the graph."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Edge deletion.",
+  "response_answer": "For every edge xy, kappa(G) - 1 is at most kappa(G - xy), and kappa(G - xy) is at most kappa(G).",
+  "self_grade": true,
+  "formula_id": "formula-c4s2-delete-extreme"
+}

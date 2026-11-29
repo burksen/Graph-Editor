@@ -1,0 +1,29 @@
+{
+  "id": "def-8.1-parity-easy",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 8.1",
+  "term": "Odd or even vertex",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A vertex is odd or even according to the parity of its ____.",
+  "blanks": [
+    "degree"
+  ],
+  "statement": "A vertex is odd or even according to the parity of its degree.",
+  "choices": [
+    "distance from a fixed vertex",
+    "number of incident cut-edges only",
+    "component",
+    "degree"
+  ],
+  "choice_index": 3,
+  "response_prompt": "A vertex is odd or even according to the parity of its ____.",
+  "response_answer": "A vertex is odd or even according to the parity of its degree.",
+  "self_grade": true
+}

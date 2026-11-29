@@ -1,0 +1,30 @@
+{
+  "id": "formula-c7s1-overfull-chi-extreme",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Proposition 26.15",
+  "term": "Overfull graphs are Class 2",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A simple graph that has an overfull subgraph is Class 2."
+  ],
+  "statement": "A simple graph that has an overfull subgraph is Class 2.",
+  "choices": [
+    "F_k has chromatic index 3k, maximum degree 2k and multiplicity k, so the index equals 3 Delta over 2 and also Delta plus mu.",
+    "The chromatic index of G equals the chromatic number of L(G), and that number is at least the maximum degree of G.",
+    "A simple graph that has an overfull subgraph is Class 2.",
+    "The matching number of G equals the independence number of L(G)."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Overfull graphs are Class 2.",
+  "response_answer": "A simple graph that has an overfull subgraph is Class 2.",
+  "self_grade": true,
+  "definition_id": "def-c7s1-overfull-chi-extreme"
+}

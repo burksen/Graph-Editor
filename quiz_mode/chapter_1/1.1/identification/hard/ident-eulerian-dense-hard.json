@@ -1,0 +1,117 @@
+{
+  "id": "ident-eulerian-dense-hard",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "identification",
+  "difficulty": "hard",
+  "source": "Theorem 8.5",
+  "term": "Eulerian circuit",
+  "prompt": "Circuit vertex.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 90,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 28,
+        "y": 86
+      },
+      {
+        "id": "c",
+        "x": -73,
+        "y": 53
+      },
+      {
+        "id": "d",
+        "x": -73,
+        "y": -53
+      },
+      {
+        "id": "e",
+        "x": 28,
+        "y": -86
+      },
+      {
+        "id": "z1",
+        "x": -80,
+        "y": 200
+      },
+      {
+        "id": "z2",
+        "x": 0,
+        "y": 200
+      },
+      {
+        "id": "z3",
+        "x": 80,
+        "y": 200
+      }
+    ],
+    "edges": [
+      {
+        "id": "K-a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "K-a-c",
+        "u": "a",
+        "v": "c"
+      },
+      {
+        "id": "K-a-d",
+        "u": "a",
+        "v": "d"
+      },
+      {
+        "id": "K-a-e",
+        "u": "a",
+        "v": "e"
+      },
+      {
+        "id": "K-b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "K-b-d",
+        "u": "b",
+        "v": "d"
+      },
+      {
+        "id": "K-b-e",
+        "u": "b",
+        "v": "e"
+      },
+      {
+        "id": "K-c-d",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "K-c-e",
+        "u": "c",
+        "v": "e"
+      },
+      {
+        "id": "K-d-e",
+        "u": "d",
+        "v": "e"
+      }
+    ]
+  },
+  "correct": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+  ],
+  "count": 5,
+  "found_limit": 1,
+  "reason": "K5 has one nontrivial component and every degree even. The circuit uses all five of its vertices and none of the isolated vertices."
+}

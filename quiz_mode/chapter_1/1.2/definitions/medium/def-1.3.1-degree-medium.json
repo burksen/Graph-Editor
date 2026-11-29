@@ -1,0 +1,30 @@
+{
+  "id": "def-1.3.1-degree-medium",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 1.3.1",
+  "term": "Degree",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The degree of a vertex v is the number of ____ incident to v, except that each loop counts ____.",
+  "blanks": [
+    "edges",
+    "twice"
+  ],
+  "statement": "The degree of a vertex v, written d(v), is the number of edges incident to v, except that each loop at v counts twice.",
+  "choices": [
+    "neighbors | twice",
+    "vertices | once",
+    "loops | once",
+    "edges | twice"
+  ],
+  "choice_index": 3,
+  "response_prompt": "The degree of a vertex v is the number of ____ incident to v, except that each loop counts ____.",
+  "response_answer": "The degree of a vertex v, written d(v), is the number of edges incident to v, except that each loop at v counts twice.",
+  "self_grade": true
+}

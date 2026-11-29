@@ -1,0 +1,30 @@
+{
+  "id": "concept-c2s3-forest-medium",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Theorem 1.4",
+  "term": "Kruskal forest",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Each graph built by Kruskal's algorithm is a ____, because an accepted edge joins two different components and closes no ____.",
+  "blanks": [
+    "forest",
+    "cycle"
+  ],
+  "statement": "Each graph built by Kruskal's algorithm is a forest, because an accepted edge joins two different components and closes no cycle.",
+  "choices": [
+    "forest | cycle",
+    "loop | cycle",
+    "digraph | matching",
+    "forest | chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Each graph built by Kruskal's algorithm is a ____, because an accepted edge joins two different components and closes no ____.",
+  "response_answer": "Each graph built by Kruskal's algorithm is a forest, because an accepted edge joins two different components and closes no cycle.",
+  "self_grade": true
+}

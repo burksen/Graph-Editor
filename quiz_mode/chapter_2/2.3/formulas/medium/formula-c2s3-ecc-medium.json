@@ -1,0 +1,31 @@
+{
+  "id": "formula-c2s3-ecc-medium",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Theorem 2.10",
+  "term": "Search eccentricity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "In a connected graph, the largest ____ breadth-first distance from u is the ____ of u.",
+  "blanks": [
+    "finite",
+    "eccentricity"
+  ],
+  "statement": "In a connected graph, the largest finite breadth-first distance from u is the eccentricity of u.",
+  "choices": [
+    "finite | eccentricity",
+    "finite | chord",
+    "digraph | matching",
+    "loop | eccentricity"
+  ],
+  "choice_index": 0,
+  "response_prompt": "In a connected graph, the largest ____ breadth-first distance from u is the ____ of u.",
+  "response_answer": "In a connected graph, the largest finite breadth-first distance from u is the eccentricity of u.",
+  "self_grade": true,
+  "definition_id": "def-c2s3-ecc-medium"
+}

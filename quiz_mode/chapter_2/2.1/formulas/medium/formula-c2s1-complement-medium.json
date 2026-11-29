@@ -1,0 +1,31 @@
+{
+  "id": "formula-c2s1-complement-medium",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Theorem 8.1",
+  "term": "Complement diameter",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If G is a ____ graph and its diameter is at least ____, then the diameter of its complement is at most 3.",
+  "blanks": [
+    "simple",
+    "3"
+  ],
+  "statement": "If G is a simple graph and its diameter is at least 3, then the diameter of its complement is at most 3.",
+  "choices": [
+    "loop | 3",
+    "simple | chord",
+    "digraph | matching",
+    "simple | 3"
+  ],
+  "choice_index": 3,
+  "response_prompt": "If G is a ____ graph and its diameter is at least ____, then the diameter of its complement is at most 3.",
+  "response_answer": "If G is a simple graph and its diameter is at least 3, then the diameter of its complement is at most 3.",
+  "self_grade": true,
+  "definition_id": "def-c2s1-complement-medium"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "concept-c2s3-ties-medium",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Remark 1.6",
+  "term": "Tie breaking",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Breaking weight ties ____ may return a different tree, and that tree is also a ____ spanning tree.",
+  "blanks": [
+    "differently",
+    "minimum"
+  ],
+  "statement": "Breaking weight ties differently may return a different tree, and that tree is also a minimum spanning tree.",
+  "choices": [
+    "loop | minimum",
+    "digraph | matching",
+    "differently | minimum",
+    "differently | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Breaking weight ties ____ may return a different tree, and that tree is also a ____ spanning tree.",
+  "response_answer": "Breaking weight ties differently may return a different tree, and that tree is also a minimum spanning tree.",
+  "self_grade": true
+}

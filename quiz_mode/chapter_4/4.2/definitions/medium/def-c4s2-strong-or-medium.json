@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s2-strong-or-medium",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Theorem 18.15",
+  "term": "Strong orientation",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ assigns a direction to every edge so that the resulting digraph is ____.",
+  "blanks": [
+    "strong orientation",
+    "strongly connected"
+  ],
+  "statement": "A strong orientation assigns a direction to every edge so that the resulting digraph is strongly connected.",
+  "choices": [
+    "loop | strongly connected",
+    "strong orientation | chord",
+    "digraph | matching",
+    "strong orientation | strongly connected"
+  ],
+  "choice_index": 3,
+  "response_prompt": "A ____ assigns a direction to every edge so that the resulting digraph is ____.",
+  "response_answer": "A strong orientation assigns a direction to every edge so that the resulting digraph is strongly connected.",
+  "self_grade": true
+}

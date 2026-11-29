@@ -1,0 +1,114 @@
+{
+  "id": "ident-neighbor-extreme",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "identification",
+  "difficulty": "extreme",
+  "source": "Definition 1.3.1",
+  "term": "Neighbor",
+  "prompt": ".",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 100,
+        "y": 100
+      },
+      {
+        "id": "b",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 0,
+        "y": 200
+      },
+      {
+        "id": "d",
+        "x": 240,
+        "y": 0
+      },
+      {
+        "id": "e",
+        "x": 240,
+        "y": 120
+      },
+      {
+        "id": "f",
+        "x": 240,
+        "y": 240
+      },
+      {
+        "id": "g",
+        "x": 380,
+        "y": 120
+      },
+      {
+        "id": "h",
+        "x": 380,
+        "y": 0
+      },
+      {
+        "id": "i",
+        "x": 520,
+        "y": 0
+      },
+      {
+        "id": "j",
+        "x": 520,
+        "y": 120
+      },
+      {
+        "id": "k",
+        "x": 520,
+        "y": 240
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-loop",
+        "u": "a",
+        "v": "a",
+        "loop_hx": 100,
+        "loop_hy": 20
+      },
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "a-c",
+        "u": "a",
+        "v": "c"
+      },
+      {
+        "id": "d-e",
+        "u": "d",
+        "v": "e"
+      },
+      {
+        "id": "f-g",
+        "u": "f",
+        "v": "g"
+      },
+      {
+        "id": "i-j",
+        "u": "i",
+        "v": "j"
+      }
+    ]
+  },
+  "correct": [
+    "b",
+    "c"
+  ],
+  "count": 2,
+  "found_limit": 1,
+  "reason": "The neighbors of a are b and c. The loop does not make a a neighbor of itself.",
+  "marked": [
+    "a"
+  ]
+}

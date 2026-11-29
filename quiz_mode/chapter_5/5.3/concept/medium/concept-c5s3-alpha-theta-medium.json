@@ -1,0 +1,31 @@
+{
+  "id": "concept-c5s3-alpha-theta-medium",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Example 22.25",
+  "term": "Matchings and covers in the line graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "For a bipartite graph G, the ____ theorem gives alpha of L(G) equal to ____.",
+  "blanks": [
+    "Konig-Egervary",
+    "theta of L(G)"
+  ],
+  "statement": "For a bipartite graph G, the Konig-Egervary theorem gives alpha of L(G) equal to theta of L(G).",
+  "choices": [
+    "digraph | matching",
+    "Konig-Egervary | theta of L(G)",
+    "loop | theta of L(G)",
+    "Konig-Egervary | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "For a bipartite graph G, the ____ theorem gives alpha of L(G) equal to ____.",
+  "response_answer": "For a bipartite graph G, the Konig-Egervary theorem gives alpha of L(G) equal to theta of L(G).",
+  "self_grade": true,
+  "cited": "Konig-Egervary, proved in Chapter 3, says that a bipartite graph has equal matching number and vertex-cover number."
+}

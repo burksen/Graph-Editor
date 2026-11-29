@@ -1,0 +1,29 @@
+{
+  "id": "def-c4s3-augment-easy",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 19.3",
+  "term": "Augmenting path",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "An f-augmenting path is an s,t-path in the underlying graph on which every forward edge is below capacity and every backward edge carries ____.",
+  "blanks": [
+    "positive flow"
+  ],
+  "statement": "An f-augmenting path is an s,t-path in the underlying graph on which every forward edge is below capacity and every backward edge carries positive flow.",
+  "choices": [
+    "positive flow",
+    "digraph",
+    "chord",
+    "loop"
+  ],
+  "choice_index": 0,
+  "response_prompt": "An f-augmenting path is an s,t-path in the underlying graph on which every forward edge is below capacity and every backward edge carries ____.",
+  "response_answer": "An f-augmenting path is an s,t-path in the underlying graph on which every forward edge is below capacity and every backward edge carries positive flow.",
+  "self_grade": true
+}

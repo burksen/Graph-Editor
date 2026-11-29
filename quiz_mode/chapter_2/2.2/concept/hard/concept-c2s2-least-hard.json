@@ -1,0 +1,30 @@
+{
+  "id": "concept-c2s2-least-hard",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Theorem 2.1",
+  "term": "Least missing vertex",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The ____ missing vertex is a ____.",
+  "blanks": [
+    "least",
+    "leaf"
+  ],
+  "statement": "In the inductive step for Cayley's formula, the least vertex missing from the code is a leaf, and it is joined to the first code entry.",
+  "choices": [
+    "least | leaf",
+    "least | chord",
+    "digraph | matching",
+    "loop | leaf"
+  ],
+  "choice_index": 0,
+  "response_prompt": "The ____ missing vertex is a ____.",
+  "response_answer": "In the inductive step for Cayley's formula, the least vertex missing from the code is a leaf, and it is joined to the first code entry.",
+  "self_grade": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "concept-average-bound-hard",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Corollary 1.3.4",
+  "term": "List average",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Between ____ and ____, forcing ____.",
+  "blanks": [
+    "minimum",
+    "maximum",
+    "delta"
+  ],
+  "statement": "The average of a nonempty finite list lies between its minimum and its maximum. The degrees form such a list, so delta(G) is at most the average degree and the average degree is at most Delta(G).",
+  "choices": [
+    "minimum | zero | delta",
+    "median | maximum | Delta",
+    "minimum | maximum | delta",
+    "maximum | minimum | Delta"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Between ____ and ____, forcing ____.",
+  "response_answer": "The average of a nonempty finite list lies between its minimum and its maximum. The degrees form such a list, so delta(G) is at most the average degree and the average degree is at most Delta(G).",
+  "self_grade": true
+}

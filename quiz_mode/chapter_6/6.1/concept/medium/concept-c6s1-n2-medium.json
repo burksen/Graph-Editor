@@ -1,0 +1,30 @@
+{
+  "id": "concept-c6s1-n2-medium",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Pitfall 23.21",
+  "term": "Two vertices",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The equivalence of 3n minus 6 edges with being a triangulation needs at least 3 vertices. On ____ the empty graph has 3n minus 6 edges and is ____.",
+  "blanks": [
+    "2 vertices",
+    "not a triangulation"
+  ],
+  "statement": "The equivalence of 3n minus 6 edges with being a triangulation needs at least 3 vertices. On 2 vertices the empty graph has 3n minus 6 edges and is not a triangulation.",
+  "choices": [
+    "2 vertices | not a triangulation",
+    "loop | not a triangulation",
+    "2 vertices | chord",
+    "digraph | matching"
+  ],
+  "choice_index": 0,
+  "response_prompt": "The equivalence of 3n minus 6 edges with being a triangulation needs at least 3 vertices. On ____ the empty graph has 3n minus 6 edges and is ____.",
+  "response_answer": "The equivalence of 3n minus 6 edges with being a triangulation needs at least 3 vertices. On 2 vertices the empty graph has 3n minus 6 edges and is not a triangulation.",
+  "self_grade": true
+}

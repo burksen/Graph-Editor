@@ -1,0 +1,29 @@
+{
+  "id": "concept-c4s1-range-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Pitfall 17.11",
+  "term": "Harary range",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Harary range: ____.",
+  "blanks": [
+    "Harary's connectivity claim fails for k = 1 when n is at least 4, because that Harary graph is disconnected and a connected graph on n vertices needs at least n - 1 edges."
+  ],
+  "statement": "Harary's connectivity claim fails for k = 1 when n is at least 4, because that Harary graph is disconnected and a connected graph on n vertices needs at least n - 1 edges.",
+  "choices": [
+    "In a complete bipartite graph, deleting the smaller part leaves an independent set, and every disconnecting vertex set contains one entire part.",
+    "Harary's connectivity claim fails for k = 1 when n is at least 4, because that Harary graph is disconnected and a connected graph on n vertices needs at least n - 1 edges.",
+    "The empty set shows that the connectivity of K1 is 0, and multiple edges never change the connectivity.",
+    "For k at least 2 the cube is two copies of the previous cube joined by a perfect matching, and every separating set has at least k vertices."
+  ],
+  "choice_index": 1,
+  "response_prompt": "Explain: Harary range.",
+  "response_answer": "Harary's connectivity claim fails for k = 1 when n is at least 4, because that Harary graph is disconnected and a connected graph on n vertices needs at least n - 1 edges.",
+  "self_grade": true
+}

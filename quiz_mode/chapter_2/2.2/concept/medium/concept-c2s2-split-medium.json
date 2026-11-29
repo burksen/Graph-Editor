@@ -1,0 +1,30 @@
+{
+  "id": "concept-c2s2-split-medium",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Proposition 3.4",
+  "term": "Deletion-contraction",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If e is an edge and not a loop, the number of spanning trees is the number after ____ e plus the number after ____ e.",
+  "blanks": [
+    "deleting",
+    "contracting"
+  ],
+  "statement": "If e is an edge and not a loop, the number of spanning trees is the number after deleting e plus the number after contracting e.",
+  "choices": [
+    "deleting | contracting",
+    "digraph | matching",
+    "deleting | chord",
+    "loop | contracting"
+  ],
+  "choice_index": 0,
+  "response_prompt": "If e is an edge and not a loop, the number of spanning trees is the number after ____ e plus the number after ____ e.",
+  "response_answer": "If e is an edge and not a loop, the number of spanning trees is the number after deleting e plus the number after contracting e.",
+  "self_grade": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s2-subdivision-medium",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 18.4",
+  "term": "Subdivision",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ an edge uv replaces that edge by a path through a ____ w from u to v.",
+  "blanks": [
+    "Subdividing",
+    "new vertex"
+  ],
+  "statement": "Subdividing an edge uv replaces that edge by a path through a new vertex w from u to v.",
+  "choices": [
+    "loop | new vertex",
+    "Subdividing | chord",
+    "digraph | matching",
+    "Subdividing | new vertex"
+  ],
+  "choice_index": 3,
+  "response_prompt": "____ an edge uv replaces that edge by a path through a ____ w from u to v.",
+  "response_answer": "Subdividing an edge uv replaces that edge by a path through a new vertex w from u to v.",
+  "self_grade": true
+}

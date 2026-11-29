@@ -1,0 +1,31 @@
+{
+  "id": "formula-c7s2-segments-compute-easy",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Proposition 27.2",
+  "term": "Components after deletion",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Deleting one vertex of a cycle leaves a path, which is ____.",
+  "blanks": [
+    "one component"
+  ],
+  "statement": "Deleting one vertex of a cycle leaves a path, which is one component.",
+  "choices": [
+    "loop",
+    "digraph",
+    "one component",
+    "chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Deleting one vertex of a cycle leaves a path, which is ____.",
+  "response_answer": "Deleting one vertex of a cycle leaves a path, which is one component.",
+  "self_grade": true,
+  "definition_id": "def-c7s2-segments-easy",
+  "compute": true
+}

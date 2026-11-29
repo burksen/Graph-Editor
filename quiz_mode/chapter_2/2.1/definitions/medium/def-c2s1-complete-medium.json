@@ -1,0 +1,31 @@
+{
+  "id": "def-c2s1-complete-medium",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Corollary 10.6",
+  "term": "Complete Wiener index",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A connected graph on n vertices has Wiener index at least ____, the Wiener index of the ____ graph, with equality exactly when the graph is complete.",
+  "blanks": [
+    "n(n - 1)/2",
+    "complete"
+  ],
+  "statement": "A connected graph on n vertices has Wiener index at least n(n - 1)/2, the Wiener index of the complete graph, with equality exactly when the graph is complete.",
+  "choices": [
+    "digraph | matching",
+    "n(n - 1)/2 | complete",
+    "n(n - 1)/2 | chord",
+    "loop | complete"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A connected graph on n vertices has Wiener index at least ____, the Wiener index of the ____ graph, with equality exactly when the graph is complete.",
+  "response_answer": "A connected graph on n vertices has Wiener index at least n(n - 1)/2, the Wiener index of the complete graph, with equality exactly when the graph is complete.",
+  "self_grade": true,
+  "formula_id": "formula-c2s1-complete-medium"
+}

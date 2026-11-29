@@ -1,0 +1,30 @@
+{
+  "id": "def-c2s1-forest-size-extreme",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Theorem 3.1",
+  "term": "Forest size",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Forest size: ____.",
+  "blanks": [
+    "A forest on n vertices with k components has n - k edges."
+  ],
+  "statement": "A forest on n vertices with k components has n - k edges.",
+  "choices": [
+    "A tree is a connected acyclic graph.",
+    "A graph with no cycle is acyclic.",
+    "A forest on n vertices with k components has n - k edges.",
+    "A forest is an acyclic graph."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Forest size.",
+  "response_answer": "A forest on n vertices with k components has n - k edges.",
+  "self_grade": true,
+  "formula_id": "formula-c2s1-forest-size-extreme"
+}

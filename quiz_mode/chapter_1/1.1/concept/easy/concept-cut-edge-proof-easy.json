@@ -1,0 +1,29 @@
+{
+  "id": "concept-cut-edge-proof-easy",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Theorem 5.3",
+  "term": "Cut-edge proof",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "An edge e is a cut-edge if and only if it lies on no ____.",
+  "blanks": [
+    "cycle"
+  ],
+  "statement": "An edge e is a cut-edge if and only if it lies on no cycle. If its component stays connected after e is deleted, a path between its endpoints plus e is a cycle. If e lies on a cycle, a path that used e can be rerouted along the rest of the cycle.",
+  "choices": [
+    "path",
+    "cycle",
+    "component",
+    "vertex"
+  ],
+  "choice_index": 1,
+  "response_prompt": "An edge e is a cut-edge if and only if it lies on no ____.",
+  "response_answer": "An edge e is a cut-edge if and only if it lies on no cycle. If its component stays connected after e is deleted, a path between its endpoints plus e is a cycle. If e lies on a cycle, a path that used e can be rerouted along the rest of the cycle.",
+  "self_grade": true
+}

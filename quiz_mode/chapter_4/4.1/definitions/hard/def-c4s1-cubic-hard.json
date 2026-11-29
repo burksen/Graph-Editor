@@ -1,0 +1,33 @@
+{
+  "id": "def-c4s1-cubic-hard",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Theorem 17.20",
+  "term": "Cubic connectivity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ ____ graph other than the ____ has connectivity equal to its ____.",
+  "blanks": [
+    "loopless",
+    "3-regular",
+    "3-dipole",
+    "edge-connectivity"
+  ],
+  "statement": "A loopless 3-regular graph other than the 3-dipole has connectivity equal to its edge-connectivity.",
+  "choices": [
+    "digraph | matching | cover | flow",
+    "loop | 3-regular | 3-dipole | edge-connectivity",
+    "loopless | 3-regular | 3-dipole | edge-connectivity",
+    "loopless | 3-regular | 3-dipole | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A ____ ____ graph other than the ____ has connectivity equal to its ____.",
+  "response_answer": "A loopless 3-regular graph other than the 3-dipole has connectivity equal to its edge-connectivity.",
+  "self_grade": true,
+  "formula_id": "formula-c4s1-cubic-hard"
+}

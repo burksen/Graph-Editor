@@ -1,0 +1,29 @@
+{
+  "id": "concept-c3s1-alpha-easy",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Corollary 13.37",
+  "term": "Bipartite alpha",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If G is bipartite and has no isolated vertex, then the independence number equals the ____ number.",
+  "blanks": [
+    "edge-cover"
+  ],
+  "statement": "If G is bipartite and has no isolated vertex, then the independence number equals the edge-cover number.",
+  "choices": [
+    "loop",
+    "chord",
+    "digraph",
+    "edge-cover"
+  ],
+  "choice_index": 3,
+  "response_prompt": "If G is bipartite and has no isolated vertex, then the independence number equals the ____ number.",
+  "response_answer": "If G is bipartite and has no isolated vertex, then the independence number equals the edge-cover number.",
+  "self_grade": true
+}

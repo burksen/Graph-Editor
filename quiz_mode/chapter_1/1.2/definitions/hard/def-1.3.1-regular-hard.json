@@ -1,0 +1,31 @@
+{
+  "id": "def-1.3.1-regular-hard",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 1.3.1",
+  "term": "Regular",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ if Delta(G) = ____, and k-regular if the common degree is ____.",
+  "blanks": [
+    "regular",
+    "delta(G)",
+    "k"
+  ],
+  "statement": "A graph G is regular if Delta(G) = delta(G), and k-regular if the common degree is k.",
+  "choices": [
+    "bipartite | delta(G) | 0",
+    "regular | delta(G) | k",
+    "simple | n(G) | 2",
+    "connected | Delta(G) | n"
+  ],
+  "choice_index": 1,
+  "response_prompt": "____ if Delta(G) = ____, and k-regular if the common degree is ____.",
+  "response_answer": "A graph G is regular if Delta(G) = delta(G), and k-regular if the common degree is k.",
+  "self_grade": true
+}

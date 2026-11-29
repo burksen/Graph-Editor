@@ -1,0 +1,146 @@
+{
+  "id": "ident-odd-degree-extreme",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "identification",
+  "difficulty": "extreme",
+  "source": "Corollary 1.3.5",
+  "term": "Odd degree",
+  "prompt": ".",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 80
+      },
+      {
+        "id": "b",
+        "x": 110,
+        "y": 80
+      },
+      {
+        "id": "c",
+        "x": 220,
+        "y": 0
+      },
+      {
+        "id": "l",
+        "x": 220,
+        "y": 150
+      },
+      {
+        "id": "d",
+        "x": 340,
+        "y": 0
+      },
+      {
+        "id": "k",
+        "x": 340,
+        "y": 150
+      },
+      {
+        "id": "e",
+        "x": 460,
+        "y": 0
+      },
+      {
+        "id": "j",
+        "x": 460,
+        "y": 150
+      },
+      {
+        "id": "f",
+        "x": 580,
+        "y": 0
+      },
+      {
+        "id": "i",
+        "x": 580,
+        "y": 150
+      },
+      {
+        "id": "g",
+        "x": 700,
+        "y": 0
+      },
+      {
+        "id": "h",
+        "x": 700,
+        "y": 150
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-loop",
+        "u": "a",
+        "v": "a",
+        "loop_hx": 0,
+        "loop_hy": 0
+      },
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "c-d",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "d-e",
+        "u": "d",
+        "v": "e"
+      },
+      {
+        "id": "e-f",
+        "u": "e",
+        "v": "f"
+      },
+      {
+        "id": "f-g",
+        "u": "f",
+        "v": "g"
+      },
+      {
+        "id": "g-h",
+        "u": "g",
+        "v": "h"
+      },
+      {
+        "id": "h-i",
+        "u": "h",
+        "v": "i"
+      },
+      {
+        "id": "i-j",
+        "u": "i",
+        "v": "j"
+      },
+      {
+        "id": "j-k",
+        "u": "j",
+        "v": "k"
+      },
+      {
+        "id": "k-l",
+        "u": "k",
+        "v": "l"
+      },
+      {
+        "id": "c-l",
+        "u": "l",
+        "v": "c"
+      }
+    ]
+  },
+  "correct": [
+    "a",
+    "b"
+  ],
+  "count": 2,
+  "found_limit": 1,
+  "reason": "The loop contributes 2, so a has degree 3 and b has degree 1. The ten-cycle vertices have degree 2."
+}

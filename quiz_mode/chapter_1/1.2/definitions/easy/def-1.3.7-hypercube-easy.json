@@ -1,0 +1,29 @@
+{
+  "id": "def-1.3.7-hypercube-easy",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 1.3.7",
+  "term": "Hypercube",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The k-dimensional cube Q_k is the simple graph whose vertices are the k-tuples with entries in {0, 1}, two tuples being adjacent when they differ in exactly one ____.",
+  "blanks": [
+    "coordinate"
+  ],
+  "statement": "The k-dimensional cube Q_k is the simple graph whose vertices are the k-tuples with entries in {0, 1}, two tuples being adjacent when they differ in exactly one coordinate.",
+  "choices": [
+    "copy",
+    "vertex",
+    "edge",
+    "coordinate"
+  ],
+  "choice_index": 3,
+  "response_prompt": "The k-dimensional cube Q_k is the simple graph whose vertices are the k-tuples with entries in {0, 1}, two tuples being adjacent when they differ in exactly one ____.",
+  "response_answer": "The k-dimensional cube Q_k is the simple graph whose vertices are the k-tuples with entries in {0, 1}, two tuples being adjacent when they differ in exactly one coordinate.",
+  "self_grade": true
+}

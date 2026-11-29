@@ -1,0 +1,29 @@
+{
+  "id": "def-2.1-walk-easy",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 2.1",
+  "term": "Walk",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A walk is a list of vertices and edges such that each edge ei has endpoints ____.",
+  "blanks": [
+    "v(i-1) and vi"
+  ],
+  "statement": "A walk is a list v0, e1, v1, ..., ek, vk of vertices and edges such that, for each i, the edge ei has endpoints v(i-1) and vi.",
+  "choices": [
+    "any two vertices of the graph",
+    "v(i-1) and vi",
+    "a repeated edge and its ends",
+    "only the first and last vertices of the list"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A walk is a list of vertices and edges such that each edge ei has endpoints ____.",
+  "response_answer": "A walk is a list v0, e1, v1, ..., ek, vk of vertices and edges such that, for each i, the edge ei has endpoints v(i-1) and vi.",
+  "self_grade": true
+}

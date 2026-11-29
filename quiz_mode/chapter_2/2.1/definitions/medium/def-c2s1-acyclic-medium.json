@@ -1,0 +1,30 @@
+{
+  "id": "def-c2s1-acyclic-medium",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 1.1",
+  "term": "Acyclic",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A graph with no ____ is ____.",
+  "blanks": [
+    "cycle",
+    "acyclic"
+  ],
+  "statement": "A graph with no cycle is acyclic.",
+  "choices": [
+    "loop | acyclic",
+    "cycle | chord",
+    "digraph | matching",
+    "cycle | acyclic"
+  ],
+  "choice_index": 3,
+  "response_prompt": "A graph with no ____ is ____.",
+  "response_answer": "A graph with no cycle is acyclic.",
+  "self_grade": true
+}

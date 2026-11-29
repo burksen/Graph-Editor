@@ -1,0 +1,30 @@
+{
+  "id": "def-c2s2-laplacian-medium",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 4.3",
+  "term": "Laplacian",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The Laplacian of a ____ graph has vertex ____ on the diagonal, and the off-diagonal entry of two vertices is minus the number of edges between them.",
+  "blanks": [
+    "loopless",
+    "degrees"
+  ],
+  "statement": "The Laplacian of a loopless graph has vertex degrees on the diagonal, and the off-diagonal entry of two vertices is minus the number of edges between them.",
+  "choices": [
+    "loopless | degrees",
+    "loopless | chord",
+    "digraph | matching",
+    "loop | degrees"
+  ],
+  "choice_index": 0,
+  "response_prompt": "The Laplacian of a ____ graph has vertex ____ on the diagonal, and the off-diagonal entry of two vertices is minus the number of edges between them.",
+  "response_answer": "The Laplacian of a loopless graph has vertex degrees on the diagonal, and the off-diagonal entry of two vertices is minus the number of edges between them.",
+  "self_grade": true
+}

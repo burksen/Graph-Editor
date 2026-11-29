@@ -1,0 +1,153 @@
+{
+  "id": "ident-c6s1-odd-extreme",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "identification",
+  "difficulty": "extreme",
+  "source": "Theorem 23.11",
+  "term": "Odd face",
+  "prompt": ".",
+  "target": "face",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 360,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 180,
+        "y": 340
+      },
+      {
+        "id": "p0",
+        "x": 90,
+        "y": -220
+      },
+      {
+        "id": "q0",
+        "x": 270,
+        "y": -220
+      },
+      {
+        "id": "p1",
+        "x": 520,
+        "y": 40
+      },
+      {
+        "id": "q1",
+        "x": 400,
+        "y": 360
+      },
+      {
+        "id": "p2",
+        "x": -40,
+        "y": 360
+      },
+      {
+        "id": "q2",
+        "x": -160,
+        "y": 40
+      },
+      {
+        "id": "p3",
+        "x": 90,
+        "y": -420
+      },
+      {
+        "id": "q3",
+        "x": 270,
+        "y": -420
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "a-c",
+        "u": "c",
+        "v": "a"
+      },
+      {
+        "id": "a-p0",
+        "u": "a",
+        "v": "p0"
+      },
+      {
+        "id": "p0-q0",
+        "u": "p0",
+        "v": "q0"
+      },
+      {
+        "id": "b-q0",
+        "u": "q0",
+        "v": "b"
+      },
+      {
+        "id": "b-p1",
+        "u": "b",
+        "v": "p1"
+      },
+      {
+        "id": "p1-q1",
+        "u": "p1",
+        "v": "q1"
+      },
+      {
+        "id": "c-q1",
+        "u": "q1",
+        "v": "c"
+      },
+      {
+        "id": "c-p2",
+        "u": "c",
+        "v": "p2"
+      },
+      {
+        "id": "p2-q2",
+        "u": "p2",
+        "v": "q2"
+      },
+      {
+        "id": "a-q2",
+        "u": "q2",
+        "v": "a"
+      },
+      {
+        "id": "p0-p3",
+        "u": "p0",
+        "v": "p3"
+      },
+      {
+        "id": "p3-q3",
+        "u": "p3",
+        "v": "q3"
+      },
+      {
+        "id": "q0-q3",
+        "u": "q3",
+        "v": "q0"
+      }
+    ]
+  },
+  "correct": [
+    "F:a-b:a>b|b-c:b>c|a-c:c>a"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "An odd bounded face shows that the plane graph is not bipartite. The other bounded faces in these drawings are even."
+}

@@ -1,0 +1,29 @@
+{
+  "id": "concept-equal-parts-extreme",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Proposition 1.3.9",
+  "term": "Equal part sizes",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Equal part sizes: ____.",
+  "blanks": [
+    "Every edge of a k-regular bipartite graph has one end in each part, so the size is k times either part size. Cancel k because k > 0. The two counts use that the parts cover every vertex."
+  ],
+  "statement": "Every edge of a k-regular bipartite graph has one end in each part, so the size is k times either part size. Cancel k because k > 0. The two counts use that the parts cover every vertex.",
+  "choices": [
+    "Every edge of a k-regular bipartite graph has one end in each part, so the size is k times either part size. Cancel k because k > 0. The two counts use that the parts cover every vertex.",
+    "Claws and 6-cycles of the Petersen graph are in bijection. A 6-cycle is induced because the girth is 5. Each cycle vertex has one neighbor off the cycle. The three opposite pairs give three distinct common neighbors, and the tenth vertex is adjacent to all three of those. Deleting a claw leaves a 2-regular graph on six vertices, which the girth forces to be one 6-cycle. The common-neighbor fact and the girth are Proposition 1.1.38 and are not proved in these notes.",
+    "The tenth vertex is where the order 10 enters the direction from a 6-cycle to a claw. The six edges leaving a claw reach distinct vertices, because a repeated neighbor would make a 4-cycle or a multiple edge.",
+    "The hypothesis k > 0 cannot be dropped. The edgeless graph is 0-regular and bipartite under every partition, including unbalanced ones. A bipartite graph has no loop."
+  ],
+  "choice_index": 0,
+  "response_prompt": "Explain: Equal part sizes.",
+  "response_answer": "Every edge of a k-regular bipartite graph has one end in each part, so the size is k times either part size. Cancel k because k > 0. The two counts use that the parts cover every vertex.",
+  "self_grade": true
+}

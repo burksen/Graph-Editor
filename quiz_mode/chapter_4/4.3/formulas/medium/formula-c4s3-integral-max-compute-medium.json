@@ -1,0 +1,32 @@
+{
+  "id": "formula-c4s3-integral-max-compute-medium",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Proposition 19.11",
+  "term": "Integral maximum",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The lecture capacities are ____, and the flow of value 2 is an ____.",
+  "blanks": [
+    "integers",
+    "integral maximum flow"
+  ],
+  "statement": "The lecture capacities are integers, and the flow of value 2 is an integral maximum flow.",
+  "choices": [
+    "loop | integral maximum flow",
+    "integers | integral maximum flow",
+    "integers | chord",
+    "digraph | matching"
+  ],
+  "choice_index": 1,
+  "response_prompt": "The lecture capacities are ____, and the flow of value 2 is an ____.",
+  "response_answer": "The lecture capacities are integers, and the flow of value 2 is an integral maximum flow.",
+  "self_grade": true,
+  "definition_id": "def-c4s3-integral-max-medium",
+  "compute": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "concept-c4s2-ear-thm-extreme",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 18.8",
+  "term": "Ear theorem",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Ear theorem: ____.",
+  "blanks": [
+    "A graph is 2-connected exactly when it has an ear decomposition, and the ear algorithm grows each later ear by a shortest path."
+  ],
+  "statement": "A graph is 2-connected exactly when it has an ear decomposition, and the ear algorithm grows each later ear by a shortest path.",
+  "choices": [
+    "If the new vertex lies in a separating set, the rest of that set separates the old graph, and if the new vertex keeps a neighbor outside the set, the set has at least k vertices.",
+    "For a graph on at least 3 vertices, being 2-connected, having two internally disjoint paths between every pair, having a cycle through every pair of vertices, and having a cycle through every pair of edges are equivalent.",
+    "A graph is 2-connected exactly when it has an ear decomposition, and the ear algorithm grows each later ear by a shortest path.",
+    "A graph on at least 3 vertices is 2-connected exactly when every two vertices are joined by two internally disjoint paths."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Ear theorem.",
+  "response_answer": "A graph is 2-connected exactly when it has an ear decomposition, and the ear algorithm grows each later ear by a shortest path.",
+  "self_grade": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "concept-c3s2-parent-easy",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Pitfall 15.3",
+  "term": "Parent is fixed",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A neighbor is recorded once, along an edge that is not the matching edge, and that record is ____ replaced.",
+  "blanks": [
+    "never"
+  ],
+  "statement": "A neighbor is recorded once, along an edge that is not the matching edge, and that record is never replaced.",
+  "choices": [
+    "digraph",
+    "loop",
+    "never",
+    "chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A neighbor is recorded once, along an edge that is not the matching edge, and that record is ____ replaced.",
+  "response_answer": "A neighbor is recorded once, along an edge that is not the matching edge, and that record is never replaced.",
+  "self_grade": true
+}

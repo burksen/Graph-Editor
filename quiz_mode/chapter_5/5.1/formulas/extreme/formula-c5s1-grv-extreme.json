@@ -1,0 +1,30 @@
+{
+  "id": "formula-c5s1-grv-extreme",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 20.19",
+  "term": "Gallai-Roy-Vitaver",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "If D is an orientation of a loopless graph G, then the chromatic number of G is at most 1 plus ell(D), and some orientation attains equality."
+  ],
+  "statement": "If D is an orientation of a loopless graph G, then the chromatic number of G is at most 1 plus ell(D), and some orientation attains equality.",
+  "choices": [
+    "K1 is the only 1-critical graph, and K2 is the only 2-critical graph.",
+    "The 5-cycle and the Petersen graph both have chromatic number 3.",
+    "If D is an orientation of a loopless graph G, then the chromatic number of G is at most 1 plus ell(D), and some orientation attains equality.",
+    "For every graph with at least one vertex, the chromatic number is at least the clique number and at least n(G) divided by the independence number."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Gallai-Roy-Vitaver.",
+  "response_answer": "If D is an orientation of a loopless graph G, then the chromatic number of G is at most 1 plus ell(D), and some orientation attains equality.",
+  "self_grade": true,
+  "definition_id": "def-c5s1-grv-extreme"
+}

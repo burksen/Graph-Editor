@@ -1,0 +1,33 @@
+{
+  "id": "formula-c4s3-baseball-compute-hard",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Theorem 19.19",
+  "term": "Elimination inequality",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Slacks ____ and ____ remaining games eliminate X because 2 is ____.",
+  "blanks": [
+    "1 and 1",
+    "3 games",
+    "less than 3"
+  ],
+  "statement": "If the slacks of two teams are 1 and 1 and 3 games remain between them, then that pair eliminates X because 2 is less than 3.",
+  "choices": [
+    "1 and 1 | 3 games | chord",
+    "digraph | matching | cover",
+    "loop | 3 games | less than 3",
+    "1 and 1 | 3 games | less than 3"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Slacks ____ and ____ remaining games eliminate X because 2 is ____.",
+  "response_answer": "If the slacks of two teams are 1 and 1 and 3 games remain between them, then that pair eliminates X because 2 is less than 3.",
+  "self_grade": true,
+  "definition_id": "def-c4s3-baseball-hard",
+  "compute": true
+}

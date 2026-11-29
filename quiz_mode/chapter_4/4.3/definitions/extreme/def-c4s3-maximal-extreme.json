@@ -1,0 +1,29 @@
+{
+  "id": "def-c4s3-maximal-extreme",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Example 19.2",
+  "term": "Maximal flow",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Maximal flow: ____.",
+  "blanks": [
+    "A feasible flow is maximal when no other feasible flow is at least as large on every edge and has a strictly larger value."
+  ],
+  "statement": "A feasible flow is maximal when no other feasible flow is at least as large on every edge and has a strictly larger value.",
+  "choices": [
+    "A flow assigns a real number to each edge of the network.",
+    "A feasible flow is maximal when no other feasible flow is at least as large on every edge and has a strictly larger value.",
+    "A network is a loopless digraph with a nonnegative capacity on each edge, a source s, and a sink t distinct from s.",
+    "For a vertex v, f+(v) is the total flow on edges leaving v and f-(v) is the total flow on edges entering v."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Maximal flow.",
+  "response_answer": "A feasible flow is maximal when no other feasible flow is at least as large on every edge and has a strictly larger value.",
+  "self_grade": true
+}

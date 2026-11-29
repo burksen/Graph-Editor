@@ -1,0 +1,29 @@
+{
+  "id": "def-c7s2-closed-extreme",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Theorem 27.11",
+  "term": "Closed graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A graph is closed when it equals its Hamiltonian closure."
+  ],
+  "statement": "A graph is closed when it equals its Hamiltonian closure.",
+  "choices": [
+    "A Hamiltonian path is a spanning path through every vertex.",
+    "The closure C(G) is obtained by repeatedly adding an edge between nonadjacent vertices whose current degrees sum to at least n, until no such pair remains.",
+    "A graph is closed when it equals its Hamiltonian closure.",
+    "A Hamiltonian cycle is a spanning cycle, and a graph that has one is Hamiltonian."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Closed graph.",
+  "response_answer": "A graph is closed when it equals its Hamiltonian closure.",
+  "self_grade": true
+}

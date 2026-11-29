@@ -1,0 +1,29 @@
+{
+  "id": "concept-odd-closed-walk-extreme",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Lemma 6.1",
+  "term": "Odd closed walk",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Odd closed walk: ____.",
+  "blanks": [
+    "Every closed odd walk contains an odd cycle. If a vertex repeats, the walk splits into two closed walks whose lengths sum to an odd number, so exactly one piece is odd and shorter."
+  ],
+  "statement": "Every closed odd walk contains an odd cycle. If a vertex repeats, the walk splits into two closed walks whose lengths sum to an odd number, so exactly one piece is odd and shorter.",
+  "choices": [
+    "Every path is a trail and every trail is a walk. Neither converse holds. A trail may repeat vertices, a walk may repeat edges, and only a path is itself a graph.",
+    "The proof of Theorem 1.1 assumes the Well-Ordering Property: every nonempty set of positive integers has a least element. It then takes a least n for which P(n) fails.",
+    "Every closed odd walk contains an odd cycle. If a vertex repeats, the walk splits into two closed walks whose lengths sum to an odd number, so exactly one piece is odd and shorter.",
+    "Connection is an equivalence relation: reflexive by the u,u-path of length 0, symmetric by reversing a path, and transitive because two paths in series form a walk that contains a path by Lemma 3.1. A graph is connected when every vertex has a walk to one fixed vertex."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Odd closed walk.",
+  "response_answer": "Every closed odd walk contains an odd cycle. If a vertex repeats, the walk splits into two closed walks whose lengths sum to an odd number, so exactly one piece is odd and shorter.",
+  "self_grade": true
+}

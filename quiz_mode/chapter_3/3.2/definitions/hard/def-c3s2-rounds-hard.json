@@ -1,0 +1,31 @@
+{
+  "id": "def-c3s2-rounds-hard",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Lemma 15.18",
+  "term": "Proposal rounds",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ stops by round ____.",
+  "blanks": [
+    "Gale-Shapley",
+    "n^2 - n + 1"
+  ],
+  "statement": "The Gale-Shapley algorithm stops after at most n^2 - n + 1 rounds.",
+  "choices": [
+    "digraph | matching",
+    "Gale-Shapley | n^2 - n + 1",
+    "loop | n^2 - n + 1",
+    "Gale-Shapley | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "____ stops by round ____.",
+  "response_answer": "The Gale-Shapley algorithm stops after at most n^2 - n + 1 rounds.",
+  "self_grade": true,
+  "formula_id": "formula-c3s2-rounds-hard"
+}

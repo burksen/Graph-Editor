@@ -1,0 +1,31 @@
+{
+  "id": "def-c4s2-global-edge-medium",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Theorem 18.25",
+  "term": "Global edge-connectivity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "For a graph or a digraph on ____, the edge-connectivity equals the minimum of ____ over distinct vertices x and y.",
+  "blanks": [
+    "at least two vertices",
+    "lambda'(x, y)"
+  ],
+  "statement": "For a graph or a digraph on at least two vertices, the edge-connectivity equals the minimum of lambda'(x, y) over distinct vertices x and y.",
+  "choices": [
+    "at least two vertices | lambda'(x, y)",
+    "at least two vertices | chord",
+    "digraph | matching",
+    "loop | lambda'(x, y)"
+  ],
+  "choice_index": 0,
+  "response_prompt": "For a graph or a digraph on ____, the edge-connectivity equals the minimum of ____ over distinct vertices x and y.",
+  "response_answer": "For a graph or a digraph on at least two vertices, the edge-connectivity equals the minimum of lambda'(x, y) over distinct vertices x and y.",
+  "self_grade": true,
+  "formula_id": "formula-c4s2-global-edge-medium"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "def-2.1-length-easy",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 2.1",
+  "term": "Length",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The length of a walk, trail, path, or cycle is its number of ____.",
+  "blanks": [
+    "edges"
+  ],
+  "statement": "The length of a walk, trail, path, or cycle is its number of edges.",
+  "choices": [
+    "components",
+    "endpoints",
+    "edges",
+    "vertices"
+  ],
+  "choice_index": 2,
+  "response_prompt": "The length of a walk, trail, path, or cycle is its number of ____.",
+  "response_answer": "The length of a walk, trail, path, or cycle is its number of edges.",
+  "self_grade": true
+}

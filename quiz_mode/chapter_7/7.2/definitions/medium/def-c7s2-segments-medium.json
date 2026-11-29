@@ -1,0 +1,31 @@
+{
+  "id": "def-c7s2-segments-medium",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Proposition 27.2",
+  "term": "Components after deletion",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If G is Hamiltonian, then for every ____ of vertices the graph G minus S has at most as many components as ____.",
+  "blanks": [
+    "nonempty set S",
+    "the size of S"
+  ],
+  "statement": "If G is Hamiltonian, then for every nonempty set S of vertices the graph G minus S has at most as many components as the size of S.",
+  "choices": [
+    "loop | the size of S",
+    "digraph | matching",
+    "nonempty set S | the size of S",
+    "nonempty set S | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "If G is Hamiltonian, then for every ____ of vertices the graph G minus S has at most as many components as ____.",
+  "response_answer": "If G is Hamiltonian, then for every nonempty set S of vertices the graph G minus S has at most as many components as the size of S.",
+  "self_grade": true,
+  "formula_id": "formula-c7s2-segments-medium"
+}

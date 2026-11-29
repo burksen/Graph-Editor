@@ -1,0 +1,29 @@
+{
+  "id": "concept-cycle-meets-component-extreme",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Remark 8.6",
+  "term": "Cycle meets component",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Cycle meets component: ____.",
+  "blanks": [
+    "Every nontrivial component of G-E(C) meets the cycle C. A path from that component to C has a first vertex on C, and the edges before it survive in G-E(C), so that vertex lies in both."
+  ],
+  "statement": "Every nontrivial component of G-E(C) meets the cycle C. A path from that component to C has a first vertex on C, and the edges before it survive in G-E(C), so that vertex lies in both.",
+  "choices": [
+    "Because a maximal path does not extend, every neighbor of an endpoint lies on the path. Minimum degree at least k therefore forces a path of length at least k, and when k is at least 2 the farthest neighbor closes a cycle of length at least k+1.",
+    "TONCAS means the obvious necessary conditions are also sufficient. The notes name it for Theorem 8.5 and Theorem 6.4, where necessity is the easy direction.",
+    "Every nontrivial component of G-E(C) meets the cycle C. A path from that component to C has a first vertex on C, and the edges before it survive in G-E(C), so that vertex lies in both.",
+    "Every even graph decomposes into cycles by induction on the number of edges. A nontrivial piece has minimum degree at least 2, so Lemma 8.3 gives a cycle, and deleting its edges leaves a smaller even graph."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Cycle meets component.",
+  "response_answer": "Every nontrivial component of G-E(C) meets the cycle C. A path from that component to C has a first vertex on C, and the edges before it survive in G-E(C), so that vertex lies in both.",
+  "self_grade": true
+}

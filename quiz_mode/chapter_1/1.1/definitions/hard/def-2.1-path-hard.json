@@ -1,0 +1,31 @@
+{
+  "id": "def-2.1-path-hard",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 2.1",
+  "term": "u,v-path",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "u,v-path: degree-____ vertices are ____; the others are ____.",
+  "blanks": [
+    "1",
+    "u and v",
+    "internal"
+  ],
+  "statement": "A u,v-path is a path whose vertices of degree 1, its endpoints, are u and v. The other vertices are internal.",
+  "choices": [
+    "2 | internal | u and v",
+    "1 | internal | endpoints",
+    "0 | isolated | endpoints",
+    "1 | u and v | internal"
+  ],
+  "choice_index": 3,
+  "response_prompt": "u,v-path: degree-____ vertices are ____; the others are ____.",
+  "response_answer": "A u,v-path is a path whose vertices of degree 1, its endpoints, are u and v. The other vertices are internal.",
+  "self_grade": true
+}

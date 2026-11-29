@@ -1,0 +1,31 @@
+{
+  "id": "concept-degree-sum-hard",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Proposition 1.3.3",
+  "term": "Degree-sum contribution",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Per edge ____; each end ____; a loop ____.",
+  "blanks": [
+    "2",
+    "1",
+    "2"
+  ],
+  "statement": "Each edge contributes 2 to the degree sum. A non-loop contributes 1 at each end. A loop contributes 2 at its one vertex.",
+  "choices": [
+    "2 | 1 | 2",
+    "2 | 2 | 1",
+    "0 | 1 | 1",
+    "1 | 2 | 1"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Per edge ____; each end ____; a loop ____.",
+  "response_answer": "Each edge contributes 2 to the degree sum. A non-loop contributes 1 at each end. A loop contributes 2 at its one vertex.",
+  "self_grade": true
+}

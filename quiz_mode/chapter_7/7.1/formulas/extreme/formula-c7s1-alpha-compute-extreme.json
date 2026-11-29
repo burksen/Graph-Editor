@@ -1,0 +1,31 @@
+{
+  "id": "formula-c7s1-alpha-compute-extreme",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Definition 26.1",
+  "term": "Matching number of the line graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A matching of two edges gives an independent set of two vertices in the line graph."
+  ],
+  "statement": "A matching of two edges gives an independent set of two vertices in the line graph.",
+  "choices": [
+    "A matching of two edges gives an independent set of two vertices in the line graph.",
+    "K4 has chromatic index 3, and 2 times 2 minus 1 is 3.",
+    "A star with three edges has chromatic index 3, equal to its maximum degree.",
+    "F_1 is a triangle, with chromatic index 3 and maximum degree 2."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the result: Matching number of the line graph.",
+  "response_answer": "A matching of two edges gives an independent set of two vertices in the line graph.",
+  "self_grade": true,
+  "definition_id": "def-c7s1-alpha-extreme",
+  "compute": true
+}

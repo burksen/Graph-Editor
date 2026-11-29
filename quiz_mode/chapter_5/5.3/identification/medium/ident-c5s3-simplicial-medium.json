@@ -1,0 +1,79 @@
+{
+  "id": "ident-c5s3-simplicial-medium",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Definition 22.14",
+  "term": "Simplicial vertex",
+  "prompt": "Find every simplicial vertex.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "p0",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "p1",
+        "x": 90,
+        "y": 0
+      },
+      {
+        "id": "p2",
+        "x": 180,
+        "y": 0
+      },
+      {
+        "id": "p3",
+        "x": 270,
+        "y": 0
+      },
+      {
+        "id": "p4",
+        "x": 360,
+        "y": 0
+      },
+      {
+        "id": "p5",
+        "x": 450,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "p0-p1",
+        "u": "p0",
+        "v": "p1"
+      },
+      {
+        "id": "p1-p2",
+        "u": "p1",
+        "v": "p2"
+      },
+      {
+        "id": "p2-p3",
+        "u": "p2",
+        "v": "p3"
+      },
+      {
+        "id": "p3-p4",
+        "u": "p3",
+        "v": "p4"
+      },
+      {
+        "id": "p4-p5",
+        "u": "p4",
+        "v": "p5"
+      }
+    ]
+  },
+  "correct": [
+    "p0",
+    "p5"
+  ],
+  "count": 2,
+  "found_limit": 1,
+  "reason": "On a path the two ends are the simplicial vertices. Each has a neighborhood of one vertex."
+}

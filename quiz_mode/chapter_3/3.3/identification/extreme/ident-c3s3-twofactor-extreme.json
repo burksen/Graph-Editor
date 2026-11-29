@@ -1,0 +1,130 @@
+{
+  "id": "ident-c3s3-twofactor-extreme",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "identification",
+  "difficulty": "extreme",
+  "source": "Theorem 16.13",
+  "term": "Two-factor edge",
+  "prompt": ".",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": -150
+      },
+      {
+        "id": "b",
+        "x": 106,
+        "y": -106
+      },
+      {
+        "id": "c",
+        "x": 150,
+        "y": 0
+      },
+      {
+        "id": "d",
+        "x": 106,
+        "y": 106
+      },
+      {
+        "id": "e",
+        "x": 0,
+        "y": 150
+      },
+      {
+        "id": "f",
+        "x": -106,
+        "y": 106
+      },
+      {
+        "id": "g",
+        "x": -150,
+        "y": 0
+      },
+      {
+        "id": "h",
+        "x": -106,
+        "y": -106
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "c-d",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "d-e",
+        "u": "d",
+        "v": "e"
+      },
+      {
+        "id": "e-f",
+        "u": "e",
+        "v": "f"
+      },
+      {
+        "id": "f-g",
+        "u": "f",
+        "v": "g"
+      },
+      {
+        "id": "g-h",
+        "u": "g",
+        "v": "h"
+      },
+      {
+        "id": "a-h",
+        "u": "h",
+        "v": "a"
+      },
+      {
+        "id": "a-c",
+        "u": "a",
+        "v": "c"
+      },
+      {
+        "id": "a-d",
+        "u": "a",
+        "v": "d"
+      },
+      {
+        "id": "a-e",
+        "u": "a",
+        "v": "e"
+      },
+      {
+        "id": "a-f",
+        "u": "a",
+        "v": "f"
+      }
+    ]
+  },
+  "correct": [
+    "a-b",
+    "a-h",
+    "b-c",
+    "c-d",
+    "d-e",
+    "e-f",
+    "f-g",
+    "g-h"
+  ],
+  "count": 8,
+  "found_limit": 1,
+  "reason": "The outer cycle is a 2-factor. Each chord from the first vertex is not in any 2-factor."
+}

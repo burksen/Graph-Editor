@@ -1,0 +1,68 @@
+{
+  "id": "ident-c2s1-centre-medium",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Theorem 9.2",
+  "term": "Centre",
+  "prompt": "Find a centre.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 80,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 160,
+        "y": 0
+      },
+      {
+        "id": "d",
+        "x": 240,
+        "y": 0
+      },
+      {
+        "id": "e",
+        "x": 320,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "c-d",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "d-e",
+        "u": "d",
+        "v": "e"
+      }
+    ]
+  },
+  "correct": [
+    "c"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "The centre of a path is its middle vertex."
+}

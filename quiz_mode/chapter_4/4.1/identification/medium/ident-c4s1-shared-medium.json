@@ -1,0 +1,143 @@
+{
+  "id": "ident-c4s1-shared-medium",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Lemma 17.33",
+  "term": "Cut-vertex",
+  "prompt": "Find every vertex that lies in two blocks.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": -420,
+        "y": -100
+      },
+      {
+        "id": "b",
+        "x": -320,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": -420,
+        "y": 100
+      },
+      {
+        "id": "m",
+        "x": -520,
+        "y": 0
+      },
+      {
+        "id": "d",
+        "x": 100,
+        "y": 0
+      },
+      {
+        "id": "e",
+        "x": 0,
+        "y": 100
+      },
+      {
+        "id": "f",
+        "x": -100,
+        "y": 0
+      },
+      {
+        "id": "g",
+        "x": 507,
+        "y": 50
+      },
+      {
+        "id": "h",
+        "x": 333,
+        "y": 50
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "a-c",
+        "u": "a",
+        "v": "c"
+      },
+      {
+        "id": "a-m",
+        "u": "a",
+        "v": "m"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "b-m",
+        "u": "b",
+        "v": "m"
+      },
+      {
+        "id": "c-m",
+        "u": "c",
+        "v": "m"
+      },
+      {
+        "id": "d-m",
+        "u": "m",
+        "v": "d"
+      },
+      {
+        "id": "e-m",
+        "u": "m",
+        "v": "e"
+      },
+      {
+        "id": "f-m",
+        "u": "m",
+        "v": "f"
+      },
+      {
+        "id": "d-e",
+        "u": "d",
+        "v": "e"
+      },
+      {
+        "id": "d-f",
+        "u": "d",
+        "v": "f"
+      },
+      {
+        "id": "e-f",
+        "u": "e",
+        "v": "f"
+      },
+      {
+        "id": "g-m",
+        "u": "m",
+        "v": "g"
+      },
+      {
+        "id": "h-m",
+        "u": "m",
+        "v": "h"
+      },
+      {
+        "id": "g-h",
+        "u": "g",
+        "v": "h"
+      }
+    ]
+  },
+  "correct": [
+    "m"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "A third block, a triangle on the shared vertex, adds no further cut-vertex."
+}

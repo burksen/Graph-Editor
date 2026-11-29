@@ -1,0 +1,30 @@
+{
+  "id": "concept-c7s1-nonempty-medium",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Theorem 26.10",
+  "term": "A missing color",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "With ____, every vertex of a simple graph ____, because its degree is at most Delta.",
+  "blanks": [
+    "Delta plus 1 colors",
+    "misses a color"
+  ],
+  "statement": "With Delta plus 1 colors, every vertex of a simple graph misses a color, because its degree is at most Delta.",
+  "choices": [
+    "Delta plus 1 colors | misses a color",
+    "digraph | matching",
+    "Delta plus 1 colors | chord",
+    "loop | misses a color"
+  ],
+  "choice_index": 0,
+  "response_prompt": "With ____, every vertex of a simple graph ____, because its degree is at most Delta.",
+  "response_answer": "With Delta plus 1 colors, every vertex of a simple graph misses a color, because its degree is at most Delta.",
+  "self_grade": true
+}

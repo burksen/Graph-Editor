@@ -1,0 +1,118 @@
+{
+  "id": "ident-c4s1-shared-easy",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Lemma 17.33",
+  "term": "Cut-vertex",
+  "prompt": "Identify every vertex that lies in two blocks.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": -420,
+        "y": -100
+      },
+      {
+        "id": "b",
+        "x": -320,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": -420,
+        "y": 100
+      },
+      {
+        "id": "m",
+        "x": -520,
+        "y": 0
+      },
+      {
+        "id": "d",
+        "x": 100,
+        "y": 0
+      },
+      {
+        "id": "e",
+        "x": 0,
+        "y": 100
+      },
+      {
+        "id": "f",
+        "x": -100,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "a-c",
+        "u": "a",
+        "v": "c"
+      },
+      {
+        "id": "a-m",
+        "u": "a",
+        "v": "m"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "b-m",
+        "u": "b",
+        "v": "m"
+      },
+      {
+        "id": "c-m",
+        "u": "c",
+        "v": "m"
+      },
+      {
+        "id": "d-m",
+        "u": "m",
+        "v": "d"
+      },
+      {
+        "id": "e-m",
+        "u": "m",
+        "v": "e"
+      },
+      {
+        "id": "f-m",
+        "u": "m",
+        "v": "f"
+      },
+      {
+        "id": "d-e",
+        "u": "d",
+        "v": "e"
+      },
+      {
+        "id": "d-f",
+        "u": "d",
+        "v": "f"
+      },
+      {
+        "id": "e-f",
+        "u": "e",
+        "v": "f"
+      }
+    ]
+  },
+  "correct": [
+    "m"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "Two copies of K4 that share one vertex meet in that cut-vertex, and it is the only vertex in two blocks."
+}

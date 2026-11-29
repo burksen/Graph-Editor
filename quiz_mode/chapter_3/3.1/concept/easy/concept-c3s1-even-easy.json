@@ -1,0 +1,29 @@
+{
+  "id": "concept-c3s1-even-easy",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Example 13.3",
+  "term": "Even saturation",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A matching meets an ____ number of vertices. Even order does not by itself give a perfect matching.",
+  "blanks": [
+    "even"
+  ],
+  "statement": "A matching meets an even number of vertices. Even order does not by itself give a perfect matching.",
+  "choices": [
+    "digraph",
+    "chord",
+    "loop",
+    "even"
+  ],
+  "choice_index": 3,
+  "response_prompt": "A matching meets an ____ number of vertices. Even order does not by itself give a perfect matching.",
+  "response_answer": "A matching meets an even number of vertices. Even order does not by itself give a perfect matching.",
+  "self_grade": true
+}

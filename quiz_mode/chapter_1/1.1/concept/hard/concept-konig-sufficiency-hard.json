@@ -1,0 +1,31 @@
+{
+  "id": "concept-konig-sufficiency-hard",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Theorem 6.4",
+  "term": "König sufficiency",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "No odd cycle: f(v) is a shortest-path ____. An edge in one parity class, with Lemma ____, yields an odd ____.",
+  "blanks": [
+    "length",
+    "6.1",
+    "cycle"
+  ],
+  "statement": "If a component has no odd cycle, fix u and let f(v) be the length of a shortest u,v-path. The even values of f and the odd values of f form independent sets. An edge inside one of them would give an odd closed walk, and Lemma 6.1 would turn that walk into an odd cycle.",
+  "choices": [
+    "order | 6.1 | bipartition",
+    "degree | 3.1 | component",
+    "length | 6.1 | cycle",
+    "length | 5.3 | cut-edge"
+  ],
+  "choice_index": 2,
+  "response_prompt": "No odd cycle: f(v) is a shortest-path ____. An edge in one parity class, with Lemma ____, yields an odd ____.",
+  "response_answer": "If a component has no odd cycle, fix u and let f(v) be the length of a shortest u,v-path. The even values of f and the odd values of f form independent sets. An edge inside one of them would give an odd closed walk, and Lemma 6.1 would turn that walk into an odd cycle.",
+  "self_grade": true
+}

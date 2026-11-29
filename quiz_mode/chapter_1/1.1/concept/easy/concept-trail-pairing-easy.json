@@ -1,0 +1,30 @@
+{
+  "id": "concept-trail-pairing-easy",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Theorem 11.1",
+  "term": "Trail pairing",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "After the odd vertices are paired and those edges are added, an Eulerian circuit is cut into ____.",
+  "blanks": [
+    "trails"
+  ],
+  "statement": "Pair the odd vertices, add an edge for each pair, take an Eulerian circuit, and delete the added edges. Those pieces are the trails in the decomposition. The even number of odd vertices is proved in section 1.2.",
+  "choices": [
+    "trails",
+    "cycles",
+    "bipartite graphs",
+    "components"
+  ],
+  "choice_index": 0,
+  "response_prompt": "After the odd vertices are paired and those edges are added, an Eulerian circuit is cut into ____.",
+  "response_answer": "Pair the odd vertices, add an edge for each pair, take an Eulerian circuit, and delete the added edges. Those pieces are the trails in the decomposition. The even number of odd vertices is proved in section 1.2.",
+  "self_grade": true,
+  "cited": "The even number of odd-degree vertices is proved in section 1.2, not in section 1.1."
+}

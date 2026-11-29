@@ -1,0 +1,29 @@
+{
+  "id": "concept-c4s1-shrink-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Remark 17.13",
+  "term": "Exact cut size",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Exact cut size: ____.",
+  "blanks": [
+    "If the graph has a separating set smaller than k and k is less than the number of vertices, then it has a separating set of size exactly k - 1."
+  ],
+  "statement": "If the graph has a separating set smaller than k and k is less than the number of vertices, then it has a separating set of size exactly k - 1.",
+  "choices": [
+    "In a complete bipartite graph, deleting the smaller part leaves an independent set, and every disconnecting vertex set contains one entire part.",
+    "For k at least 2 the cube is two copies of the previous cube joined by a perfect matching, and every separating set has at least k vertices.",
+    "The empty set shows that the connectivity of K1 is 0, and multiple edges never change the connectivity.",
+    "If the graph has a separating set smaller than k and k is less than the number of vertices, then it has a separating set of size exactly k - 1."
+  ],
+  "choice_index": 3,
+  "response_prompt": "Explain: Exact cut size.",
+  "response_answer": "If the graph has a separating set smaller than k and k is less than the number of vertices, then it has a separating set of size exactly k - 1.",
+  "self_grade": true
+}

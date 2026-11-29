@@ -1,0 +1,30 @@
+{
+  "id": "concept-c7s2-crossover-medium",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Algorithm 27.1",
+  "term": "The crossover",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Given a ____ from u to v and an index in both S and T, the cycle uses the edge from u to the next path vertex, jumps along the path to v, and returns along the earlier path edge to v. The path edge between those two indices ____.",
+  "blanks": [
+    "spanning path",
+    "is dropped"
+  ],
+  "statement": "Given a spanning path from u to v and an index in both S and T, the cycle uses the edge from u to the next path vertex, jumps along the path to v, and returns along the earlier path edge to v. The path edge between those two indices is dropped.",
+  "choices": [
+    "digraph | matching",
+    "loop | is dropped",
+    "spanning path | is dropped",
+    "spanning path | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Given a ____ from u to v and an index in both S and T, the cycle uses the edge from u to the next path vertex, jumps along the path to v, and returns along the earlier path edge to v. The path edge between those two indices ____.",
+  "response_answer": "Given a spanning path from u to v and an index in both S and T, the cycle uses the edge from u to the next path vertex, jumps along the path to v, and returns along the earlier path edge to v. The path edge between those two indices is dropped.",
+  "self_grade": true
+}

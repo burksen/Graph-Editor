@@ -1,0 +1,30 @@
+{
+  "id": "def-c3s1-gallai-easy",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Theorem 13.34",
+  "term": "Gallai sum",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If G has no isolated vertex, then the matching number and the edge-cover number add to the number of ____.",
+  "blanks": [
+    "vertices"
+  ],
+  "statement": "If G has no isolated vertex, then the matching number and the edge-cover number add to the number of vertices.",
+  "choices": [
+    "chord",
+    "digraph",
+    "vertices",
+    "loop"
+  ],
+  "choice_index": 2,
+  "response_prompt": "If G has no isolated vertex, then the matching number and the edge-cover number add to the number of ____.",
+  "response_answer": "If G has no isolated vertex, then the matching number and the edge-cover number add to the number of vertices.",
+  "self_grade": true,
+  "formula_id": "formula-c3s1-gallai-easy"
+}

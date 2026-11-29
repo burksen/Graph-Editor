@@ -1,0 +1,29 @@
+{
+  "id": "concept-c3s2-excess0-easy",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Definition 15.10",
+  "term": "Zero excess",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A perfect matching in the equality subgraph is a maximum-weight matching, because every matched edge has excess ____ and the cover cost equals the weight.",
+  "blanks": [
+    "0"
+  ],
+  "statement": "A perfect matching in the equality subgraph is a maximum-weight matching, because every matched edge has excess 0 and the cover cost equals the weight.",
+  "choices": [
+    "0",
+    "chord",
+    "digraph",
+    "loop"
+  ],
+  "choice_index": 0,
+  "response_prompt": "A perfect matching in the equality subgraph is a maximum-weight matching, because every matched edge has excess ____ and the cover cost equals the weight.",
+  "response_answer": "A perfect matching in the equality subgraph is a maximum-weight matching, because every matched edge has excess 0 and the cover cost equals the weight.",
+  "self_grade": true
+}

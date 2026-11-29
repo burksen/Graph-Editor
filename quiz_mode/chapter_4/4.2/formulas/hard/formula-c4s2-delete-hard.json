@@ -1,0 +1,32 @@
+{
+  "id": "formula-c4s2-delete-hard",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Lemma 18.24",
+  "term": "Edge deletion",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Keep at least ____ and ____ for ____.",
+  "blanks": [
+    "kappa(G) - 1",
+    "at most kappa(G)",
+    "every edge"
+  ],
+  "statement": "For every edge xy, kappa(G) - 1 is at most kappa(G - xy), and kappa(G - xy) is at most kappa(G).",
+  "choices": [
+    "digraph | matching | cover",
+    "loop | at most kappa(G) | every edge",
+    "kappa(G) - 1 | at most kappa(G) | every edge",
+    "kappa(G) - 1 | at most kappa(G) | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Keep at least ____ and ____ for ____.",
+  "response_answer": "For every edge xy, kappa(G) - 1 is at most kappa(G - xy), and kappa(G - xy) is at most kappa(G).",
+  "self_grade": true,
+  "definition_id": "def-c4s2-delete-hard"
+}

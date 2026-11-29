@@ -1,0 +1,31 @@
+{
+  "id": "def-c5s1-box-medium",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Proposition 20.9",
+  "term": "Product chromatic number",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The chromatic number of a ____ equals the ____ of the chromatic numbers of the factors.",
+  "blanks": [
+    "cartesian product",
+    "larger"
+  ],
+  "statement": "The chromatic number of a cartesian product equals the larger of the chromatic numbers of the factors.",
+  "choices": [
+    "digraph | matching",
+    "cartesian product | larger",
+    "loop | larger",
+    "cartesian product | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "The chromatic number of a ____ equals the ____ of the chromatic numbers of the factors.",
+  "response_answer": "The chromatic number of a cartesian product equals the larger of the chromatic numbers of the factors.",
+  "self_grade": true,
+  "formula_id": "formula-c5s1-box-medium"
+}

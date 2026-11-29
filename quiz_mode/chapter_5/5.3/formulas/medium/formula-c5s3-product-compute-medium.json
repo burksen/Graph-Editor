@@ -1,0 +1,32 @@
+{
+  "id": "formula-c5s3-product-compute-medium",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Proposition 22.15",
+  "term": "Elimination product",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A tree's ____ gives the product k(k - 1) to the power ____.",
+  "blanks": [
+    "leaf-deletion ordering",
+    "n - 1"
+  ],
+  "statement": "A tree's leaf-deletion ordering gives the product k(k - 1) to the power n - 1.",
+  "choices": [
+    "loop | n - 1",
+    "digraph | matching",
+    "leaf-deletion ordering | chord",
+    "leaf-deletion ordering | n - 1"
+  ],
+  "choice_index": 3,
+  "response_prompt": "A tree's ____ gives the product k(k - 1) to the power ____.",
+  "response_answer": "A tree's leaf-deletion ordering gives the product k(k - 1) to the power n - 1.",
+  "self_grade": true,
+  "definition_id": "def-c5s3-product-medium",
+  "compute": true
+}

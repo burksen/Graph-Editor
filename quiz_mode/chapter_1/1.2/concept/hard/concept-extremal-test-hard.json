@@ -1,0 +1,31 @@
+{
+  "id": "concept-extremal-test-hard",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Remark 1.3.14",
+  "term": "Extremal test",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Value ____ the claim for all. One object ____ it. With no example, not ____.",
+  "blanks": [
+    "at least",
+    "attains",
+    "sharp"
+  ],
+  "statement": "A minimum has two parts: the value is at least the claimed number for every object in the class, and some one object attains it. A maximum reverses the inequality. One example does not prove the bound. A bound with no example may fail to be sharp.",
+  "choices": [
+    "at most | attains | sharp",
+    "above | attains | finite",
+    "at least | attains | sharp",
+    "at least | misses | true"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Value ____ the claim for all. One object ____ it. With no example, not ____.",
+  "response_answer": "A minimum has two parts: the value is at least the claimed number for every object in the class, and some one object attains it. A maximum reverses the inequality. One example does not prove the bound. A bound with no example may fail to be sharp.",
+  "self_grade": true
+}

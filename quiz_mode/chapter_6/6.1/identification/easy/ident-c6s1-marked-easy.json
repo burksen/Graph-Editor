@@ -1,0 +1,60 @@
+{
+  "id": "ident-c6s1-marked-easy",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Definition 23.1",
+  "term": "Marked face",
+  "prompt": "Identify the face that contains the marked point.",
+  "target": "face",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 360,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 180,
+        "y": 320
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "a-c",
+        "u": "c",
+        "v": "a"
+      }
+    ]
+  },
+  "correct": [
+    "F:a-b:a>b|b-c:b>c|a-c:c>a"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "The marked point lies off the drawing, so it belongs to exactly one face.",
+  "points": [
+    {
+      "id": "p",
+      "x": 180,
+      "y": 80
+    }
+  ]
+}

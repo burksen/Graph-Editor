@@ -1,0 +1,34 @@
+{
+  "id": "formula-1.3.4-average-compute-hard",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Corollary 1.3.4",
+  "term": "Average degree",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ with ____ vertices and ____ edges has average degree ____.",
+  "blanks": [
+    "graph",
+    "5",
+    "10",
+    "4"
+  ],
+  "statement": "A graph with 5 vertices and 10 edges has average degree 4.",
+  "choices": [
+    "graph | 5 | 8 | 4",
+    "graph | 10 | 5 | 4",
+    "graph | 5 | 10 | 4",
+    "vertex | 5 | 10 | 2"
+  ],
+  "choice_index": 2,
+  "response_prompt": "____ with ____ vertices and ____ edges has average degree ____.",
+  "response_answer": "A graph with 5 vertices and 10 edges has average degree 4.",
+  "self_grade": true,
+  "definition_id": "def-1.3.4-average-hard",
+  "compute": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "def-c3s2-gale-hard",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 15.16",
+  "term": "Gale-Shapley",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The ____ propose. Each woman keeps the ____ ranked proposal.",
+  "blanks": [
+    "men",
+    "highest"
+  ],
+  "statement": "In the Gale-Shapley algorithm the men propose. A woman who has at least one proposal keeps the man she ranks highest among them and rejects the others.",
+  "choices": [
+    "loop | highest",
+    "men | chord",
+    "digraph | matching",
+    "men | highest"
+  ],
+  "choice_index": 3,
+  "response_prompt": "The ____ propose. Each woman keeps the ____ ranked proposal.",
+  "response_answer": "In the Gale-Shapley algorithm the men propose. A woman who has at least one proposal keeps the man she ranks highest among them and rejects the others.",
+  "self_grade": true
+}

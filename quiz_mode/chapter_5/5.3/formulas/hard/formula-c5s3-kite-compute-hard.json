@@ -1,0 +1,33 @@
+{
+  "id": "formula-c5s3-kite-compute-hard",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Example 22.13",
+  "term": "The kite",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "kite polynomial",
+    "3 colors",
+    "equals 6"
+  ],
+  "statement": "For 3 colors that kite polynomial equals 6.",
+  "choices": [
+    "kite polynomial | 3 colors | chord",
+    "digraph | matching | cover",
+    "loop | 3 colors | equals 6",
+    "kite polynomial | 3 colors | equals 6"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "For 3 colors that kite polynomial equals 6.",
+  "self_grade": true,
+  "definition_id": "def-c5s3-kite-hard",
+  "compute": true
+}

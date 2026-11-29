@@ -1,0 +1,29 @@
+{
+  "id": "concept-c2s3-forest-extreme",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 1.4",
+  "term": "Kruskal forest",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Kruskal forest: ____.",
+  "blanks": [
+    "Each graph built by Kruskal's algorithm is a forest, because an accepted edge joins two different components and closes no cycle."
+  ],
+  "statement": "Each graph built by Kruskal's algorithm is a forest, because an accepted edge joins two different components and closes no cycle.",
+  "choices": [
+    "Breaking weight ties differently may return a different tree, and that tree is also a minimum spanning tree.",
+    "If the next accepted edge is missing from a minimum spanning tree, some other edge on the new cycle can replace it without raising the weight.",
+    "Each graph built by Kruskal's algorithm is a forest, because an accepted edge joins two different components and closes no cycle.",
+    "If P is a shortest u, z-path and v lies on P, then the u, v-portion of P is a shortest u, v-path."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Kruskal forest.",
+  "response_answer": "Each graph built by Kruskal's algorithm is a forest, because an accepted edge joins two different components and closes no cycle.",
+  "self_grade": true
+}

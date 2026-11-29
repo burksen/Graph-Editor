@@ -1,0 +1,32 @@
+{
+  "id": "concept-union-components-hard",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Example 1.3.18",
+  "term": "Disjoint union components",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Components ____ and ____. Example ____. Then mK_2 has m ____ edges.",
+  "blanks": [
+    "G",
+    "H",
+    "K_floor(n/2)+K_ceil(n/2)",
+    "disjoint"
+  ],
+  "statement": "If G and H are connected, the components of G+H are G and H. The graph of Example 1.3.16 is K_floor(n/2)+K_ceil(n/2). The graph mK_2 is m pairwise disjoint edges.",
+  "choices": [
+    "G | H | K_floor(n/2)+K_ceil(n/2) | disjoint",
+    "H | G | K_floor(n/2)+K_ceil(n/2) | disjoint",
+    "G | G | mK_2 | loop",
+    "G | H | K_n | shared"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Components ____ and ____. Example ____. Then mK_2 has m ____ edges.",
+  "response_answer": "If G and H are connected, the components of G+H are G and H. The graph of Example 1.3.16 is K_floor(n/2)+K_ceil(n/2). The graph mK_2 is m pairwise disjoint edges.",
+  "self_grade": true
+}

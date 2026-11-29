@@ -1,0 +1,29 @@
+{
+  "id": "concept-c3s1-hall-extreme",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 13.17",
+  "term": "Hall",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Hall: ____.",
+  "blanks": [
+    "An X, Y-bigraph has a matching that saturates X if and only if every set of vertices in X has at least as many neighbors as it has vertices."
+  ],
+  "statement": "An X, Y-bigraph has a matching that saturates X if and only if every set of vertices in X has at least as many neighbors as it has vertices.",
+  "choices": [
+    "Switching along an augmenting path deletes the matching edges on the path, adds the other edges, and raises the matching size by 1.",
+    "The path on four vertices is the smallest graph with a maximal matching that is not maximum. Its middle edge is maximal of size 1, and the two end edges form a matching of size 2.",
+    "An X, Y-bigraph has a matching that saturates X if and only if every set of vertices in X has at least as many neighbors as it has vertices.",
+    "A single unsaturated vertex is not an augmenting path. An augmenting path has at least one edge."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Hall.",
+  "response_answer": "An X, Y-bigraph has a matching that saturates X if and only if every set of vertices in X has at least as many neighbors as it has vertices.",
+  "self_grade": true
+}

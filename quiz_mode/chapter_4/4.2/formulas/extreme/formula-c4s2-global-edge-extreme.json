@@ -1,0 +1,30 @@
+{
+  "id": "formula-c4s2-global-edge-extreme",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 18.25",
+  "term": "Global edge-connectivity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "For a graph or a digraph on at least two vertices, the edge-connectivity equals the minimum of lambda'(x, y) over distinct vertices x and y."
+  ],
+  "statement": "For a graph or a digraph on at least two vertices, the edge-connectivity equals the minimum of lambda'(x, y) over distinct vertices x and y.",
+  "choices": [
+    "If G is k-connected and a new vertex is given at least k neighbors in G, then the enlarged graph keeps that connectivity.",
+    "If x and y are distinct and nonadjacent, then kappa(x, y) equals lambda(x, y).",
+    "When x and y are nonadjacent, the local connectivity kappa(x, y) is at least the path number lambda(x, y).",
+    "For a graph or a digraph on at least two vertices, the edge-connectivity equals the minimum of lambda'(x, y) over distinct vertices x and y."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the result: Global edge-connectivity.",
+  "response_answer": "For a graph or a digraph on at least two vertices, the edge-connectivity equals the minimum of lambda'(x, y) over distinct vertices x and y.",
+  "self_grade": true,
+  "definition_id": "def-c4s2-global-edge-extreme"
+}

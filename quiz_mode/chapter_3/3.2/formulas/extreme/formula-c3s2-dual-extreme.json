@@ -1,0 +1,30 @@
+{
+  "id": "formula-c3s2-dual-extreme",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Lemma 15.9",
+  "term": "Weighted duality",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Weighted duality: ____.",
+  "blanks": [
+    "For every perfect matching and every weighted cover, the cost of the cover is at least the weight of the matching."
+  ],
+  "statement": "For every perfect matching and every weighted cover, the cost of the cover is at least the weight of the matching.",
+  "choices": [
+    "At most n(n - 1) rejections occur in the Gale-Shapley algorithm.",
+    "For an X, Y-bigraph with at least one vertex and at least one edge, repeated augmenting-path search from the empty matching runs in time O(nm).",
+    "For every perfect matching and every weighted cover, the cost of the cover is at least the weight of the matching.",
+    "The Gale-Shapley algorithm stops after at most n^2 - n + 1 rounds."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Weighted duality.",
+  "response_answer": "For every perfect matching and every weighted cover, the cost of the cover is at least the weight of the matching.",
+  "self_grade": true,
+  "definition_id": "def-c3s2-dual-extreme"
+}

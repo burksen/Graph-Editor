@@ -1,0 +1,30 @@
+{
+  "id": "concept-c5s1-degree-proof-medium",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Lemma 20.17",
+  "term": "Why the degree is high",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A k-critical graph minus one vertex has a proper coloring with ____, so a vertex of smaller degree would receive a ____.",
+  "blanks": [
+    "k - 1 colors",
+    "missing color"
+  ],
+  "statement": "A k-critical graph minus one vertex has a proper coloring with k - 1 colors, so a vertex of smaller degree would receive a missing color.",
+  "choices": [
+    "digraph | matching",
+    "k - 1 colors | chord",
+    "k - 1 colors | missing color",
+    "loop | missing color"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A k-critical graph minus one vertex has a proper coloring with ____, so a vertex of smaller degree would receive a ____.",
+  "response_answer": "A k-critical graph minus one vertex has a proper coloring with k - 1 colors, so a vertex of smaller degree would receive a missing color.",
+  "self_grade": true
+}

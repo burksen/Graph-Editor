@@ -1,0 +1,136 @@
+{
+  "id": "ident-c5s2-branch-easy",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Definition 21.15",
+  "term": "Branch vertex",
+  "prompt": "Identify the branch vertices of this K4-subdivision.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": -160
+      },
+      {
+        "id": "b",
+        "x": 160,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 0,
+        "y": 160
+      },
+      {
+        "id": "d",
+        "x": -160,
+        "y": 0
+      },
+      {
+        "id": "s0_0",
+        "x": -420,
+        "y": 220
+      },
+      {
+        "id": "s1_0",
+        "x": -350,
+        "y": 220
+      },
+      {
+        "id": "s2_0",
+        "x": -280,
+        "y": 220
+      },
+      {
+        "id": "s3_0",
+        "x": -210,
+        "y": 220
+      },
+      {
+        "id": "s4_0",
+        "x": -140,
+        "y": 220
+      },
+      {
+        "id": "s5_0",
+        "x": -70,
+        "y": 220
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-s0_0",
+        "u": "a",
+        "v": "s0_0"
+      },
+      {
+        "id": "b-s0_0",
+        "u": "s0_0",
+        "v": "b"
+      },
+      {
+        "id": "a-s1_0",
+        "u": "a",
+        "v": "s1_0"
+      },
+      {
+        "id": "c-s1_0",
+        "u": "s1_0",
+        "v": "c"
+      },
+      {
+        "id": "a-s2_0",
+        "u": "a",
+        "v": "s2_0"
+      },
+      {
+        "id": "d-s2_0",
+        "u": "s2_0",
+        "v": "d"
+      },
+      {
+        "id": "b-s3_0",
+        "u": "b",
+        "v": "s3_0"
+      },
+      {
+        "id": "c-s3_0",
+        "u": "s3_0",
+        "v": "c"
+      },
+      {
+        "id": "b-s4_0",
+        "u": "b",
+        "v": "s4_0"
+      },
+      {
+        "id": "d-s4_0",
+        "u": "s4_0",
+        "v": "d"
+      },
+      {
+        "id": "c-s5_0",
+        "u": "c",
+        "v": "s5_0"
+      },
+      {
+        "id": "d-s5_0",
+        "u": "s5_0",
+        "v": "d"
+      }
+    ]
+  },
+  "correct": [
+    "a",
+    "b",
+    "c",
+    "d"
+  ],
+  "count": 4,
+  "found_limit": 1,
+  "reason": "Every original vertex of K4 keeps degree 3, and every subdivision vertex has degree 2."
+}

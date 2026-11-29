@@ -1,0 +1,30 @@
+{
+  "id": "def-c5s1-delta-easy",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Proposition 20.11",
+  "term": "Degree plus one",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Every loopless graph has chromatic number at most one more than its ____.",
+  "blanks": [
+    "maximum degree"
+  ],
+  "statement": "Every loopless graph has chromatic number at most one more than its maximum degree.",
+  "choices": [
+    "chord",
+    "digraph",
+    "loop",
+    "maximum degree"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Every loopless graph has chromatic number at most one more than its ____.",
+  "response_answer": "Every loopless graph has chromatic number at most one more than its maximum degree.",
+  "self_grade": true,
+  "formula_id": "formula-c5s1-delta-easy"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "def-c4s1-harary-half-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 17.7",
+  "term": "Even-order Harary graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "When k is odd and n is even, the Harary graph is the even graph on those vertices plus the edges that join i to i + n/2."
+  ],
+  "statement": "When k is odd and n is even, the Harary graph is the even graph on those vertices plus the edges that join i to i + n/2.",
+  "choices": [
+    "A separating set, or vertex cut, is a set of vertices whose deletion leaves more than one component.",
+    "When k is odd and n is even, the Harary graph is the even graph on those vertices plus the edges that join i to i + n/2.",
+    "For a set S of vertices, G - S is the subgraph induced by the vertices that remain, and a cut-vertex is a vertex whose deletion increases the number of components.",
+    "The connectivity kappa(G) is the minimum size of a vertex set S such that G - S is disconnected or has only one vertex, and G is k-connected when that number is at least k."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Even-order Harary graph.",
+  "response_answer": "When k is odd and n is even, the Harary graph is the even graph on those vertices plus the edges that join i to i + n/2.",
+  "self_grade": true
+}

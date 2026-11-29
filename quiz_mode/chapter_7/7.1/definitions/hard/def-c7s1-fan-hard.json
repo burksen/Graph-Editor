@@ -1,0 +1,31 @@
+{
+  "id": "def-c7s1-fan-hard",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Theorem 26.10",
+  "term": "Vizing fan",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "Vizing fan",
+    "uncolored edge",
+    "neighbors"
+  ],
+  "statement": "A Vizing fan at an uncolored edge uv is a maximal sequence of neighbors whose colors shift along the colored edges at u.",
+  "choices": [
+    "loop | uncolored edge | neighbors",
+    "digraph | matching | cover",
+    "Vizing fan | uncolored edge | chord",
+    "Vizing fan | uncolored edge | neighbors"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "A Vizing fan at an uncolored edge uv is a maximal sequence of neighbors whose colors shift along the colored edges at u.",
+  "self_grade": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "concept-even-cycle-decomposition-extreme",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Proposition 8.7",
+  "term": "Even cycle decomposition",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Even cycle decomposition: ____.",
+  "blanks": [
+    "Every even graph decomposes into cycles by induction on the number of edges. A nontrivial piece has minimum degree at least 2, so Lemma 8.3 gives a cycle, and deleting its edges leaves a smaller even graph."
+  ],
+  "statement": "Every even graph decomposes into cycles by induction on the number of edges. A nontrivial piece has minimum degree at least 2, so Lemma 8.3 gives a cycle, and deleting its edges leaves a smaller even graph.",
+  "choices": [
+    "Every even graph decomposes into cycles by induction on the number of edges. A nontrivial piece has minimum degree at least 2, so Lemma 8.3 gives a cycle, and deleting its edges leaves a smaller even graph.",
+    "TONCAS means the obvious necessary conditions are also sufficient. The notes name it for Theorem 8.5 and Theorem 6.4, where necessity is the easy direction.",
+    "A graph with a nonloop edge has a maximal path with two distinct endpoints, and neither endpoint is a cut-vertex. The neighbors of an endpoint lie on the path, so they stay in one component after that endpoint is deleted.",
+    "Because a maximal path does not extend, every neighbor of an endpoint lies on the path. Minimum degree at least k therefore forces a path of length at least k, and when k is at least 2 the farthest neighbor closes a cycle of length at least k+1."
+  ],
+  "choice_index": 0,
+  "response_prompt": "Explain: Even cycle decomposition.",
+  "response_answer": "Every even graph decomposes into cycles by induction on the number of edges. A nontrivial piece has minimum degree at least 2, so Lemma 8.3 gives a cycle, and deleting its edges leaves a smaller even graph.",
+  "self_grade": true
+}

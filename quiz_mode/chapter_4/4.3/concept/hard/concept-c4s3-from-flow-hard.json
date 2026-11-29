@@ -1,0 +1,31 @@
+{
+  "id": "concept-c4s3-from-flow-hard",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Proposition 19.15",
+  "term": "Menger from flows",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Use ____ to get ____ paths and a ____.",
+  "blanks": [
+    "capacity 1",
+    "edge-disjoint",
+    "minimum cut"
+  ],
+  "statement": "Giving every edge capacity 1 makes an integral maximum flow a packing of edge-disjoint directed paths and a minimum cut a minimum edge cut, so the two Menger edge numbers agree for a digraph.",
+  "choices": [
+    "capacity 1 | edge-disjoint | minimum cut",
+    "capacity 1 | edge-disjoint | chord",
+    "digraph | matching | cover",
+    "loop | edge-disjoint | minimum cut"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Use ____ to get ____ paths and a ____.",
+  "response_answer": "Giving every edge capacity 1 makes an integral maximum flow a packing of edge-disjoint directed paths and a minimum cut a minimum edge cut, so the two Menger edge numbers agree for a digraph.",
+  "self_grade": true
+}

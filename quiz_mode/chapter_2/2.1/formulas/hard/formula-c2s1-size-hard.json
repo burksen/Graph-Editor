@@ -1,0 +1,31 @@
+{
+  "id": "formula-c2s1-size-hard",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Theorem 3.1",
+  "term": "Tree size",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ has ____ edges.",
+  "blanks": [
+    "tree",
+    "n - 1"
+  ],
+  "statement": "A tree on n vertices has n - 1 edges.",
+  "choices": [
+    "tree | chord",
+    "tree | n - 1",
+    "digraph | matching",
+    "loop | n - 1"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A ____ has ____ edges.",
+  "response_answer": "A tree on n vertices has n - 1 edges.",
+  "self_grade": true,
+  "definition_id": "def-c2s1-size-hard"
+}

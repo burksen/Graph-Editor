@@ -1,0 +1,31 @@
+{
+  "id": "def-c4s2-digraph-sep-hard",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 18.12",
+  "term": "Digraph separating set",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ of a digraph leaves a digraph that is not ____ after ____.",
+  "blanks": [
+    "separating set",
+    "deletion",
+    "strongly connected"
+  ],
+  "statement": "A separating set of a digraph is a vertex set whose deletion leaves a digraph that is not strongly connected.",
+  "choices": [
+    "separating set | deletion | chord",
+    "separating set | deletion | strongly connected",
+    "digraph | matching | cover",
+    "loop | deletion | strongly connected"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A ____ of a digraph leaves a digraph that is not ____ after ____.",
+  "response_answer": "A separating set of a digraph is a vertex set whose deletion leaves a digraph that is not strongly connected.",
+  "self_grade": true
+}

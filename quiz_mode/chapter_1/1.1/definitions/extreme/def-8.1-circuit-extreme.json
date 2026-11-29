@@ -1,0 +1,29 @@
+{
+  "id": "def-8.1-circuit-extreme",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 8.1",
+  "term": "Circuit",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Circuit: ____.",
+  "blanks": [
+    "A circuit is a closed trail written in cyclic order, without a specified first vertex."
+  ],
+  "statement": "A circuit is a closed trail written in cyclic order, without a specified first vertex.",
+  "choices": [
+    "An Eulerian circuit is a circuit containing all the edges.",
+    "A circuit is a closed trail written in cyclic order, without a specified first vertex.",
+    "A vertex is odd or even according to the parity of its degree.",
+    "The union of graphs G1, ..., Gk is the graph whose vertex set is the union of their vertex sets and whose edge set is the union of their edge sets."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Circuit.",
+  "response_answer": "A circuit is a closed trail written in cyclic order, without a specified first vertex.",
+  "self_grade": true
+}

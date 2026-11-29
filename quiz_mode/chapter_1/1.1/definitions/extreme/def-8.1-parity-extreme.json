@@ -1,0 +1,29 @@
+{
+  "id": "def-8.1-parity-extreme",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 8.1",
+  "term": "Odd or even vertex",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Odd or even vertex: ____.",
+  "blanks": [
+    "A vertex is odd or even according to the parity of its degree."
+  ],
+  "statement": "A vertex is odd or even according to the parity of its degree.",
+  "choices": [
+    "A vertex is odd or even according to the parity of its degree.",
+    "A loop contributes 2 to the degree of its vertex.",
+    "An Eulerian circuit is a circuit containing all the edges.",
+    "In a union, an edge may belong to more than one of the graphs. In a decomposition, every edge lies in exactly one subgraph of the list."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Odd or even vertex.",
+  "response_answer": "A vertex is odd or even according to the parity of its degree.",
+  "self_grade": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "def-c6s1-dual-extreme",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 23.4",
+  "term": "Dual graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The dual has one vertex for each face and one edge for each edge of the plane graph, joining the faces on the two sides of that edge."
+  ],
+  "statement": "The dual has one vertex for each face and one edge for each edge of the plane graph, joining the faces on the two sides of that edge.",
+  "choices": [
+    "The dual has one vertex for each face and one edge for each edge of the plane graph, joining the faces on the two sides of that edge.",
+    "A curve is the image of a continuous map from the unit interval into the plane. A polygonal curve is made of finitely many line segments.",
+    "A drawing assigns distinct points to the vertices and a polygonal curve to each edge.",
+    "A crossing is a point common to two edges that is not a common endpoint."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Dual graph.",
+  "response_answer": "The dual has one vertex for each face and one edge for each edge of the plane graph, joining the faces on the two sides of that edge.",
+  "self_grade": true
+}

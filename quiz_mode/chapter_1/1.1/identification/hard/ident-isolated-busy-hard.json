@@ -1,0 +1,108 @@
+{
+  "id": "ident-isolated-busy-hard",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "identification",
+  "difficulty": "hard",
+  "source": "Definition 4.4",
+  "term": "Isolated vertex",
+  "prompt": "Isolated.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": -90,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": -160,
+        "y": 70
+      },
+      {
+        "id": "c",
+        "x": -230,
+        "y": 0
+      },
+      {
+        "id": "d",
+        "x": -160,
+        "y": -70
+      },
+      {
+        "id": "e",
+        "x": 140,
+        "y": 0
+      },
+      {
+        "id": "f",
+        "x": 50,
+        "y": 52
+      },
+      {
+        "id": "g",
+        "x": 50,
+        "y": -52
+      },
+      {
+        "id": "z",
+        "x": 260,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "K-a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "K-a-c",
+        "u": "a",
+        "v": "c"
+      },
+      {
+        "id": "K-a-d",
+        "u": "a",
+        "v": "d"
+      },
+      {
+        "id": "K-b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "K-b-d",
+        "u": "b",
+        "v": "d"
+      },
+      {
+        "id": "K-c-d",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "T-e-f",
+        "u": "e",
+        "v": "f"
+      },
+      {
+        "id": "T-e-g",
+        "u": "e",
+        "v": "g"
+      },
+      {
+        "id": "T-f-g",
+        "u": "f",
+        "v": "g"
+      }
+    ]
+  },
+  "correct": [
+    "z"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "z has degree 0. The K4 and the triangle are the other components."
+}

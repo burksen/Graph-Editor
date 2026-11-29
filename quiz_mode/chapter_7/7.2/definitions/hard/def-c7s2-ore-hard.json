@@ -1,0 +1,32 @@
+{
+  "id": "def-c7s2-ore-hard",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Lemma 27.7",
+  "term": "Ore's lemma",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "nonadjacent",
+    "at least n",
+    "S and T"
+  ],
+  "statement": "If u and v are nonadjacent and the sum of their degrees is at least n, then G is Hamiltonian if and only if G plus the edge uv is Hamiltonian. The sets S and T of path indices then meet.",
+  "choices": [
+    "digraph | matching | cover",
+    "loop | at least n | S and T",
+    "nonadjacent | at least n | S and T",
+    "nonadjacent | at least n | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "If u and v are nonadjacent and the sum of their degrees is at least n, then G is Hamiltonian if and only if G plus the edge uv is Hamiltonian. The sets S and T of path indices then meet.",
+  "self_grade": true,
+  "formula_id": "formula-c7s2-ore-hard"
+}

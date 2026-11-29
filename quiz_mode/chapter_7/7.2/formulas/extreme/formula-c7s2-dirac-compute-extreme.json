@@ -1,0 +1,31 @@
+{
+  "id": "formula-c7s2-dirac-compute-extreme",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 27.6",
+  "term": "Dirac's theorem",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "K3 has minimum degree 2, and 2 is at least 3 over 2."
+  ],
+  "statement": "K3 has minimum degree 2, and 2 is at least 3 over 2.",
+  "choices": [
+    "A bipartite graph with parts of sizes 2 and 3 has no spanning cycle.",
+    "K3 has minimum degree 2, and 2 is at least 3 over 2.",
+    "Deleting the two vertices a and b of that bipartite example leaves three components.",
+    "Deleting one vertex of a cycle leaves a path, which is one component."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the result: Dirac's theorem.",
+  "response_answer": "K3 has minimum degree 2, and 2 is at least 3 over 2.",
+  "self_grade": true,
+  "definition_id": "def-c7s2-dirac-extreme",
+  "compute": true
+}

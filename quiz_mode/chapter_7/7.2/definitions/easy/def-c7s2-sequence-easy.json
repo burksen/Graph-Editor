@@ -1,0 +1,30 @@
+{
+  "id": "def-c7s2-sequence-easy",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Example 27.13",
+  "term": "The extreme sequence",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If Chvátal's condition fails at i, the termwise largest such degree sequence is realized only by G_{n,i}. Deleting the clique of i universal vertices leaves ____.",
+  "blanks": [
+    "i plus 1 components"
+  ],
+  "statement": "If Chvátal's condition fails at i, the termwise largest such degree sequence is realized only by G_{n,i}. Deleting the clique of i universal vertices leaves i plus 1 components.",
+  "choices": [
+    "digraph",
+    "chord",
+    "i plus 1 components",
+    "loop"
+  ],
+  "choice_index": 2,
+  "response_prompt": "If Chvátal's condition fails at i, the termwise largest such degree sequence is realized only by G_{n,i}. Deleting the clique of i universal vertices leaves ____.",
+  "response_answer": "If Chvátal's condition fails at i, the termwise largest such degree sequence is realized only by G_{n,i}. Deleting the clique of i universal vertices leaves i plus 1 components.",
+  "self_grade": true,
+  "formula_id": "formula-c7s2-sequence-easy"
+}

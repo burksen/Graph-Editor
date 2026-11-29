@@ -1,0 +1,31 @@
+{
+  "id": "formula-c7s1-vizing-compute-easy",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Theorem 26.10",
+  "term": "Vizing's theorem",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A simple graph of maximum degree 3 has chromatic index ____.",
+  "blanks": [
+    "3 or 4"
+  ],
+  "statement": "A simple graph of maximum degree 3 has chromatic index 3 or 4.",
+  "choices": [
+    "3 or 4",
+    "loop",
+    "digraph",
+    "chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "A simple graph of maximum degree 3 has chromatic index ____.",
+  "response_answer": "A simple graph of maximum degree 3 has chromatic index 3 or 4.",
+  "self_grade": true,
+  "definition_id": "def-c7s1-vizing-easy",
+  "compute": true
+}

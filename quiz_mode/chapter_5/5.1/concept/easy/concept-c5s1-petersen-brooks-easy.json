@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s1-petersen-brooks-easy",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Remark 20.24",
+  "term": "Petersen from Brooks",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Brooks' theorem implies that the Petersen graph is ____, because it is a connected simple 3-regular graph and it is neither complete nor an odd cycle.",
+  "blanks": [
+    "3-colorable"
+  ],
+  "statement": "Brooks' theorem implies that the Petersen graph is 3-colorable, because it is a connected simple 3-regular graph and it is neither complete nor an odd cycle.",
+  "choices": [
+    "digraph",
+    "3-colorable",
+    "chord",
+    "loop"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Brooks' theorem implies that the Petersen graph is ____, because it is a connected simple 3-regular graph and it is neither complete nor an odd cycle.",
+  "response_answer": "Brooks' theorem implies that the Petersen graph is 3-colorable, because it is a connected simple 3-regular graph and it is neither complete nor an odd cycle.",
+  "self_grade": true
+}

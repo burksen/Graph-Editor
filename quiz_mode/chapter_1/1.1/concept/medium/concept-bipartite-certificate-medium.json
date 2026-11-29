@@ -1,0 +1,30 @@
+{
+  "id": "concept-bipartite-certificate-medium",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Remark 6.5",
+  "term": "Bipartite certificate",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Not bipartite: exhibit one ____ cycle. Bipartite: exhibit two ____ sets covering the vertices.",
+  "blanks": [
+    "odd",
+    "independent"
+  ],
+  "statement": "To show that a graph is not bipartite, exhibit one odd cycle. To show that it is bipartite, exhibit a bipartition into two independent sets.",
+  "choices": [
+    "odd | nonempty",
+    "odd | independent",
+    "even | connected",
+    "closed | equal"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Not bipartite: exhibit one ____ cycle. Bipartite: exhibit two ____ sets covering the vertices.",
+  "response_answer": "To show that a graph is not bipartite, exhibit one odd cycle. To show that it is bipartite, exhibit a bipartition into two independent sets.",
+  "self_grade": true
+}

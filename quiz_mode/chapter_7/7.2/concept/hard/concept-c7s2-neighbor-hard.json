@@ -1,0 +1,31 @@
+{
+  "id": "concept-c7s2-neighbor-hard",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Theorem 27.17",
+  "term": "No successor meets the component",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "longest cycle",
+    "successor",
+    "lengthen the cycle"
+  ],
+  "statement": "If a longest cycle misses a component H, no successor of a neighbor of H is adjacent to H. Otherwise a path through H would lengthen the cycle.",
+  "choices": [
+    "longest cycle | successor | lengthen the cycle",
+    "digraph | matching | cover",
+    "loop | successor | lengthen the cycle",
+    "longest cycle | successor | chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "If a longest cycle misses a component H, no successor of a neighbor of H is adjacent to H. Otherwise a path through H would lengthen the cycle.",
+  "self_grade": true
+}

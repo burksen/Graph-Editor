@@ -1,0 +1,32 @@
+{
+  "id": "formula-c2s1-leaves-compute-medium",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Lemma 2.1",
+  "term": "Two leaves",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A tree on ____ vertices has at least ____ leaves.",
+  "blanks": [
+    "7",
+    "2"
+  ],
+  "statement": "A tree on 7 vertices has at least 2 leaves.",
+  "choices": [
+    "7 | 2",
+    "digraph | matching",
+    "7 | chord",
+    "loop | 2"
+  ],
+  "choice_index": 0,
+  "response_prompt": "A tree on ____ vertices has at least ____ leaves.",
+  "response_answer": "A tree on 7 vertices has at least 2 leaves.",
+  "self_grade": true,
+  "definition_id": "def-c2s1-leaves-medium",
+  "compute": true
+}

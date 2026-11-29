@@ -1,0 +1,65 @@
+{
+  "id": "ident-c5s3-clique-easy",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Theorem 22.26",
+  "term": "Maximum clique",
+  "prompt": "Identify the vertices of the unique maximum clique in this chordal graph.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "k0",
+        "x": 0,
+        "y": -110
+      },
+      {
+        "id": "k1",
+        "x": 95,
+        "y": 55
+      },
+      {
+        "id": "k2",
+        "x": -95,
+        "y": 55
+      },
+      {
+        "id": "t0",
+        "x": -280,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "k0-k1",
+        "u": "k0",
+        "v": "k1"
+      },
+      {
+        "id": "k0-k2",
+        "u": "k0",
+        "v": "k2"
+      },
+      {
+        "id": "k1-k2",
+        "u": "k1",
+        "v": "k2"
+      },
+      {
+        "id": "k0-t0",
+        "u": "k0",
+        "v": "t0"
+      }
+    ]
+  },
+  "correct": [
+    "k0",
+    "k1",
+    "k2"
+  ],
+  "count": 3,
+  "found_limit": 1,
+  "reason": "The triangle is the unique maximum clique. A tree attached at one vertex does not create a larger clique."
+}

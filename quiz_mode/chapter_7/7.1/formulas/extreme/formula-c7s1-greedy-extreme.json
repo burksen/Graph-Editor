@@ -1,0 +1,30 @@
+{
+  "id": "formula-c7s1-greedy-extreme",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Proposition 26.6",
+  "term": "Greedy edge coloring",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Greedy coloring of the line graph uses at most 2 Delta minus 1 colors, so the chromatic index is at most that number."
+  ],
+  "statement": "Greedy coloring of the line graph uses at most 2 Delta minus 1 colors, so the chromatic index is at most that number.",
+  "choices": [
+    "F_k has chromatic index 3k, maximum degree 2k and multiplicity k, so the index equals 3 Delta over 2 and also Delta plus mu.",
+    "The chromatic index of G equals the chromatic number of L(G), and that number is at least the maximum degree of G.",
+    "Greedy coloring of the line graph uses at most 2 Delta minus 1 colors, so the chromatic index is at most that number.",
+    "The matching number of G equals the independence number of L(G)."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Greedy edge coloring.",
+  "response_answer": "Greedy coloring of the line graph uses at most 2 Delta minus 1 colors, so the chromatic index is at most that number.",
+  "self_grade": true,
+  "definition_id": "def-c7s1-greedy-extreme"
+}

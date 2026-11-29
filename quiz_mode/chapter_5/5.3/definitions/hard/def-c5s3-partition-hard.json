@@ -1,0 +1,31 @@
+{
+  "id": "def-c5s3-partition-hard",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Proposition 22.4",
+  "term": "Partition count",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "p_r(G)",
+    "vertex set",
+    "nonempty independent sets"
+  ],
+  "statement": "p_r(G) is the number of partitions of the vertex set into r nonempty independent sets.",
+  "choices": [
+    "digraph | matching | cover",
+    "p_r(G) | vertex set | chord",
+    "loop | vertex set | nonempty independent sets",
+    "p_r(G) | vertex set | nonempty independent sets"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "p_r(G) is the number of partitions of the vertex set into r nonempty independent sets.",
+  "self_grade": true
+}

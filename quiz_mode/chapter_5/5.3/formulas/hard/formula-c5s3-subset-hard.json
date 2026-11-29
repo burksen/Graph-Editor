@@ -1,0 +1,32 @@
+{
+  "id": "formula-c5s3-subset-hard",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Theorem 22.11",
+  "term": "Subset expansion",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "loopless graph",
+    "(-1) to the size of S",
+    "number of components"
+  ],
+  "statement": "For every loopless graph, chi(G; k) equals the sum over edge sets S of (-1) to the size of S times k to the number of components of the spanning subgraph S.",
+  "choices": [
+    "loop | (-1) to the size of S | number of components",
+    "loopless graph | (-1) to the size of S | chord",
+    "loopless graph | (-1) to the size of S | number of components",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "For every loopless graph, chi(G; k) equals the sum over edge sets S of (-1) to the size of S times k to the number of components of the spanning subgraph S.",
+  "self_grade": true,
+  "definition_id": "def-c5s3-subset-hard"
+}

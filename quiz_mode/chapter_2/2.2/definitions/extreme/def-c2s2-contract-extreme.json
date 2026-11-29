@@ -1,0 +1,29 @@
+{
+  "id": "def-c2s2-contract-extreme",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 3.2",
+  "term": "Contraction",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Contraction: ____.",
+  "blanks": [
+    "Contracting an edge that joins two distinct vertices deletes that edge and replaces its ends by one new vertex. An edge parallel to the contracted edge becomes a loop."
+  ],
+  "statement": "Contracting an edge that joins two distinct vertices deletes that edge and replaces its ends by one new vertex. An edge parallel to the contracted edge becomes a loop.",
+  "choices": [
+    "The leaves are exactly the vertices that do not appear in the Prufer code.",
+    "Contracting an edge that joins two distinct vertices deletes that edge and replaces its ends by one new vertex. An edge parallel to the contracted edge becomes a loop.",
+    "The code records the neighbor of the deleted leaf, not the leaf itself.",
+    "The Prufer code of a tree on n at least 2 labeled vertices is the list of n - 2 neighbors recorded by repeatedly deleting the least remaining leaf."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Contraction.",
+  "response_answer": "Contracting an edge that joins two distinct vertices deletes that edge and replaces its ends by one new vertex. An edge parallel to the contracted edge becomes a loop.",
+  "self_grade": true
+}

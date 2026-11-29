@@ -1,0 +1,31 @@
+{
+  "id": "concept-equal-parts-hard",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Proposition 1.3.9",
+  "term": "Equal part sizes",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Factor ____; cancel when k > ____; parts ____ every vertex.",
+  "blanks": [
+    "k times",
+    "0",
+    "cover"
+  ],
+  "statement": "Every edge of a k-regular bipartite graph has one end in each part, so the size is k times either part size. Cancel k because k > 0. The two counts use that the parts cover every vertex.",
+  "choices": [
+    "k | 1 | cover",
+    "k times | k | omit",
+    "k times | 0 | cover",
+    "n | 0 | miss"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Factor ____; cancel when k > ____; parts ____ every vertex.",
+  "response_answer": "Every edge of a k-regular bipartite graph has one end in each part, so the size is k times either part size. Cancel k because k > 0. The two counts use that the parts cover every vertex.",
+  "self_grade": true
+}

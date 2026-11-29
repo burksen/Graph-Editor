@@ -1,0 +1,30 @@
+{
+  "id": "def-c5s2-edges-extreme",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Proposition 21.4",
+  "term": "Edges in a k-chromatic graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Every k-chromatic graph has at least k(k - 1)/2 edges, with equality for Kk plus isolated vertices."
+  ],
+  "statement": "Every k-chromatic graph has at least k(k - 1)/2 edges, with equality for Kk plus isolated vertices.",
+  "choices": [
+    "Mycielski's construction adds a copy ui of each vertex vi and one further vertex w, joins ui to the neighbors of vi and to w, and produces a graph on 2n + 1 vertices.",
+    "The Grotzsch graph is the Mycielski graph of the 5-cycle.",
+    "A graph is triangle-free when it contains no clique of three vertices.",
+    "Every k-chromatic graph has at least k(k - 1)/2 edges, with equality for Kk plus isolated vertices."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: Edges in a k-chromatic graph.",
+  "response_answer": "Every k-chromatic graph has at least k(k - 1)/2 edges, with equality for Kk plus isolated vertices.",
+  "self_grade": true,
+  "formula_id": "formula-c5s2-edges-extreme"
+}

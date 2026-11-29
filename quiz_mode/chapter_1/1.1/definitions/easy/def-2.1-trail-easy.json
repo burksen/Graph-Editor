@@ -1,0 +1,29 @@
+{
+  "id": "def-2.1-trail-easy",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 2.1",
+  "term": "Trail",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A trail is a walk with no repeated ____.",
+  "blanks": [
+    "edge"
+  ],
+  "statement": "A trail is a walk with no repeated edge.",
+  "choices": [
+    "edge",
+    "endpoint",
+    "component",
+    "vertex"
+  ],
+  "choice_index": 0,
+  "response_prompt": "A trail is a walk with no repeated ____.",
+  "response_answer": "A trail is a walk with no repeated edge.",
+  "self_grade": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "def-c3s1-cover-hard",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 13.22",
+  "term": "Vertex cover",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A set of ____ meeting every ____.",
+  "blanks": [
+    "vertices",
+    "edge"
+  ],
+  "statement": "A vertex cover is a set of vertices that contains at least one end of every edge.",
+  "choices": [
+    "loop | edge",
+    "vertices | chord",
+    "vertices | edge",
+    "digraph | matching"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A set of ____ meeting every ____.",
+  "response_answer": "A vertex cover is a set of vertices that contains at least one end of every edge.",
+  "self_grade": true
+}

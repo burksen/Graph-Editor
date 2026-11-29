@@ -1,0 +1,32 @@
+{
+  "id": "formula-c3s3-berge-compute-hard",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Corollary 16.9",
+  "term": "Berge-Tutte",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Path on ____ vertices: matching number ____.",
+  "blanks": [
+    "5",
+    "2"
+  ],
+  "statement": "The path on 5 vertices has matching number 2.",
+  "choices": [
+    "5 | 2",
+    "digraph | matching",
+    "loop | 2",
+    "5 | chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Path on ____ vertices: matching number ____.",
+  "response_answer": "The path on 5 vertices has matching number 2.",
+  "self_grade": true,
+  "definition_id": "def-c3s3-berge-hard",
+  "compute": true
+}

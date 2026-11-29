@@ -1,0 +1,32 @@
+{
+  "id": "def-8.1-parity-hard",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 8.1",
+  "term": "Odd or even vertex",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Vertex ____ or ____: by the ____ of its ____.",
+  "blanks": [
+    "odd",
+    "even",
+    "parity",
+    "degree"
+  ],
+  "statement": "A vertex is odd or even according to the parity of its degree.",
+  "choices": [
+    "odd | even | parity | degree",
+    "first | last | length | path",
+    "odd | even | size | component",
+    "cut | isolated | number | components"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Vertex ____ or ____: by the ____ of its ____.",
+  "response_answer": "A vertex is odd or even according to the parity of its degree.",
+  "self_grade": true
+}

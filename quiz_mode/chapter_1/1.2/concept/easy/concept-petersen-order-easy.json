@@ -1,0 +1,29 @@
+{
+  "id": "concept-petersen-order-easy",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Remark S1.3",
+  "term": "Petersen order",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The order 10 enters at the ____ vertex on the way from a 6-cycle to a claw.",
+  "blanks": [
+    "tenth"
+  ],
+  "statement": "The tenth vertex is where the order 10 enters the direction from a 6-cycle to a claw. The six edges leaving a claw reach distinct vertices, because a repeated neighbor would make a 4-cycle or a multiple edge.",
+  "choices": [
+    "tenth",
+    "first",
+    "sixth",
+    "third"
+  ],
+  "choice_index": 0,
+  "response_prompt": "The order 10 enters at the ____ vertex on the way from a 6-cycle to a claw.",
+  "response_answer": "The tenth vertex is where the order 10 enters the direction from a 6-cycle to a claw. The six edges leaving a claw reach distinct vertices, because a repeated neighbor would make a 4-cycle or a multiple edge.",
+  "self_grade": true
+}

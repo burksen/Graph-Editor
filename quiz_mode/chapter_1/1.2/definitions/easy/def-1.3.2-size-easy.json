@@ -1,0 +1,29 @@
+{
+  "id": "def-1.3.2-size-easy",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 1.3.2",
+  "term": "Size",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The size of a graph G, written e(G), is the number of ____ of G.",
+  "blanks": [
+    "edges"
+  ],
+  "statement": "The size of a graph G, written e(G), is the number of edges of G.",
+  "choices": [
+    "copies",
+    "edges",
+    "components",
+    "vertices"
+  ],
+  "choice_index": 1,
+  "response_prompt": "The size of a graph G, written e(G), is the number of ____ of G.",
+  "response_answer": "The size of a graph G, written e(G), is the number of edges of G.",
+  "self_grade": true
+}

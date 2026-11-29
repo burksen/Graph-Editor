@@ -1,0 +1,31 @@
+{
+  "id": "concept-c4s1-shrink-hard",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Remark 17.13",
+  "term": "Exact cut size",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ that is ____ can be enlarged to size ____.",
+  "blanks": [
+    "separating set",
+    "smaller than k",
+    "k - 1"
+  ],
+  "statement": "If the graph has a separating set smaller than k and k is less than the number of vertices, then it has a separating set of size exactly k - 1.",
+  "choices": [
+    "separating set | smaller than k | k - 1",
+    "separating set | smaller than k | chord",
+    "loop | smaller than k | k - 1",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 0,
+  "response_prompt": "A ____ that is ____ can be enlarged to size ____.",
+  "response_answer": "If the graph has a separating set smaller than k and k is less than the number of vertices, then it has a separating set of size exactly k - 1.",
+  "self_grade": true
+}

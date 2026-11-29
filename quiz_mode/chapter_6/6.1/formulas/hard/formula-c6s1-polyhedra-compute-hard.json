@@ -1,0 +1,33 @@
+{
+  "id": "formula-c6s1-polyhedra-compute-hard",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Proposition 23.22",
+  "term": "Five regular polyhedra",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "tetrahedron",
+    "6 edges",
+    "4 faces"
+  ],
+  "statement": "The tetrahedron has 4 vertices, 6 edges and 4 faces.",
+  "choices": [
+    "tetrahedron | 6 edges | chord",
+    "tetrahedron | 6 edges | 4 faces",
+    "loop | 6 edges | 4 faces",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "The tetrahedron has 4 vertices, 6 edges and 4 faces.",
+  "self_grade": true,
+  "definition_id": "def-c6s1-polyhedra-hard",
+  "compute": true
+}

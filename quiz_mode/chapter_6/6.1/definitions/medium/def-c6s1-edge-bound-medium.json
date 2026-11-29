@@ -1,0 +1,31 @@
+{
+  "id": "def-c6s1-edge-bound-medium",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Theorem 23.17",
+  "term": "Planar edge bounds",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A simple planar graph with ____ has at most ____ edges. If it is also triangle-free, it has at most 2n minus 4 edges.",
+  "blanks": [
+    "at least 3 vertices",
+    "3n minus 6"
+  ],
+  "statement": "A simple planar graph with at least 3 vertices has at most 3n minus 6 edges. If it is also triangle-free, it has at most 2n minus 4 edges.",
+  "choices": [
+    "at least 3 vertices | 3n minus 6",
+    "digraph | matching",
+    "at least 3 vertices | chord",
+    "loop | 3n minus 6"
+  ],
+  "choice_index": 0,
+  "response_prompt": "A simple planar graph with ____ has at most ____ edges. If it is also triangle-free, it has at most 2n minus 4 edges.",
+  "response_answer": "A simple planar graph with at least 3 vertices has at most 3n minus 6 edges. If it is also triangle-free, it has at most 2n minus 4 edges.",
+  "self_grade": true,
+  "formula_id": "formula-c6s1-edge-bound-medium"
+}

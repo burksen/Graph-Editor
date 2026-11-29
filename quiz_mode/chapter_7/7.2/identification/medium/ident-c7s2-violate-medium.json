@@ -1,0 +1,118 @@
+{
+  "id": "ident-c7s2-violate-medium",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Proposition 27.2",
+  "term": "Violating set",
+  "prompt": "Find the vertices of the unique minimal set S with more components in G minus S than the size of S.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "c",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "l0",
+        "x": -280,
+        "y": -180
+      },
+      {
+        "id": "l1",
+        "x": -124,
+        "y": 90
+      },
+      {
+        "id": "l2",
+        "x": -436,
+        "y": 90
+      },
+      {
+        "id": "r0",
+        "x": 280,
+        "y": -180
+      },
+      {
+        "id": "r1",
+        "x": 436,
+        "y": 90
+      },
+      {
+        "id": "r2",
+        "x": 124,
+        "y": 90
+      }
+    ],
+    "edges": [
+      {
+        "id": "c-l0",
+        "u": "c",
+        "v": "l0"
+      },
+      {
+        "id": "c-l1",
+        "u": "c",
+        "v": "l1"
+      },
+      {
+        "id": "c-l2",
+        "u": "c",
+        "v": "l2"
+      },
+      {
+        "id": "l0-l1",
+        "u": "l0",
+        "v": "l1"
+      },
+      {
+        "id": "l0-l2",
+        "u": "l0",
+        "v": "l2"
+      },
+      {
+        "id": "l1-l2",
+        "u": "l1",
+        "v": "l2"
+      },
+      {
+        "id": "c-r0",
+        "u": "c",
+        "v": "r0"
+      },
+      {
+        "id": "c-r1",
+        "u": "c",
+        "v": "r1"
+      },
+      {
+        "id": "c-r2",
+        "u": "c",
+        "v": "r2"
+      },
+      {
+        "id": "r0-r1",
+        "u": "r0",
+        "v": "r1"
+      },
+      {
+        "id": "r0-r2",
+        "u": "r0",
+        "v": "r2"
+      },
+      {
+        "id": "r1-r2",
+        "u": "r1",
+        "v": "r2"
+      }
+    ]
+  },
+  "correct": [
+    "c"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "The shared vertex of the two cliques is a cut-vertex. Deleting it leaves two components."
+}

@@ -1,0 +1,30 @@
+{
+  "id": "def-7.4-bipartite-union-easy",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Theorem 7.4",
+  "term": "Bipartite union bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "K_n is the union of k bipartite graphs if and only if n is at most ____.",
+  "blanks": [
+    "2^k"
+  ],
+  "statement": "The complete graph K_n is the union of k bipartite graphs if and only if n is at most 2^k.",
+  "choices": [
+    "k",
+    "2^k",
+    "k^2",
+    "2k"
+  ],
+  "choice_index": 1,
+  "response_prompt": "K_n is the union of k bipartite graphs if and only if n is at most ____.",
+  "response_answer": "The complete graph K_n is the union of k bipartite graphs if and only if n is at most 2^k.",
+  "self_grade": true,
+  "formula_id": "formula-7.4-bipartite-union-easy"
+}

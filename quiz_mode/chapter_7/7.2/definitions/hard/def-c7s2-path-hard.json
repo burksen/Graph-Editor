@@ -1,0 +1,31 @@
+{
+  "id": "def-c7s2-path-hard",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 27.1",
+  "term": "Hamiltonian path",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "Hamiltonian path",
+    "spanning path",
+    "every vertex"
+  ],
+  "statement": "A Hamiltonian path is a spanning path through every vertex.",
+  "choices": [
+    "loop | spanning path | every vertex",
+    "digraph | matching | cover",
+    "Hamiltonian path | spanning path | chord",
+    "Hamiltonian path | spanning path | every vertex"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "A Hamiltonian path is a spanning path through every vertex.",
+  "self_grade": true
+}

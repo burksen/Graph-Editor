@@ -1,0 +1,30 @@
+{
+  "id": "formula-c5s3-double-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Pitfall 22.9",
+  "term": "A double edge",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Two vertices joined by two parallel edges have chi(G; k) = k squared - k, so the second coefficient is not minus the number of edges."
+  ],
+  "statement": "Two vertices joined by two parallel edges have chi(G; k) = k squared - k, so the second coefficient is not minus the number of edges.",
+  "choices": [
+    "The edgeless graph on n vertices has chi(G; k) = k to the n, and the complete graph on n vertices has chi(G; k) = k_(n).",
+    "chi(G; k) equals the sum over r of p_r(G) times the falling factorial k_(r).",
+    "Two vertices joined by two parallel edges have chi(G; k) = k squared - k, so the second coefficient is not minus the number of edges.",
+    "A tree on n vertices, with n at least 1, has chi(T; k) = k(k - 1) to the power n - 1."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: A double edge.",
+  "response_answer": "Two vertices joined by two parallel edges have chi(G; k) = k squared - k, so the second coefficient is not minus the number of edges.",
+  "self_grade": true,
+  "definition_id": "def-c5s3-double-extreme"
+}

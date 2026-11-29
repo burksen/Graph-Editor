@@ -1,0 +1,33 @@
+{
+  "id": "formula-c7s2-connected-compute-hard",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Definition 27.1",
+  "term": "Necessary connectivity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "bipartite graph",
+    "sizes 2 and 3",
+    "no spanning cycle"
+  ],
+  "statement": "A bipartite graph with parts of sizes 2 and 3 has no spanning cycle.",
+  "choices": [
+    "digraph | matching | cover",
+    "loop | sizes 2 and 3 | no spanning cycle",
+    "bipartite graph | sizes 2 and 3 | chord",
+    "bipartite graph | sizes 2 and 3 | no spanning cycle"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "A bipartite graph with parts of sizes 2 and 3 has no spanning cycle.",
+  "self_grade": true,
+  "definition_id": "def-c7s2-connected-hard",
+  "compute": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "concept-bipartite-certificate-extreme",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Remark 6.5",
+  "term": "Bipartite certificate",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Bipartite certificate: ____.",
+  "blanks": [
+    "To show that a graph is not bipartite, exhibit one odd cycle. To show that it is bipartite, exhibit a bipartition into two independent sets."
+  ],
+  "statement": "To show that a graph is not bipartite, exhibit one odd cycle. To show that it is bipartite, exhibit a bipartition into two independent sets.",
+  "choices": [
+    "If a graph has bipartition X, Y, every edge joins X to Y, so every walk alternates between the two sets. A closed walk then has even length, and every cycle is even.",
+    "These notes do not prove that strong induction and ordinary induction are equivalent. Ordinary induction uses only P(n-1). Strong induction may use several earlier cases.",
+    "The notes state that a connected bipartite graph has only one bipartition, up to swapping the two sets. The proof is Exercise 6.4 and is not written in the section.",
+    "To show that a graph is not bipartite, exhibit one odd cycle. To show that it is bipartite, exhibit a bipartition into two independent sets."
+  ],
+  "choice_index": 3,
+  "response_prompt": "Explain: Bipartite certificate.",
+  "response_answer": "To show that a graph is not bipartite, exhibit one odd cycle. To show that it is bipartite, exhibit a bipartition into two independent sets.",
+  "self_grade": true
+}

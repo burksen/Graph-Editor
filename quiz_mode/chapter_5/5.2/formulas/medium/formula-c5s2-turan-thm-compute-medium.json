@@ -1,0 +1,32 @@
+{
+  "id": "formula-c5s2-turan-thm-compute-medium",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Theorem 21.8",
+  "term": "Turan theorem",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Among ____ simple graphs on 5 vertices, K2,3 has the most edges, ____.",
+  "blanks": [
+    "triangle-free",
+    "namely 6"
+  ],
+  "statement": "Among triangle-free simple graphs on 5 vertices, K2,3 has the most edges, namely 6.",
+  "choices": [
+    "triangle-free | chord",
+    "triangle-free | namely 6",
+    "loop | namely 6",
+    "digraph | matching"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Among ____ simple graphs on 5 vertices, K2,3 has the most edges, ____.",
+  "response_answer": "Among triangle-free simple graphs on 5 vertices, K2,3 has the most edges, namely 6.",
+  "self_grade": true,
+  "definition_id": "def-c5s2-turan-thm-medium",
+  "compute": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "concept-c7s2-four-extreme",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Lemma 27.7",
+  "term": "Why at least 4 vertices",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Ore's lemma uses at least 4 vertices: the nonadjacent vertices have degree at most n minus 2, and those degrees already sum to at least n."
+  ],
+  "statement": "Ore's lemma uses at least 4 vertices: the nonadjacent vertices have degree at most n minus 2, and those degrees already sum to at least n.",
+  "choices": [
+    "Deleting S from a Hamiltonian cycle leaves at most as many paths as the size of S, and every component of G minus S contains one of those paths.",
+    "A Hamiltonian cycle of the Petersen graph would be a 2-factor isomorphic to a 10-cycle. Every 2-factor is two 5-cycles, by the edge-coloring argument of Lecture 26.",
+    "Ore's lemma uses at least 4 vertices: the nonadjacent vertices have degree at most n minus 2, and those degrees already sum to at least n.",
+    "Three vertices of degree 2 can force all six of their edges into every Hamiltonian cycle, and three of those edges can meet one vertex. The component condition can hold and the graph can still fail to be Hamiltonian."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Why at least 4 vertices.",
+  "response_answer": "Ore's lemma uses at least 4 vertices: the nonadjacent vertices have degree at most n minus 2, and those degrees already sum to at least n.",
+  "self_grade": true
+}

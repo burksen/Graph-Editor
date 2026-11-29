@@ -1,0 +1,30 @@
+{
+  "id": "concept-c5s2-kainen-match-extreme",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Lemma 21.11",
+  "term": "Kainen matching",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Kainen's proof builds a bipartite graph on the color classes of the two sides and invokes the Konig-Egervary theorem to find a matching that would k-color G."
+  ],
+  "statement": "Kainen's proof builds a bipartite graph on the color classes of the two sides and invokes the Konig-Egervary theorem to find a matching that would k-color G.",
+  "choices": [
+    "Kainen's proof builds a bipartite graph on the color classes of the two sides and invokes the Konig-Egervary theorem to find a matching that would k-color G.",
+    "In an optimal coloring of a k-chromatic graph, every pair of color classes has an edge between them, since otherwise the two classes could be merged.",
+    "In a complete multipartite graph, moving a vertex from a part of size at least two larger than another part to the smaller part increases the number of edges.",
+    "If a k-coloring of the Mycielski graph uses color k only at the apex, those original vertices are recolored with the color of their copies, and no triangle contains the apex because its neighborhood is independent."
+  ],
+  "choice_index": 0,
+  "response_prompt": "Explain: Kainen matching.",
+  "response_answer": "Kainen's proof builds a bipartite graph on the color classes of the two sides and invokes the Konig-Egervary theorem to find a matching that would k-color G.",
+  "self_grade": true,
+  "cited": "Konig-Egervary is the Chapter 3 theorem that a bipartite graph has a matching as large as a minimum vertex cover."
+}

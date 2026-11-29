@@ -1,0 +1,32 @@
+{
+  "id": "formula-c3s1-k2n-compute-hard",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Example 13.3",
+  "term": "Complete matchings",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "K4 has ____ vertices and ____ perfect matchings.",
+  "blanks": [
+    "4",
+    "3"
+  ],
+  "statement": "The complete graph on 4 vertices has 3 perfect matchings.",
+  "choices": [
+    "4 | 3",
+    "4 | chord",
+    "digraph | matching",
+    "loop | 3"
+  ],
+  "choice_index": 0,
+  "response_prompt": "K4 has ____ vertices and ____ perfect matchings.",
+  "response_answer": "The complete graph on 4 vertices has 3 perfect matchings.",
+  "self_grade": true,
+  "definition_id": "def-c3s1-k2n-hard",
+  "compute": true
+}

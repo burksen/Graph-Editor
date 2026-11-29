@@ -1,0 +1,30 @@
+{
+  "id": "def-c3s3-berge-extreme",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Corollary 16.9",
+  "term": "Berge-Tutte",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Berge-Tutte: ____.",
+  "blanks": [
+    "Twice the matching number equals n(G) minus the maximum of o(G - S) minus the size of S."
+  ],
+  "statement": "Twice the matching number equals n(G) minus the maximum of o(G - S) minus the size of S.",
+  "choices": [
+    "An odd component is a component of odd order, and o(H) is the number of odd components of H.",
+    "Twice the matching number equals n(G) minus the maximum of o(G - S) minus the size of S.",
+    "A factor of a graph is a spanning subgraph. A k-factor is a spanning k-regular subgraph.",
+    "A 1-factor is a spanning 1-regular subgraph, and a perfect matching is its set of edges. A loop contributes 2 to the degree, so a 1-factor contains no loop."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Berge-Tutte.",
+  "response_answer": "Twice the matching number equals n(G) minus the maximum of o(G - S) minus the size of S.",
+  "self_grade": true,
+  "formula_id": "formula-c3s3-berge-extreme"
+}

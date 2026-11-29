@@ -1,0 +1,68 @@
+{
+  "id": "ident-c7s2-cycle-easy",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Definition 27.1",
+  "term": "Off-cycle edge",
+  "prompt": "Identify the edges that lie on no Hamiltonian cycle.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "c0",
+        "x": 0,
+        "y": -200
+      },
+      {
+        "id": "c1",
+        "x": 200,
+        "y": 0
+      },
+      {
+        "id": "c2",
+        "x": 0,
+        "y": 200
+      },
+      {
+        "id": "c3",
+        "x": -200,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "c0-c1",
+        "u": "c0",
+        "v": "c1"
+      },
+      {
+        "id": "c1-c2",
+        "u": "c1",
+        "v": "c2"
+      },
+      {
+        "id": "c2-c3",
+        "u": "c2",
+        "v": "c3"
+      },
+      {
+        "id": "c0-c3",
+        "u": "c3",
+        "v": "c0"
+      },
+      {
+        "id": "c0-c2",
+        "u": "c0",
+        "v": "c2"
+      }
+    ]
+  },
+  "correct": [
+    "c0-c2"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "The graph is a cycle plus one chord. The cycle is the only Hamiltonian cycle, so the chord lies on none."
+}

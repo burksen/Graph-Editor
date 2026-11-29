@@ -1,0 +1,31 @@
+{
+  "id": "concept-c2s2-ringel-hard",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Conjecture 5.2",
+  "term": "Ringel conjecture",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Ringel is a ____. Rosa proves the graceful ____ case.",
+  "blanks": [
+    "conjecture",
+    "graceful"
+  ],
+  "statement": "Ringel's conjecture says that every tree with m edges decomposes the complete graph on 2m + 1 vertices. These notes state it as a conjecture. Rosa's theorem proves it when the tree is graceful.",
+  "choices": [
+    "conjecture | graceful",
+    "loop | graceful",
+    "digraph | matching",
+    "conjecture | chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Ringel is a ____. Rosa proves the graceful ____ case.",
+  "response_answer": "Ringel's conjecture says that every tree with m edges decomposes the complete graph on 2m + 1 vertices. These notes state it as a conjecture. Rosa's theorem proves it when the tree is graceful.",
+  "self_grade": true,
+  "cited": "Ringel's conjecture, 1964. Not proved in these notes."
+}

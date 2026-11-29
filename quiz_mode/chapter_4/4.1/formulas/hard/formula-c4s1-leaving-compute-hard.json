@@ -1,0 +1,33 @@
+{
+  "id": "formula-c4s1-leaving-compute-hard",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Proposition 17.22",
+  "term": "Edges leaving a set",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Degree sum ____ and ____ inside leave ____.",
+  "blanks": [
+    "10",
+    "3 edges",
+    "4 edges"
+  ],
+  "statement": "If a set S has degree sum 10 and contains 3 edges, then 4 edges leave S.",
+  "choices": [
+    "10 | 3 edges | 4 edges",
+    "digraph | matching | cover",
+    "10 | 3 edges | chord",
+    "loop | 3 edges | 4 edges"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Degree sum ____ and ____ inside leave ____.",
+  "response_answer": "If a set S has degree sum 10 and contains 3 edges, then 4 edges leave S.",
+  "self_grade": true,
+  "definition_id": "def-c4s1-leaving-hard",
+  "compute": true
+}

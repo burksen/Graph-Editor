@@ -1,0 +1,113 @@
+{
+  "id": "ident-c3s2-bridge-hard",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "identification",
+  "difficulty": "hard",
+  "source": "Lemma 15.1",
+  "term": "Cut-edge",
+  "prompt": "Cut-edge.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "c0",
+        "x": 0,
+        "y": -140
+      },
+      {
+        "id": "c1",
+        "x": 99,
+        "y": -99
+      },
+      {
+        "id": "c2",
+        "x": 140,
+        "y": 0
+      },
+      {
+        "id": "c3",
+        "x": 99,
+        "y": 99
+      },
+      {
+        "id": "c4",
+        "x": 0,
+        "y": 140
+      },
+      {
+        "id": "c5",
+        "x": -99,
+        "y": 99
+      },
+      {
+        "id": "c6",
+        "x": -140,
+        "y": 0
+      },
+      {
+        "id": "c7",
+        "x": -99,
+        "y": -99
+      },
+      {
+        "id": "p",
+        "x": 380,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "c0-c1",
+        "u": "c0",
+        "v": "c1"
+      },
+      {
+        "id": "c1-c2",
+        "u": "c1",
+        "v": "c2"
+      },
+      {
+        "id": "c2-c3",
+        "u": "c2",
+        "v": "c3"
+      },
+      {
+        "id": "c3-c4",
+        "u": "c3",
+        "v": "c4"
+      },
+      {
+        "id": "c4-c5",
+        "u": "c4",
+        "v": "c5"
+      },
+      {
+        "id": "c5-c6",
+        "u": "c5",
+        "v": "c6"
+      },
+      {
+        "id": "c6-c7",
+        "u": "c6",
+        "v": "c7"
+      },
+      {
+        "id": "c0-c7",
+        "u": "c7",
+        "v": "c0"
+      },
+      {
+        "id": "pendant",
+        "u": "c0",
+        "v": "p"
+      }
+    ]
+  },
+  "correct": [
+    "pendant"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "The pendant edge is the only bridge. The search for an augmenting path treats a bridge differently from a cycle edge only through the components it creates."
+}

@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s3-two-values-extreme",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Example 19.2",
+  "term": "Two flow values",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The lecture network has a feasible flow of value 1 that is not maximum and a feasible flow of value 2."
+  ],
+  "statement": "The lecture network has a feasible flow of value 1 that is not maximum and a feasible flow of value 2.",
+  "choices": [
+    "The lecture network has a feasible flow of value 1 that is not maximum and a feasible flow of value 2.",
+    "For a vertex v, f+(v) is the total flow on edges leaving v and f-(v) is the total flow on edges entering v.",
+    "A network is a loopless digraph with a nonnegative capacity on each edge, a source s, and a sink t distinct from s.",
+    "A flow assigns a real number to each edge of the network."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Two flow values.",
+  "response_answer": "The lecture network has a feasible flow of value 1 that is not maximum and a feasible flow of value 2.",
+  "self_grade": true,
+  "formula_id": "formula-c4s3-two-values-extreme"
+}

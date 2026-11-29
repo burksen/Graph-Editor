@@ -1,0 +1,30 @@
+{
+  "id": "def-c3s1-knn-extreme",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Proposition 13.2",
+  "term": "Bipartite matchings",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Bipartite matchings: ____.",
+  "blanks": [
+    "The complete bipartite graph with n vertices in each part has n! perfect matchings."
+  ],
+  "statement": "The complete bipartite graph with n vertices in each part has n! perfect matchings.",
+  "choices": [
+    "The complete bipartite graph with n vertices in each part has n! perfect matchings.",
+    "A matching is a set of non-loop edges, no two of which share an endpoint.",
+    "The vertices on the edges of a matching are saturated, and the other vertices are unsaturated.",
+    "A perfect matching saturates every vertex."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Bipartite matchings.",
+  "response_answer": "The complete bipartite graph with n vertices in each part has n! perfect matchings.",
+  "self_grade": true,
+  "formula_id": "formula-c3s1-knn-extreme"
+}

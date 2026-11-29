@@ -1,0 +1,30 @@
+{
+  "id": "concept-c3s2-drop-hard",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Theorem 15.12",
+  "term": "Cost drop",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The cost falls by a ____ ____.",
+  "blanks": [
+    "positive",
+    "integer"
+  ],
+  "statement": "Each Hungarian update lowers the cover cost by a positive integer when the weights have been scaled to integers.",
+  "choices": [
+    "positive | chord",
+    "positive | integer",
+    "digraph | matching",
+    "loop | integer"
+  ],
+  "choice_index": 1,
+  "response_prompt": "The cost falls by a ____ ____.",
+  "response_answer": "Each Hungarian update lowers the cover cost by a positive integer when the weights have been scaled to integers.",
+  "self_grade": true
+}

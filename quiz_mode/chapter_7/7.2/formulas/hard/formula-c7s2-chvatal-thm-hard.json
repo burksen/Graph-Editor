@@ -1,0 +1,32 @@
+{
+  "id": "formula-c7s2-chvatal-thm-hard",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Theorem 27.11",
+  "term": "Chvátal's theorem",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "at least 3 vertices",
+    "Chvátal's condition",
+    "Hamiltonian"
+  ],
+  "statement": "A simple graph on at least 3 vertices that satisfies Chvátal's condition is Hamiltonian.",
+  "choices": [
+    "at least 3 vertices | Chvátal's condition | Hamiltonian",
+    "digraph | matching | cover",
+    "at least 3 vertices | Chvátal's condition | chord",
+    "loop | Chvátal's condition | Hamiltonian"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "A simple graph on at least 3 vertices that satisfies Chvátal's condition is Hamiltonian.",
+  "self_grade": true,
+  "definition_id": "def-c7s2-chvatal-thm-hard"
+}

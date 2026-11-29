@@ -1,0 +1,31 @@
+{
+  "id": "def-c3s1-alphabeta-medium",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Lemma 13.31",
+  "term": "Cover complement",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The ____ number and the vertex-cover number add to the number of ____.",
+  "blanks": [
+    "independence",
+    "vertices"
+  ],
+  "statement": "The independence number and the vertex-cover number add to the number of vertices.",
+  "choices": [
+    "independence | vertices",
+    "loop | vertices",
+    "digraph | matching",
+    "independence | chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "The ____ number and the vertex-cover number add to the number of ____.",
+  "response_answer": "The independence number and the vertex-cover number add to the number of vertices.",
+  "self_grade": true,
+  "formula_id": "formula-c3s1-alphabeta-medium"
+}

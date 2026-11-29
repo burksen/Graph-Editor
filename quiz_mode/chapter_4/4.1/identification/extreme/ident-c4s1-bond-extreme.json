@@ -1,0 +1,178 @@
+{
+  "id": "ident-c4s1-bond-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "identification",
+  "difficulty": "extreme",
+  "source": "Proposition 17.25",
+  "term": "Bond edge",
+  "prompt": ".",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": -340,
+        "y": -110
+      },
+      {
+        "id": "b",
+        "x": -235,
+        "y": -34
+      },
+      {
+        "id": "c",
+        "x": -275,
+        "y": 89
+      },
+      {
+        "id": "d",
+        "x": -405,
+        "y": 89
+      },
+      {
+        "id": "e",
+        "x": -445,
+        "y": -34
+      },
+      {
+        "id": "p",
+        "x": 340,
+        "y": -110
+      },
+      {
+        "id": "q",
+        "x": 445,
+        "y": -34
+      },
+      {
+        "id": "r",
+        "x": 405,
+        "y": 89
+      },
+      {
+        "id": "s",
+        "x": 275,
+        "y": 89
+      },
+      {
+        "id": "t",
+        "x": 235,
+        "y": -34
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "a-c",
+        "u": "a",
+        "v": "c"
+      },
+      {
+        "id": "a-d",
+        "u": "a",
+        "v": "d"
+      },
+      {
+        "id": "a-e",
+        "u": "a",
+        "v": "e"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "b-d",
+        "u": "b",
+        "v": "d"
+      },
+      {
+        "id": "b-e",
+        "u": "b",
+        "v": "e"
+      },
+      {
+        "id": "c-d",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "c-e",
+        "u": "c",
+        "v": "e"
+      },
+      {
+        "id": "d-e",
+        "u": "d",
+        "v": "e"
+      },
+      {
+        "id": "p-q",
+        "u": "p",
+        "v": "q"
+      },
+      {
+        "id": "p-r",
+        "u": "p",
+        "v": "r"
+      },
+      {
+        "id": "p-s",
+        "u": "p",
+        "v": "s"
+      },
+      {
+        "id": "p-t",
+        "u": "p",
+        "v": "t"
+      },
+      {
+        "id": "q-r",
+        "u": "q",
+        "v": "r"
+      },
+      {
+        "id": "q-s",
+        "u": "q",
+        "v": "s"
+      },
+      {
+        "id": "q-t",
+        "u": "q",
+        "v": "t"
+      },
+      {
+        "id": "r-s",
+        "u": "r",
+        "v": "s"
+      },
+      {
+        "id": "r-t",
+        "u": "r",
+        "v": "t"
+      },
+      {
+        "id": "s-t",
+        "u": "s",
+        "v": "t"
+      },
+      {
+        "id": "e~p",
+        "u": "e",
+        "v": "p"
+      }
+    ]
+  },
+  "correct": [
+    "e~p"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "The bridge between two copies of K5 is the unique minimum bond, and it is a smaller share of the edges."
+}

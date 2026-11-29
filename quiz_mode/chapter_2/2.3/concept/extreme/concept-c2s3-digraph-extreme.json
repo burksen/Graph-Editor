@@ -1,0 +1,29 @@
+{
+  "id": "concept-c2s3-digraph-extreme",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 2.10",
+  "term": "Extra arc",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Extra arc: ____.",
+  "blanks": [
+    "A digraph can put an extra arc on the breadth-first tree path, and a repeated edge can do the same."
+  ],
+  "statement": "A digraph can put an extra arc on the breadth-first tree path, and a repeated edge can do the same.",
+  "choices": [
+    "If the next accepted edge is missing from a minimum spanning tree, some other edge on the new cycle can replace it without raising the weight.",
+    "A digraph can put an extra arc on the breadth-first tree path, and a repeated edge can do the same.",
+    "Breaking weight ties differently may return a different tree, and that tree is also a minimum spanning tree.",
+    "Each graph built by Kruskal's algorithm is a forest, because an accepted edge joins two different components and closes no cycle."
+  ],
+  "choice_index": 1,
+  "response_prompt": "Explain: Extra arc.",
+  "response_answer": "A digraph can put an extra arc on the breadth-first tree path, and a repeated edge can do the same.",
+  "self_grade": true
+}

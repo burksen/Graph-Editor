@@ -1,0 +1,30 @@
+{
+  "id": "concept-petersen-order-medium",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Remark S1.3",
+  "term": "Petersen order",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A repeated neighbor would make a ____ or a ____ edge.",
+  "blanks": [
+    "4-cycle",
+    "multiple"
+  ],
+  "statement": "The tenth vertex is where the order 10 enters the direction from a 6-cycle to a claw. The six edges leaving a claw reach distinct vertices, because a repeated neighbor would make a 4-cycle or a multiple edge.",
+  "choices": [
+    "6-cycle | loop",
+    "3-cycle | multiple",
+    "4-cycle | single",
+    "4-cycle | multiple"
+  ],
+  "choice_index": 3,
+  "response_prompt": "A repeated neighbor would make a ____ or a ____ edge.",
+  "response_answer": "The tenth vertex is where the order 10 enters the direction from a 6-cycle to a claw. The six edges leaving a claw reach distinct vertices, because a repeated neighbor would make a 4-cycle or a multiple edge.",
+  "self_grade": true
+}

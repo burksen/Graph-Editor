@@ -1,0 +1,32 @@
+{
+  "id": "formula-c2s3-euler-compute-extreme",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 3.4",
+  "term": "Eulerian tour",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Eulerian tour: ____.",
+  "blanks": [
+    "An Eulerian connected graph of total weight 10 has shortest postman tour 10."
+  ],
+  "statement": "An Eulerian connected graph of total weight 10 has shortest postman tour 10.",
+  "choices": [
+    "With those negative weights, the true distance from u to a is 1.",
+    "On 6 vertices, Kruskal's algorithm returns a tree with 5 edges.",
+    "Total weight 10 and two odd vertices at distance 4 give a shortest postman tour of length 14.",
+    "An Eulerian connected graph of total weight 10 has shortest postman tour 10."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the result: Eulerian tour.",
+  "response_answer": "An Eulerian connected graph of total weight 10 has shortest postman tour 10.",
+  "self_grade": true,
+  "definition_id": "def-c2s3-euler-extreme",
+  "cited": "Even degrees yield an Eulerian circuit only when the graph is connected.",
+  "compute": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "concept-c7s1-regularize-extreme",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 26.7",
+  "term": "Regularizing a bipartite graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "König's proof first adds vertices and edges until the bipartite graph is regular of degree Delta. The two sides then have the same number of vertices, because both degree sums equal Delta times that number."
+  ],
+  "statement": "König's proof first adds vertices and edges until the bipartite graph is regular of degree Delta. The two sides then have the same number of vertices, because both degree sums equal Delta times that number.",
+  "choices": [
+    "König's proof first adds vertices and edges until the bipartite graph is regular of degree Delta. The two sides then have the same number of vertices, because both degree sums equal Delta times that number.",
+    "With multiple edges, Delta plus 1 colors need not suffice: the fat triangle F_k needs 3k colors and its maximum degree is 2k.",
+    "An Eulerian circuit of G gives a spanning cycle of L(G), by reading the edges in the order of the circuit.",
+    "A loop has no proper edge coloring, because it meets itself at its vertex. Parallel edges are adjacent in the line graph."
+  ],
+  "choice_index": 0,
+  "response_prompt": "Explain: Regularizing a bipartite graph.",
+  "response_answer": "König's proof first adds vertices and edges until the bipartite graph is regular of degree Delta. The two sides then have the same number of vertices, because both degree sums equal Delta times that number.",
+  "self_grade": true
+}

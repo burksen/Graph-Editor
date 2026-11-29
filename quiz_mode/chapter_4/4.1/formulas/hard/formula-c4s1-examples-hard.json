@@ -1,0 +1,32 @@
+{
+  "id": "formula-c4s1-examples-hard",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Example 17.18",
+  "term": "Whitney examples",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Disjoint copies have ____ and ____, while a shared vertex gives ____.",
+  "blanks": [
+    "connectivity 0",
+    "kappa' equal to 0",
+    "connectivity 1"
+  ],
+  "statement": "Two disjoint copies of K_m have connectivity 0 and kappa' equal to 0, with minimum degree m - 1, while two copies of K_m that share one vertex have connectivity 1 and have both kappa' and the minimum degree equal to m - 1. Separately, some loopless graph has those three numbers equal to 1, 2, and 3 in that order, and no minimum edge cut isolates a vertex.",
+  "choices": [
+    "digraph | matching | cover",
+    "loop | kappa' equal to 0 | connectivity 1",
+    "connectivity 0 | kappa' equal to 0 | connectivity 1",
+    "connectivity 0 | kappa' equal to 0 | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Disjoint copies have ____ and ____, while a shared vertex gives ____.",
+  "response_answer": "Two disjoint copies of K_m have connectivity 0 and kappa' equal to 0, with minimum degree m - 1, while two copies of K_m that share one vertex have connectivity 1 and have both kappa' and the minimum degree equal to m - 1. Separately, some loopless graph has those three numbers equal to 1, 2, and 3 in that order, and no minimum edge cut isolates a vertex.",
+  "self_grade": true,
+  "definition_id": "def-c4s1-examples-hard"
+}

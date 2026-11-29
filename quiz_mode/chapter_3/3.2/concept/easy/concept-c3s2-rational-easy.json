@@ -1,0 +1,30 @@
+{
+  "id": "concept-c3s2-rational-easy",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Theorem 15.12",
+  "term": "Rational weights",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If every weight is ____, the Hungarian algorithm stops and returns a maximum-weight perfect matching and a minimum-cost weighted cover.",
+  "blanks": [
+    "rational"
+  ],
+  "statement": "If every weight is rational, the Hungarian algorithm stops and returns a maximum-weight perfect matching and a minimum-cost weighted cover.",
+  "choices": [
+    "loop",
+    "chord",
+    "rational",
+    "digraph"
+  ],
+  "choice_index": 2,
+  "response_prompt": "If every weight is ____, the Hungarian algorithm stops and returns a maximum-weight perfect matching and a minimum-cost weighted cover.",
+  "response_answer": "If every weight is rational, the Hungarian algorithm stops and returns a maximum-weight perfect matching and a minimum-cost weighted cover.",
+  "self_grade": true,
+  "cited": "Real weights, and any opening cover other than the row maxima, lie outside this argument."
+}

@@ -1,0 +1,30 @@
+{
+  "id": "def-c3s3-factor-medium",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 16.1",
+  "term": "Factor",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ of a graph is a ____ subgraph. A k-factor is a spanning k-regular subgraph.",
+  "blanks": [
+    "factor",
+    "spanning"
+  ],
+  "statement": "A factor of a graph is a spanning subgraph. A k-factor is a spanning k-regular subgraph.",
+  "choices": [
+    "digraph | matching",
+    "factor | spanning",
+    "loop | spanning",
+    "factor | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A ____ of a graph is a ____ subgraph. A k-factor is a spanning k-regular subgraph.",
+  "response_answer": "A factor of a graph is a spanning subgraph. A k-factor is a spanning k-regular subgraph.",
+  "self_grade": true
+}

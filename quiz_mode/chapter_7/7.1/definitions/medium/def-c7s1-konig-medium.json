@@ -1,0 +1,31 @@
+{
+  "id": "def-c7s1-konig-medium",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Theorem 26.7",
+  "term": "König's theorem",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Every ____, with multiple edges allowed, has chromatic index equal to its ____.",
+  "blanks": [
+    "bipartite graph",
+    "maximum degree"
+  ],
+  "statement": "Every bipartite graph, with multiple edges allowed, has chromatic index equal to its maximum degree.",
+  "choices": [
+    "loop | maximum degree",
+    "bipartite graph | chord",
+    "bipartite graph | maximum degree",
+    "digraph | matching"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Every ____, with multiple edges allowed, has chromatic index equal to its ____.",
+  "response_answer": "Every bipartite graph, with multiple edges allowed, has chromatic index equal to its maximum degree.",
+  "self_grade": true,
+  "formula_id": "formula-c7s1-konig-medium"
+}

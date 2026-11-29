@@ -1,0 +1,32 @@
+{
+  "id": "formula-c5s3-c4-compute-medium",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Example 22.5",
+  "term": "The 4-cycle polynomial",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The ____ satisfies ____.",
+  "blanks": [
+    "4-cycle",
+    "chi(C4; 2) = 2"
+  ],
+  "statement": "The 4-cycle satisfies chi(C4; 2) = 2.",
+  "choices": [
+    "loop | chi(C4; 2) = 2",
+    "4-cycle | chi(C4; 2) = 2",
+    "4-cycle | chord",
+    "digraph | matching"
+  ],
+  "choice_index": 1,
+  "response_prompt": "The ____ satisfies ____.",
+  "response_answer": "The 4-cycle satisfies chi(C4; 2) = 2.",
+  "self_grade": true,
+  "definition_id": "def-c5s3-c4-medium",
+  "compute": true
+}

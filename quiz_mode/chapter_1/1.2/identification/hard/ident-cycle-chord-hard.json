@@ -1,0 +1,96 @@
+{
+  "id": "ident-cycle-chord-hard",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "identification",
+  "difficulty": "hard",
+  "source": "Remark S2.2",
+  "term": "Cycle edge",
+  "prompt": "4-cycle.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 120,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 120,
+        "y": 120
+      },
+      {
+        "id": "d",
+        "x": 0,
+        "y": 120
+      },
+      {
+        "id": "p",
+        "x": 260,
+        "y": 0
+      },
+      {
+        "id": "q",
+        "x": 260,
+        "y": 120
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "c-d",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "a-d",
+        "u": "d",
+        "v": "a"
+      },
+      {
+        "id": "a-c",
+        "u": "a",
+        "v": "c"
+      },
+      {
+        "id": "b-d",
+        "u": "b",
+        "v": "d"
+      },
+      {
+        "id": "b-p",
+        "u": "b",
+        "v": "p"
+      },
+      {
+        "id": "c-q",
+        "u": "c",
+        "v": "q"
+      }
+    ]
+  },
+  "correct": [
+    "a-b",
+    "a-d",
+    "b-c",
+    "c-d"
+  ],
+  "count": 4,
+  "found_limit": 1,
+  "reason": "The 4-cycle uses ab, bc, cd, and da. The chords ac and bd and the pendants are not edges of that cycle."
+}

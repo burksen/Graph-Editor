@@ -1,0 +1,168 @@
+{
+  "id": "ident-cut-vertex-weld-hard",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "identification",
+  "difficulty": "hard",
+  "source": "Definition 5.1",
+  "term": "Cut-vertex",
+  "prompt": "Cut-vertex.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": -160,
+        "y": 75
+      },
+      {
+        "id": "b",
+        "x": -235,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": -160,
+        "y": -75
+      },
+      {
+        "id": "d",
+        "x": -85,
+        "y": 0
+      },
+      {
+        "id": "e",
+        "x": 160,
+        "y": 75
+      },
+      {
+        "id": "f",
+        "x": 85,
+        "y": 0
+      },
+      {
+        "id": "g",
+        "x": 160,
+        "y": -75
+      },
+      {
+        "id": "h",
+        "x": 235,
+        "y": 0
+      },
+      {
+        "id": "s",
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "L-a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "L-a-c",
+        "u": "a",
+        "v": "c"
+      },
+      {
+        "id": "L-a-d",
+        "u": "a",
+        "v": "d"
+      },
+      {
+        "id": "L-a-s",
+        "u": "a",
+        "v": "s"
+      },
+      {
+        "id": "L-b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "L-b-d",
+        "u": "b",
+        "v": "d"
+      },
+      {
+        "id": "L-b-s",
+        "u": "b",
+        "v": "s"
+      },
+      {
+        "id": "L-c-d",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "L-c-s",
+        "u": "c",
+        "v": "s"
+      },
+      {
+        "id": "L-d-s",
+        "u": "d",
+        "v": "s"
+      },
+      {
+        "id": "R-e-f",
+        "u": "e",
+        "v": "f"
+      },
+      {
+        "id": "R-e-g",
+        "u": "e",
+        "v": "g"
+      },
+      {
+        "id": "R-e-h",
+        "u": "e",
+        "v": "h"
+      },
+      {
+        "id": "R-e-s",
+        "u": "e",
+        "v": "s"
+      },
+      {
+        "id": "R-f-g",
+        "u": "f",
+        "v": "g"
+      },
+      {
+        "id": "R-f-h",
+        "u": "f",
+        "v": "h"
+      },
+      {
+        "id": "R-f-s",
+        "u": "f",
+        "v": "s"
+      },
+      {
+        "id": "R-g-h",
+        "u": "g",
+        "v": "h"
+      },
+      {
+        "id": "R-g-s",
+        "u": "g",
+        "v": "s"
+      },
+      {
+        "id": "R-h-s",
+        "u": "h",
+        "v": "s"
+      }
+    ]
+  },
+  "correct": [
+    "s"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "Two copies of K5 share only s. Deleting s separates the two cliques."
+}

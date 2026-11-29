@@ -1,0 +1,65 @@
+{
+  "id": "ident-c5s1-odd-easy",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Example 20.3",
+  "term": "Induced odd cycle",
+  "prompt": "Identify the vertices of the unique induced odd cycle.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "c0",
+        "x": 0,
+        "y": -120
+      },
+      {
+        "id": "c1",
+        "x": 104,
+        "y": 60
+      },
+      {
+        "id": "c2",
+        "x": -104,
+        "y": 60
+      },
+      {
+        "id": "t0",
+        "x": -280,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "c0-c1",
+        "u": "c0",
+        "v": "c1"
+      },
+      {
+        "id": "c1-c2",
+        "u": "c1",
+        "v": "c2"
+      },
+      {
+        "id": "c0-c2",
+        "u": "c2",
+        "v": "c0"
+      },
+      {
+        "id": "c0-t0",
+        "u": "c0",
+        "v": "t0"
+      }
+    ]
+  },
+  "correct": [
+    "c0",
+    "c1",
+    "c2"
+  ],
+  "count": 3,
+  "found_limit": 1,
+  "reason": "The triangle is the only induced odd cycle. The tail adds no other cycle, so the graph needs 3 colors."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "def-c4s2-strong-or-hard",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Theorem 18.15",
+  "term": "Strong orientation",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ directs ____ and is ____.",
+  "blanks": [
+    "strong orientation",
+    "every edge",
+    "strongly connected"
+  ],
+  "statement": "A strong orientation assigns a direction to every edge so that the resulting digraph is strongly connected.",
+  "choices": [
+    "strong orientation | every edge | chord",
+    "loop | every edge | strongly connected",
+    "strong orientation | every edge | strongly connected",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A ____ directs ____ and is ____.",
+  "response_answer": "A strong orientation assigns a direction to every edge so that the resulting digraph is strongly connected.",
+  "self_grade": true
+}

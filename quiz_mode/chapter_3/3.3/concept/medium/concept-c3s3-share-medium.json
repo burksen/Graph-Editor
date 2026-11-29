@@ -1,0 +1,31 @@
+{
+  "id": "concept-c3s3-share-medium",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Corollary 16.11",
+  "term": "Shared edge",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Any two perfect matchings of the Petersen graph ____ an ____, so the graph has no two edge-disjoint 1-factors.",
+  "blanks": [
+    "share",
+    "edge"
+  ],
+  "statement": "Any two perfect matchings of the Petersen graph share an edge, so the graph has no two edge-disjoint 1-factors.",
+  "choices": [
+    "share | edge",
+    "share | chord",
+    "loop | edge",
+    "digraph | matching"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Any two perfect matchings of the Petersen graph ____ an ____, so the graph has no two edge-disjoint 1-factors.",
+  "response_answer": "Any two perfect matchings of the Petersen graph share an edge, so the graph has no two edge-disjoint 1-factors.",
+  "self_grade": true,
+  "cited": "Verified by enumeration in the notes."
+}

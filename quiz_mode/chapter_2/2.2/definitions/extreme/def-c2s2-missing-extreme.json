@@ -1,0 +1,29 @@
+{
+  "id": "def-c2s2-missing-extreme",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Lemma 1.4",
+  "term": "Code leaves",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Code leaves: ____.",
+  "blanks": [
+    "The leaves are exactly the vertices that do not appear in the Prufer code."
+  ],
+  "statement": "The leaves are exactly the vertices that do not appear in the Prufer code.",
+  "choices": [
+    "Contracting an edge that joins two distinct vertices deletes that edge and replaces its ends by one new vertex. An edge parallel to the contracted edge becomes a loop.",
+    "The Prufer code of a tree on n at least 2 labeled vertices is the list of n - 2 neighbors recorded by repeatedly deleting the least remaining leaf.",
+    "The leaves are exactly the vertices that do not appear in the Prufer code.",
+    "The code records the neighbor of the deleted leaf, not the leaf itself."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Code leaves.",
+  "response_answer": "The leaves are exactly the vertices that do not appear in the Prufer code.",
+  "self_grade": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "concept-unique-bipartition-hard",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Exercise 6.4",
+  "term": "Unique bipartition",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ bipartite graph: one bipartition up to swap. In these notes the proof is ____ ____.",
+  "blanks": [
+    "Connected",
+    "Exercise",
+    "6.4"
+  ],
+  "statement": "The notes state that a connected bipartite graph has only one bipartition, up to swapping the two sets. The proof is Exercise 6.4 and is not written in the section.",
+  "choices": [
+    "Odd | Exercise | 6.1",
+    "Even | Theorem | 6.4",
+    "Connected | Exercise | 6.4",
+    "Connected | Lemma | 3.1"
+  ],
+  "choice_index": 2,
+  "response_prompt": "____ bipartite graph: one bipartition up to swap. In these notes the proof is ____ ____.",
+  "response_answer": "The notes state that a connected bipartite graph has only one bipartition, up to swapping the two sets. The proof is Exercise 6.4 and is not written in the section.",
+  "self_grade": true,
+  "cited": "The notes state that a connected bipartite graph has one bipartition up to swapping the sets. The proof is Exercise 6.4 and is not given in the section."
+}

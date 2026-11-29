@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s1-k-edge-medium",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 17.14",
+  "term": "k-edge-connected",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A graph is ____ when every disconnecting set has ____.",
+  "blanks": [
+    "k-edge-connected",
+    "at least k edges"
+  ],
+  "statement": "A graph is k-edge-connected when every disconnecting set has at least k edges.",
+  "choices": [
+    "k-edge-connected | at least k edges",
+    "loop | at least k edges",
+    "k-edge-connected | chord",
+    "digraph | matching"
+  ],
+  "choice_index": 0,
+  "response_prompt": "A graph is ____ when every disconnecting set has ____.",
+  "response_answer": "A graph is k-edge-connected when every disconnecting set has at least k edges.",
+  "self_grade": true
+}

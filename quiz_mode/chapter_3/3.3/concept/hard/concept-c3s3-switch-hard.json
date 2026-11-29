@@ -1,0 +1,30 @@
+{
+  "id": "concept-c3s3-switch-hard",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Theorem 16.4",
+  "term": "Two factors",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Two ____ copies meet in a ____ difference.",
+  "blanks": [
+    "1-factor",
+    "symmetric"
+  ],
+  "statement": "If some component outside the universal set is not complete, the proof adds one missing edge to get a 1-factor and adds another missing edge to get a second 1-factor, then recombines their symmetric difference.",
+  "choices": [
+    "1-factor | symmetric",
+    "digraph | matching",
+    "1-factor | chord",
+    "loop | symmetric"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Two ____ copies meet in a ____ difference.",
+  "response_answer": "If some component outside the universal set is not complete, the proof adds one missing edge to get a 1-factor and adds another missing edge to get a second 1-factor, then recombines their symmetric difference.",
+  "self_grade": true
+}

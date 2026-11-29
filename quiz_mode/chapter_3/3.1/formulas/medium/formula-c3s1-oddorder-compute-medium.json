@@ -1,0 +1,32 @@
+{
+  "id": "formula-c3s1-oddorder-compute-medium",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Example 13.3",
+  "term": "Odd order",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The complete graph on ____ vertices has ____ perfect matchings.",
+  "blanks": [
+    "5",
+    "0"
+  ],
+  "statement": "The complete graph on 5 vertices has 0 perfect matchings.",
+  "choices": [
+    "5 | chord",
+    "5 | 0",
+    "loop | 0",
+    "digraph | matching"
+  ],
+  "choice_index": 1,
+  "response_prompt": "The complete graph on ____ vertices has ____ perfect matchings.",
+  "response_answer": "The complete graph on 5 vertices has 0 perfect matchings.",
+  "self_grade": true,
+  "definition_id": "def-c3s1-oddorder-medium",
+  "compute": true
+}

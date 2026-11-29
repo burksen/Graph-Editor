@@ -1,0 +1,30 @@
+{
+  "id": "def-5.1-deletion-medium",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 5.1",
+  "term": "Deletion notation",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "G-e deletes the edge ____. G-v deletes the vertex ____.",
+  "blanks": [
+    "e",
+    "v"
+  ],
+  "statement": "G-e is G with the edge e deleted. G-M deletes a set M of edges. G-v deletes the vertex v. G-S deletes a set S of vertices.",
+  "choices": [
+    "set e | set v",
+    "v | e",
+    "incident to e | of degree v",
+    "e | v"
+  ],
+  "choice_index": 3,
+  "response_prompt": "G-e deletes the edge ____. G-v deletes the vertex ____.",
+  "response_answer": "G-e is G with the edge e deleted. G-M deletes a set M of edges. G-v deletes the vertex v. G-S deletes a set S of vertices.",
+  "self_grade": true
+}

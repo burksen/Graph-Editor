@@ -1,0 +1,30 @@
+{
+  "id": "concept-havel-necessity-medium",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Theorem 1.3.31",
+  "term": "Havel necessity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "While a neighbor of w lies outside S, a 2-switch puts one more vertex of S into the ____ and preserves every ____.",
+  "blanks": [
+    "neighborhood",
+    "degree"
+  ],
+  "statement": "Start from a vertex w of degree Delta and a set S of Delta other vertices carrying the next degrees. While a neighbor of w lies outside S, Lemma S2.5 supplies a 2-switch that puts one more vertex of S into the neighborhood and preserves every degree. Deleting w then realizes the reduced list.",
+  "choices": [
+    "part | degree",
+    "cycle | degree",
+    "neighborhood | component",
+    "neighborhood | degree"
+  ],
+  "choice_index": 3,
+  "response_prompt": "While a neighbor of w lies outside S, a 2-switch puts one more vertex of S into the ____ and preserves every ____.",
+  "response_answer": "Start from a vertex w of degree Delta and a set S of Delta other vertices carrying the next degrees. While a neighbor of w lies outside S, Lemma S2.5 supplies a 2-switch that puts one more vertex of S into the neighborhood and preserves every degree. Deleting w then realizes the reduced list.",
+  "self_grade": true
+}

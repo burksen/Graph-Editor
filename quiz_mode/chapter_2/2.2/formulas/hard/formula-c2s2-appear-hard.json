@@ -1,0 +1,31 @@
+{
+  "id": "formula-c2s2-appear-hard",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Lemma 1.4",
+  "term": "Code degree",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Appearances are ____ less than the ____.",
+  "blanks": [
+    "one",
+    "degree"
+  ],
+  "statement": "In the Prufer code, each vertex x appears exactly one time fewer than its degree.",
+  "choices": [
+    "loop | degree",
+    "digraph | matching",
+    "one | degree",
+    "one | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Appearances are ____ less than the ____.",
+  "response_answer": "In the Prufer code, each vertex x appears exactly one time fewer than its degree.",
+  "self_grade": true,
+  "definition_id": "def-c2s2-appear-hard"
+}

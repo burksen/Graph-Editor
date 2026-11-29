@@ -1,0 +1,31 @@
+{
+  "id": "def-8.1-eulerian-circuit-hard",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 8.1",
+  "term": "Eulerian circuit",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____: a ____ containing every ____.",
+  "blanks": [
+    "Eulerian circuit",
+    "circuit",
+    "edge"
+  ],
+  "statement": "An Eulerian circuit is a circuit containing all the edges.",
+  "choices": [
+    "Eulerian circuit | circuit | edge",
+    "Even graph | cycle | component",
+    "Eulerian circuit | path | vertex",
+    "Closed walk | path | vertex"
+  ],
+  "choice_index": 0,
+  "response_prompt": "____: a ____ containing every ____.",
+  "response_answer": "An Eulerian circuit is a circuit containing all the edges.",
+  "self_grade": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "formula-c4s1-shore-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Corollary 17.23",
+  "term": "Shore size",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Shore size: ____.",
+  "blanks": [
+    "If a simple graph has a nonempty proper vertex set with fewer than delta edges leaving it, then that set has more than delta vertices."
+  ],
+  "statement": "If a simple graph has a nonempty proper vertex set with fewer than delta edges leaving it, then that set has more than delta vertices.",
+  "choices": [
+    "If a simple graph has a nonempty proper vertex set with fewer than delta edges leaving it, then that set has more than delta vertices.",
+    "The complete graph on n vertices has connectivity n - 1.",
+    "The complete bipartite graph with part sizes m and n has connectivity equal to the minimum of m and n.",
+    "The connectivity kappa(G) is at most n(G) - 1, and if two vertices are nonadjacent then kappa(G) is at most n(G) - 2."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the result: Shore size.",
+  "response_answer": "If a simple graph has a nonempty proper vertex set with fewer than delta edges leaving it, then that set has more than delta vertices.",
+  "self_grade": true,
+  "definition_id": "def-c4s1-shore-extreme"
+}

@@ -1,0 +1,118 @@
+{
+  "id": "ident-c7s2-cycle-extreme",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "identification",
+  "difficulty": "extreme",
+  "source": "Definition 27.1",
+  "term": "Off-cycle edge",
+  "prompt": ".",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "c0",
+        "x": 0,
+        "y": -200
+      },
+      {
+        "id": "c1",
+        "x": 129,
+        "y": -153
+      },
+      {
+        "id": "c2",
+        "x": 197,
+        "y": -35
+      },
+      {
+        "id": "c3",
+        "x": 173,
+        "y": 100
+      },
+      {
+        "id": "c4",
+        "x": 68,
+        "y": 188
+      },
+      {
+        "id": "c5",
+        "x": -68,
+        "y": 188
+      },
+      {
+        "id": "c6",
+        "x": -173,
+        "y": 100
+      },
+      {
+        "id": "c7",
+        "x": -197,
+        "y": -35
+      },
+      {
+        "id": "c8",
+        "x": -129,
+        "y": -153
+      }
+    ],
+    "edges": [
+      {
+        "id": "c0-c1",
+        "u": "c0",
+        "v": "c1"
+      },
+      {
+        "id": "c1-c2",
+        "u": "c1",
+        "v": "c2"
+      },
+      {
+        "id": "c2-c3",
+        "u": "c2",
+        "v": "c3"
+      },
+      {
+        "id": "c3-c4",
+        "u": "c3",
+        "v": "c4"
+      },
+      {
+        "id": "c4-c5",
+        "u": "c4",
+        "v": "c5"
+      },
+      {
+        "id": "c5-c6",
+        "u": "c5",
+        "v": "c6"
+      },
+      {
+        "id": "c6-c7",
+        "u": "c6",
+        "v": "c7"
+      },
+      {
+        "id": "c7-c8",
+        "u": "c7",
+        "v": "c8"
+      },
+      {
+        "id": "c0-c8",
+        "u": "c8",
+        "v": "c0"
+      },
+      {
+        "id": "c0-c2",
+        "u": "c0",
+        "v": "c2"
+      }
+    ]
+  },
+  "correct": [
+    "c0-c2"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "The graph is a cycle plus one chord. The cycle is the only Hamiltonian cycle, so the chord lies on none."
+}

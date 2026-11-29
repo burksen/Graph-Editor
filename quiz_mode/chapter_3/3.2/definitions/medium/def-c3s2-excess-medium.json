@@ -1,0 +1,30 @@
+{
+  "id": "def-c3s2-excess-medium",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 15.10",
+  "term": "Equality subgraph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "For a weighted cover the ____ of a position is the label sum minus the weight, and the equality subgraph keeps the edges of excess ____.",
+  "blanks": [
+    "excess",
+    "0"
+  ],
+  "statement": "For a weighted cover the excess of a position is the label sum minus the weight, and the equality subgraph keeps the edges of excess 0.",
+  "choices": [
+    "excess | chord",
+    "excess | 0",
+    "loop | 0",
+    "digraph | matching"
+  ],
+  "choice_index": 1,
+  "response_prompt": "For a weighted cover the ____ of a position is the label sum minus the weight, and the equality subgraph keeps the edges of excess ____.",
+  "response_answer": "For a weighted cover the excess of a position is the label sum minus the weight, and the equality subgraph keeps the edges of excess 0.",
+  "self_grade": true
+}

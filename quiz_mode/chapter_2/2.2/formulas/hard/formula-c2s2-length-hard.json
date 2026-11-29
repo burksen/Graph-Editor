@@ -1,0 +1,31 @@
+{
+  "id": "formula-c2s2-length-hard",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Definition 1.1",
+  "term": "Code length",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ code has length ____.",
+  "blanks": [
+    "Prufer",
+    "n - 2"
+  ],
+  "statement": "The Prufer code of a tree on n at least 2 vertices has length n - 2.",
+  "choices": [
+    "digraph | matching",
+    "loop | n - 2",
+    "Prufer | chord",
+    "Prufer | n - 2"
+  ],
+  "choice_index": 3,
+  "response_prompt": "A ____ code has length ____.",
+  "response_answer": "The Prufer code of a tree on n at least 2 vertices has length n - 2.",
+  "self_grade": true,
+  "definition_id": "def-c2s2-length-hard"
+}

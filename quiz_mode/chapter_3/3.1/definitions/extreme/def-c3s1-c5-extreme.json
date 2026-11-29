@@ -1,0 +1,30 @@
+{
+  "id": "def-c3s1-c5-extreme",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Lemma 13.23",
+  "term": "Cycle gap",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Cycle gap: ____.",
+  "blanks": [
+    "On the 5-cycle the maximum matching has 2 edges and a minimum vertex cover has 3 vertices."
+  ],
+  "statement": "On the 5-cycle the maximum matching has 2 edges and a minimum vertex cover has 3 vertices.",
+  "choices": [
+    "A matching is a set of non-loop edges, no two of which share an endpoint.",
+    "A perfect matching saturates every vertex.",
+    "The vertices on the edges of a matching are saturated, and the other vertices are unsaturated.",
+    "On the 5-cycle the maximum matching has 2 edges and a minimum vertex cover has 3 vertices."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: Cycle gap.",
+  "response_answer": "On the 5-cycle the maximum matching has 2 edges and a minimum vertex cover has 3 vertices.",
+  "self_grade": true,
+  "formula_id": "formula-c3s1-c5-extreme"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "concept-c3s1-stars-easy",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Lemma 13.32",
+  "term": "Star components",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A loopless graph with no isolated vertex and with no edge joining two vertices of degree at least 2 has ____ components.",
+  "blanks": [
+    "star"
+  ],
+  "statement": "A loopless graph with no isolated vertex and with no edge joining two vertices of degree at least 2 has star components.",
+  "choices": [
+    "chord",
+    "star",
+    "loop",
+    "digraph"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A loopless graph with no isolated vertex and with no edge joining two vertices of degree at least 2 has ____ components.",
+  "response_answer": "A loopless graph with no isolated vertex and with no edge joining two vertices of degree at least 2 has star components.",
+  "self_grade": true
+}

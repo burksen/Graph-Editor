@@ -1,0 +1,30 @@
+{
+  "id": "formula-c4s1-harary-size-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Lemma 17.8",
+  "term": "Harary degree",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Harary degree: ____.",
+  "blanks": [
+    "If 2 is at most k and k is less than n, the Harary graph has minimum degree k and ceil(kn/2) edges, and when k and n are both odd the vertex h has degree k + 1."
+  ],
+  "statement": "If 2 is at most k and k is less than n, the Harary graph has minimum degree k and ceil(kn/2) edges, and when k and n are both odd the vertex h has degree k + 1.",
+  "choices": [
+    "The complete graph on n vertices has connectivity n - 1.",
+    "The connectivity kappa(G) is at most n(G) - 1, and if two vertices are nonadjacent then kappa(G) is at most n(G) - 2.",
+    "If 2 is at most k and k is less than n, the Harary graph has minimum degree k and ceil(kn/2) edges, and when k and n are both odd the vertex h has degree k + 1.",
+    "The complete bipartite graph with part sizes m and n has connectivity equal to the minimum of m and n."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Harary degree.",
+  "response_answer": "If 2 is at most k and k is less than n, the Harary graph has minimum degree k and ceil(kn/2) edges, and when k and n are both odd the vertex h has degree k + 1.",
+  "self_grade": true,
+  "definition_id": "def-c4s1-harary-size-extreme"
+}

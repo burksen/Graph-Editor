@@ -1,0 +1,33 @@
+{
+  "id": "formula-c6s1-euler-nonplanar-compute-hard",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Example 23.18",
+  "term": "Euler obstructs K5 and K3,3",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "3 times 5 minus 6",
+    "is 9",
+    "is 8"
+  ],
+  "statement": "The bound 3 times 5 minus 6 is 9, and the bound 2 times 6 minus 4 is 8.",
+  "choices": [
+    "3 times 5 minus 6 | is 9 | chord",
+    "loop | is 9 | is 8",
+    "digraph | matching | cover",
+    "3 times 5 minus 6 | is 9 | is 8"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "The bound 3 times 5 minus 6 is 9, and the bound 2 times 6 minus 4 is 8.",
+  "self_grade": true,
+  "definition_id": "def-c6s1-euler-nonplanar-hard",
+  "compute": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "def-c6s1-euler-extreme",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Theorem 23.16",
+  "term": "Euler's formula",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A connected plane graph satisfies n minus e plus f equals 2. A plane graph with k components satisfies n minus e plus f equals k plus 1."
+  ],
+  "statement": "A connected plane graph satisfies n minus e plus f equals 2. A plane graph with k components satisfies n minus e plus f equals k plus 1.",
+  "choices": [
+    "A curve is the image of a continuous map from the unit interval into the plane. A polygonal curve is made of finitely many line segments.",
+    "A connected plane graph satisfies n minus e plus f equals 2. A plane graph with k components satisfies n minus e plus f equals k plus 1.",
+    "A crossing is a point common to two edges that is not a common endpoint.",
+    "A drawing assigns distinct points to the vertices and a polygonal curve to each edge."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Euler's formula.",
+  "response_answer": "A connected plane graph satisfies n minus e plus f equals 2. A plane graph with k components satisfies n minus e plus f equals k plus 1.",
+  "self_grade": true,
+  "formula_id": "formula-c6s1-euler-extreme"
+}

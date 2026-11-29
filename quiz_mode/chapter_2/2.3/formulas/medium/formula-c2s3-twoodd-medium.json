@@ -1,0 +1,31 @@
+{
+  "id": "formula-c2s3-twoodd-medium",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Theorem 3.4",
+  "term": "Two odd vertices",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If a connected graph has exactly ____ odd vertices, a shortest postman tour has length w(G) plus the ____ between those vertices.",
+  "blanks": [
+    "two",
+    "distance"
+  ],
+  "statement": "If a connected graph has exactly two odd vertices, a shortest postman tour has length w(G) plus the distance between those vertices.",
+  "choices": [
+    "digraph | matching",
+    "two | distance",
+    "loop | distance",
+    "two | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "If a connected graph has exactly ____ odd vertices, a shortest postman tour has length w(G) plus the ____ between those vertices.",
+  "response_answer": "If a connected graph has exactly two odd vertices, a shortest postman tour has length w(G) plus the distance between those vertices.",
+  "self_grade": true,
+  "definition_id": "def-c2s3-twoodd-medium"
+}

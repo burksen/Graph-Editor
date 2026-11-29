@@ -1,0 +1,168 @@
+{
+  "id": "ident-c7s2-violate-hard",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "identification",
+  "difficulty": "hard",
+  "source": "Proposition 27.2",
+  "term": "Violating set",
+  "prompt": "Violating set.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "c",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "l0",
+        "x": -280,
+        "y": -180
+      },
+      {
+        "id": "l1",
+        "x": -100,
+        "y": 0
+      },
+      {
+        "id": "l2",
+        "x": -280,
+        "y": 180
+      },
+      {
+        "id": "l3",
+        "x": -460,
+        "y": 0
+      },
+      {
+        "id": "r0",
+        "x": 280,
+        "y": -180
+      },
+      {
+        "id": "r1",
+        "x": 460,
+        "y": 0
+      },
+      {
+        "id": "r2",
+        "x": 280,
+        "y": 180
+      },
+      {
+        "id": "r3",
+        "x": 100,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "c-l0",
+        "u": "c",
+        "v": "l0"
+      },
+      {
+        "id": "c-l1",
+        "u": "c",
+        "v": "l1"
+      },
+      {
+        "id": "c-l2",
+        "u": "c",
+        "v": "l2"
+      },
+      {
+        "id": "c-l3",
+        "u": "c",
+        "v": "l3"
+      },
+      {
+        "id": "l0-l1",
+        "u": "l0",
+        "v": "l1"
+      },
+      {
+        "id": "l0-l2",
+        "u": "l0",
+        "v": "l2"
+      },
+      {
+        "id": "l0-l3",
+        "u": "l0",
+        "v": "l3"
+      },
+      {
+        "id": "l1-l2",
+        "u": "l1",
+        "v": "l2"
+      },
+      {
+        "id": "l1-l3",
+        "u": "l1",
+        "v": "l3"
+      },
+      {
+        "id": "l2-l3",
+        "u": "l2",
+        "v": "l3"
+      },
+      {
+        "id": "c-r0",
+        "u": "c",
+        "v": "r0"
+      },
+      {
+        "id": "c-r1",
+        "u": "c",
+        "v": "r1"
+      },
+      {
+        "id": "c-r2",
+        "u": "c",
+        "v": "r2"
+      },
+      {
+        "id": "c-r3",
+        "u": "c",
+        "v": "r3"
+      },
+      {
+        "id": "r0-r1",
+        "u": "r0",
+        "v": "r1"
+      },
+      {
+        "id": "r0-r2",
+        "u": "r0",
+        "v": "r2"
+      },
+      {
+        "id": "r0-r3",
+        "u": "r0",
+        "v": "r3"
+      },
+      {
+        "id": "r1-r2",
+        "u": "r1",
+        "v": "r2"
+      },
+      {
+        "id": "r1-r3",
+        "u": "r1",
+        "v": "r3"
+      },
+      {
+        "id": "r2-r3",
+        "u": "r2",
+        "v": "r3"
+      }
+    ]
+  },
+  "correct": [
+    "c"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "The shared vertex of the two cliques is a cut-vertex. Deleting it leaves two components."
+}

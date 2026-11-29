@@ -1,0 +1,29 @@
+{
+  "id": "concept-swap-lemma-easy",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Lemma S2.5",
+  "term": "Swap lemma",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The vertex y is adjacent to x and not to ____.",
+  "blanks": [
+    "z"
+  ],
+  "statement": "In a simple graph, if w is adjacent to z, w is not adjacent to x, and d(x) is at least d(z), then some vertex y outside {w, x, z} is adjacent to x and not to z. The count omits z, so z is not chosen as y.",
+  "choices": [
+    "x",
+    "w",
+    "z",
+    "y"
+  ],
+  "choice_index": 2,
+  "response_prompt": "The vertex y is adjacent to x and not to ____.",
+  "response_answer": "In a simple graph, if w is adjacent to z, w is not adjacent to x, and d(x) is at least d(z), then some vertex y outside {w, x, z} is adjacent to x and not to z. The count omits z, so z is not chosen as y.",
+  "self_grade": true
+}

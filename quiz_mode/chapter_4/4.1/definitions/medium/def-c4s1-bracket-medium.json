@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s1-bracket-medium",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 17.14",
+  "term": "Bracket",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "For vertex sets S and T, the bracket ____ is the set of edges with ____ and the other end in T.",
+  "blanks": [
+    "[S, T]",
+    "one end in S"
+  ],
+  "statement": "For vertex sets S and T, the bracket [S, T] is the set of edges with one end in S and the other end in T.",
+  "choices": [
+    "digraph | matching",
+    "[S, T] | one end in S",
+    "loop | one end in S",
+    "[S, T] | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "For vertex sets S and T, the bracket ____ is the set of edges with ____ and the other end in T.",
+  "response_answer": "For vertex sets S and T, the bracket [S, T] is the set of edges with one end in S and the other end in T.",
+  "self_grade": true
+}

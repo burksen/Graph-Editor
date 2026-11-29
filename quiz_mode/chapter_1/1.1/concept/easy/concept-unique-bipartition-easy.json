@@ -1,0 +1,30 @@
+{
+  "id": "concept-unique-bipartition-easy",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Exercise 6.4",
+  "term": "Unique bipartition",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The uniqueness of a bipartition for a connected bipartite graph is left as Exercise ____.",
+  "blanks": [
+    "6.4"
+  ],
+  "statement": "The notes state that a connected bipartite graph has only one bipartition, up to swapping the two sets. The proof is Exercise 6.4 and is not written in the section.",
+  "choices": [
+    "11.1",
+    "5.3",
+    "6.4",
+    "6.1"
+  ],
+  "choice_index": 2,
+  "response_prompt": "The uniqueness of a bipartition for a connected bipartite graph is left as Exercise ____.",
+  "response_answer": "The notes state that a connected bipartite graph has only one bipartition, up to swapping the two sets. The proof is Exercise 6.4 and is not written in the section.",
+  "self_grade": true,
+  "cited": "The notes state that a connected bipartite graph has one bipartition up to swapping the sets. The proof is Exercise 6.4 and is not given in the section."
+}

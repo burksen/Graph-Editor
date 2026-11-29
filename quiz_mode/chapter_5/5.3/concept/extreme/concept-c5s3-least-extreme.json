@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s3-least-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Definition 22.1",
+  "term": "Least positive k",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The chromatic number is the least k for which chi(G; k) is positive."
+  ],
+  "statement": "The chromatic number is the least k for which chi(G; k) is positive.",
+  "choices": [
+    "A polynomial is determined by its values at infinitely many integers, so the chromatic polynomial is well defined.",
+    "The chromatic number is the least k for which chi(G; k) is positive.",
+    "The proper colorings of G - e split into those with different colors on the ends of e, which color G, and those with equal colors on the ends, which color the contraction.",
+    "Two proper colorings that use different names for the same partition are counted as distinct values of chi(G; k)."
+  ],
+  "choice_index": 1,
+  "response_prompt": "Explain: Least positive k.",
+  "response_answer": "The chromatic number is the least k for which chi(G; k) is positive.",
+  "self_grade": true
+}

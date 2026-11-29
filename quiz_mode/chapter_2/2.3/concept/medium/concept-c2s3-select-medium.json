@@ -1,0 +1,30 @@
+{
+  "id": "concept-c2s3-select-medium",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Theorem 2.4",
+  "term": "Dijkstra selection",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "When Dijkstra's algorithm adds ____, the tentative value t(v) equals the distance ____.",
+  "blanks": [
+    "v",
+    "d(u, v)"
+  ],
+  "statement": "When Dijkstra's algorithm adds v, the tentative value t(v) equals the distance d(u, v).",
+  "choices": [
+    "v | d(u, v)",
+    "digraph | matching",
+    "v | chord",
+    "loop | d(u, v)"
+  ],
+  "choice_index": 0,
+  "response_prompt": "When Dijkstra's algorithm adds ____, the tentative value t(v) equals the distance ____.",
+  "response_answer": "When Dijkstra's algorithm adds v, the tentative value t(v) equals the distance d(u, v).",
+  "self_grade": true
+}

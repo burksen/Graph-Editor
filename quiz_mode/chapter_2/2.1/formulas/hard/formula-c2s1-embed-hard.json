@@ -1,0 +1,32 @@
+{
+  "id": "formula-c2s1-embed-hard",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Proposition 6.1",
+  "term": "Tree embedding",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ host of minimum degree at least ____ contains every such tree.",
+  "blanks": [
+    "simple",
+    "k"
+  ],
+  "statement": "If T is a tree with k edges and G is a simple graph with minimum degree at least k, then T is a subgraph of G.",
+  "choices": [
+    "digraph | matching",
+    "loop | k",
+    "simple | chord",
+    "simple | k"
+  ],
+  "choice_index": 3,
+  "response_prompt": "A ____ host of minimum degree at least ____ contains every such tree.",
+  "response_answer": "If T is a tree with k edges and G is a simple graph with minimum degree at least k, then T is a subgraph of G.",
+  "self_grade": true,
+  "definition_id": "def-c2s1-embed-hard",
+  "cited": "Simplicity is required. The complete graph on k vertices shows that minimum degree k - 1 is not enough."
+}

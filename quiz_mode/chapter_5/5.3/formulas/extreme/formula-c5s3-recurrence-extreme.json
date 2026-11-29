@@ -1,0 +1,30 @@
+{
+  "id": "formula-c5s3-recurrence-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 22.6",
+  "term": "Deletion-contraction",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "If G is simple and e is an edge, then chi(G; k) = chi(G - e; k) - chi(G dot e; k)."
+  ],
+  "statement": "If G is simple and e is an edge, then chi(G; k) = chi(G - e; k) - chi(G dot e; k).",
+  "choices": [
+    "chi(G; k) equals the sum over r of p_r(G) times the falling factorial k_(r).",
+    "If G is simple and e is an edge, then chi(G; k) = chi(G - e; k) - chi(G dot e; k).",
+    "A tree on n vertices, with n at least 1, has chi(T; k) = k(k - 1) to the power n - 1.",
+    "The edgeless graph on n vertices has chi(G; k) = k to the n, and the complete graph on n vertices has chi(G; k) = k_(n)."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the result: Deletion-contraction.",
+  "response_answer": "If G is simple and e is an edge, then chi(G; k) = chi(G - e; k) - chi(G dot e; k).",
+  "self_grade": true,
+  "definition_id": "def-c5s3-recurrence-extreme"
+}

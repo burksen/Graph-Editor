@@ -1,0 +1,29 @@
+{
+  "id": "def-c2s3-bfs-extreme",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 2.1",
+  "term": "Breadth-first search",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Breadth-first search: ____.",
+  "blanks": [
+    "Breadth-first search on an unweighted graph starts with a queue holding only the source and records each newly seen neighbor at distance one more than the vertex being scanned."
+  ],
+  "statement": "Breadth-first search on an unweighted graph starts with a queue holding only the source and records each newly seen neighbor at distance one more than the vertex being scanned.",
+  "choices": [
+    "A minimum spanning tree of a connected weighted graph is a spanning tree whose total weight is least.",
+    "From the shortest-path section on, every weight is nonnegative. The distance is the least length of a path, or infinite if none exists, and the distance from a vertex to itself is 0.",
+    "Kruskal's algorithm sorts edges into nondecreasing order of weight and accepts the next edge exactly when its endpoints lie in different components.",
+    "Breadth-first search on an unweighted graph starts with a queue holding only the source and records each newly seen neighbor at distance one more than the vertex being scanned."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: Breadth-first search.",
+  "response_answer": "Breadth-first search on an unweighted graph starts with a queue holding only the source and records each newly seen neighbor at distance one more than the vertex being scanned.",
+  "self_grade": true
+}

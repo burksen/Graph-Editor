@@ -1,0 +1,33 @@
+{
+  "id": "formula-9.1-cycle-compute-hard",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Proposition 9.1",
+  "term": "Cycle length bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "k=____, at least 2: cycle length at least ____ in a ____ graph.",
+  "blanks": [
+    "3",
+    "4",
+    "simple"
+  ],
+  "statement": "A simple graph with minimum degree at least 3 has a cycle of length at least 4.",
+  "choices": [
+    "4 | 4 | empty",
+    "2 | 3 | even",
+    "3 | 4 | simple",
+    "3 | 3 | bipartite"
+  ],
+  "choice_index": 2,
+  "response_prompt": "k=____, at least 2: cycle length at least ____ in a ____ graph.",
+  "response_answer": "A simple graph with minimum degree at least 3 has a cycle of length at least 4.",
+  "self_grade": true,
+  "definition_id": "def-9.1-cycle-hard",
+  "compute": true
+}

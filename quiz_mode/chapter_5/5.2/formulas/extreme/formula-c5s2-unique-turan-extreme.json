@@ -1,0 +1,30 @@
+{
+  "id": "formula-c5s2-unique-turan-extreme",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Lemma 21.7",
+  "term": "Unique r-colorable maximum",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Among r-colorable simple graphs on n vertices, the Turan graph is the unique graph with the most edges."
+  ],
+  "statement": "Among r-colorable simple graphs on n vertices, the Turan graph is the unique graph with the most edges.",
+  "choices": [
+    "The Grotzsch graph has 11 vertices and 20 edges.",
+    "Every k-chromatic graph has at least k(k - 1)/2 edges, with equality for Kk plus isolated vertices.",
+    "If G is a k-chromatic triangle-free simple graph, then the Mycielski graph G' is (k + 1)-chromatic, still has no triangle, and has 2n(G) + 1 vertices.",
+    "Among r-colorable simple graphs on n vertices, the Turan graph is the unique graph with the most edges."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the result: Unique r-colorable maximum.",
+  "response_answer": "Among r-colorable simple graphs on n vertices, the Turan graph is the unique graph with the most edges.",
+  "self_grade": true,
+  "definition_id": "def-c5s2-unique-turan-extreme"
+}

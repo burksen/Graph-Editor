@@ -1,0 +1,144 @@
+{
+  "id": "ident-c4s2-bridge-hard",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "identification",
+  "difficulty": "hard",
+  "source": "Theorem 18.15",
+  "term": "Cut-edge",
+  "prompt": "Cut-edge.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "L0",
+        "x": -300,
+        "y": -100
+      },
+      {
+        "id": "L1",
+        "x": -200,
+        "y": 0
+      },
+      {
+        "id": "L2",
+        "x": -300,
+        "y": 100
+      },
+      {
+        "id": "L3",
+        "x": -400,
+        "y": 0
+      },
+      {
+        "id": "R0",
+        "x": 300,
+        "y": -100
+      },
+      {
+        "id": "R1",
+        "x": 400,
+        "y": 0
+      },
+      {
+        "id": "R2",
+        "x": 300,
+        "y": 100
+      },
+      {
+        "id": "R3",
+        "x": 200,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "L0>L1",
+        "u": "L0",
+        "v": "L1",
+        "directed": true
+      },
+      {
+        "id": "L0>L2",
+        "u": "L0",
+        "v": "L2",
+        "directed": true
+      },
+      {
+        "id": "L0>L3",
+        "u": "L0",
+        "v": "L3",
+        "directed": true
+      },
+      {
+        "id": "L1>L2",
+        "u": "L1",
+        "v": "L2",
+        "directed": true
+      },
+      {
+        "id": "L1>L3",
+        "u": "L1",
+        "v": "L3",
+        "directed": true
+      },
+      {
+        "id": "L2>L3",
+        "u": "L2",
+        "v": "L3",
+        "directed": true
+      },
+      {
+        "id": "R0>R1",
+        "u": "R0",
+        "v": "R1",
+        "directed": true
+      },
+      {
+        "id": "R0>R2",
+        "u": "R0",
+        "v": "R2",
+        "directed": true
+      },
+      {
+        "id": "R0>R3",
+        "u": "R0",
+        "v": "R3",
+        "directed": true
+      },
+      {
+        "id": "R1>R2",
+        "u": "R1",
+        "v": "R2",
+        "directed": true
+      },
+      {
+        "id": "R1>R3",
+        "u": "R1",
+        "v": "R3",
+        "directed": true
+      },
+      {
+        "id": "R2>R3",
+        "u": "R2",
+        "v": "R3",
+        "directed": true
+      },
+      {
+        "id": "bridge",
+        "u": "L3",
+        "v": "R0",
+        "directed": true
+      }
+    ]
+  },
+  "correct": [
+    "bridge"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "The bridge between two directed copies of K4 is the unique edge that blocks a strong orientation.",
+  "board": {
+    "arrows": true
+  }
+}

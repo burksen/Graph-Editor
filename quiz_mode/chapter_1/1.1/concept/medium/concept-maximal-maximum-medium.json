@@ -1,0 +1,30 @@
+{
+  "id": "concept-maximal-maximum-medium",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Remark 9.3",
+  "term": "Maximal versus maximum",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ means largest size. ____ means contained in no larger object of that kind.",
+  "blanks": [
+    "Maximum",
+    "Maximal"
+  ],
+  "statement": "Maximum means of largest size. Maximal means contained in no larger object of that kind. Every maximum path is maximal, and a maximal path need not have maximum length. For numbers the two words agree.",
+  "choices": [
+    "Maximal | Maximum",
+    "Maximum | Maximal",
+    "Maximum | Maximum",
+    "Closed | Maximal"
+  ],
+  "choice_index": 1,
+  "response_prompt": "____ means largest size. ____ means contained in no larger object of that kind.",
+  "response_answer": "Maximum means of largest size. Maximal means contained in no larger object of that kind. Every maximum path is maximal, and a maximal path need not have maximum length. For numbers the two words agree.",
+  "self_grade": true
+}

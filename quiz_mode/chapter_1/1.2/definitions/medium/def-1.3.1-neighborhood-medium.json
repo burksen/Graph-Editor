@@ -1,0 +1,30 @@
+{
+  "id": "def-1.3.1-neighborhood-medium",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 1.3.1",
+  "term": "Neighborhood",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The neighborhood of a vertex v, written ____, is the set of vertices ____ to v.",
+  "blanks": [
+    "N(v)",
+    "adjacent"
+  ],
+  "statement": "The neighborhood of a vertex v, written N(v), is the set of vertices adjacent to v. The vertex v is not a member of N(v).",
+  "choices": [
+    "e(G) | equal",
+    "N(v) | adjacent",
+    "Q_k | adjacent",
+    "d(v) | incident"
+  ],
+  "choice_index": 1,
+  "response_prompt": "The neighborhood of a vertex v, written ____, is the set of vertices ____ to v.",
+  "response_answer": "The neighborhood of a vertex v, written N(v), is the set of vertices adjacent to v. The vertex v is not a member of N(v).",
+  "self_grade": true
+}

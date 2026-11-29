@@ -1,0 +1,30 @@
+{
+  "id": "formula-c3s1-regular-extreme",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Corollary 13.21",
+  "term": "Regular parts",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Regular parts: ____.",
+  "blanks": [
+    "For every positive integer k, a k-regular bipartite graph has a perfect matching, so the two parts have the same size."
+  ],
+  "statement": "For every positive integer k, a k-regular bipartite graph has a perfect matching, so the two parts have the same size.",
+  "choices": [
+    "A complete graph of odd order has no perfect matching, because a matching meets an even number of vertices.",
+    "The complete graph on 2n vertices has (2n)! / (2^n n!) perfect matchings.",
+    "For every positive integer k, a k-regular bipartite graph has a perfect matching, so the two parts have the same size.",
+    "The complete bipartite graph with n vertices in each part has n! perfect matchings."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Regular parts.",
+  "response_answer": "For every positive integer k, a k-regular bipartite graph has a perfect matching, so the two parts have the same size.",
+  "self_grade": true,
+  "definition_id": "def-c3s1-regular-extreme"
+}

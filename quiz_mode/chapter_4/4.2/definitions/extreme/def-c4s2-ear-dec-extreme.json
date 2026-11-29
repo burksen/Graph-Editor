@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s2-ear-dec-extreme",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 18.6",
+  "term": "Ear decomposition",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Ear decomposition: ____.",
+  "blanks": [
+    "An ear decomposition starts with a cycle, and each later path has two distinct endpoints in the graph already built and has its internal vertices outside that graph."
+  ],
+  "statement": "An ear decomposition starts with a cycle, and each later path has two distinct endpoints in the graph already built and has its internal vertices outside that graph.",
+  "choices": [
+    "An ear decomposition starts with a cycle, and each later path has two distinct endpoints in the graph already built and has its internal vertices outside that graph.",
+    "Subdividing an edge uv replaces that edge by a path through a new vertex w from u to v.",
+    "Two paths are internally disjoint when they share no internal vertex.",
+    "An ear is a maximal path whose internal vertices have degree 2 in the graph."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Ear decomposition.",
+  "response_answer": "An ear decomposition starts with a cycle, and each later path has two distinct endpoints in the graph already built and has its internal vertices outside that graph.",
+  "self_grade": true,
+  "cited": "West's literal wording admits a pendant edge. These notes require both endpoints to lie in the graph already built."
+}

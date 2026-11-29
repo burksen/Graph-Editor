@@ -1,0 +1,30 @@
+{
+  "id": "concept-c4s1-range-medium",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Pitfall 17.11",
+  "term": "Harary range",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Harary's connectivity claim fails for ____ when n is at least 4, because that Harary graph is disconnected and a connected graph on n vertices needs at least ____ edges.",
+  "blanks": [
+    "k = 1",
+    "n - 1"
+  ],
+  "statement": "Harary's connectivity claim fails for k = 1 when n is at least 4, because that Harary graph is disconnected and a connected graph on n vertices needs at least n - 1 edges.",
+  "choices": [
+    "digraph | matching",
+    "loop | n - 1",
+    "k = 1 | chord",
+    "k = 1 | n - 1"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Harary's connectivity claim fails for ____ when n is at least 4, because that Harary graph is disconnected and a connected graph on n vertices needs at least ____ edges.",
+  "response_answer": "Harary's connectivity claim fails for k = 1 when n is at least 4, because that Harary graph is disconnected and a connected graph on n vertices needs at least n - 1 edges.",
+  "self_grade": true
+}

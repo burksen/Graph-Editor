@@ -1,0 +1,93 @@
+{
+  "id": "ident-c6s1-four-medium",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Definition 23.6",
+  "term": "Length-4 face",
+  "prompt": "Find the unique face of length 4.",
+  "target": "face",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 280,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 280,
+        "y": 280
+      },
+      {
+        "id": "d",
+        "x": 0,
+        "y": 280
+      },
+      {
+        "id": "ab",
+        "x": 140,
+        "y": -200
+      },
+      {
+        "id": "bc",
+        "x": 480,
+        "y": 140
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "c-d",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "a-d",
+        "u": "d",
+        "v": "a"
+      },
+      {
+        "id": "a-ab",
+        "u": "a",
+        "v": "ab"
+      },
+      {
+        "id": "ab-b",
+        "u": "ab",
+        "v": "b"
+      },
+      {
+        "id": "b-bc",
+        "u": "b",
+        "v": "bc"
+      },
+      {
+        "id": "bc-c",
+        "u": "bc",
+        "v": "c"
+      }
+    ]
+  },
+  "correct": [
+    "F:a-b:a>b|b-c:b>c|c-d:c>d|a-d:d>a"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "One bounded face is a 4-cycle. Each ear is a triangle, and the outer walk is longer than 4."
+}

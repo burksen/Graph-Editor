@@ -1,0 +1,29 @@
+{
+  "id": "concept-c4s2-nonadjacent-extreme",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Definition 18.17",
+  "term": "Nonadjacent pair",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Nonadjacent pair: ____.",
+  "blanks": [
+    "The local connectivity kappa(x, y) is defined only when xy is not an edge, because deleting other vertices cannot destroy the path that is the edge xy."
+  ],
+  "statement": "The local connectivity kappa(x, y) is defined only when xy is not an edge, because deleting other vertices cannot destroy the path that is the edge xy.",
+  "choices": [
+    "A graph on at least 3 vertices is 2-connected exactly when every two vertices are joined by two internally disjoint paths.",
+    "For a graph on at least 3 vertices, being 2-connected, having two internally disjoint paths between every pair, having a cycle through every pair of vertices, and having a cycle through every pair of edges are equivalent.",
+    "If the new vertex lies in a separating set, the rest of that set separates the old graph, and if the new vertex keeps a neighbor outside the set, the set has at least k vertices.",
+    "The local connectivity kappa(x, y) is defined only when xy is not an edge, because deleting other vertices cannot destroy the path that is the edge xy."
+  ],
+  "choice_index": 3,
+  "response_prompt": "Explain: Nonadjacent pair.",
+  "response_answer": "The local connectivity kappa(x, y) is defined only when xy is not an edge, because deleting other vertices cannot destroy the path that is the edge xy.",
+  "self_grade": true
+}

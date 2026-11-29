@@ -1,0 +1,65 @@
+{
+  "id": "ident-c2s1-periph-easy",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Definition 7.1",
+  "term": "Peripheral vertex",
+  "prompt": "Identify a peripheral vertex.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 80,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 160,
+        "y": 0
+      },
+      {
+        "id": "d",
+        "x": 240,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "a-c",
+        "u": "c",
+        "v": "a"
+      },
+      {
+        "id": "c-d",
+        "u": "c",
+        "v": "d"
+      }
+    ]
+  },
+  "correct": [
+    "a",
+    "b",
+    "d"
+  ],
+  "count": 3,
+  "found_limit": 1,
+  "reason": "Peripheral vertices realize the diameter. On a triangle with a tail they are the two triangle vertices off the tail and the far end of the tail."
+}

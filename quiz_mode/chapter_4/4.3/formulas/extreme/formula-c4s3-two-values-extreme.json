@@ -1,0 +1,30 @@
+{
+  "id": "formula-c4s3-two-values-extreme",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Example 19.2",
+  "term": "Two flow values",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The lecture network has a feasible flow of value 1 that is not maximum and a feasible flow of value 2."
+  ],
+  "statement": "The lecture network has a feasible flow of value 1 that is not maximum and a feasible flow of value 2.",
+  "choices": [
+    "The lecture network has a feasible flow of value 1 that is not maximum and a feasible flow of value 2.",
+    "The value of a flow equals the flow entering the sink minus the flow leaving the sink.",
+    "For a feasible flow and a source/sink cut, the net flow out of the source side equals the value of the flow.",
+    "Augmenting along a path of tolerance z raises the value of the flow by z."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the result: Two flow values.",
+  "response_answer": "The lecture network has a feasible flow of value 1 that is not maximum and a feasible flow of value 2.",
+  "self_grade": true,
+  "definition_id": "def-c4s3-two-values-extreme"
+}

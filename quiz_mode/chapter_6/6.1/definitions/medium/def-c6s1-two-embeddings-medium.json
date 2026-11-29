@@ -1,0 +1,31 @@
+{
+  "id": "def-c6s1-two-embeddings-medium",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Example 23.7",
+  "term": "Nonisomorphic duals",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "One graph has an embedding with face lengths ____ and another with face lengths 3, 4, 9, and both lists ____.",
+  "blanks": [
+    "3, 6, 7",
+    "sum to 16"
+  ],
+  "statement": "One graph has an embedding with face lengths 3, 6, 7 and another with face lengths 3, 4, 9, and both lists sum to 16.",
+  "choices": [
+    "digraph | matching",
+    "3, 6, 7 | sum to 16",
+    "loop | sum to 16",
+    "3, 6, 7 | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "One graph has an embedding with face lengths ____ and another with face lengths 3, 4, 9, and both lists ____.",
+  "response_answer": "One graph has an embedding with face lengths 3, 6, 7 and another with face lengths 3, 4, 9, and both lists sum to 16.",
+  "self_grade": true,
+  "formula_id": "formula-c6s1-two-embeddings-medium"
+}

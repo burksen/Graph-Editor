@@ -1,0 +1,108 @@
+{
+  "id": "ident-c3s3-oddcomp-hard",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "identification",
+  "difficulty": "hard",
+  "source": "Definition 16.1",
+  "term": "Odd component",
+  "prompt": "Odd component.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "s",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "a",
+        "x": -180,
+        "y": 90
+      },
+      {
+        "id": "b",
+        "x": -270,
+        "y": 180
+      },
+      {
+        "id": "c",
+        "x": -90,
+        "y": 180
+      },
+      {
+        "id": "d",
+        "x": 180,
+        "y": 80
+      },
+      {
+        "id": "e",
+        "x": 270,
+        "y": 80
+      },
+      {
+        "id": "f",
+        "x": 400,
+        "y": 80
+      },
+      {
+        "id": "g",
+        "x": 490,
+        "y": 80
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-s",
+        "u": "s",
+        "v": "a"
+      },
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "a-c",
+        "u": "c",
+        "v": "a"
+      },
+      {
+        "id": "d-s",
+        "u": "s",
+        "v": "d"
+      },
+      {
+        "id": "d-e",
+        "u": "d",
+        "v": "e"
+      },
+      {
+        "id": "f-s",
+        "u": "s",
+        "v": "f"
+      },
+      {
+        "id": "f-g",
+        "u": "f",
+        "v": "g"
+      }
+    ]
+  },
+  "correct": [
+    "a",
+    "b",
+    "c"
+  ],
+  "count": 3,
+  "found_limit": 1,
+  "reason": "After deleting the marked vertex, the triangle is an odd component and each attached edge is an even component.",
+  "marked": [
+    "s"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "concept-cube-bipartite-hard",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Example 1.3.8",
+  "term": "Hypercube bipartition",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Flips ____. Classes are ____. Cube is ____.",
+  "blanks": [
+    "parity",
+    "independent",
+    "bipartite"
+  ],
+  "statement": "Every edge of Q_k changes one coordinate and changes the parity of the number of 1s. The even vertices and the odd vertices are independent sets, so Q_k is bipartite.",
+  "choices": [
+    "parity | adjacent | disconnected",
+    "color | bipartite | regular",
+    "degree | independent | regular",
+    "parity | independent | bipartite"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Flips ____. Classes are ____. Cube is ____.",
+  "response_answer": "Every edge of Q_k changes one coordinate and changes the parity of the number of 1s. The even vertices and the odd vertices are independent sets, so Q_k is bipartite.",
+  "self_grade": true
+}

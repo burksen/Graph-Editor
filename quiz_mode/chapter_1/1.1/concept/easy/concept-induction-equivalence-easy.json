@@ -1,0 +1,30 @@
+{
+  "id": "concept-induction-equivalence-easy",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Remark 1.2",
+  "term": "Induction equivalence",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The equivalence of strong and ordinary induction is not proved in this section. It is cited from ____.",
+  "blanks": [
+    "Appendix A"
+  ],
+  "statement": "These notes do not prove that strong induction and ordinary induction are equivalent. The equivalence is cited from Appendix A. Ordinary induction uses only P(n-1). Strong induction may use several earlier cases.",
+  "choices": [
+    "Theorem 6.4",
+    "Lemma 3.1",
+    "Appendix A",
+    "Exercise 6.4"
+  ],
+  "choice_index": 2,
+  "response_prompt": "The equivalence of strong and ordinary induction is not proved in this section. It is cited from ____.",
+  "response_answer": "These notes do not prove that strong induction and ordinary induction are equivalent. The equivalence is cited from Appendix A. Ordinary induction uses only P(n-1). Strong induction may use several earlier cases.",
+  "self_grade": true,
+  "cited": "The equivalence of strong and ordinary induction is cited from Appendix A. It is not proved in section 1.1."
+}

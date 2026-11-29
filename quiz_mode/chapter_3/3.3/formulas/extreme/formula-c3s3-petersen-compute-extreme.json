@@ -1,0 +1,32 @@
+{
+  "id": "formula-c3s3-petersen-compute-extreme",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Corollary 16.11",
+  "term": "Petersen count",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Petersen count: ____.",
+  "blanks": [
+    "The Petersen graph has 6 perfect matchings."
+  ],
+  "statement": "The Petersen graph has 6 perfect matchings.",
+  "choices": [
+    "The Petersen graph has 6 perfect matchings.",
+    "Deleting the center leaves three components of order 5, so this 16-vertex graph has no 1-factor.",
+    "The path on 5 vertices has matching number 2.",
+    "If the order is even and there is no 1-factor, some value o(G - S) minus the size of S is at least 2."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the result: Petersen count.",
+  "response_answer": "The Petersen graph has 6 perfect matchings.",
+  "self_grade": true,
+  "definition_id": "def-c3s3-petersen-extreme",
+  "cited": "The count of 6 perfect matchings, and that any two share an edge, is verified by enumeration in the notes rather than by a written counting proof.",
+  "compute": true
+}

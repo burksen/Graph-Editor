@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s1-cubic-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Theorem 17.20",
+  "term": "Cubic connectivity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Cubic connectivity: ____.",
+  "blanks": [
+    "A loopless 3-regular graph other than the 3-dipole has connectivity equal to its edge-connectivity."
+  ],
+  "statement": "A loopless 3-regular graph other than the 3-dipole has connectivity equal to its edge-connectivity.",
+  "choices": [
+    "A loopless 3-regular graph other than the 3-dipole has connectivity equal to its edge-connectivity.",
+    "The connectivity kappa(G) is the minimum size of a vertex set S such that G - S is disconnected or has only one vertex, and G is k-connected when that number is at least k.",
+    "A separating set, or vertex cut, is a set of vertices whose deletion leaves more than one component.",
+    "For a set S of vertices, G - S is the subgraph induced by the vertices that remain, and a cut-vertex is a vertex whose deletion increases the number of components."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Cubic connectivity.",
+  "response_answer": "A loopless 3-regular graph other than the 3-dipole has connectivity equal to its edge-connectivity.",
+  "self_grade": true,
+  "formula_id": "formula-c4s1-cubic-extreme"
+}

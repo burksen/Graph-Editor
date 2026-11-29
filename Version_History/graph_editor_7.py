@@ -1,0 +1,2159 @@
+#!/usr/bin/env python3
+"""
+Local graph sketch editor.
+Run:  python3 graph_editor.py
+"""
+
+from __future__ import annotations
+
+import json
+import math
+import os
+import subprocess
+import sys
+import tkinter as tk
+from copy import deepcopy
+from tkinter import filedialog, messagebox, simpledialog
+
+
+SCALE = 40.0
+VERTEX_R = 14
+HANDLE_R = 7
+HIT_EDGE = 8
+GRID = 50.0  # world units between intersections; one cartesian unit
+PAN_SLOP = 4
+
+
+def dist(a, b):
+    return math.hypot(a[0] - b[0], a[1] - b[1])
+
+
+def parse_num(s):
+    try:
+        return float(s)
+    except (TypeError, ValueError):
+        return None
+
+
+def format_sum(parts):
+    if not parts:
+        return "0"
+    nums, syms = [], []
+    for p in parts:
+        n = parse_num(p)
+        if n is None:
+            syms.append(str(p))
+        else:
+            nums.append(n)
+    total = sum(nums)
+    bits = []
+    if nums:
+        bits.append(f"{total:.4g}")
+    bits.extend(syms)
+    return "+".join(bits) if bits else "0"
+
+
+class Tooltip:
+    def __init__(self, widget, text, delay_ms=3000):
+        self.widget = widget
+        self.text = text
+        self.delay_ms = delay_ms
+        self.tip = None
+        self._job = None
+        widget.bind("<Enter>", self.schedule)
+        widget.bind("<Leave>", self.hide)
+
+    def schedule(self, _=None):
+        self.hide()
+        if not self.text:
+            return
+        self._job = self.widget.after(self.delay_ms, self.show)
+
+    def show(self):
+        self._job = None
+        if self.tip or not self.text:
+            return
+        x = self.widget.winfo_rootx() + 20
+        y = self.widget.winfo_rooty() + self.widget.winfo_height() + 4
+        self.tip = tw = tk.Toplevel(self.widget)
+        tw.wm_overrideredirect(True)
+        tw.wm_geometry(f"+{x}+{y}")
+        tk.Label(
+            tw,
+            text=self.text,
+            justify="left",
+            background="#ffffe0",
+            relief="solid",
+            borderwidth=1,
+            font=("Helvetica", 11),
+            wraplength=220,
+            padx=6,
+            pady=4,
+        ).pack()
+
+    def hide(self, _=None):
+        if self._job is not None:
+            self.widget.after_cancel(self._job)
+            self._job = None
+        if self.tip:
+            self.tip.destroy()
+            self.tip = None
+
+
+class LabelDialog(simpledialog.Dialog):
+    def __init__(self, parent, title, initial="", initial_kind="name"):
+        self.initial = initial
+        self.initial_kind = initial_kind
+        self.result_value = None
+        self.result_kind = None
+        super().__init__(parent, title)
+
+    def body(self, master):
+        tk.Label(master, text="Label:").grid(row=0, column=0, sticky="w")
+        self.entry = tk.Entry(master, width=24)
+        self.entry.grid(row=0, column=1, padx=6, pady=4)
+        self.entry.insert(0, self.initial)
+        self.kind = tk.StringVar(value=self.initial_kind)
+        box = tk.LabelFrame(master, text="Type")
+        box.grid(row=1, column=0, columnspan=2, sticky="ew", pady=6)
+        for i, (val, lab) in enumerate(
+            [
+                ("name", "Name"),
+                ("variable", "Variable"),
+                ("integer", "Integer"),
+                ("noninteger", "Non-integer number"),
+            ]
+        ):
+            tk.Radiobutton(box, text=lab, variable=self.kind, value=val).grid(
+                row=i, column=0, sticky="w"
+            )
+        return self.entry
+
+    def apply(self):
+        self.result_value = self.entry.get().strip()
+        self.result_kind = self.kind.get()
+
+
+class GraphEditor(tk.Tk):
+    TOOLS = [
+        (
+            "mouse",
+            "Mouse",
+            "Click a vertex or edge to select it (green). Shift-drag empty space to highlight a group. Drag empty space to pan. Scroll zooms. Delete removes the selection.",
+        ),
+        (
+            "vertex",
+            "Add vertex",
+            "Click the board to place a vertex. With the plane on, vertices snap to intersections.",
+        ),
+        (
+            "edge",
+            "Add edge",
+            "Undirected edge. Click one vertex, then another. Same vertex twice = loop.",
+        ),
+        (
+            "arrow",
+            "Add arrow",
+            "Directed edge. First click = tail, second = head. Same vertex twice = directed loop.",
+        ),
+        (
+            "weight",
+            "Weight edge",
+            "Click one edge and type a weight. Replaces the length-based weight for that edge.",
+        ),
+        (
+            "weight_all",
+            "Weight all edges as…",
+            "Opens a popup and applies that weight to every existing edge. Weights stay fixed after that.",
+        ),
+        (
+            "grid",
+            "Cartesian plane",
+            "Shows a coordinate grid. Existing vertices snap to the nearest intersection. New vertices and drags stick to intersections. Edge weights are frozen first so they do not change.",
+        ),
+        (
+            "label",
+            "Label vertices",
+            "Clears automatic numbers. Click a vertex to assign a unique label.",
+        ),
+        (
+            "import_common",
+            "Import Common Graphs",
+            "Insert a named graph: K_n, K_m,n, C_k, P_n, Q_k, Petersen, or a graphic sequence.",
+        ),
+    ]
+
+    def __init__(self):
+        super().__init__()
+        self.title("Graph Editor")
+        self.geometry("1140x740")
+        self.minsize(820, 540)
+
+        self.vertices = []
+        self.edges = []
+        self.next_vid = 1
+        self.next_eid = 1
+        self.tool = "mouse"
+        self.grid_on = False
+        self.pending = None
+        self.drag = None
+        self.labels_wiped = False
+        self.undo_stack = []
+        self.redo_stack = []
+        self.zoom = 1.0
+        self.pan_x = 420.0
+        self.pan_y = 330.0
+        self._view_ready = False
+        self.selected_v = set()
+        self.selected_e = set()
+        self.marquee = None
+        self.yellow_v = set()
+        self.paint_edges = []  # list of (eid, color)
+        self._euler_paths = []
+        self._cycles_by_len = {}
+
+        self._build()
+        self._bind_keys()
+        self._snapshot()
+        self.redraw()
+
+    def _build(self):
+        left = tk.Frame(self)
+        left.pack(side="left", fill="both", expand=True)
+        right = tk.Frame(self, width=210, bg="#ececec")
+        right.pack(side="right", fill="y")
+        right.pack_propagate(False)
+
+        self.canvas = tk.Canvas(left, bg="white", highlightthickness=1, highlightbackground="#888")
+        self.canvas.pack(fill="both", expand=True, padx=8, pady=8)
+        self.canvas.bind("<Button-1>", self.on_down)
+        self.canvas.bind("<B1-Motion>", self.on_drag)
+        self.canvas.bind("<ButtonRelease-1>", self.on_up)
+        self.canvas.bind("<MouseWheel>", self.on_wheel)
+        self.canvas.bind("<Button-4>", self.on_wheel)
+        self.canvas.bind("<Button-5>", self.on_wheel)
+        self.canvas.bind("<Configure>", self.on_configure)
+        self.canvas.bind("<Button-2>", self.on_pan_down)
+        self.canvas.bind("<B2-Motion>", self.on_pan_drag)
+        self.canvas.bind("<Button-3>", self.on_pan_down)
+        self.canvas.bind("<B3-Motion>", self.on_pan_drag)
+
+        tk.Label(
+            right, text="Tools", bg="#ececec", fg="black", font=("Helvetica", 12, "bold")
+        ).pack(pady=(10, 4))
+
+        self.tool_btns = {}
+        self._idle, self._active = "#ffffff", "#b5b5b5"
+        for key, title, tip in self.TOOLS:
+            b = tk.Button(
+                right,
+                text=title,
+                width=18,
+                height=2,
+                relief="raised",
+                bg=self._idle,
+                fg="black",
+                activebackground=self._active,
+                activeforeground="black",
+                wraplength=150,
+                highlightthickness=0,
+                command=lambda k=key: self.set_tool(k),
+            )
+            b.pack(padx=10, pady=3)
+            Tooltip(b, tip)
+            self.tool_btns[key] = b
+        self._paint_tools()
+
+        tk.Frame(right, height=2, bg="#bbb").pack(fill="x", padx=10, pady=8)
+        tk.Button(right, text="Undo  ⌘Z", command=self.undo).pack(fill="x", padx=12, pady=2)
+        tk.Button(right, text="Redo  ⌘Y", command=self.redo).pack(fill="x", padx=12, pady=2)
+        tk.Button(right, text="Save graph…", command=self.save_graph).pack(fill="x", padx=12, pady=2)
+        tk.Button(right, text="Open graph…", command=self.open_graph).pack(fill="x", padx=12, pady=2)
+
+        conv = tk.Button(
+            right,
+            text="Convert Graph\nto Matrix",
+            bg="#d9e8d9",
+            height=3,
+            command=self.convert_matrix,
+        )
+        conv.configure(fg="black", activeforeground="black")
+        conv.pack(fill="x", padx=12, pady=(12, 6))
+        Tooltip(conv, "Writes a .txt adjacency matrix and opens it.")
+
+        an = tk.Button(
+            right,
+            text="Analyze",
+            bg="#ffffff",
+            fg="black",
+            activeforeground="black",
+            height=2,
+            command=self.analyze_dialog,
+        )
+        an.pack(fill="x", padx=12, pady=(0, 6))
+        Tooltip(an, "Counts, cut-vertices, bipartite test, cycles, Eulerian paths.")
+
+        vis = tk.Button(
+            right,
+            text="Visualize matrix",
+            bg="#ffffff",
+            fg="black",
+            activeforeground="black",
+            height=2,
+            command=self.visualize_matrix_dialog,
+        )
+        vis.pack(fill="x", padx=12, pady=(0, 8))
+        Tooltip(vis, "Paste a stacked matrix and open a rotatable 3D view.")
+
+        self.status = tk.Label(
+            right,
+            text="Tool: Mouse",
+            bg="#ececec",
+            fg="black",
+            wraplength=180,
+            justify="left",
+        )
+        self.status.pack(side="bottom", pady=8)
+
+    def _bind_keys(self):
+        for seq in ("<Command-z>", "<Control-z>"):
+            self.bind_all(seq, lambda e: self.undo())
+        for seq in ("<Command-y>", "<Control-y>", "<Command-Shift-Z>", "<Control-Shift-Z>"):
+            self.bind_all(seq, lambda e: self.redo())
+        for seq in ("<Delete>", "<BackSpace>"):
+            self.bind_all(seq, self._on_delete_key)
+
+    def _paint_tools(self):
+        for k, b in self.tool_btns.items():
+            on = k == self.tool or (k == "grid" and self.grid_on)
+            if on:
+                b.configure(bg=self._active, fg="black", relief="sunken", bd=3)
+            else:
+                b.configure(bg=self._idle, fg="black", relief="raised", bd=2)
+
+    def set_tool(self, key):
+        if key == "grid":
+            if self.grid_on:
+                self.grid_on = False
+            else:
+                self._enable_grid()
+            self._paint_tools()
+            self._status()
+            self.redraw()
+            return
+
+        if key == "weight_all":
+            self.tool = "weight_all"
+            self._paint_tools()
+            self._weight_all_popup()
+            self._status()
+            return
+
+        if key == "import_common":
+            self.tool = "import_common"
+            self._paint_tools()
+            self._import_common_dialog()
+            self._status()
+            return
+
+        if self.tool == key and key != "mouse":
+            self.tool = "mouse"
+        else:
+            self.tool = key
+            if key == "label":
+                self._wipe_labels()
+        self.pending = None
+        self._paint_tools()
+        self._status()
+        self.redraw()
+
+    def _status(self):
+        title = next(t for k, t, _ in self.TOOLS if k == self.tool)
+        extra = "  |  plane ON" if self.grid_on else ""
+        if self.tool in ("edge", "arrow"):
+            extra += "  Click first vertex."
+        self.status.config(text=f"Tool: {title}{extra}")
+
+    # ----- view -----
+    def on_configure(self, ev):
+        if not self._view_ready and ev.width > 50:
+            self.pan_x = ev.width / 2
+            self.pan_y = ev.height / 2
+            self._view_ready = True
+            self.redraw()
+
+    def to_screen(self, wx, wy):
+        return self.pan_x + wx * self.zoom, self.pan_y - wy * self.zoom
+
+    def to_world(self, sx, sy):
+        return (sx - self.pan_x) / self.zoom, (self.pan_y - sy) / self.zoom
+
+    def snap_world(self, wx, wy):
+        return (round(wx / GRID) * GRID, round(wy / GRID) * GRID)
+
+    def on_wheel(self, ev):
+        if getattr(ev, "num", None) == 5 or getattr(ev, "delta", 0) < 0:
+            factor = 1 / 1.12
+        else:
+            factor = 1.12
+        new_zoom = max(0.25, min(4.0, self.zoom * factor))
+        wx, wy = self.to_world(ev.x, ev.y)
+        self.zoom = new_zoom
+        self.pan_x = ev.x - wx * self.zoom
+        self.pan_y = ev.y + wy * self.zoom
+        self.redraw()
+
+    # ----- model -----
+    def v_by_id(self, vid):
+        for v in self.vertices:
+            if v["id"] == vid:
+                return v
+        return None
+
+    def snapshot(self):
+        return {
+            "vertices": deepcopy(self.vertices),
+            "edges": deepcopy(self.edges),
+            "next_vid": self.next_vid,
+            "next_eid": self.next_eid,
+            "labels_wiped": self.labels_wiped,
+            "grid_on": self.grid_on,
+            "zoom": self.zoom,
+            "pan_x": self.pan_x,
+            "pan_y": self.pan_y,
+        }
+
+    def restore(self, snap):
+        self.vertices = deepcopy(snap["vertices"])
+        self.edges = deepcopy(snap["edges"])
+        self.next_vid = snap["next_vid"]
+        self.next_eid = snap["next_eid"]
+        self.labels_wiped = snap["labels_wiped"]
+        self.grid_on = snap.get("grid_on", False)
+        self.zoom = snap.get("zoom", 1.0)
+        self.pan_x = snap.get("pan_x", self.pan_x)
+        self.pan_y = snap.get("pan_y", self.pan_y)
+        self.pending = None
+        self._paint_tools()
+        self.redraw()
+
+    def _snapshot(self):
+        self.undo_stack.append(self.snapshot())
+        if len(self.undo_stack) > 80:
+            self.undo_stack.pop(0)
+        self.redo_stack.clear()
+
+    def commit(self):
+        self._snapshot()
+
+    def undo(self):
+        if len(self.undo_stack) < 2:
+            return
+        self.redo_stack.append(self.undo_stack.pop())
+        self.restore(self.undo_stack[-1])
+
+    def redo(self):
+        if not self.redo_stack:
+            return
+        snap = self.redo_stack.pop()
+        self.undo_stack.append(snap)
+        self.restore(snap)
+
+    def _wipe_labels(self):
+        changed = any(v["label"] is not None for v in self.vertices)
+        for v in self.vertices:
+            v["label"] = None
+            v["kind"] = None
+        self.labels_wiped = True
+        if changed:
+            self.commit()
+
+    def default_label_for_new(self):
+        if self.labels_wiped:
+            return None
+        used = {v["label"] for v in self.vertices if v["label"] is not None}
+        n = 1
+        while str(n) in used:
+            n += 1
+        return str(n)
+
+    def edge_weight_display(self, e):
+        if e.get("user_weight") not in (None, ""):
+            return str(e["user_weight"])
+        return f"{self.edge_length(e) / SCALE:.3g}"
+
+    def edge_length(self, e):
+        u, v = self.v_by_id(e["u"]), self.v_by_id(e["v"])
+        if not u or not v:
+            return 0.0
+        if e["u"] == e["v"]:
+            p = (u["x"], u["y"])
+            h = (e["loop_hx"], e["loop_hy"])
+            return 2.0 * dist(p, h) * math.pi / 2.0
+        return dist((u["x"], u["y"]), (v["x"], v["y"]))
+
+    def _freeze_weights(self):
+        for e in self.edges:
+            if e.get("user_weight") in (None, ""):
+                e["user_weight"] = self.edge_weight_display(e)
+
+    def _enable_grid(self):
+        self._freeze_weights()
+        self.grid_on = True
+        for v in self.vertices:
+            v["x"], v["y"] = self.snap_world(v["x"], v["y"])
+        for e in self.edges:
+            if e["u"] == e["v"]:
+                e["loop_hx"], e["loop_hy"] = self.snap_world(e["loop_hx"], e["loop_hy"])
+        self.commit()
+
+    def _weight_all_popup(self):
+        if not self.edges:
+            messagebox.showinfo("No edges", "Draw at least one edge first.")
+            return
+        val = simpledialog.askstring(
+            "Weight all edges",
+            "Set every edge to this weight\n(name, variable, or number):",
+            parent=self,
+        )
+        if val is None:
+            return
+        val = val.strip()
+        if not val:
+            return
+        for e in self.edges:
+            e["user_weight"] = val
+        self.commit()
+        self.redraw()
+
+    def _import_common_dialog(self):
+        win = tk.Toplevel(self)
+        win.title("Import Common Graphs")
+        win.configure(bg="white")
+        win.transient(self)
+        tk.Label(win, text="Import Common Graphs", fg="black", bg="white", font=("Helvetica", 12, "bold")).pack(
+            padx=12, pady=(12, 6)
+        )
+        specs = [
+            ("K_mn", "Complete bipartite K_m,n"),
+            ("Petersen", "Petersen graph"),
+            ("Q_k", "Hypercube Q_k"),
+            ("C_k", "Cycle C_k"),
+            ("K_n", "Complete graph K_n"),
+            ("P_n", "Path P_n"),
+            ("seq", "Graphic sequence"),
+        ]
+        for key, lab in specs:
+            tk.Button(
+                win,
+                text=lab,
+                fg="black",
+                bg="white",
+                width=28,
+                command=lambda k=key, w=win: self._import_choice(k, w),
+            ).pack(padx=12, pady=3)
+        tk.Button(win, text="Cancel", fg="black", bg="white", command=win.destroy).pack(pady=10)
+
+    def _import_choice(self, key, parent):
+        parent.destroy()
+        if key == "Petersen":
+            self._insert_named_graph(*self._petersen())
+            return
+        if key == "K_mn":
+            vals = self._ask_ints([("m", 3), ("n", 3)], "Complete bipartite K_m,n")
+            if vals:
+                self._insert_named_graph(*self._k_mn(vals["m"], vals["n"]))
+            return
+        if key == "Q_k":
+            vals = self._ask_ints([("k", 3)], "Hypercube Q_k")
+            if vals:
+                k = vals["k"]
+                if k < 1 or k > 6:
+                    messagebox.showerror("Q_k", "Use k from 1 to 6.")
+                    return
+                self._insert_named_graph(*self._hypercube(k))
+            return
+        if key == "C_k":
+            vals = self._ask_ints([("k", 5)], "Cycle C_k")
+            if vals:
+                if vals["k"] < 3:
+                    messagebox.showerror("C_k", "k must be at least 3.")
+                    return
+                self._insert_named_graph(*self._cycle(vals["k"]))
+            return
+        if key == "K_n":
+            vals = self._ask_ints([("n", 4)], "Complete graph K_n")
+            if vals:
+                if vals["n"] < 1:
+                    return
+                self._insert_named_graph(*self._complete(vals["n"]))
+            return
+        if key == "P_n":
+            vals = self._ask_ints([("n", 4)], "Path P_n")
+            if vals:
+                if vals["n"] < 1:
+                    return
+                self._insert_named_graph(*self._path(vals["n"]))
+            return
+        if key == "seq":
+            raw = simpledialog.askstring(
+                "Graphic sequence",
+                "Enter a degree sequence, e.g. 3 3 2 2 2",
+                parent=self,
+            )
+            if raw is None:
+                return
+            try:
+                seq = [int(x) for x in raw.replace(",", " ").split()]
+            except ValueError:
+                messagebox.showerror("Invalid Graphic Sequence", "Invalid Graphic Sequence")
+                return
+            built = self._from_graphic_sequence(seq)
+            if built is None:
+                messagebox.showerror("Invalid Graphic Sequence", "Invalid Graphic Sequence")
+                return
+            self._insert_named_graph(*built)
+
+    def _ask_ints(self, fields, title):
+        win = tk.Toplevel(self)
+        win.title(title)
+        win.configure(bg="white")
+        win.transient(self)
+        win.grab_set()
+        entries = {}
+        for name, default in fields:
+            row = tk.Frame(win, bg="white")
+            row.pack(padx=12, pady=6, anchor="w")
+            tk.Label(row, text=f"{name} =", fg="black", bg="white").pack(side="left")
+            e = tk.Entry(row, fg="black", bg="white", width=8)
+            e.insert(0, str(default))
+            e.pack(side="left", padx=6)
+            entries[name] = e
+        out = {}
+
+        def ok():
+            try:
+                for name, e in entries.items():
+                    out[name] = int(e.get().strip())
+            except ValueError:
+                messagebox.showerror("Input", "Enter whole numbers.", parent=win)
+                return
+            win.destroy()
+
+        def cancel():
+            out.clear()
+            win.destroy()
+
+        bar = tk.Frame(win, bg="white")
+        bar.pack(pady=8)
+        tk.Button(bar, text="OK", fg="black", bg="white", command=ok).pack(side="left", padx=6)
+        tk.Button(bar, text="Cancel", fg="black", bg="white", command=cancel).pack(side="left")
+        win.wait_window()
+        return out or None
+
+    def _insert_named_graph(self, positions, edge_pairs):
+        self._freeze_weights()
+        base = 0
+        if self.vertices:
+            base = max(v["x"] for v in self.vertices) + 3 * GRID
+        ids = []
+        for i, (x, y) in enumerate(positions):
+            self.vertices.append(
+                {
+                    "id": self.next_vid,
+                    "x": base + x,
+                    "y": y,
+                    "label": self.default_label_for_new(),
+                    "kind": "integer" if not self.labels_wiped else None,
+                }
+            )
+            ids.append(self.next_vid)
+            self.next_vid += 1
+        for a, b in edge_pairs:
+            self._add_edge(ids[a], ids[b], directed=False)
+        self.commit()
+        self.redraw()
+
+    def _cycle(self, k):
+        pos = []
+        r = max(2.0, k * 0.35) * GRID
+        for i in range(k):
+            ang = 2 * math.pi * i / k + math.pi / 2
+            pos.append((r * math.cos(ang), r * math.sin(ang)))
+        edges = [(i, (i + 1) % k) for i in range(k)]
+        return pos, edges
+
+    def _path(self, n):
+        pos = [((i - (n - 1) / 2) * GRID, 0.0) for i in range(n)]
+        edges = [(i, i + 1) for i in range(n - 1)]
+        return pos, edges
+
+    def _complete(self, n):
+        pos, _ = self._cycle(max(n, 3)) if n >= 3 else ([(0, 0)] if n == 1 else [(-GRID, 0), (GRID, 0)])
+        if n == 2:
+            pos = [(-GRID, 0), (GRID, 0)]
+        if n == 1:
+            pos = [(0, 0)]
+        edges = [(i, j) for i in range(n) for j in range(i + 1, n)]
+        return pos[:n], edges
+
+    def _k_mn(self, m, n):
+        pos = []
+        for i in range(m):
+            pos.append((-2 * GRID, (i - (m - 1) / 2) * GRID))
+        for j in range(n):
+            pos.append((2 * GRID, (j - (n - 1) / 2) * GRID))
+        edges = [(i, m + j) for i in range(m) for j in range(n)]
+        return pos, edges
+
+    def _hypercube(self, k):
+        """Q_k: two copies of Q_{k-1} with matching vertices joined.
+        Drawing uses a standard isometric projection so Q_3 is a cube and
+        Q_4 is a tesseract (two cubes with corresponding corners joined).
+        """
+        n = 1 << k
+        g = GRID * 1.35
+        # axis i of the cube in the plane
+        axes = [
+            (g, 0.0),
+            (0.0, g),
+            (0.55 * g, 0.55 * g),
+            (2.15 * g, 0.18 * g),
+            (0.25 * g, 2.15 * g),
+            (2.4 * g, 2.05 * g),
+        ]
+        pos = []
+        for i in range(n):
+            x = y = 0.0
+            for b in range(k):
+                if (i >> b) & 1:
+                    ax, ay = axes[b] if b < len(axes) else ((b + 1) * g, 0.35 * b * g)
+                    x += ax
+                    y += ay
+            pos.append((x, y))
+        edges = []
+        for i in range(n):
+            for b in range(k):
+                j = i ^ (1 << b)
+                if i < j:
+                    edges.append((i, j))
+        return pos, edges
+
+    def _petersen(self):
+        pos = []
+        r1, r2 = 3.2 * GRID, 1.5 * GRID
+        for i in range(5):
+            ang = 2 * math.pi * i / 5 + math.pi / 2
+            pos.append((r1 * math.cos(ang), r1 * math.sin(ang)))
+        for i in range(5):
+            ang = 2 * math.pi * i / 5 + math.pi / 2
+            pos.append((r2 * math.cos(ang), r2 * math.sin(ang)))
+        edges = []
+        for i in range(5):
+            edges.append((i, (i + 1) % 5))
+            edges.append((i, i + 5))
+            edges.append((i + 5, ((i + 2) % 5) + 5))
+        return pos, edges
+
+    def _from_graphic_sequence(self, seq):
+        seq = list(seq)
+        n = len(seq)
+        if any(d < 0 or d >= n for d in seq):
+            return None
+        if sum(seq) % 2 == 1:
+            return None
+        work = sorted(((seq[i], i) for i in range(n)), reverse=True)
+        edges = []
+        deg = seq[:]
+        # Havel–Hakimi check + construct
+        stubs = [[i] * seq[i] for i in range(n)]
+        # Use simple HH construction
+        remaining = [(seq[i], i) for i in range(n)]
+        adj = {i: set() for i in range(n)}
+        while True:
+            remaining = [(d, i) for d, i in remaining if d > 0]
+            remaining.sort(reverse=True)
+            if not remaining:
+                break
+            d, i = remaining[0]
+            if d > len(remaining) - 1:
+                return None
+            for j in range(1, d + 1):
+                dj, v = remaining[j]
+                if dj <= 0:
+                    return None
+                if v in adj[i]:
+                    return None
+                adj[i].add(v)
+                adj[v].add(i)
+                edges.append((i, v))
+                remaining[j] = (dj - 1, v)
+            remaining[0] = (0, i)
+        pos, _ = self._cycle(max(n, 3))
+        if n == 1:
+            pos = [(0, 0)]
+        elif n == 2:
+            pos = [(-GRID, 0), (GRID, 0)]
+        else:
+            pos = pos[:n]
+        return pos, edges
+
+    # ----- hit tests (screen space) -----
+    def hit_vertex(self, sx, sy):
+        best, bid = VERTEX_R + 1, None
+        for v in self.vertices:
+            x, y = self.to_screen(v["x"], v["y"])
+            d = dist((sx, sy), (x, y))
+            if d <= VERTEX_R + 4 and d < best:
+                best, bid = d, v["id"]
+        return bid
+
+    def hit_handle(self, sx, sy):
+        for e in self.edges:
+            if e["u"] != e["v"]:
+                continue
+            x, y = self.to_screen(e["loop_hx"], e["loop_hy"])
+            if dist((sx, sy), (x, y)) <= HANDLE_R + 3:
+                return e["id"]
+        return None
+
+    def hit_edge(self, sx, sy):
+        best, bid = HIT_EDGE + 1, None
+        for e in self.edges:
+            d = self._edge_dist_screen(e, sx, sy)
+            if d < best:
+                best, bid = d, e["id"]
+        return bid
+
+    def _edge_dist_screen(self, e, sx, sy):
+        u, v = self.v_by_id(e["u"]), self.v_by_id(e["v"])
+        if not u or not v:
+            return 1e9
+        if e["u"] == e["v"]:
+            hx, hy = self.to_screen(e["loop_hx"], e["loop_hy"])
+            px, py = self.to_screen(u["x"], u["y"])
+            return min(self._seg_dist((px, py), (hx, hy), sx, sy), dist((sx, sy), (hx, hy)))
+        off = self._multi_offset(e)
+        a = self.to_screen(u["x"] + off[0], u["y"] + off[1])
+        b = self.to_screen(v["x"] + off[0], v["y"] + off[1])
+        return self._seg_dist(a, b, sx, sy)
+
+    @staticmethod
+    def _seg_dist(a, b, x, y):
+        ax, ay = a
+        bx, by = b
+        abx, aby = bx - ax, by - ay
+        L2 = abx * abx + aby * aby
+        if L2 < 1e-9:
+            return dist(a, (x, y))
+        t = max(0.0, min(1.0, ((x - ax) * abx + (y - ay) * aby) / L2))
+        return dist((ax + t * abx, ay + t * aby), (x, y))
+
+    def _pair_edges(self, u, v):
+        return [e for e in self.edges if {e["u"], e["v"]} == {u, v}]
+
+    def _multi_offset(self, e):
+        if e["u"] == e["v"]:
+            return (0, 0)
+        family = self._pair_edges(e["u"], e["v"])
+        if len(family) <= 1:
+            return (0, 0)
+        idx = family.index(e)
+        n = len(family)
+        u, v = self.v_by_id(e["u"]), self.v_by_id(e["v"])
+        dx, dy = v["x"] - u["x"], v["y"] - u["y"]
+        L = math.hypot(dx, dy) or 1.0
+        px, py = -dy / L, dx / L
+        shift = (idx - (n - 1) / 2.0) * (12.0 / max(self.zoom, 0.25))
+        return (px * shift, py * shift)
+
+    def _alt_pan(self, ev):
+        return bool(ev.state & 0x0008) or bool(ev.state & 0x0010)
+
+    def on_pan_down(self, ev):
+        self.drag = ("pan", None, ev.x, ev.y, self.pan_x, self.pan_y)
+
+    def on_pan_drag(self, ev):
+        if self.drag and self.drag[0] == "pan":
+            _, _, x0, y0, px, py = self.drag
+            self.pan_x = px + (ev.x - x0)
+            self.pan_y = py + (ev.y - y0)
+            self.redraw()
+
+    def _clear_selection(self):
+        self.selected_v.clear()
+        self.selected_e.clear()
+
+    def _on_delete_key(self, ev=None):
+        w = self.focus_get()
+        if w is not None and w.winfo_class() in ("Entry", "Text"):
+            return
+        self.delete_selection()
+
+    def delete_selection(self):
+        if not self.selected_v and not self.selected_e:
+            return
+        drop_v = set(self.selected_v)
+        self.edges = [
+            e
+            for e in self.edges
+            if e["id"] not in self.selected_e and e["u"] not in drop_v and e["v"] not in drop_v
+        ]
+        self.vertices = [v for v in self.vertices if v["id"] not in drop_v]
+        self._clear_selection()
+        self.commit()
+        self.redraw()
+
+    # ----- events -----
+    def on_down(self, ev):
+        self.canvas.focus_set()
+        sx, sy = ev.x, ev.y
+        hid = self.hit_handle(sx, sy)
+        vid = self.hit_vertex(sx, sy)
+        eid = None if vid is not None else self.hit_edge(sx, sy)
+
+        if self._alt_pan(ev):
+            self.drag = ("pan", None, sx, sy, self.pan_x, self.pan_y)
+            return
+
+        if self.tool == "mouse":
+            if hid is not None:
+                e = next(e for e in self.edges if e["id"] == hid)
+                self.selected_v.clear()
+                self.selected_e = {e["id"]}
+                self.drag = ("h", hid, sx, sy, e["loop_hx"], e["loop_hy"])
+                self.redraw()
+                return
+            if vid is not None:
+                if vid not in self.selected_v:
+                    self.selected_v = {vid}
+                    self.selected_e.clear()
+                self.drag = ("vg", sx, sy)
+                self.redraw()
+                return
+            if eid is not None:
+                self.selected_v.clear()
+                self.selected_e = {eid}
+                self.redraw()
+                return
+            if ev.state & 0x0001:  # Shift: marquee select
+                self.drag = ("marquee", sx, sy, sx, sy)
+                self.marquee = (sx, sy, sx, sy)
+                self.redraw()
+            else:
+                self._clear_selection()
+                self.drag = ("pan", None, sx, sy, self.pan_x, self.pan_y)
+                self.redraw()
+            return
+
+        if self.tool == "vertex":
+            if vid is not None:
+                return
+            wx, wy = self.to_world(sx, sy)
+            if self.grid_on:
+                wx, wy = self.snap_world(wx, wy)
+            self.vertices.append(
+                {
+                    "id": self.next_vid,
+                    "x": wx,
+                    "y": wy,
+                    "label": self.default_label_for_new(),
+                    "kind": "integer" if not self.labels_wiped else None,
+                }
+            )
+            self.next_vid += 1
+            self.commit()
+            self.redraw()
+            return
+
+        if self.tool in ("edge", "arrow"):
+            if vid is None:
+                self.pending = None
+                self.redraw()
+                return
+            if self.pending is None:
+                self.pending = vid
+                self.status.config(text="Click the second vertex (same vertex = loop).")
+                self.redraw()
+                return
+            self._add_edge(self.pending, vid, directed=(self.tool == "arrow"))
+            self.pending = None
+            self.commit()
+            self.redraw()
+            return
+
+        if self.tool == "weight":
+            if eid is not None:
+                self._edit_weight(eid)
+            return
+
+        if self.tool == "label":
+            if vid is not None:
+                self._edit_label(vid)
+            return
+
+    def on_drag(self, ev):
+        if not self.drag:
+            return
+        kind = self.drag[0]
+        if kind == "pan":
+            _, _, x0, y0, px, py = self.drag
+            self.pan_x = px + (ev.x - x0)
+            self.pan_y = py + (ev.y - y0)
+        elif kind == "marquee":
+            _, x0, y0, _, _ = self.drag
+            self.drag = ("marquee", x0, y0, ev.x, ev.y)
+            self.marquee = (x0, y0, ev.x, ev.y)
+        elif kind == "vg":
+            _, x0, y0 = self.drag
+            wx0, wy0 = self.to_world(x0, y0)
+            wx1, wy1 = self.to_world(ev.x, ev.y)
+            dx, dy = wx1 - wx0, wy1 - wy0
+            movers = set(self.selected_v)
+            for vid in movers:
+                v = self.v_by_id(vid)
+                if not v:
+                    continue
+                nx, ny = v["x"] + dx, v["y"] + dy
+                if self.grid_on:
+                    nx, ny = self.snap_world(nx, ny)
+                    dx, dy = nx - v["x"], ny - v["y"]
+                sxm, sym = nx - v["x"], ny - v["y"]
+                v["x"], v["y"] = nx, ny
+                for e in self.edges:
+                    if e["u"] == vid and e["v"] == vid:
+                        e["loop_hx"] += sxm
+                        e["loop_hy"] += sym
+            self.drag = ("vg", ev.x, ev.y)
+        elif kind == "h":
+            _, eid, x0, y0, ox, oy = self.drag
+            wx0, wy0 = self.to_world(x0, y0)
+            wx1, wy1 = self.to_world(ev.x, ev.y)
+            nx, ny = ox + (wx1 - wx0), oy + (wy1 - wy0)
+            if self.grid_on:
+                nx, ny = self.snap_world(nx, ny)
+            e = next(e for e in self.edges if e["id"] == eid)
+            e["loop_hx"], e["loop_hy"] = nx, ny
+        self.redraw()
+
+    def on_up(self, ev):
+        if not self.drag:
+            return
+        kind = self.drag[0]
+        if kind == "marquee":
+            x0, y0, x1, y1 = self.marquee if self.marquee else (0, 0, 0, 0)
+            self.marquee = None
+            if dist((x0, y0), (x1, y1)) < 4:
+                self._clear_selection()
+            else:
+                self._select_in_rect(x0, y0, x1, y1)
+            self.drag = None
+            self.redraw()
+            return
+        self.drag = None
+        if kind in ("vg", "h", "pan"):
+            self.commit()
+        self.redraw()
+
+    def _select_in_rect(self, x0, y0, x1, y1):
+        xa, xb = min(x0, x1), max(x0, x1)
+        ya, yb = min(y0, y1), max(y0, y1)
+        self.selected_v = set()
+        self.selected_e = set()
+        for v in self.vertices:
+            sx, sy = self.to_screen(v["x"], v["y"])
+            if xa <= sx <= xb and ya <= sy <= yb:
+                self.selected_v.add(v["id"])
+        for e in self.edges:
+            u, w = self.v_by_id(e["u"]), self.v_by_id(e["v"])
+            if not u or not w:
+                continue
+            if e["u"] in self.selected_v and e["v"] in self.selected_v:
+                self.selected_e.add(e["id"])
+                continue
+            d = self._edge_dist_screen(e, (xa + xb) / 2, (ya + yb) / 2)
+            # also count edge if any sample point sits in the box
+            ux, uy = self.to_screen(u["x"], u["y"])
+            vx, vy = self.to_screen(w["x"], w["y"])
+            mx, my = (ux + vx) / 2, (uy + vy) / 2
+            if xa <= mx <= xb and ya <= my <= yb:
+                self.selected_e.add(e["id"])
+
+    def _add_edge(self, u, v, directed):
+        ux, uy = self.v_by_id(u)["x"], self.v_by_id(u)["y"]
+        hx, hy = ux, uy + GRID
+        if u == v:
+            loops = [e for e in self.edges if e["u"] == u and e["v"] == v]
+            hx += GRID * 0.4 * len(loops)
+            hy += GRID * 0.2 * len(loops)
+        self.edges.append(
+            {
+                "id": self.next_eid,
+                "u": u,
+                "v": v,
+                "directed": directed,
+                "user_weight": None,
+                "loop_hx": hx,
+                "loop_hy": hy,
+            }
+        )
+        self.next_eid += 1
+
+    def _edit_weight(self, eid):
+        e = next(e for e in self.edges if e["id"] == eid)
+        current = e["user_weight"] if e["user_weight"] is not None else self.edge_weight_display(e)
+        val = simpledialog.askstring(
+            "Edge weight",
+            "Name, variable, integer, or non-integer number:",
+            initialvalue=str(current),
+            parent=self,
+        )
+        if val is None:
+            return
+        val = val.strip()
+        e["user_weight"] = val if val else None
+        self.commit()
+        self.redraw()
+
+    def _edit_label(self, vid):
+        v = self.v_by_id(vid)
+        dlg = LabelDialog(self, "Vertex label", v["label"] or "", v["kind"] or "name")
+        if dlg.result_value is None:
+            return
+        if dlg.result_value == "":
+            messagebox.showinfo("Label required", "Each vertex needs a label before you convert.")
+            return
+        for other in self.vertices:
+            if other["id"] != vid and other["label"] == dlg.result_value:
+                messagebox.showerror("Duplicate label", f'"{dlg.result_value}" is already used.')
+                return
+        v["label"] = dlg.result_value
+        v["kind"] = dlg.result_kind
+        self.commit()
+        self.redraw()
+
+    # ----- draw -----
+    def redraw(self):
+        c = self.canvas
+        c.delete("all")
+        if self.grid_on:
+            self._draw_grid()
+        for e in self.edges:
+            self._draw_edge(e)
+        for v in self.vertices:
+            self._draw_vertex(v)
+        if self.pending is not None:
+            p = self.v_by_id(self.pending)
+            if p:
+                x, y = self.to_screen(p["x"], p["y"])
+                c.create_oval(
+                    x - VERTEX_R - 4,
+                    y - VERTEX_R - 4,
+                    x + VERTEX_R + 4,
+                    y + VERTEX_R + 4,
+                    outline="#c45c26",
+                    width=2,
+                )
+        for vid in self.yellow_v:
+            p = self.v_by_id(vid)
+            if not p:
+                continue
+            x, y = self.to_screen(p["x"], p["y"])
+            self.canvas.create_oval(
+                x - VERTEX_R - 5,
+                y - VERTEX_R - 5,
+                x + VERTEX_R + 5,
+                y + VERTEX_R + 5,
+                outline="#e6c200",
+                width=4,
+            )
+        for eid, col in self.paint_edges:
+            e = next((e for e in self.edges if e["id"] == eid), None)
+            if e:
+                self._draw_edge_colored(e, col)
+        for vid in self.selected_v:
+            p = self.v_by_id(vid)
+            if not p:
+                continue
+            x, y = self.to_screen(p["x"], p["y"])
+            c.create_oval(
+                x - VERTEX_R - 3,
+                y - VERTEX_R - 3,
+                x + VERTEX_R + 3,
+                y + VERTEX_R + 3,
+                outline="#22a35a",
+                width=3,
+            )
+        for eid in self.selected_e:
+            e = next((e for e in self.edges if e["id"] == eid), None)
+            if not e:
+                continue
+            self._draw_edge_overlay(e)
+        if self.marquee:
+            x0, y0, x1, y1 = self.marquee
+            c.create_rectangle(
+                x0, y0, x1, y1, outline="#3a8fc4", fill="", width=1, dash=(4, 3)
+            )
+
+    def _draw_grid(self):
+        c = self.canvas
+        w = c.winfo_width() or 800
+        h = c.winfo_height() or 600
+        x0, y0 = self.to_world(0, h)
+        x1, y1 = self.to_world(w, 0)
+        i0 = int(math.floor(x0 / GRID)) - 1
+        i1 = int(math.ceil(x1 / GRID)) + 1
+        j0 = int(math.floor(y0 / GRID)) - 1
+        j1 = int(math.ceil(y1 / GRID)) + 1
+        for i in range(i0, i1 + 1):
+            sx0, sy0 = self.to_screen(i * GRID, y0)
+            sx1, sy1 = self.to_screen(i * GRID, y1)
+            col = "#222" if i == 0 else "#d0d7de"
+            width = 2 if i == 0 else 1
+            c.create_line(sx0, 0, sx1, h, fill=col, width=width)
+            if i != 0:
+                ax, ay = self.to_screen(i * GRID, 0)
+                c.create_text(ax, ay + 12, text=str(i), fill="#666", font=("Helvetica", 8))
+        for j in range(j0, j1 + 1):
+            sx0, sy0 = self.to_screen(x0, j * GRID)
+            sx1, sy1 = self.to_screen(x1, j * GRID)
+            col = "#222" if j == 0 else "#d0d7de"
+            width = 2 if j == 0 else 1
+            c.create_line(0, sy0, w, sy1, fill=col, width=width)
+            if j != 0:
+                ax, ay = self.to_screen(0, j * GRID)
+                c.create_text(ax - 12, ay, text=str(j), fill="#666", font=("Helvetica", 8))
+        ox, oy = self.to_screen(0, 0)
+        c.create_text(ox + 12, oy + 12, text="0", fill="#222", font=("Helvetica", 8, "bold"))
+
+    def _draw_vertex(self, v):
+        x, y = self.to_screen(v["x"], v["y"])
+        self.canvas.create_oval(
+            x - VERTEX_R,
+            y - VERTEX_R,
+            x + VERTEX_R,
+            y + VERTEX_R,
+            fill="#dbe7f3",
+            outline="#1f3b57",
+            width=2,
+        )
+        if v["label"]:
+            self.canvas.create_text(x, y, text=str(v["label"]), font=("Helvetica", 11, "bold"))
+        else:
+            self.canvas.create_text(
+                x, y + VERTEX_R + 10, text="unlabeled", fill="#888", font=("Helvetica", 9)
+            )
+
+    def _draw_edge(self, e):
+        u, v = self.v_by_id(e["u"]), self.v_by_id(e["v"])
+        if not u or not v:
+            return
+        col = "#333"
+        wtxt = self.edge_weight_display(e)
+        if e["u"] == e["v"]:
+            hx, hy = self.to_screen(e["loop_hx"], e["loop_hy"])
+            ux, uy = self.to_screen(u["x"], u["y"])
+            self.canvas.create_line(
+                ux, uy, hx, hy, ux, uy,
+                smooth=True, splinesteps=16, width=2, fill=col,
+                arrow=tk.LAST if e["directed"] else tk.NONE,
+            )
+            self.canvas.create_rectangle(
+                hx - HANDLE_R, hy - HANDLE_R, hx + HANDLE_R, hy + HANDLE_R,
+                fill="#f3d27a", outline="#7a5b12",
+            )
+            self.canvas.create_text(hx + 12, hy - 12, text=wtxt, fill="#444", font=("Helvetica", 9))
+            return
+        off = self._multi_offset(e)
+        x1, y1 = self.to_screen(u["x"] + off[0], u["y"] + off[1])
+        x2, y2 = self.to_screen(v["x"] + off[0], v["y"] + off[1])
+        self.canvas.create_line(
+            x1, y1, x2, y2, width=2, fill=col,
+            arrow=tk.LAST if e["directed"] else tk.NONE,
+            arrowshape=(12, 15, 5),
+        )
+        self.canvas.create_text(
+            (x1 + x2) / 2, (y1 + y2) / 2 - 10, text=wtxt, fill="#444", font=("Helvetica", 9)
+        )
+
+    def _draw_edge_overlay(self, e):
+        u, v = self.v_by_id(e["u"]), self.v_by_id(e["v"])
+        if not u or not v:
+            return
+        if e["u"] == e["v"]:
+            hx, hy = self.to_screen(e["loop_hx"], e["loop_hy"])
+            ux, uy = self.to_screen(u["x"], u["y"])
+            self.canvas.create_line(ux, uy, hx, hy, ux, uy, smooth=True, width=4, fill="#22a35a")
+            return
+        off = self._multi_offset(e)
+        x1, y1 = self.to_screen(u["x"] + off[0], u["y"] + off[1])
+        x2, y2 = self.to_screen(v["x"] + off[0], v["y"] + off[1])
+        self.canvas.create_line(x1, y1, x2, y2, width=4, fill="#22a35a")
+
+    def _draw_edge_colored(self, e, col):
+        u, v = self.v_by_id(e["u"]), self.v_by_id(e["v"])
+        if not u or not v:
+            return
+        if e["u"] == e["v"]:
+            hx, hy = self.to_screen(e["loop_hx"], e["loop_hy"])
+            ux, uy = self.to_screen(u["x"], u["y"])
+            self.canvas.create_line(ux, uy, hx, hy, ux, uy, smooth=True, width=5, fill=col)
+            return
+        off = self._multi_offset(e)
+        x1, y1 = self.to_screen(u["x"] + off[0], u["y"] + off[1])
+        x2, y2 = self.to_screen(v["x"] + off[0], v["y"] + off[1])
+        self.canvas.create_line(x1, y1, x2, y2, width=5, fill=col)
+
+    # ----- analyze -----
+    def _vlabel(self, v):
+        return v["label"] if v and v.get("label") else f"id{v['id']}"
+
+    def _undirected_neighbors(self):
+        nb = {v["id"]: set() for v in self.vertices}
+        for e in self.edges:
+            if e["u"] == e["v"]:
+                continue
+            nb[e["u"]].add(e["v"])
+            nb[e["v"]].add(e["u"])
+        return nb
+
+    def _degree_map(self):
+        deg = {v["id"]: 0 for v in self.vertices}
+        for e in self.edges:
+            if e["u"] == e["v"]:
+                deg[e["u"]] += 2
+            else:
+                deg[e["u"]] += 1
+                deg[e["v"]] += 1
+        return deg
+
+    def _parse_color(self, text, default="#d62728"):
+        t = (text or "").strip().lower()
+        named = {
+            "red": "#d62728",
+            "blue": "#1f77b4",
+            "green": "#2ca02c",
+            "yellow": "#e6c200",
+            "orange": "#ff7f0e",
+            "purple": "#9467bd",
+            "black": "#000000",
+            "pink": "#e377c2",
+            "brown": "#8c564b",
+            "cyan": "#17becf",
+        }
+        if t in named:
+            return named[t]
+        if t.startswith("#") and len(t) in (4, 7):
+            return t
+        return default
+
+    def _result_window(self, title, body):
+        win = tk.Toplevel(self)
+        win.title(title)
+        win.configure(bg="white")
+        tk.Label(win, text=title, fg="black", bg="white", font=("Helvetica", 12, "bold")).pack(
+            anchor="w", padx=12, pady=(10, 4)
+        )
+        box = tk.Text(win, width=52, height=14, fg="black", bg="white", wrap="word")
+        box.pack(fill="both", expand=True, padx=12, pady=6)
+        box.insert("1.0", body)
+        box.configure(state="disabled")
+        return win
+
+    def analyze_dialog(self):
+        win = tk.Toplevel(self)
+        win.title("Analyze")
+        win.configure(bg="white")
+        tk.Label(win, text="Analyze", fg="black", bg="white", font=("Helvetica", 12, "bold")).pack(
+            padx=12, pady=(10, 6)
+        )
+        rows = [
+            ("Total Vertex Amount", self._an_nverts),
+            ("Total Vertex Degrees", self._an_sumdeg),
+            ("Degree Per Vertex", self._an_deg_each),
+            ("Maximal Vertex", self._an_max_vertex),
+            ("Total Edges", self._an_nedges),
+            ("Total Multiedges", self._an_multi),
+            ("Total Loops", self._an_loops),
+            ("Total Cut-Vertices", self._an_cuts),
+            ("Bipartite", self._an_bipartite),
+            ("Complete Graph?", self._an_complete),
+            ("k-regular graph?", self._an_regular),
+            ("Cycle Present?", self._an_cycles),
+            ("Eulerian Path", self._an_euler),
+        ]
+        for name, fn in rows:
+            row = tk.Frame(win, bg="white")
+            row.pack(fill="x", padx=10, pady=2)
+            tk.Label(row, text=name, fg="black", bg="white", anchor="w").pack(
+                side="left", fill="x", expand=True
+            )
+            tk.Button(row, text="View", fg="black", bg="white", command=fn).pack(side="right")
+        tk.Button(win, text="Clear highlights", fg="black", bg="white", command=self._clear_paints).pack(
+            pady=8
+        )
+
+    def _clear_paints(self):
+        self.yellow_v.clear()
+        self.paint_edges.clear()
+        self.redraw()
+
+    def _an_nverts(self):
+        self._result_window("Total Vertex Amount", str(len(self.vertices)))
+
+    def _an_sumdeg(self):
+        deg = self._degree_map()
+        lines = [f"Sum of degrees: {sum(deg.values())}"]
+        for v in self.vertices:
+            lines.append(f"{self._vlabel(v)}: {deg[v['id']]}")
+        self._result_window("Total Vertex Degrees", "\n".join(lines))
+
+    def _an_deg_each(self):
+        deg = self._degree_map()
+        lines = [f"{self._vlabel(v)}: {deg[v['id']]}" for v in self.vertices]
+        self._result_window("Degree Per Vertex", "\n".join(lines) or "No vertices.")
+
+    def _an_max_vertex(self):
+        if not self.vertices:
+            self._result_window("Maximal Vertex", "No vertices.")
+            return
+        deg = self._degree_map()
+        m = max(deg.values())
+        tops = [v for v in self.vertices if deg[v["id"]] == m]
+        self.yellow_v = {v["id"] for v in tops}
+        self.redraw()
+        lines = [f"Maximum degree: {m}"] + [self._vlabel(v) for v in tops]
+        self._result_window("Maximal Vertex", "\n".join(lines) + "\n\nHighlighted yellow on the board.")
+
+    def _an_nedges(self):
+        self._result_window("Total Edges", str(len(self.edges)))
+
+    def _an_multi(self):
+        buckets = {}
+        for e in self.edges:
+            if e["u"] == e["v"]:
+                continue
+            key = tuple(sorted((e["u"], e["v"])))
+            buckets.setdefault(key, []).append(e)
+        multi = {k: v for k, v in buckets.items() if len(v) > 1}
+        extra = sum(len(v) - 1 for v in multi.values())
+        lines = [f"Parallel extra edges: {extra}", f"Bundles with multi-edges: {len(multi)}"]
+        for (a, b), es in multi.items():
+            la, lb = self._vlabel(self.v_by_id(a)), self._vlabel(self.v_by_id(b))
+            lines.append(f"{la} — {lb}: {len(es)} edges")
+        self._result_window("Total Multiedges", "\n".join(lines))
+
+    def _an_loops(self):
+        loops = [e for e in self.edges if e["u"] == e["v"]]
+        lines = [f"Total loops: {len(loops)}"]
+        for e in loops:
+            lines.append(self._vlabel(self.v_by_id(e["u"])))
+        self._result_window("Total Loops", "\n".join(lines))
+
+    def _an_cuts(self):
+        cuts = self._articulation_points()
+        labels = [self._vlabel(self.v_by_id(i)) for i in cuts]
+        body = f"Total cut-vertices: {len(cuts)}\n" + "\n".join(labels)
+        self._result_window("Total Cut-Vertices", body)
+
+    def _articulation_points(self):
+        nb = self._undirected_neighbors()
+        ids = list(nb)
+        tin = {}
+        low = {}
+        parent = {}
+        cuts = set()
+        timer = [0]
+
+        def dfs(u):
+            tin[u] = low[u] = timer[0]
+            timer[0] += 1
+            children = 0
+            for v in nb[u]:
+                if v not in tin:
+                    parent[v] = u
+                    children += 1
+                    dfs(v)
+                    low[u] = min(low[u], low[v])
+                    if parent.get(u) is not None and low[v] >= tin[u]:
+                        cuts.add(u)
+                elif v != parent.get(u):
+                    low[u] = min(low[u], tin[v])
+            if parent.get(u) is None and children > 1:
+                cuts.add(u)
+
+        for u in ids:
+            if u not in tin:
+                dfs(u)
+        return sorted(cuts)
+
+    def _an_complete(self):
+        n = len(self.vertices)
+        if n <= 1:
+            self._result_window("Complete Graph?", "Yes" if n == 1 else "No vertices.")
+            return
+        nb = self._undirected_neighbors()
+        ids = [v["id"] for v in self.vertices]
+        ok = all(j in nb[i] for a, i in enumerate(ids) for j in ids[a + 1 :])
+        self._result_window("Complete Graph?", "Yes" if ok else "No")
+
+    def _an_regular(self):
+        if not self.vertices:
+            self._result_window("k-regular graph?", "No vertices.")
+            return
+        deg = list(self._degree_map().values())
+        ok = all(d == deg[0] for d in deg)
+        if ok:
+            self._result_window("k-regular graph?", f"Yes\nk = {deg[0]}")
+        else:
+            self._result_window("k-regular graph?", "No")
+
+    def _an_bipartite(self):
+        color, ok = self._bipartition()
+        win = tk.Toplevel(self)
+        win.title("Bipartite")
+        win.configure(bg="white")
+        tk.Label(
+            win,
+            text="Yes" if ok else "No",
+            fg="black",
+            bg="white",
+            font=("Helvetica", 14, "bold"),
+        ).pack(padx=12, pady=10)
+        if ok and self.vertices:
+            tk.Label(
+                win,
+                text="Rearrange vertices into the two stable sets?",
+                fg="black",
+                bg="white",
+            ).pack(padx=12)
+            bar = tk.Frame(win, bg="white")
+            bar.pack(pady=8)
+
+            def yes():
+                self._layout_bipartite(color)
+                win.destroy()
+
+            tk.Button(bar, text="Yes", fg="black", bg="white", command=yes).pack(side="left", padx=6)
+            tk.Button(bar, text="No", fg="black", bg="white", command=win.destroy).pack(side="left", padx=6)
+        else:
+            tk.Button(win, text="Close", fg="black", bg="white", command=win.destroy).pack(pady=8)
+
+    def _bipartition(self):
+        nb = self._undirected_neighbors()
+        color = {}
+        for start in [v["id"] for v in self.vertices]:
+            if start in color:
+                continue
+            color[start] = 0
+            q = [start]
+            while q:
+                u = q.pop(0)
+                for v in nb[u]:
+                    if v not in color:
+                        color[v] = 1 - color[u]
+                        q.append(v)
+                    elif color[v] == color[u]:
+                        return {}, False
+        return color, True
+
+    def _layout_bipartite(self, color):
+        left = [v for v in self.vertices if color.get(v["id"]) == 0]
+        right = [v for v in self.vertices if color.get(v["id"]) == 1]
+        for i, v in enumerate(left):
+            v["x"], v["y"] = -2 * GRID, (i - (len(left) - 1) / 2) * GRID
+        for i, v in enumerate(right):
+            v["x"], v["y"] = 2 * GRID, (i - (len(right) - 1) / 2) * GRID
+        self.commit()
+        self.redraw()
+
+    def _simple_cycles(self):
+        nb = self._undirected_neighbors()
+        ids = [v["id"] for v in self.vertices]
+        found = set()
+
+        def canon(path):
+            vs = path[:]
+            rots = [tuple(vs[i:] + vs[:i]) for i in range(len(vs))]
+            rev = list(reversed(vs))
+            rots += [tuple(rev[i:] + rev[:i]) for i in range(len(vs))]
+            return min(rots)
+
+        def dfs(start, u, path, seen):
+            for v in nb[u]:
+                if v == start and len(path) >= 3:
+                    found.add(canon(path))
+                elif v not in seen and v >= start:
+                    seen.add(v)
+                    path.append(v)
+                    dfs(start, v, path, seen)
+                    path.pop()
+                    seen.remove(v)
+
+        if len(ids) > 14:
+            return None
+        for s in ids:
+            dfs(s, s, [s], {s})
+        by = {}
+        for cyc in found:
+            by.setdefault(len(cyc), []).append(cyc)
+        return by
+
+    def _an_cycles(self):
+        by = self._simple_cycles()
+        if by is None:
+            self._result_window("Cycle Present?", "Graph is large; cycle listing is limited to 14 vertices.")
+            return
+        self._cycles_by_len = by
+        if not by:
+            self._result_window("Cycle Present?", "No")
+            return
+        lines = ["Yes", ""]
+        for L in sorted(by):
+            lines.append(f"{len(by[L])} distinct {L}-cycles")
+        win = self._result_window("Cycle Present?", "\n".join(lines))
+        tk.Label(
+            win,
+            text="Trace some cycles (count and a color name like red, blue, green):",
+            fg="black",
+            bg="white",
+        ).pack(anchor="w", padx=12)
+        rows = {}
+        for L in sorted(by):
+            fr = tk.Frame(win, bg="white")
+            fr.pack(anchor="w", padx=12, pady=2)
+            tk.Label(fr, text=f"trace", fg="black", bg="white").pack(side="left")
+            nbox = tk.Entry(fr, width=4, fg="black", bg="white")
+            nbox.insert(0, "0")
+            nbox.pack(side="left", padx=4)
+            tk.Label(fr, text=f"{L}-cycles   color", fg="black", bg="white").pack(side="left")
+            cbox = tk.Entry(fr, width=10, fg="black", bg="white")
+            cbox.insert(0, "red")
+            cbox.pack(side="left", padx=4)
+            rows[L] = (nbox, cbox)
+
+        def apply():
+            for L, (nbox, cbox) in rows.items():
+                try:
+                    k = int(nbox.get().strip() or "0")
+                except ValueError:
+                    k = 0
+                col = self._parse_color(cbox.get())
+                for cyc in by[L][: max(0, k)]:
+                    self._paint_cycle(cyc, col)
+            self.redraw()
+
+        tk.Button(win, text="Trace", fg="black", bg="white", command=apply).pack(pady=8)
+
+    def _paint_cycle(self, cyc, col):
+        verts = list(cyc)
+        for a, b in zip(verts, verts[1:] + verts[:1]):
+            eid = self._edge_between(a, b)
+            if eid is not None:
+                self.paint_edges.append((eid, col))
+
+    def _edge_between(self, a, b):
+        for e in self.edges:
+            if {e["u"], e["v"]} == {a, b}:
+                return e["id"]
+        return None
+
+    def _an_euler(self):
+        paths = self._eulerian_paths()
+        self._euler_paths = paths
+        odd = [vid for vid, d in self._degree_map().items() if d % 2 == 1]
+        exists = len(odd) in (0, 2) and self._undirected_connected_ignoring_isolated() and bool(self.edges)
+        lines = ["Yes" if exists else "No"]
+        if exists:
+            extra = "+" if len(paths) >= 80 else ""
+            lines.append(f"Enumerated Eulerian paths: {len(paths)}{extra}")
+            lines.append("Type a path number 1–n and a color to trace it.")
+        win = self._result_window("Eulerian Path", "\n".join(lines))
+        if not exists:
+            return
+        fr = tk.Frame(win, bg="white")
+        fr.pack(padx=12, pady=6)
+        tk.Label(fr, text="path #", fg="black", bg="white").pack(side="left")
+        nbox = tk.Entry(fr, width=6, fg="black", bg="white")
+        nbox.insert(0, "1")
+        nbox.pack(side="left", padx=4)
+        tk.Label(fr, text="color", fg="black", bg="white").pack(side="left")
+        cbox = tk.Entry(fr, width=10, fg="black", bg="white")
+        cbox.insert(0, "blue")
+        cbox.pack(side="left", padx=4)
+
+        def apply():
+            try:
+                idx = int(nbox.get().strip()) - 1
+            except ValueError:
+                return
+            if not (0 <= idx < len(self._euler_paths)):
+                messagebox.showerror("Eulerian Path", "That path number is not in the enumerated list.")
+                return
+            col = self._parse_color(cbox.get(), "#1f77b4")
+            for eid in self._euler_paths[idx]:
+                self.paint_edges.append((eid, col))
+            self.redraw()
+
+        tk.Button(win, text="Trace path", fg="black", bg="white", command=apply).pack(pady=6)
+
+    def _undirected_connected_ignoring_isolated(self):
+        used = set()
+        for e in self.edges:
+            used.add(e["u"])
+            used.add(e["v"])
+        if not used:
+            return True
+        nb = self._undirected_neighbors()
+        start = next(iter(used))
+        seen = {start}
+        q = [start]
+        while q:
+            u = q.pop()
+            for v in nb[u]:
+                if v not in seen:
+                    seen.add(v)
+                    q.append(v)
+        return used <= seen
+
+    def _eulerian_paths(self):
+        """Backtrack a limited list of undirected Eulerian trails (edge-id sequences)."""
+        if not self.edges or not self._undirected_connected_ignoring_isolated():
+            return []
+        deg = self._degree_map()
+        odd = [i for i, d in deg.items() if d % 2 == 1]
+        if len(odd) not in (0, 2):
+            return []
+        inc = {v["id"]: [] for v in self.vertices}
+        for e in self.edges:
+            inc[e["u"]].append(e["id"])
+            if e["u"] != e["v"]:
+                inc[e["v"]].append(e["id"])
+        other = {}
+        for e in self.edges:
+            other[e["id"]] = (e["u"], e["v"])
+        starts = odd if odd else list(inc)
+        found = []
+
+        def dfs(u, used, trail):
+            if len(found) >= 80:
+                return
+            if len(trail) == len(self.edges):
+                found.append(list(trail))
+                return
+            for eid in inc[u]:
+                if eid in used:
+                    continue
+                a, b = other[eid]
+                w = b if a == u else a
+                used.add(eid)
+                trail.append(eid)
+                dfs(w, used, trail)
+                trail.pop()
+                used.remove(eid)
+
+        for s in starts:
+            dfs(s, set(), [])
+            if len(found) >= 80:
+                break
+        return found
+
+    # ----- matrix / files -----
+    def convert_matrix(self):
+        if not self.vertices:
+            messagebox.showinfo("Empty", "Place at least one vertex.")
+            return
+        if any(not v["label"] for v in self.vertices):
+            messagebox.showerror(
+                "Unlabeled vertices",
+                "Every vertex needs a unique label before converting.",
+            )
+            return
+        names = [v["label"] for v in self.vertices]
+        if len(names) != len(set(names)):
+            messagebox.showerror("Duplicate labels", "Vertex labels must be unique.")
+            return
+        order = list(self.vertices)
+        names = [v["label"] for v in order]
+        index = {v["id"]: i for i, v in enumerate(order)}
+        n = len(order)
+        cells = [[[] for _ in range(n)] for _ in range(n)]
+        for e in self.edges:
+            w = self.edge_weight_display(e)
+            i, j = index[e["u"]], index[e["v"]]
+            cells[i][j].append(w)
+            if not e["directed"] and i != j:
+                cells[j][i].append(w)
+        grid = [[format_sum(cells[i][j]) for j in range(n)] for i in range(n)]
+        lines = [
+            "# Adjacency matrix",
+            "# Row/column order: " + ", ".join(names),
+            "# Undirected edges appear in both A[i,j] and A[j,i].",
+            "# Directed edges appear only from tail to head.",
+            "# Multi-edges: weights in a cell are summed.",
+            "",
+        ]
+        width = max(6, max(len(x) for row in grid for x in row) + 1)
+        pad = max(len(s) for s in names)
+        lines.append(" " * (pad + 3) + " ".join(f"{s:>{width}}" for s in names))
+        for name, row in zip(names, grid):
+            body = " ".join(f"{x:>{width}}" for x in row)
+            lines.append(f"{name:>{pad}}  [{body} ]")
+        lines.append("")
+        lines.append("Stacked form:")
+        for row in grid:
+            lines.append("[ " + "  ".join(row) + " ]")
+        text = "\n".join(lines) + "\n"
+        path = filedialog.asksaveasfilename(
+            title="Save adjacency matrix",
+            defaultextension=".txt",
+            filetypes=[("Text", "*.txt"), ("All files", "*.*")],
+            initialfile="adjacency_matrix.txt",
+        )
+        if not path:
+            return
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(text)
+        self._open_file(path)
+
+    def save_graph(self):
+        path = filedialog.asksaveasfilename(
+            title="Save graph",
+            defaultextension=".json",
+            filetypes=[("Graph JSON", "*.json"), ("All files", "*.*")],
+            initialfile="graph.json",
+        )
+        if not path:
+            return
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(self.snapshot(), f, indent=2)
+
+    def open_graph(self):
+        path = filedialog.askopenfilename(
+            title="Open graph",
+            filetypes=[("Graph JSON", "*.json"), ("All files", "*.*")],
+        )
+        if not path:
+            return
+        with open(path, encoding="utf-8") as f:
+            snap = json.load(f)
+        self.restore(snap)
+        self.commit()
+
+    def visualize_matrix_dialog(self):
+        win = tk.Toplevel(self)
+        win.title("Input Stacked Matrix Form")
+        win.configure(bg="white")
+        try:
+            win.tk_setPalette(background="white", foreground="black")
+        except tk.TclError:
+            pass
+        win.transient(self)
+        win.grab_set()
+
+        tk.Label(
+            win,
+            text="Input Stacked Matrix Form",
+            fg="black",
+            bg="white",
+            font=("Helvetica", 12, "bold"),
+        ).pack(anchor="w", padx=12, pady=(12, 6))
+        tk.Label(
+            win,
+            text="Paste the stacked adjacency matrix from Convert Graph to Matrix.\n"
+            "Then pick exactly one matrix type to compute and visualize.",
+            fg="black",
+            bg="white",
+            justify="left",
+        ).pack(anchor="w", padx=12)
+
+        kinds = tk.LabelFrame(
+            win, text="Matrix type (choose one)", fg="black", bg="white", labelanchor="nw"
+        )
+        kinds.pack(fill="x", padx=12, pady=8)
+        choice = tk.StringVar(value="A")
+        options = [
+            ("A", "Adjacency matrix (A)"),
+            ("D", "Degree matrix (D)"),
+            ("L", "Laplacian (L)"),
+            ("Q", "Signless Laplacian (Q)"),
+            ("NL", "Normalized Laplacian (NL)"),
+            ("P", "Random-walk (P)"),
+            ("S", "Seidel matrix (S)"),
+        ]
+        for val, lab in options:
+            tk.Radiobutton(
+                kinds,
+                text=lab,
+                variable=choice,
+                value=val,
+                fg="black",
+                bg="white",
+                activeforeground="black",
+                activebackground="white",
+                selectcolor="white",
+                highlightthickness=0,
+                anchor="w",
+            ).pack(fill="x", padx=8, pady=1)
+
+        text = tk.Text(
+            win,
+            width=56,
+            height=12,
+            fg="black",
+            bg="white",
+            insertbackground="black",
+            wrap="none",
+            relief="solid",
+            bd=2,
+            highlightthickness=2,
+            highlightbackground="black",
+            highlightcolor="black",
+        )
+        text.pack(fill="both", expand=True, padx=12, pady=8)
+        text.focus_set()
+
+        bar = tk.Frame(win, bg="white")
+        bar.pack(fill="x", padx=12, pady=(0, 12))
+
+        def cancel():
+            win.destroy()
+
+        def visualize():
+            kind = choice.get()
+            if kind not in {"A", "D", "L", "Q", "NL", "P", "S"}:
+                messagebox.showerror("Select a type", "Pick exactly one matrix type.", parent=win)
+                return
+            raw = text.get("1.0", "end")
+            try:
+                stacked = self._parse_stacked_matrix(raw)
+                derived, title = self._derive_matrix(stacked, kind)
+            except ValueError as exc:
+                messagebox.showerror("Could not build matrix", str(exc), parent=win)
+                return
+            path = self._write_matrix_view(derived, title)
+            win.destroy()
+            self._open_file(path)
+
+        tk.Button(bar, text="Cancel", fg="black", bg="white", command=cancel).pack(
+            side="right", padx=4
+        )
+        tk.Button(bar, text="Visualize", fg="black", bg="white", command=visualize).pack(
+            side="right"
+        )
+
+    @staticmethod
+    def _parse_stacked_matrix(raw):
+        rows = []
+        for line in raw.splitlines():
+            s = line.strip()
+            if "[" not in s:
+                continue
+            inner = s[s.find("[") + 1 :]
+            if "]" in inner:
+                inner = inner[: inner.rfind("]")]
+            parts = inner.replace(",", " ").split()
+            if parts:
+                rows.append(parts)
+        if not rows:
+            raise ValueError("No stacked rows like [ 0  1  0 ] were found.")
+        n = len(rows[0])
+        if any(len(r) != n for r in rows):
+            raise ValueError("Every row must have the same number of entries.")
+        if len(rows) != n:
+            raise ValueError("The matrix must be square (same number of rows and columns).")
+        return rows
+
+    @staticmethod
+    def _fmt_entry(val):
+        if isinstance(val, (int, float)):
+            if abs(val - round(val)) < 1e-10:
+                return str(int(round(val)))
+            return f"{val:.4g}"
+        return str(val)
+
+    def _derive_matrix(self, stacked, kind):
+        titles = {
+            "A": "Adjacency matrix (A)",
+            "D": "Degree matrix (D)",
+            "L": "Laplacian (L = D − A)",
+            "Q": "Signless Laplacian (Q = D + A)",
+            "NL": "Normalized Laplacian (NL)",
+            "P": "Random-walk matrix (P)",
+            "S": "Seidel matrix (S)",
+        }
+        if kind == "A":
+            return [[self._fmt_entry(x) for x in row] for row in stacked], titles[kind]
+
+        A = []
+        for row in stacked:
+            line = []
+            for x in row:
+                n = parse_num(x)
+                if n is None:
+                    raise ValueError(
+                        "D, L, Q, NL, P, and S need a numeric adjacency matrix.\n"
+                        f"This entry is not a number: {x}"
+                    )
+                line.append(n)
+            A.append(line)
+        n = len(A)
+        deg = [sum(A[i]) for i in range(n)]
+
+        if kind == "D":
+            M = [[deg[i] if i == j else 0.0 for j in range(n)] for i in range(n)]
+        elif kind == "L":
+            M = [[(deg[i] if i == j else 0.0) - A[i][j] for j in range(n)] for i in range(n)]
+        elif kind == "Q":
+            M = [[(deg[i] if i == j else 0.0) + A[i][j] for j in range(n)] for i in range(n)]
+        elif kind == "NL":
+            M = [[0.0] * n for _ in range(n)]
+            for i in range(n):
+                for j in range(n):
+                    if deg[i] == 0 or deg[j] == 0:
+                        M[i][j] = 1.0 if i == j else 0.0
+                    else:
+                        M[i][j] = (1.0 if i == j else 0.0) - A[i][j] / math.sqrt(deg[i] * deg[j])
+        elif kind == "P":
+            M = []
+            for i in range(n):
+                if deg[i] == 0:
+                    M.append([1.0 if i == j else 0.0 for j in range(n)])
+                else:
+                    M.append([A[i][j] / deg[i] for j in range(n)])
+        elif kind == "S":
+            M = []
+            for i in range(n):
+                row = []
+                for j in range(n):
+                    if i == j:
+                        row.append(0.0)
+                    elif A[i][j] != 0:
+                        row.append(-1.0)
+                    else:
+                        row.append(1.0)
+                M.append(row)
+        else:
+            raise ValueError("Unknown matrix type.")
+        return [[self._fmt_entry(x) for x in row] for row in M], titles[kind]
+
+    def _write_matrix_view(self, matrix, title="Matrix"):
+        n = len(matrix)
+        names = [str(i + 1) for i in range(n)]
+        # circle in xy, small z ripple so the figure is not flat
+        xs, ys, zs = [], [], []
+        for i in range(n):
+            ang = 2 * math.pi * i / max(n, 1)
+            xs.append(math.cos(ang))
+            ys.append(math.sin(ang))
+            zs.append(0.22 * math.sin(2 * ang))
+        node_x = ",".join(f"{v:.5f}" for v in xs)
+        node_y = ",".join(f"{v:.5f}" for v in ys)
+        node_z = ",".join(f"{v:.5f}" for v in zs)
+        labels = ",".join(repr(s) for s in names)
+
+        edge_traces = []
+        for i in range(n):
+            for j in range(n):
+                val = matrix[i][j]
+                if val in ("0", "0.0", "0.00"):
+                    continue
+                if i > j and matrix[j][i] == val:
+                    # draw undirected pair once
+                    continue
+                edge_traces.append(
+                    {
+                        "x": [xs[i], xs[j]],
+                        "y": [ys[i], ys[j]],
+                        "z": [zs[i], zs[j]],
+                        "w": val,
+                    }
+                )
+
+        traces_js = []
+        traces_js.append(
+            f"""{{
+              type: 'scatter3d',
+              mode: 'markers+text',
+              x: [{node_x}],
+              y: [{node_y}],
+              z: [{node_z}],
+              text: [{labels}],
+              textposition: 'top center',
+              marker: {{size: 8, color: '#1f3b57'}},
+              textfont: {{color: '#000000'}},
+              name: 'vertices'
+            }}"""
+        )
+        for e in edge_traces:
+            traces_js.append(
+                f"""{{
+              type: 'scatter3d',
+              mode: 'lines+text',
+              x: [{e['x'][0]:.5f}, {e['x'][1]:.5f}],
+              y: [{e['y'][0]:.5f}, {e['y'][1]:.5f}],
+              z: [{e['z'][0]:.5f}, {e['z'][1]:.5f}],
+              text: ['', {repr(str(e['w']))}],
+              textposition: 'middle center',
+              line: {{width: 6, color: '#222222'}},
+              textfont: {{color: '#000000', size: 11}},
+              hoverinfo: 'text',
+              showlegend: false
+            }}"""
+            )
+
+        printed = "<br>".join(
+            "[ " + "  ".join(row) + " ]" for row in matrix
+        )
+        html = f"""<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>{title}</title>
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+<style>
+html,body{{margin:0;height:100%;background:#fff;color:#000;font-family:sans-serif}}
+#g{{height:75vh}}
+pre{{padding:12px;color:#000}}
+</style>
+</head><body>
+<div id="g"></div>
+<pre>{title}\\n{printed}</pre>
+<script>
+const data = [{",".join(traces_js)}];
+Plotly.newPlot('g', data, {{
+  title: {{text: {repr(title + " — drag to rotate")}, font: {{color: '#000'}}}},
+  paper_bgcolor: '#fff',
+  font: {{color: '#000'}},
+  scene: {{
+    aspectmode: 'cube',
+    xaxis: {{title: 'x', color: '#000'}},
+    yaxis: {{title: 'y', color: '#000'}},
+    zaxis: {{title: 'z', color: '#000'}}
+  }},
+  margin: {{l: 0, r: 0, t: 40, b: 0}}
+}}, {{responsive: true}});
+</script></body></html>
+"""
+        path = os.path.join(os.path.expanduser("~"), "matrix_view.html")
+        try:
+            path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "matrix_view.html")
+        except Exception:
+            pass
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(html)
+        return path
+
+    @staticmethod
+    def _open_file(path):
+        path = os.path.abspath(path)
+        try:
+            if sys.platform == "darwin":
+                subprocess.Popen(["open", path])
+            elif sys.platform.startswith("win"):
+                os.startfile(path)  # type: ignore[attr-defined]
+            else:
+                subprocess.Popen(["xdg-open", path])
+        except Exception as exc:
+            messagebox.showinfo("Saved", f"Saved to:\n{path}\n\nCould not auto-open ({exc}).")
+
+
+if __name__ == "__main__":
+    GraphEditor().mainloop()

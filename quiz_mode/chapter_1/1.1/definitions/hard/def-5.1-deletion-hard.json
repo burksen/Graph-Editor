@@ -1,0 +1,31 @@
+{
+  "id": "def-5.1-deletion-hard",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 5.1",
+  "term": "Deletion notation",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ edge e. ____ vertex v. ____ vertex set.",
+  "blanks": [
+    "G-e",
+    "G-v",
+    "G-S"
+  ],
+  "statement": "G-e is G with the edge e deleted. G-M deletes a set M of edges. G-v deletes the vertex v. G-S deletes a set S of vertices.",
+  "choices": [
+    "G-M | G-S | G-e",
+    "G[e] | G[v] | G-M",
+    "G-e | G-v | G-S",
+    "G-v | G-e | G[T]"
+  ],
+  "choice_index": 2,
+  "response_prompt": "____ edge e. ____ vertex v. ____ vertex set.",
+  "response_answer": "G-e is G with the edge e deleted. G-M deletes a set M of edges. G-v deletes the vertex v. G-S deletes a set S of vertices.",
+  "self_grade": true
+}

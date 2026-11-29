@@ -1,0 +1,30 @@
+{
+  "id": "def-c2s3-weight-hard",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 2.1",
+  "term": "Weighted distance",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Weights are ____, and d(u, u) = ____.",
+  "blanks": [
+    "nonnegative",
+    "0"
+  ],
+  "statement": "From the shortest-path section on, every weight is nonnegative. The distance is the least length of a path, or infinite if none exists, and the distance from a vertex to itself is 0.",
+  "choices": [
+    "digraph | matching",
+    "nonnegative | chord",
+    "nonnegative | 0",
+    "loop | 0"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Weights are ____, and d(u, u) = ____.",
+  "response_answer": "From the shortest-path section on, every weight is nonnegative. The distance is the least length of a path, or infinite if none exists, and the distance from a vertex to itself is 0.",
+  "self_grade": true
+}

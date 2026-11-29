@@ -1,0 +1,31 @@
+{
+  "id": "concept-c2s1-current-medium",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Pitfall 3.4",
+  "term": "Current cycle",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "An edge deleted while reducing a connected graph to a ____ tree must lie on a cycle of the ____ graph.",
+  "blanks": [
+    "spanning",
+    "current"
+  ],
+  "statement": "An edge deleted while reducing a connected graph to a spanning tree must lie on a cycle of the current graph.",
+  "choices": [
+    "digraph | matching",
+    "spanning | current",
+    "loop | current",
+    "spanning | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "An edge deleted while reducing a connected graph to a ____ tree must lie on a cycle of the ____ graph.",
+  "response_answer": "An edge deleted while reducing a connected graph to a spanning tree must lie on a cycle of the current graph.",
+  "self_grade": true,
+  "cited": "Deleting an edge of a cycle of the original graph can disconnect the graph that remains."
+}

@@ -1,0 +1,29 @@
+{
+  "id": "def-c7s1-fan-extreme",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Theorem 26.10",
+  "term": "Vizing fan",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A Vizing fan at an uncolored edge uv is a maximal sequence of neighbors whose colors shift along the colored edges at u."
+  ],
+  "statement": "A Vizing fan at an uncolored edge uv is a maximal sequence of neighbors whose colors shift along the colored edges at u.",
+  "choices": [
+    "The line graph L(G) has a vertex for each edge of G, and two of those vertices are adjacent when the edges share an endpoint.",
+    "An edge coloring is proper when edges that share a vertex receive different colors.",
+    "A Vizing fan at an uncolored edge uv is a maximal sequence of neighbors whose colors shift along the colored edges at u.",
+    "A k-edge-coloring assigns each edge a color from a set of k colors."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Vizing fan.",
+  "response_answer": "A Vizing fan at an uncolored edge uv is a maximal sequence of neighbors whose colors shift along the colored edges at u.",
+  "self_grade": true
+}

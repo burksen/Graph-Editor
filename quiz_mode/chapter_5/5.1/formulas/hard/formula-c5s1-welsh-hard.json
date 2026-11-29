@@ -1,0 +1,32 @@
+{
+  "id": "formula-c5s1-welsh-hard",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Proposition 20.12",
+  "term": "Welsh-Powell bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "d1 at least d2",
+    "chromatic number",
+    "min{di, i - 1}"
+  ],
+  "statement": "If the degrees are d1 at least d2 and so on down to dn, then the chromatic number is at most 1 plus the maximum of min{di, i - 1}.",
+  "choices": [
+    "digraph | matching | cover",
+    "d1 at least d2 | chromatic number | chord",
+    "d1 at least d2 | chromatic number | min{di, i - 1}",
+    "loop | chromatic number | min{di, i - 1}"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "If the degrees are d1 at least d2 and so on down to dn, then the chromatic number is at most 1 plus the maximum of min{di, i - 1}.",
+  "self_grade": true,
+  "definition_id": "def-c5s1-welsh-hard"
+}

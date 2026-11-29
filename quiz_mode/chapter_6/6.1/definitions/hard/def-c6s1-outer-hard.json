@@ -1,0 +1,31 @@
+{
+  "id": "def-c6s1-outer-hard",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 23.1",
+  "term": "Outer face",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "outer face",
+    "unique",
+    "unbounded face"
+  ],
+  "statement": "The outer face is the unique unbounded face of a plane graph.",
+  "choices": [
+    "outer face | unique | chord",
+    "digraph | matching | cover",
+    "outer face | unique | unbounded face",
+    "loop | unique | unbounded face"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "The outer face is the unique unbounded face of a plane graph.",
+  "self_grade": true
+}

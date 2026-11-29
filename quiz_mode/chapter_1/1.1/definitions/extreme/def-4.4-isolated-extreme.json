@@ -1,0 +1,29 @@
+{
+  "id": "def-4.4-isolated-extreme",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 4.4",
+  "term": "Isolated vertex",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Isolated vertex: ____.",
+  "blanks": [
+    "An isolated vertex is a vertex of degree 0. An isolated vertex forms a trivial component."
+  ],
+  "statement": "An isolated vertex is a vertex of degree 0. An isolated vertex forms a trivial component.",
+  "choices": [
+    "A trail is a walk with no repeated edge.",
+    "A cut-vertex is a vertex whose deletion increases the number of components.",
+    "A set S of vertices is independent if and only if G[S] has no edges.",
+    "An isolated vertex is a vertex of degree 0. An isolated vertex forms a trivial component."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: Isolated vertex.",
+  "response_answer": "An isolated vertex is a vertex of degree 0. An isolated vertex forms a trivial component.",
+  "self_grade": true
+}

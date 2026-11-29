@@ -1,0 +1,31 @@
+{
+  "id": "concept-non-cut-vertices-hard",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Proposition 9.2",
+  "term": "Non-cut-vertices",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ edge gives a ____ path. Its two ends are not a ____.",
+  "blanks": [
+    "nonloop",
+    "maximal",
+    "cut-vertex"
+  ],
+  "statement": "A graph with a nonloop edge has a maximal path with two distinct endpoints, and neither endpoint is a cut-vertex. The neighbors of an endpoint lie on the path, so they stay in one component after that endpoint is deleted.",
+  "choices": [
+    "added | closed | component",
+    "loop | maximum | leaf",
+    "nonloop | maximal | cut-vertex",
+    "nonloop | shortest | neighbor"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A ____ edge gives a ____ path. Its two ends are not a ____.",
+  "response_answer": "A graph with a nonloop edge has a maximal path with two distinct endpoints, and neither endpoint is a cut-vertex. The neighbors of an endpoint lie on the path, so they stay in one component after that endpoint is deleted.",
+  "self_grade": true
+}

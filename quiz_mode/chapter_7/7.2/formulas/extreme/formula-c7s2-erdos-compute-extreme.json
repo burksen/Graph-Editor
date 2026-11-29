@@ -1,0 +1,31 @@
+{
+  "id": "formula-c7s2-erdos-compute-extreme",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 27.17",
+  "term": "Chvátal–Erdős",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "K3 has connectivity 2 and independence number 1, so the theorem applies."
+  ],
+  "statement": "K3 has connectivity 2 and independence number 1, so the theorem applies.",
+  "choices": [
+    "K3 has connectivity 2 and independence number 1, so the theorem applies.",
+    "A bipartite graph with parts of sizes 2 and 3 has no spanning cycle.",
+    "Deleting the two vertices a and b of that bipartite example leaves three components.",
+    "Deleting one vertex of a cycle leaves a path, which is one component."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the result: Chvátal–Erdős.",
+  "response_answer": "K3 has connectivity 2 and independence number 1, so the theorem applies.",
+  "self_grade": true,
+  "definition_id": "def-c7s2-erdos-extreme",
+  "compute": true
+}

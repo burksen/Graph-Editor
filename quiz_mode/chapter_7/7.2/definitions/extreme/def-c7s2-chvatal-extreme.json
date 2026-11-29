@@ -1,0 +1,29 @@
+{
+  "id": "def-c7s2-chvatal-extreme",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Theorem 27.11",
+  "term": "Chvátal's condition",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Chvátal's condition says that for every i with 1 at most i and i less than n over 2, the ith degree exceeds i or the degree in position n minus i is at least n minus i."
+  ],
+  "statement": "Chvátal's condition says that for every i with 1 at most i and i less than n over 2, the ith degree exceeds i or the degree in position n minus i is at least n minus i.",
+  "choices": [
+    "Chvátal's condition says that for every i with 1 at most i and i less than n over 2, the ith degree exceeds i or the degree in position n minus i is at least n minus i.",
+    "A Hamiltonian path is a spanning path through every vertex.",
+    "The closure C(G) is obtained by repeatedly adding an edge between nonadjacent vertices whose current degrees sum to at least n, until no such pair remains.",
+    "A Hamiltonian cycle is a spanning cycle, and a graph that has one is Hamiltonian."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Chvátal's condition.",
+  "response_answer": "Chvátal's condition says that for every i with 1 at most i and i less than n over 2, the ith degree exceeds i or the degree in position n minus i is at least n minus i.",
+  "self_grade": true
+}

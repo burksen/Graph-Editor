@@ -1,0 +1,30 @@
+{
+  "id": "concept-well-ordering-easy",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Theorem 1.1",
+  "term": "Well-ordering",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Theorem 1.1 assumes that a nonempty set of positive integers has a ____ element.",
+  "blanks": [
+    "least"
+  ],
+  "statement": "The proof of Theorem 1.1 assumes the Well-Ordering Property: every nonempty set of positive integers has a least element. It then takes a least n for which P(n) fails.",
+  "choices": [
+    "even",
+    "least",
+    "greatest",
+    "bipartite"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Theorem 1.1 assumes that a nonempty set of positive integers has a ____ element.",
+  "response_answer": "The proof of Theorem 1.1 assumes the Well-Ordering Property: every nonempty set of positive integers has a least element. It then takes a least n for which P(n) fails.",
+  "self_grade": true,
+  "cited": "The Well-Ordering Property is assumed in the proof of Theorem 1.1. It is not proved in section 1.1."
+}

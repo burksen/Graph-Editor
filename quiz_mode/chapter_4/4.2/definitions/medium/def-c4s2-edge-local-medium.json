@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s2-edge-local-medium",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 18.21",
+  "term": "Local edge numbers",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The number ____ is the maximum number of pairwise edge-disjoint x,y-paths, and ____ is the minimum number of edges whose deletion leaves no x,y-path.",
+  "blanks": [
+    "lambda'(x, y)",
+    "kappa'(x, y)"
+  ],
+  "statement": "The number lambda'(x, y) is the maximum number of pairwise edge-disjoint x,y-paths, and kappa'(x, y) is the minimum number of edges whose deletion leaves no x,y-path.",
+  "choices": [
+    "lambda'(x, y) | chord",
+    "loop | kappa'(x, y)",
+    "lambda'(x, y) | kappa'(x, y)",
+    "digraph | matching"
+  ],
+  "choice_index": 2,
+  "response_prompt": "The number ____ is the maximum number of pairwise edge-disjoint x,y-paths, and ____ is the minimum number of edges whose deletion leaves no x,y-path.",
+  "response_answer": "The number lambda'(x, y) is the maximum number of pairwise edge-disjoint x,y-paths, and kappa'(x, y) is the minimum number of edges whose deletion leaves no x,y-path.",
+  "self_grade": true
+}

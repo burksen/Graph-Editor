@@ -1,0 +1,31 @@
+{
+  "id": "def-c4s1-edge-cut-hard",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 17.14",
+  "term": "Edge cut",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "An ____ is the bracket of S and ____, and S is ____.",
+  "blanks": [
+    "edge cut",
+    "the complement of S",
+    "nonempty"
+  ],
+  "statement": "An edge cut is the bracket of S and the complement of S, where S is a nonempty set of vertices and S is not the entire vertex set.",
+  "choices": [
+    "edge cut | the complement of S | nonempty",
+    "edge cut | the complement of S | chord",
+    "digraph | matching | cover",
+    "loop | the complement of S | nonempty"
+  ],
+  "choice_index": 0,
+  "response_prompt": "An ____ is the bracket of S and ____, and S is ____.",
+  "response_answer": "An edge cut is the bracket of S and the complement of S, where S is a nonempty set of vertices and S is not the entire vertex set.",
+  "self_grade": true
+}

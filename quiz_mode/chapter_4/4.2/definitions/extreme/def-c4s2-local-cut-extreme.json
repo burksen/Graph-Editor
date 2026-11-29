@@ -1,0 +1,29 @@
+{
+  "id": "def-c4s2-local-cut-extreme",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 18.17",
+  "term": "Local cut",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Local cut: ____.",
+  "blanks": [
+    "An x,y-cut is a set of vertices, containing neither x nor y, whose deletion leaves no x,y-path, and the local connectivity is the minimum size of such a set."
+  ],
+  "statement": "An x,y-cut is a set of vertices, containing neither x nor y, whose deletion leaves no x,y-path, and the local connectivity is the minimum size of such a set.",
+  "choices": [
+    "Subdividing an edge uv replaces that edge by a path through a new vertex w from u to v.",
+    "An x,y-cut is a set of vertices, containing neither x nor y, whose deletion leaves no x,y-path, and the local connectivity is the minimum size of such a set.",
+    "Two paths are internally disjoint when they share no internal vertex.",
+    "An ear is a maximal path whose internal vertices have degree 2 in the graph."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Local cut.",
+  "response_answer": "An x,y-cut is a set of vertices, containing neither x nor y, whose deletion leaves no x,y-path, and the local connectivity is the minimum size of such a set.",
+  "self_grade": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s3-simple-needed-easy",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Pitfall 22.9",
+  "term": "Simplicity is required",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The second coefficient of the chromatic polynomial equals minus the number of edges only for simple graphs; a ____ gives k squared - k.",
+  "blanks": [
+    "double edge"
+  ],
+  "statement": "The second coefficient of the chromatic polynomial equals minus the number of edges only for simple graphs; a double edge gives k squared - k.",
+  "choices": [
+    "double edge",
+    "digraph",
+    "chord",
+    "loop"
+  ],
+  "choice_index": 0,
+  "response_prompt": "The second coefficient of the chromatic polynomial equals minus the number of edges only for simple graphs; a ____ gives k squared - k.",
+  "response_answer": "The second coefficient of the chromatic polynomial equals minus the number of edges only for simple graphs; a double edge gives k squared - k.",
+  "self_grade": true
+}

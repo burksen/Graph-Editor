@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s3-far-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Pitfall 22.20",
+  "term": "A far simplicial vertex",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "In a connected chordal graph, some vertex at maximum distance from a given vertex is simplicial, and West's induction can return a vertex of the separator instead."
+  ],
+  "statement": "In a connected chordal graph, some vertex at maximum distance from a given vertex is simplicial, and West's induction can return a vertex of the separator instead.",
+  "choices": [
+    "A polynomial is determined by its values at infinitely many integers, so the chromatic polynomial is well defined.",
+    "Two proper colorings that use different names for the same partition are counted as distinct values of chi(G; k).",
+    "In a connected chordal graph, some vertex at maximum distance from a given vertex is simplicial, and West's induction can return a vertex of the separator instead.",
+    "The chromatic number is the least k for which chi(G; k) is positive."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: A far simplicial vertex.",
+  "response_answer": "In a connected chordal graph, some vertex at maximum distance from a given vertex is simplicial, and West's induction can return a vertex of the separator instead.",
+  "self_grade": true
+}

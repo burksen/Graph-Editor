@@ -1,0 +1,178 @@
+{
+  "id": "ident-c4s2-ear-extreme",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "identification",
+  "difficulty": "extreme",
+  "source": "Definition 18.6",
+  "term": "Ear edge",
+  "prompt": ".",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "c0",
+        "x": 0,
+        "y": -200
+      },
+      {
+        "id": "c1",
+        "x": 100,
+        "y": -173
+      },
+      {
+        "id": "c2",
+        "x": 173,
+        "y": -100
+      },
+      {
+        "id": "c3",
+        "x": 200,
+        "y": 0
+      },
+      {
+        "id": "c4",
+        "x": 173,
+        "y": 100
+      },
+      {
+        "id": "c5",
+        "x": 100,
+        "y": 173
+      },
+      {
+        "id": "c6",
+        "x": 0,
+        "y": 200
+      },
+      {
+        "id": "c7",
+        "x": -100,
+        "y": 173
+      },
+      {
+        "id": "c8",
+        "x": -173,
+        "y": 100
+      },
+      {
+        "id": "c9",
+        "x": -200,
+        "y": 0
+      },
+      {
+        "id": "c10",
+        "x": -173,
+        "y": -100
+      },
+      {
+        "id": "c11",
+        "x": -100,
+        "y": -173
+      }
+    ],
+    "edges": [
+      {
+        "id": "e0",
+        "u": "c0",
+        "v": "c1",
+        "directed": true
+      },
+      {
+        "id": "e1",
+        "u": "c1",
+        "v": "c2",
+        "directed": true
+      },
+      {
+        "id": "e2",
+        "u": "c2",
+        "v": "c3",
+        "directed": true
+      },
+      {
+        "id": "e3",
+        "u": "c3",
+        "v": "c4",
+        "directed": true
+      },
+      {
+        "id": "e4",
+        "u": "c4",
+        "v": "c5",
+        "directed": true
+      },
+      {
+        "id": "e5",
+        "u": "c5",
+        "v": "c6",
+        "directed": true
+      },
+      {
+        "id": "e6",
+        "u": "c6",
+        "v": "c7",
+        "directed": true
+      },
+      {
+        "id": "e7",
+        "u": "c7",
+        "v": "c8",
+        "directed": true
+      },
+      {
+        "id": "e8",
+        "u": "c8",
+        "v": "c9",
+        "directed": true
+      },
+      {
+        "id": "e9",
+        "u": "c9",
+        "v": "c10",
+        "directed": true
+      },
+      {
+        "id": "e10",
+        "u": "c10",
+        "v": "c11",
+        "directed": true
+      },
+      {
+        "id": "e11",
+        "u": "c11",
+        "v": "c0",
+        "directed": true
+      },
+      {
+        "id": "chord",
+        "u": "c0",
+        "v": "c4",
+        "directed": true
+      }
+    ]
+  },
+  "correct": [
+    "chord"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "The directed chord is the unique shortest ear off the built directed cycle.",
+  "built": [
+    "e0",
+    "e1",
+    "e2",
+    "e3",
+    "e4",
+    "e5",
+    "e6",
+    "e7",
+    "e8",
+    "e9",
+    "e10",
+    "e11"
+  ],
+  "board": {
+    "arrows": true
+  }
+}

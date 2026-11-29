@@ -1,0 +1,93 @@
+{
+  "id": "ident-cycle-bridge-easy",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Lemma 8.3",
+  "term": "Cycle edge",
+  "prompt": "Identify an edge that lies on a cycle.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 80,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 40,
+        "y": 70
+      },
+      {
+        "id": "d",
+        "x": 180,
+        "y": 70
+      },
+      {
+        "id": "e",
+        "x": 140,
+        "y": 140
+      },
+      {
+        "id": "f",
+        "x": 220,
+        "y": 140
+      }
+    ],
+    "edges": [
+      {
+        "id": "ab",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "bc",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "ac",
+        "u": "a",
+        "v": "c"
+      },
+      {
+        "id": "cd",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "de",
+        "u": "d",
+        "v": "e"
+      },
+      {
+        "id": "ef",
+        "u": "e",
+        "v": "f"
+      },
+      {
+        "id": "df",
+        "u": "d",
+        "v": "f"
+      }
+    ]
+  },
+  "correct": [
+    "ab",
+    "bc",
+    "ac",
+    "de",
+    "ef",
+    "df"
+  ],
+  "count": 6,
+  "found_limit": 1,
+  "reason": "Minimum degree is 2, so a cycle exists. Each triangle edge lies on a cycle. The bridge cd does not."
+}

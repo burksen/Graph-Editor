@@ -1,0 +1,30 @@
+{
+  "id": "concept-induced-subcube-medium",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Example 1.3.8",
+  "term": "Induced subcube",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The induced subgraph is a ____, because the free coordinates differ in ____ position.",
+  "blanks": [
+    "subcube",
+    "one"
+  ],
+  "statement": "The subgraph induced by fixing some coordinates of Q_k is a subcube, because two of its vertices are adjacent exactly when the free coordinates differ in one position.",
+  "choices": [
+    "subcube | one",
+    "path | one",
+    "subcube | two",
+    "cycle | one"
+  ],
+  "choice_index": 0,
+  "response_prompt": "The induced subgraph is a ____, because the free coordinates differ in ____ position.",
+  "response_answer": "The subgraph induced by fixing some coordinates of Q_k is a subcube, because two of its vertices are adjacent exactly when the free coordinates differ in one position.",
+  "self_grade": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "concept-cut-edge-proof-medium",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Theorem 5.3",
+  "term": "Cut-edge proof",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If the component minus e stays connected, an x,y-path plus e forms a ____. If e lies on a cycle, that component stays ____.",
+  "blanks": [
+    "cycle",
+    "connected"
+  ],
+  "statement": "An edge e is a cut-edge if and only if it lies on no cycle. If its component stays connected after e is deleted, a path between its endpoints plus e is a cycle. If e lies on a cycle, a path that used e can be rerouted along the rest of the cycle.",
+  "choices": [
+    "cut-vertex | disconnected",
+    "cycle | connected",
+    "trail with a repeated edge | bipartite",
+    "component | Eulerian"
+  ],
+  "choice_index": 1,
+  "response_prompt": "If the component minus e stays connected, an x,y-path plus e forms a ____. If e lies on a cycle, that component stays ____.",
+  "response_answer": "An edge e is a cut-edge if and only if it lies on no cycle. If its component stays connected after e is deleted, a path between its endpoints plus e is a cycle. If e lies on a cycle, a path that used e can be rerouted along the rest of the cycle.",
+  "self_grade": true
+}

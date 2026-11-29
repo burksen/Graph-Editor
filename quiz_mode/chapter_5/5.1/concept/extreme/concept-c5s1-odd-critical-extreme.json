@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s1-odd-critical-extreme",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Example 20.4",
+  "term": "Odd cycles are critical",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The 3-critical graphs are exactly the odd cycles, and a pair of parallel edges is not critical."
+  ],
+  "statement": "The 3-critical graphs are exactly the odd cycles, and a pair of parallel edges is not critical.",
+  "choices": [
+    "Breadth-first search 2-colors a component by the parity of distance from a root, and equal parity on an edge produces an odd cycle.",
+    "For r at least 2 the join of a cycle of length 2r + 1 with a clique has chromatic number one larger than its clique number.",
+    "The product coloring g(u) + h(v) modulo k is proper because the two relevant colors differ by an integer from 1 to k - 1, not by k.",
+    "The 3-critical graphs are exactly the odd cycles, and a pair of parallel edges is not critical."
+  ],
+  "choice_index": 3,
+  "response_prompt": "Explain: Odd cycles are critical.",
+  "response_answer": "The 3-critical graphs are exactly the odd cycles, and a pair of parallel edges is not critical.",
+  "self_grade": true
+}

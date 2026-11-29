@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s1-harary-size-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Lemma 17.8",
+  "term": "Harary degree",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Harary degree: ____.",
+  "blanks": [
+    "If 2 is at most k and k is less than n, the Harary graph has minimum degree k and ceil(kn/2) edges, and when k and n are both odd the vertex h has degree k + 1."
+  ],
+  "statement": "If 2 is at most k and k is less than n, the Harary graph has minimum degree k and ceil(kn/2) edges, and when k and n are both odd the vertex h has degree k + 1.",
+  "choices": [
+    "If 2 is at most k and k is less than n, the Harary graph has minimum degree k and ceil(kn/2) edges, and when k and n are both odd the vertex h has degree k + 1.",
+    "For a set S of vertices, G - S is the subgraph induced by the vertices that remain, and a cut-vertex is a vertex whose deletion increases the number of components.",
+    "The connectivity kappa(G) is the minimum size of a vertex set S such that G - S is disconnected or has only one vertex, and G is k-connected when that number is at least k.",
+    "A separating set, or vertex cut, is a set of vertices whose deletion leaves more than one component."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Harary degree.",
+  "response_answer": "If 2 is at most k and k is less than n, the Harary graph has minimum degree k and ceil(kn/2) edges, and when k and n are both odd the vertex h has degree k + 1.",
+  "self_grade": true,
+  "formula_id": "formula-c4s1-harary-size-extreme"
+}

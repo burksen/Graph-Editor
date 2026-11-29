@@ -1,0 +1,31 @@
+{
+  "id": "def-c5s1-chi-hard",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 20.1",
+  "term": "Chromatic number",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "k-colorable",
+    "proper k-coloring",
+    "chi(G)"
+  ],
+  "statement": "A graph is k-colorable when it has a proper k-coloring, and the chromatic number chi(G) is the least such k.",
+  "choices": [
+    "digraph | matching | cover",
+    "k-colorable | proper k-coloring | chi(G)",
+    "loop | proper k-coloring | chi(G)",
+    "k-colorable | proper k-coloring | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "A graph is k-colorable when it has a proper k-coloring, and the chromatic number chi(G) is the least such k.",
+  "self_grade": true
+}

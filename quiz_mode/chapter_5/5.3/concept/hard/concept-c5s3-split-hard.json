@@ -1,0 +1,31 @@
+{
+  "id": "concept-c5s3-split-hard",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Theorem 22.6",
+  "term": "Equal colors on an edge",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "G - e",
+    "different colors",
+    "contraction"
+  ],
+  "statement": "The proper colorings of G - e split into those with different colors on the ends of e, which color G, and those with equal colors on the ends, which color the contraction.",
+  "choices": [
+    "digraph | matching | cover",
+    "loop | different colors | contraction",
+    "G - e | different colors | contraction",
+    "G - e | different colors | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "The proper colorings of G - e split into those with different colors on the ends of e, which color G, and those with equal colors on the ends, which color the contraction.",
+  "self_grade": true
+}

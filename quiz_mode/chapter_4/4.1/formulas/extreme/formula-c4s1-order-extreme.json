@@ -1,0 +1,30 @@
+{
+  "id": "formula-c4s1-order-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Remark 17.2",
+  "term": "Order bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Order bound: ____.",
+  "blanks": [
+    "The connectivity kappa(G) is at most n(G) - 1, and if two vertices are nonadjacent then kappa(G) is at most n(G) - 2."
+  ],
+  "statement": "The connectivity kappa(G) is at most n(G) - 1, and if two vertices are nonadjacent then kappa(G) is at most n(G) - 2.",
+  "choices": [
+    "The complete bipartite graph with part sizes m and n has connectivity equal to the minimum of m and n.",
+    "The k-dimensional cube has connectivity k for every k at least 0.",
+    "The complete graph on n vertices has connectivity n - 1.",
+    "The connectivity kappa(G) is at most n(G) - 1, and if two vertices are nonadjacent then kappa(G) is at most n(G) - 2."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the result: Order bound.",
+  "response_answer": "The connectivity kappa(G) is at most n(G) - 1, and if two vertices are nonadjacent then kappa(G) is at most n(G) - 2.",
+  "self_grade": true,
+  "definition_id": "def-c4s1-order-extreme"
+}

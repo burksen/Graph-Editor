@@ -1,0 +1,31 @@
+{
+  "id": "concept-path-trail-walk-hard",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Pitfall 2.6",
+  "term": "Path, trail, and walk",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Path implies ____, which implies ____. A trail may repeat ____.",
+  "blanks": [
+    "trail",
+    "walk",
+    "vertices"
+  ],
+  "statement": "Every path is a trail and every trail is a walk. Neither converse holds. A trail may repeat vertices, a walk may repeat edges, and only a path is itself a graph.",
+  "choices": [
+    "trail | path | no vertices",
+    "trail | walk | vertices",
+    "cycle | trail | components",
+    "walk | path | edges"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Path implies ____, which implies ____. A trail may repeat ____.",
+  "response_answer": "Every path is a trail and every trail is a walk. Neither converse holds. A trail may repeat vertices, a walk may repeat edges, and only a path is itself a graph.",
+  "self_grade": true
+}

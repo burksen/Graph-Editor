@@ -1,0 +1,31 @@
+{
+  "id": "formula-c4s3-iterations-compute-extreme",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Lemma 19.8",
+  "term": "Labeling bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "On the lecture network of 6 vertices, labeling finishes after at most 6 iterations."
+  ],
+  "statement": "On the lecture network of 6 vertices, labeling finishes after at most 6 iterations.",
+  "choices": [
+    "On the lecture network of 6 vertices, labeling finishes after at most 6 iterations.",
+    "On the lecture flow of value 1, the net flow out of the source side of a minimum cut equals 1.",
+    "In the lecture flow of value 1, the sink has 1 unit entering and 0 units leaving.",
+    "Augmenting the lecture flow of value 1 along a path of tolerance 1 produces a flow of value 2."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the result: Labeling bound.",
+  "response_answer": "On the lecture network of 6 vertices, labeling finishes after at most 6 iterations.",
+  "self_grade": true,
+  "definition_id": "def-c4s3-iterations-extreme",
+  "compute": true
+}

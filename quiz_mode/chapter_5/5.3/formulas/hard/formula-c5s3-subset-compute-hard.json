@@ -1,0 +1,33 @@
+{
+  "id": "formula-c5s3-subset-compute-hard",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Theorem 22.11",
+  "term": "Subset expansion",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "empty edge set",
+    "k to the n",
+    "n components"
+  ],
+  "statement": "The empty edge set contributes k to the n, because the edgeless spanning subgraph has n components.",
+  "choices": [
+    "empty edge set | k to the n | n components",
+    "empty edge set | k to the n | chord",
+    "digraph | matching | cover",
+    "loop | k to the n | n components"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "The empty edge set contributes k to the n, because the edgeless spanning subgraph has n components.",
+  "self_grade": true,
+  "definition_id": "def-c5s3-subset-hard",
+  "compute": true
+}

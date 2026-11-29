@@ -1,0 +1,29 @@
+{
+  "id": "concept-c3s3-simple-easy",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Theorem 16.4",
+  "term": "Reduce to simple",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Deleting ____, and all but one edge from each parallel class, changes neither the odd components of G - S nor the existence of a 1-factor.",
+  "blanks": [
+    "loops"
+  ],
+  "statement": "Deleting loops, and all but one edge from each parallel class, changes neither the odd components of G - S nor the existence of a 1-factor.",
+  "choices": [
+    "digraph",
+    "chord",
+    "loop",
+    "loops"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Deleting ____, and all but one edge from each parallel class, changes neither the odd components of G - S nor the existence of a 1-factor.",
+  "response_answer": "Deleting loops, and all but one edge from each parallel class, changes neither the odd components of G - S nor the existence of a 1-factor.",
+  "self_grade": true
+}

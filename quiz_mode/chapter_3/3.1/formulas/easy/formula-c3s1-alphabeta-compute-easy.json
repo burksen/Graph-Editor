@@ -1,0 +1,31 @@
+{
+  "id": "formula-c3s1-alphabeta-compute-easy",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Lemma 13.31",
+  "term": "Cover complement",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If the independence number is 2 and the graph has 6 vertices, the vertex-cover number is ____.",
+  "blanks": [
+    "4"
+  ],
+  "statement": "If the independence number is 2 and the graph has 6 vertices, the vertex-cover number is 4.",
+  "choices": [
+    "digraph",
+    "loop",
+    "4",
+    "chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "If the independence number is 2 and the graph has 6 vertices, the vertex-cover number is ____.",
+  "response_answer": "If the independence number is 2 and the graph has 6 vertices, the vertex-cover number is 4.",
+  "self_grade": true,
+  "definition_id": "def-c3s1-alphabeta-easy",
+  "compute": true
+}

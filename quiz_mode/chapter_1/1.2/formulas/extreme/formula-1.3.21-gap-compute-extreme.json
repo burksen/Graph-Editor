@@ -1,0 +1,31 @@
+{
+  "id": "formula-1.3.21-gap-compute-extreme",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Remark 1.3.21",
+  "term": "Odd-cycle gap",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Odd-cycle gap: ____.",
+  "blanks": [
+    "A triangle has 3 edges, one edge meets its odd cycle, and a largest bipartite subgraph has 2 edges."
+  ],
+  "statement": "A triangle has 3 edges, one edge meets its odd cycle, and a largest bipartite subgraph has 2 edges.",
+  "choices": [
+    "The maximum number of edges in a triangle-free simple graph on 5 vertices is 6.",
+    "A triangle has 3 edges, one edge meets its odd cycle, and a largest bipartite subgraph has 2 edges.",
+    "The list 2, 0, 0 has sum 2, so some graph has those degrees, and no loopless graph does.",
+    "The minimum number of edges in a connected graph with n vertices is n-1."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the result: Odd-cycle gap.",
+  "response_answer": "A triangle has 3 edges, one edge meets its odd cycle, and a largest bipartite subgraph has 2 edges.",
+  "self_grade": true,
+  "definition_id": "def-1.3.21-gap-extreme",
+  "compute": true
+}

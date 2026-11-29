@@ -1,0 +1,32 @@
+{
+  "id": "def-c4s2-leave-hard",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Remark 18.13",
+  "term": "Leaving edges",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ means every ____ has ____ edges leaving it.",
+  "blanks": [
+    "k-edge-connected",
+    "nonempty proper vertex set",
+    "at least k"
+  ],
+  "statement": "A graph or a digraph is k-edge-connected exactly when every nonempty proper vertex set has at least k edges leaving it.",
+  "choices": [
+    "k-edge-connected | nonempty proper vertex set | chord",
+    "loop | nonempty proper vertex set | at least k",
+    "k-edge-connected | nonempty proper vertex set | at least k",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 2,
+  "response_prompt": "____ means every ____ has ____ edges leaving it.",
+  "response_answer": "A graph or a digraph is k-edge-connected exactly when every nonempty proper vertex set has at least k edges leaving it.",
+  "self_grade": true,
+  "formula_id": "formula-c4s2-leave-hard"
+}

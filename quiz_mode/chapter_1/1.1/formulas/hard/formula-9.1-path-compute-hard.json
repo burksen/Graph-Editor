@@ -1,0 +1,33 @@
+{
+  "id": "formula-9.1-path-compute-hard",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Proposition 9.1",
+  "term": "Path length bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Min degree ____: path at least ____, bound is that ____.",
+  "blanks": [
+    "4",
+    "4",
+    "degree"
+  ],
+  "statement": "A simple graph with minimum degree at least 4 has a path of length at least 4.",
+  "choices": [
+    "3 | 4 | size",
+    "4 | 4 | degree",
+    "4 | 5 | order",
+    "4 | 8 | component"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Min degree ____: path at least ____, bound is that ____.",
+  "response_answer": "A simple graph with minimum degree at least 4 has a path of length at least 4.",
+  "self_grade": true,
+  "definition_id": "def-9.1-path-hard",
+  "compute": true
+}

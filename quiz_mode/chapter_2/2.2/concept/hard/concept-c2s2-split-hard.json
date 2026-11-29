@@ -1,0 +1,30 @@
+{
+  "id": "concept-c2s2-split-hard",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Proposition 3.4",
+  "term": "Deletion-contraction",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The recurrence adds the graph after ____ e to the graph after ____ e.",
+  "blanks": [
+    "deleting",
+    "contracting"
+  ],
+  "statement": "If e is an edge and not a loop, the number of spanning trees is the number after deleting e plus the number after contracting e.",
+  "choices": [
+    "loop | contracting",
+    "digraph | matching",
+    "deleting | chord",
+    "deleting | contracting"
+  ],
+  "choice_index": 3,
+  "response_prompt": "The recurrence adds the graph after ____ e to the graph after ____ e.",
+  "response_answer": "If e is an edge and not a loop, the number of spanning trees is the number after deleting e plus the number after contracting e.",
+  "self_grade": true
+}

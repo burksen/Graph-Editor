@@ -1,0 +1,29 @@
+{
+  "id": "def-4.1-connection-easy",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 4.1",
+  "term": "Connection relation",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "u is connected to v when G has a ____.",
+  "blanks": [
+    "u,v-path"
+  ],
+  "statement": "The connection relation on V(G) consists of the ordered pairs (u, v) such that u is connected to v, that is, such that G has a u,v-path.",
+  "choices": [
+    "u,v-path",
+    "common component label only when u = v",
+    "u,v-edge",
+    "cut-edge between u and v"
+  ],
+  "choice_index": 0,
+  "response_prompt": "u is connected to v when G has a ____.",
+  "response_answer": "The connection relation on V(G) consists of the ordered pairs (u, v) such that u is connected to v, that is, such that G has a u,v-path.",
+  "self_grade": true
+}

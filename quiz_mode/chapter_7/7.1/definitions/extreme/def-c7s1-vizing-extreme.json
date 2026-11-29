@@ -1,0 +1,30 @@
+{
+  "id": "def-c7s1-vizing-extreme",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Theorem 26.10",
+  "term": "Vizing's theorem",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Every simple graph has chromatic index at most one more than its maximum degree. Each fan in the proof has at most Delta plus 1 edges."
+  ],
+  "statement": "Every simple graph has chromatic index at most one more than its maximum degree. Each fan in the proof has at most Delta plus 1 edges.",
+  "choices": [
+    "A k-edge-coloring assigns each edge a color from a set of k colors.",
+    "An edge coloring is proper when edges that share a vertex receive different colors.",
+    "Every simple graph has chromatic index at most one more than its maximum degree. Each fan in the proof has at most Delta plus 1 edges.",
+    "The line graph L(G) has a vertex for each edge of G, and two of those vertices are adjacent when the edges share an endpoint."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Vizing's theorem.",
+  "response_answer": "Every simple graph has chromatic index at most one more than its maximum degree. Each fan in the proof has at most Delta plus 1 edges.",
+  "self_grade": true,
+  "formula_id": "formula-c7s1-vizing-extreme"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "formula-c2s1-complete-compute-hard",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Corollary 10.6",
+  "term": "Complete Wiener index",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Complete on ____ vertices: Wiener index ____.",
+  "blanks": [
+    "5",
+    "10"
+  ],
+  "statement": "The complete graph on 5 vertices has Wiener index 10.",
+  "choices": [
+    "5 | chord",
+    "5 | 10",
+    "digraph | matching",
+    "loop | 10"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Complete on ____ vertices: Wiener index ____.",
+  "response_answer": "The complete graph on 5 vertices has Wiener index 10.",
+  "self_grade": true,
+  "definition_id": "def-c2s1-complete-hard",
+  "compute": true
+}

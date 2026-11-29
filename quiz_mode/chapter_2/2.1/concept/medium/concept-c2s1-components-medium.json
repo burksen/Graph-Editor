@@ -1,0 +1,30 @@
+{
+  "id": "concept-c2s1-components-medium",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Example 1.2",
+  "term": "Forest components",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Every ____ of a forest is a ____.",
+  "blanks": [
+    "component",
+    "tree"
+  ],
+  "statement": "Every component of a forest is a tree.",
+  "choices": [
+    "loop | tree",
+    "component | chord",
+    "digraph | matching",
+    "component | tree"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Every ____ of a forest is a ____.",
+  "response_answer": "Every component of a forest is a tree.",
+  "self_grade": true
+}

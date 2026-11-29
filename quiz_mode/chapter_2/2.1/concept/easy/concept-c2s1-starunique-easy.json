@@ -1,0 +1,29 @@
+{
+  "id": "concept-c2s1-starunique-easy",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Theorem 10.3",
+  "term": "Unique star",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The ____ is the only tree on n vertices whose Wiener index equals (n - 1)^2.",
+  "blanks": [
+    "star"
+  ],
+  "statement": "The star is the only tree on n vertices whose Wiener index equals (n - 1)^2.",
+  "choices": [
+    "chord",
+    "digraph",
+    "loop",
+    "star"
+  ],
+  "choice_index": 3,
+  "response_prompt": "The ____ is the only tree on n vertices whose Wiener index equals (n - 1)^2.",
+  "response_answer": "The star is the only tree on n vertices whose Wiener index equals (n - 1)^2.",
+  "self_grade": true
+}

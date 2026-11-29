@@ -1,0 +1,29 @@
+{
+  "id": "def-c4s1-dipole-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 17.7",
+  "term": "3-dipole",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "3-dipole: ____.",
+  "blanks": [
+    "The 3-dipole is the loopless graph on two vertices joined by three parallel edges."
+  ],
+  "statement": "The 3-dipole is the loopless graph on two vertices joined by three parallel edges.",
+  "choices": [
+    "The connectivity kappa(G) is the minimum size of a vertex set S such that G - S is disconnected or has only one vertex, and G is k-connected when that number is at least k.",
+    "A separating set, or vertex cut, is a set of vertices whose deletion leaves more than one component.",
+    "The 3-dipole is the loopless graph on two vertices joined by three parallel edges.",
+    "For a set S of vertices, G - S is the subgraph induced by the vertices that remain, and a cut-vertex is a vertex whose deletion increases the number of components."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: 3-dipole.",
+  "response_answer": "The 3-dipole is the loopless graph on two vertices joined by three parallel edges.",
+  "self_grade": true
+}

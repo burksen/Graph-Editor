@@ -1,0 +1,30 @@
+{
+  "id": "def-c3s1-gallai-extreme",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Theorem 13.34",
+  "term": "Gallai sum",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Gallai sum: ____.",
+  "blanks": [
+    "If G has no isolated vertex, then the matching number and the edge-cover number add to the number of vertices."
+  ],
+  "statement": "If G has no isolated vertex, then the matching number and the edge-cover number add to the number of vertices.",
+  "choices": [
+    "The vertices on the edges of a matching are saturated, and the other vertices are unsaturated.",
+    "A matching is a set of non-loop edges, no two of which share an endpoint.",
+    "If G has no isolated vertex, then the matching number and the edge-cover number add to the number of vertices.",
+    "A perfect matching saturates every vertex."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Gallai sum.",
+  "response_answer": "If G has no isolated vertex, then the matching number and the edge-cover number add to the number of vertices.",
+  "self_grade": true,
+  "formula_id": "formula-c3s1-gallai-extreme"
+}

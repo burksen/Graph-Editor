@@ -1,0 +1,31 @@
+{
+  "id": "formula-c6s1-euler-nonplanar-medium",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Example 23.18",
+  "term": "Euler obstructs K5 and K3,3",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "K5 has ____, which is ____, and triangle-free K3,3 has 9 edges, which is more than 8.",
+  "blanks": [
+    "10 edges",
+    "more than 9"
+  ],
+  "statement": "K5 has 10 edges, which is more than 9, and triangle-free K3,3 has 9 edges, which is more than 8.",
+  "choices": [
+    "loop | more than 9",
+    "10 edges | chord",
+    "10 edges | more than 9",
+    "digraph | matching"
+  ],
+  "choice_index": 2,
+  "response_prompt": "K5 has ____, which is ____, and triangle-free K3,3 has 9 edges, which is more than 8.",
+  "response_answer": "K5 has 10 edges, which is more than 9, and triangle-free K3,3 has 9 edges, which is more than 8.",
+  "self_grade": true,
+  "definition_id": "def-c6s1-euler-nonplanar-medium"
+}

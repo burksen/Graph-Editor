@@ -1,0 +1,30 @@
+{
+  "id": "def-c2s2-rosa-extreme",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Theorem 5.7",
+  "term": "Rosa count",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Rosa count: ____.",
+  "blanks": [
+    "If a tree with m edges has a graceful labeling, then the complete graph on 2m + 1 vertices decomposes into 2m + 1 copies of that tree."
+  ],
+  "statement": "If a tree with m edges has a graceful labeling, then the complete graph on 2m + 1 vertices decomposes into 2m + 1 copies of that tree.",
+  "choices": [
+    "The leaves are exactly the vertices that do not appear in the Prufer code.",
+    "If a tree with m edges has a graceful labeling, then the complete graph on 2m + 1 vertices decomposes into 2m + 1 copies of that tree.",
+    "The Prufer code of a tree on n at least 2 labeled vertices is the list of n - 2 neighbors recorded by repeatedly deleting the least remaining leaf.",
+    "The code records the neighbor of the deleted leaf, not the leaf itself."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Rosa count.",
+  "response_answer": "If a tree with m edges has a graceful labeling, then the complete graph on 2m + 1 vertices decomposes into 2m + 1 copies of that tree.",
+  "self_grade": true,
+  "formula_id": "formula-c2s2-rosa-extreme"
+}

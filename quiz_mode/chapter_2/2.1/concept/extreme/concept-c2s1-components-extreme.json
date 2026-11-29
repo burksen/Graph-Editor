@@ -1,0 +1,29 @@
+{
+  "id": "concept-c2s1-components-extreme",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Example 1.2",
+  "term": "Forest components",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Forest components: ____.",
+  "blanks": [
+    "Every component of a forest is a tree."
+  ],
+  "statement": "Every component of a forest is a tree.",
+  "choices": [
+    "Deleting a leaf from an n-vertex tree produces a tree with n - 1 vertices.",
+    "In an acyclic graph, the two endpoints of a maximal nontrivial path are leaves.",
+    "For an n-vertex graph, any two of the properties connected, acyclic, and n - 1 edges imply the third.",
+    "Every component of a forest is a tree."
+  ],
+  "choice_index": 3,
+  "response_prompt": "Explain: Forest components.",
+  "response_answer": "Every component of a forest is a tree.",
+  "self_grade": true
+}

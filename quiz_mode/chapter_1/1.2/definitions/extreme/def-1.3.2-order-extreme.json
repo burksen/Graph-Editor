@@ -1,0 +1,29 @@
+{
+  "id": "def-1.3.2-order-extreme",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 1.3.2",
+  "term": "Order",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Order: ____.",
+  "blanks": [
+    "The order of a graph G, written n(G), is the number of vertices of G. An n-vertex graph is a graph of order n."
+  ],
+  "statement": "The order of a graph G, written n(G), is the number of vertices of G. An n-vertex graph is a graph of order n.",
+  "choices": [
+    "The k-dimensional cube Q_k is the simple graph whose vertices are the k-tuples with entries in {0, 1}, two tuples being adjacent when they differ in exactly one coordinate.",
+    "The order of a graph G, written n(G), is the number of vertices of G. An n-vertex graph is a graph of order n.",
+    "A j-dimensional subcube of Q_k is a subgraph of Q_k isomorphic to Q_j.",
+    "The size of a graph G, written e(G), is the number of edges of G."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Order.",
+  "response_answer": "The order of a graph G, written n(G), is the number of vertices of G. An n-vertex graph is a graph of order n.",
+  "self_grade": true
+}

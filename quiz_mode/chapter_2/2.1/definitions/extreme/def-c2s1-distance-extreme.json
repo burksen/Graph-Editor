@@ -1,0 +1,29 @@
+{
+  "id": "def-c2s1-distance-extreme",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 7.1",
+  "term": "Distance",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Distance: ____.",
+  "blanks": [
+    "If G has a u, v-path, the distance d(u, v) is the least length of such a path. If it has none, the distance is infinite."
+  ],
+  "statement": "If G has a u, v-path, the distance d(u, v) is the least length of such a path. If it has none, the distance is infinite.",
+  "choices": [
+    "A graph with no cycle is acyclic.",
+    "A forest is an acyclic graph.",
+    "If G has a u, v-path, the distance d(u, v) is the least length of such a path. If it has none, the distance is infinite.",
+    "A tree is a connected acyclic graph."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Distance.",
+  "response_answer": "If G has a u, v-path, the distance d(u, v) is the least length of such a path. If it has none, the distance is infinite.",
+  "self_grade": true
+}

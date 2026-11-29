@@ -1,0 +1,30 @@
+{
+  "id": "concept-c2s3-cycle-medium",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Theorem 3.4",
+  "term": "No duplicated cycle",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "With ____ weights an optimal duplication contains no cycle. With a ____ weight it may contain a cycle.",
+  "blanks": [
+    "positive",
+    "zero"
+  ],
+  "statement": "With positive weights an optimal duplication contains no cycle. With a zero weight it may contain a cycle.",
+  "choices": [
+    "digraph | matching",
+    "positive | chord",
+    "positive | zero",
+    "loop | zero"
+  ],
+  "choice_index": 2,
+  "response_prompt": "With ____ weights an optimal duplication contains no cycle. With a ____ weight it may contain a cycle.",
+  "response_answer": "With positive weights an optimal duplication contains no cycle. With a zero weight it may contain a cycle.",
+  "self_grade": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "formula-c2s3-kruskal-size-extreme",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 1.4",
+  "term": "Kruskal size",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Kruskal size: ____.",
+  "blanks": [
+    "Kruskal's algorithm returns a spanning tree, so on n vertices the tree it returns has n - 1 edges."
+  ],
+  "statement": "Kruskal's algorithm returns a spanning tree, so on n vertices the tree it returns has n - 1 edges.",
+  "choices": [
+    "Kruskal's algorithm returns a spanning tree, so on n vertices the tree it returns has n - 1 edges.",
+    "If there is no odd vertex, the graph is Eulerian and a shortest postman tour has length w(G).",
+    "If a connected graph has exactly two odd vertices, a shortest postman tour has length w(G) plus the distance between those vertices.",
+    "On the triangle with weights w(ua) = 2, w(ub) = 3, and w(ab) = -2, Dijkstra's algorithm sets t(a) = 2, but the path u, b, a has length 1."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the result: Kruskal size.",
+  "response_answer": "Kruskal's algorithm returns a spanning tree, so on n vertices the tree it returns has n - 1 edges.",
+  "self_grade": true,
+  "definition_id": "def-c2s3-kruskal-size-extreme"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "formula-11.1-trails-compute-hard",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Theorem 11.1",
+  "term": "Trail count",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ odd vertices needs at least ____ ____.",
+  "blanks": [
+    "4",
+    "2",
+    "trails"
+  ],
+  "statement": "A connected nontrivial graph with 4 odd vertices needs at least 2 trails.",
+  "choices": [
+    "4 | 1 | trails",
+    "4 | 2 | trails",
+    "2 | 4 | vertices",
+    "4 | 2 | edges"
+  ],
+  "choice_index": 1,
+  "response_prompt": "____ odd vertices needs at least ____ ____.",
+  "response_answer": "A connected nontrivial graph with 4 odd vertices needs at least 2 trails.",
+  "self_grade": true,
+  "definition_id": "def-11.1-trails-hard",
+  "cited": "The notes use that the number of odd-degree vertices is even. That fact is proved in section 1.2, not in section 1.1.",
+  "compute": true
+}

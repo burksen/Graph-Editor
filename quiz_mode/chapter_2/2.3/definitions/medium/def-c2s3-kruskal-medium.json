@@ -1,0 +1,30 @@
+{
+  "id": "def-c2s3-kruskal-medium",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 1.1",
+  "term": "Kruskal",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Kruskal's algorithm sorts edges into ____ order of weight and accepts the next edge exactly when its endpoints lie in ____ components.",
+  "blanks": [
+    "nondecreasing",
+    "different"
+  ],
+  "statement": "Kruskal's algorithm sorts edges into nondecreasing order of weight and accepts the next edge exactly when its endpoints lie in different components.",
+  "choices": [
+    "nondecreasing | different",
+    "digraph | matching",
+    "nondecreasing | chord",
+    "loop | different"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Kruskal's algorithm sorts edges into ____ order of weight and accepts the next edge exactly when its endpoints lie in ____ components.",
+  "response_answer": "Kruskal's algorithm sorts edges into nondecreasing order of weight and accepts the next edge exactly when its endpoints lie in different components.",
+  "self_grade": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "concept-c2s3-cycle-extreme",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 3.4",
+  "term": "No duplicated cycle",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "No duplicated cycle: ____.",
+  "blanks": [
+    "With positive weights an optimal duplication contains no cycle. With a zero weight it may contain a cycle."
+  ],
+  "statement": "With positive weights an optimal duplication contains no cycle. With a zero weight it may contain a cycle.",
+  "choices": [
+    "With positive weights an optimal duplication contains no cycle. With a zero weight it may contain a cycle.",
+    "If the next accepted edge is missing from a minimum spanning tree, some other edge on the new cycle can replace it without raising the weight.",
+    "Each graph built by Kruskal's algorithm is a forest, because an accepted edge joins two different components and closes no cycle.",
+    "Breaking weight ties differently may return a different tree, and that tree is also a minimum spanning tree."
+  ],
+  "choice_index": 0,
+  "response_prompt": "Explain: No duplicated cycle.",
+  "response_answer": "With positive weights an optimal duplication contains no cycle. With a zero weight it may contain a cycle.",
+  "self_grade": true
+}

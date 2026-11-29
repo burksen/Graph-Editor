@@ -1,0 +1,30 @@
+{
+  "id": "def-c5s1-welsh-easy",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Proposition 20.12",
+  "term": "Welsh-Powell bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If the degrees are d1 at least d2 and so on down to dn, then the chromatic number is at most 1 plus the maximum of ____.",
+  "blanks": [
+    "min{di, i - 1}"
+  ],
+  "statement": "If the degrees are d1 at least d2 and so on down to dn, then the chromatic number is at most 1 plus the maximum of min{di, i - 1}.",
+  "choices": [
+    "digraph",
+    "min{di, i - 1}",
+    "chord",
+    "loop"
+  ],
+  "choice_index": 1,
+  "response_prompt": "If the degrees are d1 at least d2 and so on down to dn, then the chromatic number is at most 1 plus the maximum of ____.",
+  "response_answer": "If the degrees are d1 at least d2 and so on down to dn, then the chromatic number is at most 1 plus the maximum of min{di, i - 1}.",
+  "self_grade": true,
+  "formula_id": "formula-c5s1-welsh-easy"
+}

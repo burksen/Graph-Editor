@@ -1,0 +1,30 @@
+{
+  "id": "concept-maximal-trail-medium",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Lemma 10.1",
+  "term": "Maximal trail",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A maximal trail in an ____ graph can stop only at its ____ vertex.",
+  "blanks": [
+    "even",
+    "start"
+  ],
+  "statement": "In an even graph every maximal trail is closed. Arriving at a vertex other than the start uses an odd number of incident edges, so even degree leaves an unused edge and the trail continues until it returns to the start.",
+  "choices": [
+    "even | start",
+    "connected | middle",
+    "odd | end",
+    "even | farthest"
+  ],
+  "choice_index": 0,
+  "response_prompt": "A maximal trail in an ____ graph can stop only at its ____ vertex.",
+  "response_answer": "In an even graph every maximal trail is closed. Arriving at a vertex other than the start uses an odd number of incident edges, so even degree leaves an unused edge and the trail continues until it returns to the start.",
+  "self_grade": true
+}

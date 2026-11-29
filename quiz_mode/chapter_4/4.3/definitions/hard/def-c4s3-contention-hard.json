@@ -1,0 +1,31 @@
+{
+  "id": "def-c4s3-contention-hard",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 19.18",
+  "term": "In contention",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "X is ____ with ____ wins after the ____.",
+  "blanks": [
+    "in contention",
+    "at most W",
+    "remaining games"
+  ],
+  "statement": "Team X is in contention when the remaining games among the other teams can be decided so that every other team finishes with at most W wins.",
+  "choices": [
+    "digraph | matching | cover",
+    "in contention | at most W | chord",
+    "in contention | at most W | remaining games",
+    "loop | at most W | remaining games"
+  ],
+  "choice_index": 2,
+  "response_prompt": "X is ____ with ____ wins after the ____.",
+  "response_answer": "Team X is in contention when the remaining games among the other teams can be decided so that every other team finishes with at most W wins.",
+  "self_grade": true
+}

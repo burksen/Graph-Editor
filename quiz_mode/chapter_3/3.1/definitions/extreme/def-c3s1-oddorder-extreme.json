@@ -1,0 +1,30 @@
+{
+  "id": "def-c3s1-oddorder-extreme",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Example 13.3",
+  "term": "Odd order",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Odd order: ____.",
+  "blanks": [
+    "A complete graph of odd order has no perfect matching, because a matching meets an even number of vertices."
+  ],
+  "statement": "A complete graph of odd order has no perfect matching, because a matching meets an even number of vertices.",
+  "choices": [
+    "A complete graph of odd order has no perfect matching, because a matching meets an even number of vertices.",
+    "A perfect matching saturates every vertex.",
+    "The vertices on the edges of a matching are saturated, and the other vertices are unsaturated.",
+    "A matching is a set of non-loop edges, no two of which share an endpoint."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Odd order.",
+  "response_answer": "A complete graph of odd order has no perfect matching, because a matching meets an even number of vertices.",
+  "self_grade": true,
+  "formula_id": "formula-c3s1-oddorder-extreme"
+}

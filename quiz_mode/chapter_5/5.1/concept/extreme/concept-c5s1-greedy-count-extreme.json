@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s1-greedy-count-extreme",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Algorithm 20.2",
+  "term": "Earlier neighbors",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "When a vertex has d earlier neighbors, greedy coloring uses a color at most d + 1."
+  ],
+  "statement": "When a vertex has d earlier neighbors, greedy coloring uses a color at most d + 1.",
+  "choices": [
+    "The 3-critical graphs are exactly the odd cycles, and a pair of parallel edges is not critical.",
+    "When a vertex has d earlier neighbors, greedy coloring uses a color at most d + 1.",
+    "For r at least 2 the join of a cycle of length 2r + 1 with a clique has chromatic number one larger than its clique number.",
+    "Breadth-first search 2-colors a component by the parity of distance from a root, and equal parity on an edge produces an odd cycle."
+  ],
+  "choice_index": 1,
+  "response_prompt": "Explain: Earlier neighbors.",
+  "response_answer": "When a vertex has d earlier neighbors, greedy coloring uses a color at most d + 1.",
+  "self_grade": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "def-c5s3-span-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Theorem 22.11",
+  "term": "Spanning subgraph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "For an edge set S, G angle S is the spanning subgraph with edge set S, and c(G angle S) is its number of components."
+  ],
+  "statement": "For an edge set S, G angle S is the spanning subgraph with edge set S, and c(G angle S) is its number of components.",
+  "choices": [
+    "The falling factorial k_(r) is the product k(k - 1) through (k - r + 1), and k_(0) equals 1.",
+    "For an edge set S, G angle S is the spanning subgraph with edge set S, and c(G angle S) is its number of components.",
+    "p_r(G) is the number of partitions of the vertex set into r nonempty independent sets.",
+    "For a positive integer k, chi(G; k) is the number of proper colorings of the vertices with colors from 1 through k."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Spanning subgraph.",
+  "response_answer": "For an edge set S, G angle S is the spanning subgraph with edge set S, and c(G angle S) is its number of components.",
+  "self_grade": true
+}

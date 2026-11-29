@@ -1,0 +1,243 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2907
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 ADD CHAPTER 1\
+==============\
+Chapter 1: Paths, Cycles, Trails, Connectivity, Bipartite Graphs, Eulerian Circuits, and Degree Counting\
+(West \'a71.2 + \'a71.3)\
+\
+Instructions for Grok Build:\
+Drop this chapter into the existing Learn Mode data loader. Register it in the chapter toolbar as \'93Chapter 1 \'97 Basics\'94. Each LearnableItem below includes a ready-to-implement AnimationScript using the action vocabulary from the Architecture Chunks (add_vertex, add_edge, highlight_edges, highlight_vertices, show_textbox, set_label, color_vertices, clear_highlight, etc.). During lessons, hide any pre-existing user graphs. Support synchronized text highlighting via character ranges or exact phrases. Exit discards the lesson content; Exit With Notes places it off to the side.\
+\
+============================================================\
+CHAPTER METADATA\
+============================================================\
+number: 1\
+title: Paths, Cycles, Trails, Connectivity, Bipartite Graphs, Eulerian Circuits, and Degree Counting\
+source: West, Introduction to Graph Theory, \'a71.2 and \'a71.3\
+\
+============================================================\
+LEARNABLE ITEMS\
+============================================================\
+\
+--- Item 1 ---\
+id: def_2_1\
+type: definition\
+name: Walk, Trail, and Path\
+statement_text: "A walk is a list v0, e1, v1, \'85, ek, vk of vertices and edges such that each edge ei has endpoints vi\uc0\u8722 1 and vi. A trail is a walk with no repeated edge. A path is a walk (or trail) with no repeated vertex. The length is the number of edges. A walk or trail is closed if its endpoints are equal."\
+proof_text: null\
+animation_script:\
+  steps:\
+    - step: 1\
+      duration_ms: 1200\
+      canvas_actions: [add_vertex(A), add_vertex(B), add_vertex(C), add_edge(A,B), add_edge(B,C), add_edge(C,A)]\
+      highlight_phrases: ["walk"]\
+      note: "Build a small triangle."\
+    - step: 2\
+      duration_ms: 1500\
+      canvas_actions: [add_edge(A,B)]\
+      highlight_phrases: ["walk", "repeated edge"]\
+      note: "Add a second edge A-B so a walk can repeat an edge."\
+    - step: 3\
+      duration_ms: 1500\
+      canvas_actions: [highlight_edges([first A-B, B-C, C-A, second A-B])]\
+      highlight_phrases: ["trail is a walk with no repeated edge"]\
+      note: "Highlight a trail that uses each edge at most once."\
+    - step: 4\
+      duration_ms: 1500\
+      canvas_actions: [clear_highlight, highlight_edges([A-B, B-C]), highlight_vertices([A,B,C])]\
+      highlight_phrases: ["path is a walk with no repeated vertex"]\
+      note: "Highlight a simple path A-B-C."\
+\
+--- Item 2 ---\
+id: lemma_3_1\
+type: lemma\
+name: Every walk contains a path\
+statement_text: "Every u, v-walk contains a u, v-path."\
+proof_text: |\
+  Proof. Induction on the length \uc0\u8467  of a u,v-walk W.\
+  Basis step: \uc0\u8467  = 0. Then W consists of a single vertex, so u = v and W is a u,v-path of length 0.\
+  Induction step: \uc0\u8467  \u8805  1. Assume the claim for all shorter walks. If W has no repeated vertex, it is already a path. Otherwise some vertex w occurs at least twice; delete the edges and vertices strictly between two appearances of w. The resulting shorter u,v-walk W\u8242  is contained in W. By the induction hypothesis W\u8242  contains a u,v-path P, which is therefore also contained in W.\
+animation_script:\
+  steps:\
+    - step: 1\
+      duration_ms: 1500\
+      canvas_actions: [add_vertex(u), add_vertex(a), add_vertex(w), add_vertex(b), add_vertex(v), add_edge(u,a), add_edge(a,w), add_edge(w,b), add_edge(b,w), add_edge(w,v)]\
+      highlight_phrases: ["u, v-walk"]\
+      note: "Draw a walk that revisits w."\
+    - step: 2\
+      duration_ms: 1800\
+      canvas_actions: [highlight_edges([w-b, b-w]), set_label("cycle between two visits of w")]\
+      highlight_phrases: ["delete the edges and vertices strictly between two appearances"]\
+    - step: 3\
+      duration_ms: 1500\
+      canvas_actions: [clear_highlight, remove_edges([w-b, b-w]), highlight_edges([u-a, a-w, w-v])]\
+      highlight_phrases: ["contains a u, v-path"]\
+      note: "Show the remaining path u-a-w-v."\
+\
+--- Item 3 ---\
+id: def_4_1\
+type: definition\
+name: Connected graph and components\
+statement_text: "A graph G is connected if it has a u,v-path whenever u,v \uc0\u8712  V(G); otherwise G is disconnected. The components of G are its maximal connected subgraphs."\
+proof_text: null\
+animation_script:\
+  steps:\
+    - step: 1\
+      duration_ms: 1200\
+      canvas_actions: [add_vertex(p), add_vertex(q), add_vertex(r), add_edge(q,r), add_vertex(s), add_vertex(t), add_edge(s,t)]\
+      highlight_phrases: ["connected", "disconnected"]\
+    - step: 2\
+      duration_ms: 1800\
+      canvas_actions: [color_vertices(\{q: blue, r: blue\}), color_vertices(\{s: green, t: green\}), color_vertices(\{p: red\})]\
+      highlight_phrases: ["components", "maximal connected subgraphs"]\
+      note: "Color each component differently, including the isolated vertex."\
+\
+--- Item 4 ---\
+id: thm_5_3\
+type: theorem\
+name: Cut-edge characterization\
+statement_text: "An edge is a cut-edge if and only if it belongs to no cycle."\
+proof_text: |\
+  Proof. Let e = xy be an edge in component H. e is a cut-edge iff H \uc0\u8722  e is disconnected.\
+  If H \uc0\u8722  e is connected, then there is an x,y-path in H \u8722  e; appending e creates a cycle through e.\
+  Conversely, if e lies on a cycle C, then for any u,v in H, a u,v-path that uses e can be rerouted around C, so H \uc0\u8722  e remains connected.\
+animation_script:\
+  steps:\
+    - step: 1\
+      duration_ms: 1500\
+      canvas_actions: [add_vertex(x), add_vertex(y), add_vertex(a), add_vertex(b), add_edge(x,y), add_edge(x,a), add_edge(a,b), add_edge(b,y)]\
+      highlight_phrases: ["belongs to no cycle"]\
+      note: "Draw a cycle containing edge xy."\
+    - step: 2\
+      duration_ms: 1500\
+      canvas_actions: [remove_edge(x,y), highlight_edges([x-a, a-b, b-y])]\
+      highlight_phrases: ["H \uc0\u8722  e is connected"]\
+      note: "Deleting the edge still leaves a path."\
+    - step: 3\
+      duration_ms: 1500\
+      canvas_actions: [clear, add_vertex(x), add_vertex(y), add_vertex(z), add_edge(x,y), add_edge(y,z)]\
+      highlight_phrases: ["cut-edge"]\
+      note: "Now show a bridge: deleting xy disconnects the graph."\
+\
+--- Item 5 ---\
+id: thm_6_4\
+type: theorem\
+name: K\'f6nig's theorem (bipartite characterization)\
+statement_text: "A graph is bipartite if and only if it has no odd cycle."\
+proof_text: |\
+  Proof. Necessity: In a bipartite graph every walk alternates between the two partite sets, so every closed walk (and thus every cycle) has even length.\
+  Sufficiency: Fix a vertex u in a nontrivial component. Let f(v) be the length of a shortest u,v-path. Let X = \{v : f(v) even\}, Y = \{v : f(v) odd\}. An edge inside X or inside Y would produce a closed odd walk, which by Lemma 6.1 contains an odd cycle, a contradiction. Thus X and Y form a bipartition.\
+animation_script:\
+  steps:\
+    - step: 1\
+      duration_ms: 1500\
+      canvas_actions: [add_vertices(u,a,b,c,v), add_edges(u-a, a-b, b-c, c-v, v-a)]\
+      highlight_phrases: ["no odd cycle"]\
+      note: "Draw a graph with an odd cycle."\
+    - step: 2\
+      duration_ms: 1800\
+      canvas_actions: [color_vertices(\{u: blue, b: blue, v: blue\}), color_vertices(\{a: red, c: red\})]\
+      highlight_phrases: ["bipartite"]\
+      note: "Attempt 2-coloring; show conflict on the odd cycle."\
+    - step: 3\
+      duration_ms: 1500\
+      canvas_actions: [clear, add_even_cycle_example, color_two_partite_sets]\
+      highlight_phrases: ["if and only if"]\
+      note: "Contrast with a bipartite graph that 2-colors cleanly."\
+\
+--- Item 6 ---\
+id: thm_8_5\
+type: theorem\
+name: Eulerian circuit characterization\
+statement_text: "A graph G is Eulerian if and only if it has at most one nontrivial component and all of its vertices have even degree."\
+proof_text: |\
+  Proof. Necessity: An Eulerian circuit uses two edges at every visit to a vertex, so all degrees are even, and all edges lie in one component.\
+  Sufficiency: Induct on the number of edges. A nontrivial even component has minimum degree at least 2, hence contains a cycle C (Lemma 8.3). G \uc0\u8722  E(C) is still even and has fewer edges, so each of its components has an Eulerian circuit by induction. Splice these circuits into C by detouring when a new component is first entered.\
+animation_script:\
+  steps:\
+    - step: 1\
+      duration_ms: 1500\
+      canvas_actions: [add_even_degree_graph_with_cycle]\
+      highlight_phrases: ["all of its vertices have even degree"]\
+    - step: 2\
+      duration_ms: 1800\
+      canvas_actions: [highlight_cycle, remove_cycle_edges, show_remaining_even_components]\
+      highlight_phrases: ["Eulerian circuit"]\
+    - step: 3\
+      duration_ms: 2000\
+      canvas_actions: [animate_splicing_circuits_into_one_closed_trail]\
+      highlight_phrases: ["closed trail containing all its edges"]\
+      note: "Visually traverse and splice the circuits."\
+\
+--- Item 7 ---\
+id: prop_1_3_3\
+type: proposition\
+name: Degree-Sum Formula\
+statement_text: "If G is a graph, then the sum over all vertices v of d(v) equals 2e(G)."\
+proof_text: |\
+  Proof. Each edge contributes exactly 2 to the left side: a non-loop edge uv contributes 1 to d(u) and 1 to d(v); a loop at v contributes 2 to d(v).\
+animation_script:\
+  steps:\
+    - step: 1\
+      duration_ms: 1200\
+      canvas_actions: [add_vertex(A), add_vertex(B), add_vertex(C), add_edge(A,B), add_edge(B,C), add_loop(A)]\
+      highlight_phrases: ["sum of d(v)"]\
+    - step: 2\
+      duration_ms: 1800\
+      canvas_actions: [set_labels_degrees, animate_counting_edge_ends]\
+      highlight_phrases: ["2e(G)"]\
+      note: "Visually pair each edge end with a degree contribution and show the total is twice the number of edges."\
+\
+--- Item 8 ---\
+id: cor_1_3_5\
+type: corollary\
+name: Even number of odd-degree vertices\
+statement_text: "Every graph has an even number of vertices of odd degree."\
+proof_text: |\
+  Proof. From the Degree-Sum Formula, \uc0\u8721  d(v) is even. Vertices of even degree contribute even amounts, so the number of odd-degree vertices must itself be even.\
+animation_script:\
+  steps:\
+    - step: 1\
+      duration_ms: 1500\
+      canvas_actions: [add_several_vertices_with_odd_and_even_degrees]\
+      highlight_phrases: ["odd degree"]\
+    - step: 2\
+      duration_ms: 1500\
+      canvas_actions: [highlight_odd_degree_vertices, show_pairing]\
+      highlight_phrases: ["even number of vertices of odd degree"]\
+\
+--- Item 9 ---\
+id: def_1_3_7\
+type: definition\
+name: Hypercube Qk\
+statement_text: "The k-dimensional cube Qk is the simple graph whose vertices are the k-tuples with entries in \{0,1\}, two tuples being adjacent when they differ in exactly one position."\
+proof_text: null\
+animation_script:\
+  steps:\
+    - step: 1\
+      duration_ms: 2000\
+      canvas_actions: [add_vertices_binary_labels_for_Q3, add_edges_differing_by_one_bit]\
+      highlight_phrases: ["differ in exactly one position"]\
+    - step: 2\
+      duration_ms: 1500\
+      canvas_actions: [color_by_parity_of_number_of_ones]\
+      highlight_phrases: ["bipartite"]\
+      note: "Show the even/odd parity bipartition."\
+\
+============================================================\
+IMPLEMENTATION NOTES\
+============================================================\
+- Load this chapter from a JSON representation of the items above.\
+- Register \'93Chapter 1 \'97 Basics\'94 in the Learn Mode chapter toolbar.\
+- Each eye button plays the corresponding animation_script.\
+- Proof buttons reveal the stored proof_text.\
+- Synchronized highlighting uses the listed phrases (or character ranges derived from them).\
+- Place any \'93Exit With Notes\'94 output off to the side of existing user drawings.\
+- PDF viewer integration point: map section headings and theorem numbers in the uploaded notes to the item ids above for click-to-jump.\
+\
+End of Add Chapter 1.}

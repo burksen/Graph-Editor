@@ -1,0 +1,29 @@
+{
+  "id": "concept-induction-step-extreme",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 1.1",
+  "term": "Induction step",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Induction step: ____.",
+  "blanks": [
+    "In strong induction, the induction step assumes P(k) for every k with 1 ≤ k < n and concludes P(n). The basis step is P(1). That assumption is the induction hypothesis, and n is the induction parameter."
+  ],
+  "statement": "In strong induction, the induction step assumes P(k) for every k with 1 ≤ k < n and concludes P(n). The basis step is P(1). That assumption is the induction hypothesis, and n is the induction parameter.",
+  "choices": [
+    "Every path is a trail and every trail is a walk. Neither converse holds. A trail may repeat vertices, a walk may repeat edges, and only a path is itself a graph.",
+    "In strong induction, the induction step assumes P(k) for every k with 1 ≤ k < n and concludes P(n). The basis step is P(1). That assumption is the induction hypothesis, and n is the induction parameter.",
+    "To show that a graph is not bipartite, exhibit one odd cycle. To show that it is bipartite, exhibit a bipartition into two independent sets.",
+    "If a component has no odd cycle, fix u and let f(v) be the length of a shortest u,v-path. The even values of f and the odd values of f form independent sets. An edge inside one of them would give an odd closed walk, and Lemma 6.1 would turn that walk into an odd cycle."
+  ],
+  "choice_index": 1,
+  "response_prompt": "Explain: Induction step.",
+  "response_answer": "In strong induction, the induction step assumes P(k) for every k with 1 ≤ k < n and concludes P(n). The basis step is P(1). That assumption is the induction hypothesis, and n is the induction parameter.",
+  "self_grade": true
+}

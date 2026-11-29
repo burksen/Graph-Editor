@@ -1,0 +1,29 @@
+{
+  "id": "concept-c4s1-arc-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Lemma 17.9",
+  "term": "Arc lemma",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Arc lemma: ____.",
+  "blanks": [
+    "Deleting fewer than k vertices from the even Harary graph leaves it connected, and the odd cases are finished by added edges that join the two surviving runs."
+  ],
+  "statement": "Deleting fewer than k vertices from the even Harary graph leaves it connected, and the odd cases are finished by added edges that join the two surviving runs.",
+  "choices": [
+    "For k at least 2 the cube is two copies of the previous cube joined by a perfect matching, and every separating set has at least k vertices.",
+    "In a complete bipartite graph, deleting the smaller part leaves an independent set, and every disconnecting vertex set contains one entire part.",
+    "The empty set shows that the connectivity of K1 is 0, and multiple edges never change the connectivity.",
+    "Deleting fewer than k vertices from the even Harary graph leaves it connected, and the odd cases are finished by added edges that join the two surviving runs."
+  ],
+  "choice_index": 3,
+  "response_prompt": "Explain: Arc lemma.",
+  "response_answer": "Deleting fewer than k vertices from the even Harary graph leaves it connected, and the odd cases are finished by added edges that join the two surviving runs.",
+  "self_grade": true
+}

@@ -1,0 +1,67 @@
+{
+  "id": "ident-c2s3-pair-easy",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Lemma 2.2",
+  "term": "Path-cut edge",
+  "prompt": "Identify an edge on every path between the marked vertices.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 80,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 160,
+        "y": 0
+      },
+      {
+        "id": "d",
+        "x": 240,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "c-d",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "a-c",
+        "u": "a",
+        "v": "c"
+      }
+    ]
+  },
+  "correct": [
+    "c-d"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "The chord a-c gives a second route as far as c. Only c-d lies on every a, d-path.",
+  "marked": [
+    "a",
+    "d"
+  ]
+}

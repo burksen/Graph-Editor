@@ -1,0 +1,30 @@
+{
+  "id": "def-c2s1-centre-medium",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 9.1",
+  "term": "Centre",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The ____ of a graph is the subgraph induced by the vertices of ____ eccentricity. The centre is the whole graph exactly when the radius equals the diameter.",
+  "blanks": [
+    "centre",
+    "minimum"
+  ],
+  "statement": "The centre of a graph is the subgraph induced by the vertices of minimum eccentricity. The centre is the whole graph exactly when the radius equals the diameter.",
+  "choices": [
+    "loop | minimum",
+    "digraph | matching",
+    "centre | minimum",
+    "centre | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "The ____ of a graph is the subgraph induced by the vertices of ____ eccentricity. The centre is the whole graph exactly when the radius equals the diameter.",
+  "response_answer": "The centre of a graph is the subgraph induced by the vertices of minimum eccentricity. The centre is the whole graph exactly when the radius equals the diameter.",
+  "self_grade": true
+}

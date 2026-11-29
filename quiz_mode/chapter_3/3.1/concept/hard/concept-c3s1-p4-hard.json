@@ -1,0 +1,30 @@
+{
+  "id": "concept-c3s1-p4-hard",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Example 13.6",
+  "term": "Maximal versus maximum",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The ____ edge is a maximal matching of size ____.",
+  "blanks": [
+    "middle",
+    "1"
+  ],
+  "statement": "The path on four vertices is the smallest graph with a maximal matching that is not maximum. Its middle edge is maximal of size 1, and the two end edges form a matching of size 2.",
+  "choices": [
+    "middle | chord",
+    "loop | 1",
+    "middle | 1",
+    "digraph | matching"
+  ],
+  "choice_index": 2,
+  "response_prompt": "The ____ edge is a maximal matching of size ____.",
+  "response_answer": "The path on four vertices is the smallest graph with a maximal matching that is not maximum. Its middle edge is maximal of size 1, and the two end edges form a matching of size 2.",
+  "self_grade": true
+}

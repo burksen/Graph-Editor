@@ -1,0 +1,30 @@
+{
+  "id": "formula-c6s1-euler-easy",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Theorem 23.16",
+  "term": "Euler's formula",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A connected plane graph satisfies n minus e plus f ____. A plane graph with k components satisfies n minus e plus f equals k plus 1.",
+  "blanks": [
+    "equals 2"
+  ],
+  "statement": "A connected plane graph satisfies n minus e plus f equals 2. A plane graph with k components satisfies n minus e plus f equals k plus 1.",
+  "choices": [
+    "digraph",
+    "chord",
+    "loop",
+    "equals 2"
+  ],
+  "choice_index": 3,
+  "response_prompt": "A connected plane graph satisfies n minus e plus f ____. A plane graph with k components satisfies n minus e plus f equals k plus 1.",
+  "response_answer": "A connected plane graph satisfies n minus e plus f equals 2. A plane graph with k components satisfies n minus e plus f equals k plus 1.",
+  "self_grade": true,
+  "definition_id": "def-c6s1-euler-easy"
+}

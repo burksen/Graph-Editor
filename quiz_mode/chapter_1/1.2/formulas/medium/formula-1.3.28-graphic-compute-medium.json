@@ -1,0 +1,33 @@
+{
+  "id": "formula-1.3.28-graphic-compute-medium",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Proposition 1.3.28",
+  "term": "Graphic sum",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The list 2, 0, 0 has sum ____, so some graph realizes it, and no ____ graph does.",
+  "blanks": [
+    "2",
+    "loopless"
+  ],
+  "statement": "The list 2, 0, 0 has sum 2, so some graph has those degrees, and no loopless graph does.",
+  "choices": [
+    "0 | loopless",
+    "2 | loopless",
+    "1 | loopless",
+    "2 | simple"
+  ],
+  "choice_index": 1,
+  "response_prompt": "The list 2, 0, 0 has sum ____, so some graph realizes it, and no ____ graph does.",
+  "response_answer": "The list 2, 0, 0 has sum 2, so some graph has those degrees, and no loopless graph does.",
+  "self_grade": true,
+  "definition_id": "def-1.3.28-graphic-medium",
+  "cited": "The same statement for loopless graphs is Exercise 1.3.63 and is not proved in section 1.2.",
+  "compute": true
+}

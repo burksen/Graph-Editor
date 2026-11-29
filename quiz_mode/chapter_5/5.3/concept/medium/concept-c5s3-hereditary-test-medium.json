@@ -1,0 +1,30 @@
+{
+  "id": "concept-c5s3-hereditary-test-medium",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Remark 22.24",
+  "term": "Testing a hereditary family",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "In a ____ it is enough to check that the chromatic number equals the ____ for every member, and every induced subgraph is then perfect as well.",
+  "blanks": [
+    "hereditary family",
+    "clique number"
+  ],
+  "statement": "In a hereditary family it is enough to check that the chromatic number equals the clique number for every member, and every induced subgraph is then perfect as well.",
+  "choices": [
+    "loop | clique number",
+    "hereditary family | chord",
+    "digraph | matching",
+    "hereditary family | clique number"
+  ],
+  "choice_index": 3,
+  "response_prompt": "In a ____ it is enough to check that the chromatic number equals the ____ for every member, and every induced subgraph is then perfect as well.",
+  "response_answer": "In a hereditary family it is enough to check that the chromatic number equals the clique number for every member, and every induced subgraph is then perfect as well.",
+  "self_grade": true
+}

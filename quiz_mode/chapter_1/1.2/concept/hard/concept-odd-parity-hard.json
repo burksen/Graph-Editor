@@ -1,0 +1,31 @@
+{
+  "id": "concept-odd-parity-hard",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Corollary 1.3.5",
+  "term": "Odd-degree parity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Sum ____; odd count ____; odd regular degree forces order ____.",
+  "blanks": [
+    "even",
+    "even",
+    "even"
+  ],
+  "statement": "The degree sum is even, even degrees contribute even amounts, and the number of odd summands is even. An odd regular degree on every vertex forces even order.",
+  "choices": [
+    "even | odd | odd",
+    "odd | even | even",
+    "odd | odd | even",
+    "even | even | even"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Sum ____; odd count ____; odd regular degree forces order ____.",
+  "response_answer": "The degree sum is even, even degrees contribute even amounts, and the number of odd summands is even. An odd regular degree on every vertex forces even order.",
+  "self_grade": true
+}

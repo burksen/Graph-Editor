@@ -1,0 +1,29 @@
+{
+  "id": "def-c4s2-digraph-edge-easy",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 18.12",
+  "term": "Digraph edge-connectivity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The edge-connectivity of a digraph is the minimum number of edges leaving a nonempty proper vertex set, and the digraph is ____ when every such set sends out at least k edges.",
+  "blanks": [
+    "k-edge-connected"
+  ],
+  "statement": "The edge-connectivity of a digraph is the minimum number of edges leaving a nonempty proper vertex set, and the digraph is k-edge-connected when every such set sends out at least k edges.",
+  "choices": [
+    "k-edge-connected",
+    "chord",
+    "loop",
+    "digraph"
+  ],
+  "choice_index": 0,
+  "response_prompt": "The edge-connectivity of a digraph is the minimum number of edges leaving a nonempty proper vertex set, and the digraph is ____ when every such set sends out at least k edges.",
+  "response_answer": "The edge-connectivity of a digraph is the minimum number of edges leaving a nonempty proper vertex set, and the digraph is k-edge-connected when every such set sends out at least k edges.",
+  "self_grade": true
+}

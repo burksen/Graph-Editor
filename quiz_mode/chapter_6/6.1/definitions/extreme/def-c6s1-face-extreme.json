@@ -1,0 +1,29 @@
+{
+  "id": "def-c6s1-face-extreme",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 23.1",
+  "term": "Face",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The faces of a plane graph are the maximal regions containing no point of the drawing, and exactly one face is unbounded."
+  ],
+  "statement": "The faces of a plane graph are the maximal regions containing no point of the drawing, and exactly one face is unbounded.",
+  "choices": [
+    "A drawing assigns distinct points to the vertices and a polygonal curve to each edge.",
+    "A curve is the image of a continuous map from the unit interval into the plane. A polygonal curve is made of finitely many line segments.",
+    "A crossing is a point common to two edges that is not a common endpoint.",
+    "The faces of a plane graph are the maximal regions containing no point of the drawing, and exactly one face is unbounded."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: Face.",
+  "response_answer": "The faces of a plane graph are the maximal regions containing no point of the drawing, and exactly one face is unbounded.",
+  "self_grade": true
+}

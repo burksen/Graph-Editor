@@ -1,0 +1,30 @@
+{
+  "id": "concept-c5s1-induced-medium",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Theorem 20.18",
+  "term": "Induced subgraphs",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The ____ maximum can be taken over ____, and it is at most the maximum degree, so the bound improves on one more than the maximum degree.",
+  "blanks": [
+    "Szekeres-Wilf",
+    "induced subgraphs"
+  ],
+  "statement": "The Szekeres-Wilf maximum can be taken over induced subgraphs, and it is at most the maximum degree, so the bound improves on one more than the maximum degree.",
+  "choices": [
+    "Szekeres-Wilf | chord",
+    "digraph | matching",
+    "loop | induced subgraphs",
+    "Szekeres-Wilf | induced subgraphs"
+  ],
+  "choice_index": 3,
+  "response_prompt": "The ____ maximum can be taken over ____, and it is at most the maximum degree, so the bound improves on one more than the maximum degree.",
+  "response_answer": "The Szekeres-Wilf maximum can be taken over induced subgraphs, and it is at most the maximum degree, so the bound improves on one more than the maximum degree.",
+  "self_grade": true
+}

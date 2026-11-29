@@ -1,0 +1,121 @@
+{
+  "id": "ident-cycle-bridge-medium",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Lemma 8.3",
+  "term": "Cycle edge",
+  "prompt": "Cycle edge.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 50
+      },
+      {
+        "id": "b",
+        "x": 50,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 110,
+        "y": 25
+      },
+      {
+        "id": "d",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "id": "e",
+        "x": 10,
+        "y": 90
+      },
+      {
+        "id": "f",
+        "x": 200,
+        "y": 50
+      },
+      {
+        "id": "g",
+        "x": 270,
+        "y": 10
+      },
+      {
+        "id": "h",
+        "x": 270,
+        "y": 90
+      }
+    ],
+    "edges": [
+      {
+        "id": "ab",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "bc",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "cd",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "de",
+        "u": "d",
+        "v": "e"
+      },
+      {
+        "id": "ea",
+        "u": "e",
+        "v": "a"
+      },
+      {
+        "id": "ac",
+        "u": "a",
+        "v": "c"
+      },
+      {
+        "id": "ef",
+        "u": "e",
+        "v": "f"
+      },
+      {
+        "id": "fg",
+        "u": "f",
+        "v": "g"
+      },
+      {
+        "id": "gh",
+        "u": "g",
+        "v": "h"
+      },
+      {
+        "id": "hf",
+        "u": "h",
+        "v": "f"
+      }
+    ]
+  },
+  "correct": [
+    "ab",
+    "bc",
+    "cd",
+    "de",
+    "ea",
+    "ac",
+    "fg",
+    "gh",
+    "hf"
+  ],
+  "count": 9,
+  "found_limit": 1,
+  "reason": "Minimum degree is 2. Every edge except the bridge ef lies on a cycle."
+}

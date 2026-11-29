@@ -1,0 +1,30 @@
+{
+  "id": "def-7.1-union-medium",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 7.1",
+  "term": "Union",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The union of graphs G1, ..., Gk has vertex set the ____ of their vertex sets and edge set the ____ of their edge sets.",
+  "blanks": [
+    "union",
+    "union"
+  ],
+  "statement": "The union of graphs G1, ..., Gk is the graph whose vertex set is the union of their vertex sets and whose edge set is the union of their edge sets.",
+  "choices": [
+    "union | union",
+    "intersection | intersection",
+    "sum | disjoint union",
+    "difference | complement"
+  ],
+  "choice_index": 0,
+  "response_prompt": "The union of graphs G1, ..., Gk has vertex set the ____ of their vertex sets and edge set the ____ of their edge sets.",
+  "response_answer": "The union of graphs G1, ..., Gk is the graph whose vertex set is the union of their vertex sets and whose edge set is the union of their edge sets.",
+  "self_grade": true
+}

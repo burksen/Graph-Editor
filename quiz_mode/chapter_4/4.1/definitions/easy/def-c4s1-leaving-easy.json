@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s1-leaving-easy",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Proposition 17.22",
+  "term": "Edges leaving a set",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "For every set S of vertices, the number of edges leaving S equals the degree sum of S minus ____ the number of edges inside S.",
+  "blanks": [
+    "twice"
+  ],
+  "statement": "For every set S of vertices, the number of edges leaving S equals the degree sum of S minus twice the number of edges inside S.",
+  "choices": [
+    "digraph",
+    "twice",
+    "chord",
+    "loop"
+  ],
+  "choice_index": 1,
+  "response_prompt": "For every set S of vertices, the number of edges leaving S equals the degree sum of S minus ____ the number of edges inside S.",
+  "response_answer": "For every set S of vertices, the number of edges leaving S equals the degree sum of S minus twice the number of edges inside S.",
+  "self_grade": true,
+  "formula_id": "formula-c4s1-leaving-easy"
+}

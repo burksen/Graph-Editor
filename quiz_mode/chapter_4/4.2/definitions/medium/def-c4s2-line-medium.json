@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s2-line-medium",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 18.21",
+  "term": "Line graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The ____ has a vertex for each edge of G, and two of those vertices are adjacent when the corresponding edges ____.",
+  "blanks": [
+    "line graph",
+    "share an endpoint"
+  ],
+  "statement": "The line graph has a vertex for each edge of G, and two of those vertices are adjacent when the corresponding edges share an endpoint.",
+  "choices": [
+    "line graph | chord",
+    "loop | share an endpoint",
+    "digraph | matching",
+    "line graph | share an endpoint"
+  ],
+  "choice_index": 3,
+  "response_prompt": "The ____ has a vertex for each edge of G, and two of those vertices are adjacent when the corresponding edges ____.",
+  "response_answer": "The line graph has a vertex for each edge of G, and two of those vertices are adjacent when the corresponding edges share an endpoint.",
+  "self_grade": true
+}

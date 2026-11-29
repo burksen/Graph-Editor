@@ -1,0 +1,30 @@
+{
+  "id": "def-1.3.9-parts-extreme",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Proposition 1.3.9",
+  "term": "Equal parts",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Equal parts: ____.",
+  "blanks": [
+    "If k > 0, then a k-regular bipartite graph has the same number of vertices in each part."
+  ],
+  "statement": "If k > 0, then a k-regular bipartite graph has the same number of vertices in each part.",
+  "choices": [
+    "The sum of all vertex degrees of a graph G equals 2e(G).",
+    "The Petersen graph has ten claws and ten 6-cycles.",
+    "In a graph G with at least one vertex, the average degree is 2e(G)/n(G), and delta(G) is at most that average, which is at most Delta(G).",
+    "If k > 0, then a k-regular bipartite graph has the same number of vertices in each part."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the result: Equal parts.",
+  "response_answer": "If k > 0, then a k-regular bipartite graph has the same number of vertices in each part.",
+  "self_grade": true,
+  "formula_id": "formula-1.3.9-parts-extreme"
+}

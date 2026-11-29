@@ -1,0 +1,31 @@
+{
+  "id": "formula-c5s2-delete-edge-compute-extreme",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Proposition 21.10",
+  "term": "Deleting an edge",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Deleting one edge of K4 leaves a graph of chromatic number 3, one less than 4."
+  ],
+  "statement": "Deleting one edge of K4 leaves a graph of chromatic number 3, one less than 4.",
+  "choices": [
+    "Deleting one edge of K4 leaves a graph of chromatic number 3, one less than 4.",
+    "Starting from K2, the Mycielski iterates have 5, 11, and 23 vertices and chromatic numbers 3, 4, and 5.",
+    "Every 3-chromatic graph has at least 3 edges, and K3 meets the bound.",
+    "The Mycielski graph of K2 is the 5-cycle, which has 5 vertices and 5 edges."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the result: Deleting an edge.",
+  "response_answer": "Deleting one edge of K4 leaves a graph of chromatic number 3, one less than 4.",
+  "self_grade": true,
+  "definition_id": "def-c5s2-delete-edge-extreme",
+  "compute": true
+}

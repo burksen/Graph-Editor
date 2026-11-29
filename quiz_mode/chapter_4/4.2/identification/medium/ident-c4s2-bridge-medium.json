@@ -1,0 +1,98 @@
+{
+  "id": "ident-c4s2-bridge-medium",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Theorem 18.15",
+  "term": "Cut-edge",
+  "prompt": "Find every edge that blocks a strong orientation.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 60
+      },
+      {
+        "id": "b",
+        "x": 0,
+        "y": -60
+      },
+      {
+        "id": "c",
+        "x": 140,
+        "y": 0
+      },
+      {
+        "id": "m",
+        "x": 300,
+        "y": 0
+      },
+      {
+        "id": "d",
+        "x": 440,
+        "y": 60
+      },
+      {
+        "id": "e",
+        "x": 440,
+        "y": -60
+      }
+    ],
+    "edges": [
+      {
+        "id": "a>c",
+        "u": "a",
+        "v": "c",
+        "directed": true
+      },
+      {
+        "id": "c>b",
+        "u": "c",
+        "v": "b",
+        "directed": true
+      },
+      {
+        "id": "b>a",
+        "u": "b",
+        "v": "a",
+        "directed": true
+      },
+      {
+        "id": "c>m",
+        "u": "c",
+        "v": "m",
+        "directed": true
+      },
+      {
+        "id": "m>d",
+        "u": "m",
+        "v": "d",
+        "directed": true
+      },
+      {
+        "id": "d>e",
+        "u": "d",
+        "v": "e",
+        "directed": true
+      },
+      {
+        "id": "e>m",
+        "u": "e",
+        "v": "m",
+        "directed": true
+      }
+    ]
+  },
+  "correct": [
+    "c>m"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "The single arrow between the two directed triangles is a bridge.",
+  "board": {
+    "arrows": true
+  }
+}

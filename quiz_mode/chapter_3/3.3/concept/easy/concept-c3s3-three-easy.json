@@ -1,0 +1,29 @@
+{
+  "id": "concept-c3s3-three-easy",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Corollary 16.11",
+  "term": "Three exits",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "From an odd component of a ____-regular graph with no cut-edge, the number of edges leaving the component is odd and at least 3.",
+  "blanks": [
+    "3"
+  ],
+  "statement": "From an odd component of a 3-regular graph with no cut-edge, the number of edges leaving the component is odd and at least 3.",
+  "choices": [
+    "3",
+    "loop",
+    "digraph",
+    "chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "From an odd component of a ____-regular graph with no cut-edge, the number of edges leaving the component is odd and at least 3.",
+  "response_answer": "From an odd component of a 3-regular graph with no cut-edge, the number of edges leaving the component is odd and at least 3.",
+  "self_grade": true
+}

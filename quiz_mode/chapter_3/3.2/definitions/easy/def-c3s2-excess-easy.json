@@ -1,0 +1,29 @@
+{
+  "id": "def-c3s2-excess-easy",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 15.10",
+  "term": "Equality subgraph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "For a weighted cover the excess of a position is the label sum minus the weight, and the equality subgraph keeps the edges of excess ____.",
+  "blanks": [
+    "0"
+  ],
+  "statement": "For a weighted cover the excess of a position is the label sum minus the weight, and the equality subgraph keeps the edges of excess 0.",
+  "choices": [
+    "loop",
+    "0",
+    "chord",
+    "digraph"
+  ],
+  "choice_index": 1,
+  "response_prompt": "For a weighted cover the excess of a position is the label sum minus the weight, and the equality subgraph keeps the edges of excess ____.",
+  "response_answer": "For a weighted cover the excess of a position is the label sum minus the weight, and the equality subgraph keeps the edges of excess 0.",
+  "self_grade": true
+}

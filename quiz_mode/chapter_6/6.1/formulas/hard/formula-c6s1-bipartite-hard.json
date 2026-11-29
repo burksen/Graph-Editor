@@ -1,0 +1,32 @@
+{
+  "id": "formula-c6s1-bipartite-hard",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Theorem 23.11",
+  "term": "Even faces",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "bipartite",
+    "even length",
+    "Eulerian"
+  ],
+  "statement": "A plane graph is bipartite if and only if every face has even length, and if and only if its dual is Eulerian.",
+  "choices": [
+    "loop | even length | Eulerian",
+    "bipartite | even length | chord",
+    "bipartite | even length | Eulerian",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "A plane graph is bipartite if and only if every face has even length, and if and only if its dual is Eulerian.",
+  "self_grade": true,
+  "definition_id": "def-c6s1-bipartite-hard"
+}

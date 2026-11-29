@@ -1,0 +1,29 @@
+{
+  "id": "def-c5s1-product-extreme",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 20.8",
+  "term": "Cartesian product",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "In the cartesian product, (u, v) is adjacent to (u', v') when the first coordinates agree and the second coordinates are adjacent, or the second coordinates agree and the first coordinates are adjacent."
+  ],
+  "statement": "In the cartesian product, (u, v) is adjacent to (u', v') when the first coordinates agree and the second coordinates are adjacent, or the second coordinates agree and the first coordinates are adjacent.",
+  "choices": [
+    "A graph is k-colorable when it has a proper k-coloring, and the chromatic number chi(G) is the least such k.",
+    "A coloring is proper when adjacent vertices receive different colors.",
+    "In the cartesian product, (u, v) is adjacent to (u', v') when the first coordinates agree and the second coordinates are adjacent, or the second coordinates agree and the first coordinates are adjacent.",
+    "A k-coloring is a map from the vertices to a set of k colors, and the vertices of one color form a color class."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Cartesian product.",
+  "response_answer": "In the cartesian product, (u, v) is adjacent to (u', v') when the first coordinates agree and the second coordinates are adjacent, or the second coordinates agree and the first coordinates are adjacent.",
+  "self_grade": true
+}

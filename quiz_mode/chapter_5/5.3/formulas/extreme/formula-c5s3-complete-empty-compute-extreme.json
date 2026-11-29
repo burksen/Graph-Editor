@@ -1,0 +1,31 @@
+{
+  "id": "formula-c5s3-complete-empty-compute-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Example 22.2",
+  "term": "Empty and complete counts",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Counting K3 gives chi(K3; 3) = 6 and also chi(K3; 4) = 24."
+  ],
+  "statement": "Counting K3 gives chi(K3; 3) = 6 and also chi(K3; 4) = 24.",
+  "choices": [
+    "The 4-cycle satisfies chi(C4; 2) = 2.",
+    "The partition of all vertices into singletons is the unique partition into n(G) blocks, so the leading coefficient is 1.",
+    "A tree on 4 vertices has k(k - 1) cubed proper k-colorings, which equals 2 when k = 2.",
+    "Counting K3 gives chi(K3; 3) = 6 and also chi(K3; 4) = 24."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the result: Empty and complete counts.",
+  "response_answer": "Counting K3 gives chi(K3; 3) = 6 and also chi(K3; 4) = 24.",
+  "self_grade": true,
+  "definition_id": "def-c5s3-complete-empty-extreme",
+  "compute": true
+}

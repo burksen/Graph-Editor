@@ -1,0 +1,202 @@
+{
+  "id": "ident-c4s2-bridge-extreme",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "identification",
+  "difficulty": "extreme",
+  "source": "Theorem 18.15",
+  "term": "Cut-edge",
+  "prompt": ".",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "L0",
+        "x": -340,
+        "y": -100
+      },
+      {
+        "id": "L1",
+        "x": -245,
+        "y": -31
+      },
+      {
+        "id": "L2",
+        "x": -281,
+        "y": 81
+      },
+      {
+        "id": "L3",
+        "x": -399,
+        "y": 81
+      },
+      {
+        "id": "L4",
+        "x": -435,
+        "y": -31
+      },
+      {
+        "id": "R0",
+        "x": 340,
+        "y": -100
+      },
+      {
+        "id": "R1",
+        "x": 435,
+        "y": -31
+      },
+      {
+        "id": "R2",
+        "x": 399,
+        "y": 81
+      },
+      {
+        "id": "R3",
+        "x": 281,
+        "y": 81
+      },
+      {
+        "id": "R4",
+        "x": 245,
+        "y": -31
+      }
+    ],
+    "edges": [
+      {
+        "id": "L0>L1",
+        "u": "L0",
+        "v": "L1",
+        "directed": true
+      },
+      {
+        "id": "L0>L2",
+        "u": "L0",
+        "v": "L2",
+        "directed": true
+      },
+      {
+        "id": "L0>L3",
+        "u": "L0",
+        "v": "L3",
+        "directed": true
+      },
+      {
+        "id": "L0>L4",
+        "u": "L0",
+        "v": "L4",
+        "directed": true
+      },
+      {
+        "id": "L1>L2",
+        "u": "L1",
+        "v": "L2",
+        "directed": true
+      },
+      {
+        "id": "L1>L3",
+        "u": "L1",
+        "v": "L3",
+        "directed": true
+      },
+      {
+        "id": "L1>L4",
+        "u": "L1",
+        "v": "L4",
+        "directed": true
+      },
+      {
+        "id": "L2>L3",
+        "u": "L2",
+        "v": "L3",
+        "directed": true
+      },
+      {
+        "id": "L2>L4",
+        "u": "L2",
+        "v": "L4",
+        "directed": true
+      },
+      {
+        "id": "L3>L4",
+        "u": "L3",
+        "v": "L4",
+        "directed": true
+      },
+      {
+        "id": "R0>R1",
+        "u": "R0",
+        "v": "R1",
+        "directed": true
+      },
+      {
+        "id": "R0>R2",
+        "u": "R0",
+        "v": "R2",
+        "directed": true
+      },
+      {
+        "id": "R0>R3",
+        "u": "R0",
+        "v": "R3",
+        "directed": true
+      },
+      {
+        "id": "R0>R4",
+        "u": "R0",
+        "v": "R4",
+        "directed": true
+      },
+      {
+        "id": "R1>R2",
+        "u": "R1",
+        "v": "R2",
+        "directed": true
+      },
+      {
+        "id": "R1>R3",
+        "u": "R1",
+        "v": "R3",
+        "directed": true
+      },
+      {
+        "id": "R1>R4",
+        "u": "R1",
+        "v": "R4",
+        "directed": true
+      },
+      {
+        "id": "R2>R3",
+        "u": "R2",
+        "v": "R3",
+        "directed": true
+      },
+      {
+        "id": "R2>R4",
+        "u": "R2",
+        "v": "R4",
+        "directed": true
+      },
+      {
+        "id": "R3>R4",
+        "u": "R3",
+        "v": "R4",
+        "directed": true
+      },
+      {
+        "id": "bridge",
+        "u": "L4",
+        "v": "R0",
+        "directed": true
+      }
+    ]
+  },
+  "correct": [
+    "bridge"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "The bridge between two directed copies of K5 is that edge, and it is a smaller share of the arrows.",
+  "board": {
+    "arrows": true
+  }
+}

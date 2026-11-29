@@ -1,0 +1,31 @@
+{
+  "id": "def-S1.4-sharp-medium",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Remark S1.4",
+  "term": "Sharp degree",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "That least degree is ____, and a disconnected n-vertex simple graph can have minimum degree ____.",
+  "blanks": [
+    "floor(n/2)",
+    "floor(n/2)-1"
+  ],
+  "statement": "The least minimum degree that forces an n-vertex simple graph to be connected is floor(n/2), and the largest minimum degree of a disconnected n-vertex simple graph is floor(n/2)-1.",
+  "choices": [
+    "n-1 | n-2",
+    "floor(n/2) | floor(n/2)-1",
+    "(n-1)/2 | floor(n/2)",
+    "floor(n/2)-1 | floor(n/2)"
+  ],
+  "choice_index": 1,
+  "response_prompt": "That least degree is ____, and a disconnected n-vertex simple graph can have minimum degree ____.",
+  "response_answer": "The least minimum degree that forces an n-vertex simple graph to be connected is floor(n/2), and the largest minimum degree of a disconnected n-vertex simple graph is floor(n/2)-1.",
+  "self_grade": true,
+  "formula_id": "formula-S1.4-sharp-medium"
+}

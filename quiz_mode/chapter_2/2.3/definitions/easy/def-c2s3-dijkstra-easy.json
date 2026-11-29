@@ -1,0 +1,29 @@
+{
+  "id": "def-c2s3-dijkstra-easy",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 2.1",
+  "term": "Dijkstra",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Dijkstra's algorithm, on a graph or digraph with ____ weights, grows a set S by repeatedly adding an outside vertex of smallest tentative distance.",
+  "blanks": [
+    "nonnegative"
+  ],
+  "statement": "Dijkstra's algorithm, on a graph or digraph with nonnegative weights, grows a set S by repeatedly adding an outside vertex of smallest tentative distance.",
+  "choices": [
+    "digraph",
+    "chord",
+    "loop",
+    "nonnegative"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Dijkstra's algorithm, on a graph or digraph with ____ weights, grows a set S by repeatedly adding an outside vertex of smallest tentative distance.",
+  "response_answer": "Dijkstra's algorithm, on a graph or digraph with nonnegative weights, grows a set S by repeatedly adding an outside vertex of smallest tentative distance.",
+  "self_grade": true
+}

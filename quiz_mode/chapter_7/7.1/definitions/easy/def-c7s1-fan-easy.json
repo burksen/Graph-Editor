@@ -1,0 +1,29 @@
+{
+  "id": "def-c7s1-fan-easy",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Theorem 26.10",
+  "term": "Vizing fan",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ at an uncolored edge uv is a maximal sequence of neighbors whose colors shift along the colored edges at u.",
+  "blanks": [
+    "Vizing fan"
+  ],
+  "statement": "A Vizing fan at an uncolored edge uv is a maximal sequence of neighbors whose colors shift along the colored edges at u.",
+  "choices": [
+    "loop",
+    "Vizing fan",
+    "chord",
+    "digraph"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A ____ at an uncolored edge uv is a maximal sequence of neighbors whose colors shift along the colored edges at u.",
+  "response_answer": "A Vizing fan at an uncolored edge uv is a maximal sequence of neighbors whose colors shift along the colored edges at u.",
+  "self_grade": true
+}

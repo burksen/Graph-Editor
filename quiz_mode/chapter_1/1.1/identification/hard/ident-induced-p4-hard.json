@@ -1,0 +1,125 @@
+{
+  "id": "ident-induced-p4-hard",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "identification",
+  "difficulty": "hard",
+  "source": "Example 5.2",
+  "term": "Induced P4",
+  "prompt": "Induced s, t, v, w.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "r",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "q",
+        "x": 40,
+        "y": 90
+      },
+      {
+        "id": "s",
+        "x": 200,
+        "y": 0
+      },
+      {
+        "id": "u",
+        "x": 280,
+        "y": 0
+      },
+      {
+        "id": "v",
+        "x": 360,
+        "y": 0
+      },
+      {
+        "id": "w",
+        "x": 440,
+        "y": 0
+      },
+      {
+        "id": "t",
+        "x": 240,
+        "y": 90
+      },
+      {
+        "id": "p",
+        "x": 360,
+        "y": 90
+      },
+      {
+        "id": "y",
+        "x": 560,
+        "y": 0
+      },
+      {
+        "id": "z",
+        "x": 640,
+        "y": 0
+      },
+      {
+        "id": "x",
+        "x": 550,
+        "y": 90
+      }
+    ],
+    "edges": [
+      {
+        "id": "qr",
+        "u": "q",
+        "v": "r"
+      },
+      {
+        "id": "su",
+        "u": "s",
+        "v": "u"
+      },
+      {
+        "id": "uv",
+        "u": "u",
+        "v": "v"
+      },
+      {
+        "id": "vw",
+        "u": "v",
+        "v": "w"
+      },
+      {
+        "id": "st",
+        "u": "s",
+        "v": "t"
+      },
+      {
+        "id": "tu",
+        "u": "t",
+        "v": "u"
+      },
+      {
+        "id": "tv",
+        "u": "t",
+        "v": "v"
+      },
+      {
+        "id": "xy",
+        "u": "x",
+        "v": "y"
+      },
+      {
+        "id": "yz",
+        "u": "y",
+        "v": "z"
+      }
+    ]
+  },
+  "correct": [
+    "st",
+    "tv",
+    "vw"
+  ],
+  "count": 3,
+  "found_limit": 1,
+  "reason": "G[{s,t,v,w}] is the path s-t-v-w. Its edges are st, tv, and vw."
+}

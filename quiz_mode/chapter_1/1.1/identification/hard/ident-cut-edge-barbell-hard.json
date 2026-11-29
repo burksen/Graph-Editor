@@ -1,0 +1,128 @@
+{
+  "id": "ident-cut-edge-barbell-hard",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "identification",
+  "difficulty": "hard",
+  "source": "Theorem 5.3",
+  "term": "Cut-edge",
+  "prompt": "Cut-edge.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "L0",
+        "x": -130,
+        "y": 0
+      },
+      {
+        "id": "L1",
+        "x": -200,
+        "y": 70
+      },
+      {
+        "id": "L2",
+        "x": -270,
+        "y": 0
+      },
+      {
+        "id": "L3",
+        "x": -200,
+        "y": -70
+      },
+      {
+        "id": "R0",
+        "x": 130,
+        "y": 0
+      },
+      {
+        "id": "R1",
+        "x": 200,
+        "y": -70
+      },
+      {
+        "id": "R2",
+        "x": 270,
+        "y": 0
+      },
+      {
+        "id": "R3",
+        "x": 200,
+        "y": 70
+      }
+    ],
+    "edges": [
+      {
+        "id": "L-L0-L1",
+        "u": "L0",
+        "v": "L1"
+      },
+      {
+        "id": "L-L0-L2",
+        "u": "L0",
+        "v": "L2"
+      },
+      {
+        "id": "L-L0-L3",
+        "u": "L0",
+        "v": "L3"
+      },
+      {
+        "id": "L-L1-L2",
+        "u": "L1",
+        "v": "L2"
+      },
+      {
+        "id": "L-L1-L3",
+        "u": "L1",
+        "v": "L3"
+      },
+      {
+        "id": "L-L2-L3",
+        "u": "L2",
+        "v": "L3"
+      },
+      {
+        "id": "R-R0-R1",
+        "u": "R0",
+        "v": "R1"
+      },
+      {
+        "id": "R-R0-R2",
+        "u": "R0",
+        "v": "R2"
+      },
+      {
+        "id": "R-R0-R3",
+        "u": "R0",
+        "v": "R3"
+      },
+      {
+        "id": "R-R1-R2",
+        "u": "R1",
+        "v": "R2"
+      },
+      {
+        "id": "R-R1-R3",
+        "u": "R1",
+        "v": "R3"
+      },
+      {
+        "id": "R-R2-R3",
+        "u": "R2",
+        "v": "R3"
+      },
+      {
+        "id": "bridge",
+        "u": "L0",
+        "v": "R0"
+      }
+    ]
+  },
+  "correct": [
+    "bridge"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "Two copies of K4 are joined by one bridge. Every clique edge lies on a cycle."
+}

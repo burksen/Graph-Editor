@@ -1,0 +1,30 @@
+{
+  "id": "def-8.1-eulerian-circuit-medium",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 8.1",
+  "term": "Eulerian circuit",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "An Eulerian circuit is a ____ containing all the ____.",
+  "blanks": [
+    "circuit",
+    "edges"
+  ],
+  "statement": "An Eulerian circuit is a circuit containing all the edges.",
+  "choices": [
+    "component | cut-edges",
+    "trail that may repeat edges | odd vertices",
+    "circuit | edges",
+    "path | vertices"
+  ],
+  "choice_index": 2,
+  "response_prompt": "An Eulerian circuit is a ____ containing all the ____.",
+  "response_answer": "An Eulerian circuit is a circuit containing all the edges.",
+  "self_grade": true
+}

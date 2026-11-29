@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s3-well-defined-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Proposition 22.4",
+  "term": "One polynomial",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A polynomial is determined by its values at infinitely many integers, so the chromatic polynomial is well defined."
+  ],
+  "statement": "A polynomial is determined by its values at infinitely many integers, so the chromatic polynomial is well defined.",
+  "choices": [
+    "The chromatic number is the least k for which chi(G; k) is positive.",
+    "A polynomial is determined by its values at infinitely many integers, so the chromatic polynomial is well defined.",
+    "The proper colorings of G - e split into those with different colors on the ends of e, which color G, and those with equal colors on the ends, which color the contraction.",
+    "Two proper colorings that use different names for the same partition are counted as distinct values of chi(G; k)."
+  ],
+  "choice_index": 1,
+  "response_prompt": "Explain: One polynomial.",
+  "response_answer": "A polynomial is determined by its values at infinitely many integers, so the chromatic polynomial is well defined.",
+  "self_grade": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "def-c4s2-fan-easy",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 18.27",
+  "term": "Fan",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "An x,U-fan is a set of paths that start at x and end in U, that meet U only at the last vertex, and any two of which ____.",
+  "blanks": [
+    "share only x"
+  ],
+  "statement": "An x,U-fan is a set of paths that start at x and end in U, that meet U only at the last vertex, and any two of which share only x.",
+  "choices": [
+    "chord",
+    "digraph",
+    "share only x",
+    "loop"
+  ],
+  "choice_index": 2,
+  "response_prompt": "An x,U-fan is a set of paths that start at x and end in U, that meet U only at the last vertex, and any two of which ____.",
+  "response_answer": "An x,U-fan is a set of paths that start at x and end in U, that meet U only at the last vertex, and any two of which share only x.",
+  "self_grade": true
+}

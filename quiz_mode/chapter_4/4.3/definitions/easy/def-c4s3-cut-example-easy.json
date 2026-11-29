@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s3-cut-example-easy",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Example 19.9",
+  "term": "Lecture cut",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The vertices s, u, and x form the source side of a source/sink cut of ____.",
+  "blanks": [
+    "capacity 2"
+  ],
+  "statement": "The vertices s, u, and x form the source side of a source/sink cut of capacity 2.",
+  "choices": [
+    "capacity 2",
+    "loop",
+    "digraph",
+    "chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "The vertices s, u, and x form the source side of a source/sink cut of ____.",
+  "response_answer": "The vertices s, u, and x form the source side of a source/sink cut of capacity 2.",
+  "self_grade": true,
+  "formula_id": "formula-c4s3-cut-example-easy"
+}

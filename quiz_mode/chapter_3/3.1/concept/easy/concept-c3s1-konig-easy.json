@@ -1,0 +1,29 @@
+{
+  "id": "concept-c3s1-konig-easy",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Theorem 13.25",
+  "term": "Konig-Egervary",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "In a ____ graph, the maximum number of edges in a matching equals the minimum number of vertices in a vertex cover.",
+  "blanks": [
+    "bipartite"
+  ],
+  "statement": "In a bipartite graph, the maximum number of edges in a matching equals the minimum number of vertices in a vertex cover.",
+  "choices": [
+    "loop",
+    "bipartite",
+    "digraph",
+    "chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "In a ____ graph, the maximum number of edges in a matching equals the minimum number of vertices in a vertex cover.",
+  "response_answer": "In a bipartite graph, the maximum number of edges in a matching equals the minimum number of vertices in a vertex cover.",
+  "self_grade": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "formula-c3s1-regular-compute-hard",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Corollary 13.21",
+  "term": "Regular parts",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "One part of size ____ forces the other part to have size ____.",
+  "blanks": [
+    "4",
+    "4"
+  ],
+  "statement": "A 3-regular bipartite graph with 4 vertices in one part has 4 vertices in the other part.",
+  "choices": [
+    "loop | 4",
+    "digraph | matching",
+    "4 | 4",
+    "4 | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "One part of size ____ forces the other part to have size ____.",
+  "response_answer": "A 3-regular bipartite graph with 4 vertices in one part has 4 vertices in the other part.",
+  "self_grade": true,
+  "definition_id": "def-c3s1-regular-hard",
+  "compute": true
+}

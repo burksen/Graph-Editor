@@ -1,0 +1,30 @@
+{
+  "id": "def-1.3.7-subcube-medium",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 1.3.7",
+  "term": "Subcube",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A j-dimensional subcube of Q_k is a ____ of Q_k isomorphic to ____.",
+  "blanks": [
+    "subgraph",
+    "Q_j"
+  ],
+  "statement": "A j-dimensional subcube of Q_k is a subgraph of Q_k isomorphic to Q_j.",
+  "choices": [
+    "component | Q_k",
+    "subgraph | Q_k",
+    "subgraph | Q_j",
+    "copy | K_j"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A j-dimensional subcube of Q_k is a ____ of Q_k isomorphic to ____.",
+  "response_answer": "A j-dimensional subcube of Q_k is a subgraph of Q_k isomorphic to Q_j.",
+  "self_grade": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "def-c2s2-prufer-extreme",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 1.1",
+  "term": "Prufer code",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Prufer code: ____.",
+  "blanks": [
+    "The Prufer code of a tree on n at least 2 labeled vertices is the list of n - 2 neighbors recorded by repeatedly deleting the least remaining leaf."
+  ],
+  "statement": "The Prufer code of a tree on n at least 2 labeled vertices is the list of n - 2 neighbors recorded by repeatedly deleting the least remaining leaf.",
+  "choices": [
+    "The code records the neighbor of the deleted leaf, not the leaf itself.",
+    "The leaves are exactly the vertices that do not appear in the Prufer code.",
+    "The Prufer code of a tree on n at least 2 labeled vertices is the list of n - 2 neighbors recorded by repeatedly deleting the least remaining leaf.",
+    "Contracting an edge that joins two distinct vertices deletes that edge and replaces its ends by one new vertex. An edge parallel to the contracted edge becomes a loop."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Prufer code.",
+  "response_answer": "The Prufer code of a tree on n at least 2 labeled vertices is the list of n - 2 neighbors recorded by repeatedly deleting the least remaining leaf.",
+  "self_grade": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "formula-c4s3-value-formula-medium",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Definition 19.1",
+  "term": "Value formula",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The ____ of a flow equals the flow ____ minus the flow leaving the sink.",
+  "blanks": [
+    "value",
+    "entering the sink"
+  ],
+  "statement": "The value of a flow equals the flow entering the sink minus the flow leaving the sink.",
+  "choices": [
+    "digraph | matching",
+    "loop | entering the sink",
+    "value | entering the sink",
+    "value | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "The ____ of a flow equals the flow ____ minus the flow leaving the sink.",
+  "response_answer": "The value of a flow equals the flow entering the sink minus the flow leaving the sink.",
+  "self_grade": true,
+  "definition_id": "def-c4s3-value-formula-medium"
+}
