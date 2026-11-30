@@ -1,0 +1,29 @@
+{
+  "id": "def-c6s1-crossing-easy",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 23.1",
+  "term": "Crossing",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A crossing is a point common to two edges that is not a ____.",
+  "blanks": [
+    "common endpoint"
+  ],
+  "statement": "A crossing is a point common to two edges that is not a common endpoint.",
+  "choices": [
+    "loop",
+    "digraph",
+    "common endpoint",
+    "chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A crossing is a point common to two edges that is not a ____.",
+  "response_answer": "A crossing is a point common to two edges that is not a common endpoint.",
+  "self_grade": true
+}

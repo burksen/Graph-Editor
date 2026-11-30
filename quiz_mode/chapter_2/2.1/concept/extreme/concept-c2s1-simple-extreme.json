@@ -1,0 +1,29 @@
+{
+  "id": "concept-c2s1-simple-extreme",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Remark 6.2",
+  "term": "Embedding host",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Embedding host: ____.",
+  "blanks": [
+    "Minimum degree k forces a copy of every tree with k edges only when the host is simple."
+  ],
+  "statement": "Minimum degree k forces a copy of every tree with k edges only when the host is simple.",
+  "choices": [
+    "Deleting a leaf from an n-vertex tree produces a tree with n - 1 vertices.",
+    "Minimum degree k forces a copy of every tree with k edges only when the host is simple.",
+    "In an acyclic graph, the two endpoints of a maximal nontrivial path are leaves.",
+    "For an n-vertex graph, any two of the properties connected, acyclic, and n - 1 edges imply the third."
+  ],
+  "choice_index": 1,
+  "response_prompt": "Explain: Embedding host.",
+  "response_answer": "Minimum degree k forces a copy of every tree with k edges only when the host is simple.",
+  "self_grade": true
+}

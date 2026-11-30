@@ -1,0 +1,30 @@
+{
+  "id": "concept-c2s3-induced-hard",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Theorem 2.10",
+  "term": "Induced search path",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "In a ____ graph the search path is ____.",
+  "blanks": [
+    "simple",
+    "induced"
+  ],
+  "statement": "In a simple graph the breadth-first tree path from the source to a vertex is an induced path.",
+  "choices": [
+    "simple | induced",
+    "digraph | matching",
+    "simple | chord",
+    "loop | induced"
+  ],
+  "choice_index": 0,
+  "response_prompt": "In a ____ graph the search path is ____.",
+  "response_answer": "In a simple graph the breadth-first tree path from the source to a vertex is an induced path.",
+  "self_grade": true
+}

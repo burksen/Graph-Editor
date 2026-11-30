@@ -1,0 +1,29 @@
+{
+  "id": "concept-c4s2-menger-cases-extreme",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Remark 18.20",
+  "term": "Menger cases",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Menger cases: ____.",
+  "blanks": [
+    "Menger's argument treats a minimum x,y-cut that is neither neighborhood by building two smaller graphs, and it treats separately the case in which every minimum x,y-cut is a neighborhood of x or of y."
+  ],
+  "statement": "Menger's argument treats a minimum x,y-cut that is neither neighborhood by building two smaller graphs, and it treats separately the case in which every minimum x,y-cut is a neighborhood of x or of y.",
+  "choices": [
+    "If the new vertex lies in a separating set, the rest of that set separates the old graph, and if the new vertex keeps a neighbor outside the set, the set has at least k vertices.",
+    "Menger's argument treats a minimum x,y-cut that is neither neighborhood by building two smaller graphs, and it treats separately the case in which every minimum x,y-cut is a neighborhood of x or of y.",
+    "For a graph on at least 3 vertices, being 2-connected, having two internally disjoint paths between every pair, having a cycle through every pair of vertices, and having a cycle through every pair of edges are equivalent.",
+    "A graph on at least 3 vertices is 2-connected exactly when every two vertices are joined by two internally disjoint paths."
+  ],
+  "choice_index": 1,
+  "response_prompt": "Explain: Menger cases.",
+  "response_answer": "Menger's argument treats a minimum x,y-cut that is neither neighborhood by building two smaller graphs, and it treats separately the case in which every minimum x,y-cut is a neighborhood of x or of y.",
+  "self_grade": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "formula-9.1-path-compute-extreme",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Proposition 9.1",
+  "term": "Path length bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Path length bound: ____.",
+  "blanks": [
+    "A simple graph with minimum degree at least 4 has a path of length at least 4."
+  ],
+  "statement": "A simple graph with minimum degree at least 4 has a path of length at least 4.",
+  "choices": [
+    "The complete graph K_n is the union of k bipartite graphs if and only if n is at most 2^k.",
+    "For a connected nontrivial graph with exactly 2k odd vertices, the minimum number of trails in a decomposition is max{k, 1}.",
+    "A simple graph with minimum degree at least 4 has a path of length at least 4.",
+    "A connected nontrivial graph with 4 odd vertices needs at least 2 trails."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Path length bound.",
+  "response_answer": "A simple graph with minimum degree at least 4 has a path of length at least 4.",
+  "self_grade": true,
+  "definition_id": "def-9.1-path-extreme",
+  "compute": true
+}

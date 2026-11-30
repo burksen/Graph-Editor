@@ -1,0 +1,48 @@
+{
+  "id": "ident-max-degree-easy",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Definition 1.3.1",
+  "term": "Maximum degree",
+  "prompt": "Identify a vertex of maximum degree.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 80,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 160,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      }
+    ]
+  },
+  "correct": [
+    "b"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "The path has degrees 1, 2, 1, so the maximum is the middle vertex."
+}

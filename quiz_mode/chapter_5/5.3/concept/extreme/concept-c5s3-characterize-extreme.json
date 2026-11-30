@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s3-characterize-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 22.21",
+  "term": "Elimination characterizes chordal graphs",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A simple graph has a simplicial elimination ordering exactly when it is chordal, and the recognition algorithm deletes any simplicial vertex at each step."
+  ],
+  "statement": "A simple graph has a simplicial elimination ordering exactly when it is chordal, and the recognition algorithm deletes any simplicial vertex at each step.",
+  "choices": [
+    "A polynomial is determined by its values at infinitely many integers, so the chromatic polynomial is well defined.",
+    "Two proper colorings that use different names for the same partition are counted as distinct values of chi(G; k).",
+    "A simple graph has a simplicial elimination ordering exactly when it is chordal, and the recognition algorithm deletes any simplicial vertex at each step.",
+    "The chromatic number is the least k for which chi(G; k) is positive."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Elimination characterizes chordal graphs.",
+  "response_answer": "A simple graph has a simplicial elimination ordering exactly when it is chordal, and the recognition algorithm deletes any simplicial vertex at each step.",
+  "self_grade": true
+}

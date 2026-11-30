@@ -1,0 +1,29 @@
+{
+  "id": "concept-c6s1-dual-degrees-extreme",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 23.11",
+  "term": "Dual degrees",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The degree of a dual vertex is the length of the corresponding face, with a loop counted twice, so the dual is Eulerian exactly when every face length is even."
+  ],
+  "statement": "The degree of a dual vertex is the length of the corresponding face, with a loop counted twice, so the dual is Eulerian exactly when every face length is even.",
+  "choices": [
+    "Conflicting chords of a cycle in a plane graph do not both lie in the interior, and they do not both lie in the exterior.",
+    "Euler's formula gives a second proof that K5 and K3,3 are nonplanar: 10 exceeds 3 times 5 minus 6, and 9 exceeds 2 times 6 minus 4.",
+    "The five chords of K5 have conflict graph a 5-cycle, so at most two go inside a spanning cycle and at most two go outside. The three chords of K3,3 pairwise conflict, so they cannot all be placed.",
+    "The degree of a dual vertex is the length of the corresponding face, with a loop counted twice, so the dual is Eulerian exactly when every face length is even."
+  ],
+  "choice_index": 3,
+  "response_prompt": "Explain: Dual degrees.",
+  "response_answer": "The degree of a dual vertex is the length of the corresponding face, with a loop counted twice, so the dual is Eulerian exactly when every face length is even.",
+  "self_grade": true
+}

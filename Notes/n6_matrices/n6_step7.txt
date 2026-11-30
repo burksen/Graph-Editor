@@ -1,0 +1,13 @@
+# Adjacency matrix
+# Scope: highlighted subgraph (6 vertices, 5 edges)
+# Order uses internal signatures (screen names may repeat).
+# 1 2 3 4 5 6
+# Cosmetics (text boxes, drawings) are ignored.
+
+Stacked form:
+[ 0  1  1  1  1  1 ]
+[ 1  0  0  0  0  0 ]
+[ 1  0  0  0  0  0 ]
+[ 1  0  0  0  0  0 ]
+[ 1  0  0  0  0  0 ]
+[ 1  0  0  0  0  0 ]

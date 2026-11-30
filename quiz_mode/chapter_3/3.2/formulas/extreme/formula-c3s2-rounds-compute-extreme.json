@@ -1,0 +1,31 @@
+{
+  "id": "formula-c3s2-rounds-compute-extreme",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Lemma 15.18",
+  "term": "Proposal rounds",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Proposal rounds: ____.",
+  "blanks": [
+    "With 3 men, the Gale-Shapley algorithm stops after at most 7 rounds."
+  ],
+  "statement": "With 3 men, the Gale-Shapley algorithm stops after at most 7 rounds.",
+  "choices": [
+    "The bound O(nm) uses the vertex count and the edge count.",
+    "With 3 men, at most 6 rejections occur.",
+    "With 3 men, the Gale-Shapley algorithm stops after at most 7 rounds.",
+    "If a perfect matching has weight 9 and a cover has cost 9, both are optimal."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Proposal rounds.",
+  "response_answer": "With 3 men, the Gale-Shapley algorithm stops after at most 7 rounds.",
+  "self_grade": true,
+  "definition_id": "def-c3s2-rounds-extreme",
+  "compute": true
+}

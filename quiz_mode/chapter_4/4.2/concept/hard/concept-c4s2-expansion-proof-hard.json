@@ -1,0 +1,31 @@
+{
+  "id": "concept-c4s2-expansion-proof-hard",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Lemma 18.2",
+  "term": "Expansion cases",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Fill ____ ____ ____.",
+  "blanks": [
+    "separating set",
+    "at least k",
+    "neighbor"
+  ],
+  "statement": "If the new vertex lies in a separating set, the rest of that set separates the old graph, and if the new vertex keeps a neighbor outside the set, the set has at least k vertices.",
+  "choices": [
+    "separating set | at least k | neighbor",
+    "separating set | at least k | chord",
+    "loop | at least k | neighbor",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Fill ____ ____ ____.",
+  "response_answer": "If the new vertex lies in a separating set, the rest of that set separates the old graph, and if the new vertex keeps a neighbor outside the set, the set has at least k vertices.",
+  "self_grade": true
+}

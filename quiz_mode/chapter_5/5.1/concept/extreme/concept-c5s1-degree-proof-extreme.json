@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s1-degree-proof-extreme",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Lemma 20.17",
+  "term": "Why the degree is high",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A k-critical graph minus one vertex has a proper coloring with k - 1 colors, so a vertex of smaller degree would receive a missing color."
+  ],
+  "statement": "A k-critical graph minus one vertex has a proper coloring with k - 1 colors, so a vertex of smaller degree would receive a missing color.",
+  "choices": [
+    "For r at least 2 the join of a cycle of length 2r + 1 with a clique has chromatic number one larger than its clique number.",
+    "The 3-critical graphs are exactly the odd cycles, and a pair of parallel edges is not critical.",
+    "Breadth-first search 2-colors a component by the parity of distance from a root, and equal parity on an edge produces an odd cycle.",
+    "A k-critical graph minus one vertex has a proper coloring with k - 1 colors, so a vertex of smaller degree would receive a missing color."
+  ],
+  "choice_index": 3,
+  "response_prompt": "Explain: Why the degree is high.",
+  "response_answer": "A k-critical graph minus one vertex has a proper coloring with k - 1 colors, so a vertex of smaller degree would receive a missing color.",
+  "self_grade": true
+}

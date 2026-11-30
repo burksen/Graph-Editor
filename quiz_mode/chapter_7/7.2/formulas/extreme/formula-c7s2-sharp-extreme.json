@@ -1,0 +1,30 @@
+{
+  "id": "formula-c7s2-sharp-extreme",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Example 27.5",
+  "term": "Sharpness of the degree bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Two cliques that share one vertex, of orders floor of (n plus 1) over 2 and ceil of (n plus 1) over 2, give a non-Hamiltonian graph of minimum degree floor of (n minus 1) over 2."
+  ],
+  "statement": "Two cliques that share one vertex, of orders floor of (n plus 1) over 2 and ceil of (n plus 1) over 2, give a non-Hamiltonian graph of minimum degree floor of (n minus 1) over 2.",
+  "choices": [
+    "Two cliques that share one vertex, of orders floor of (n plus 1) over 2 and ceil of (n plus 1) over 2, give a non-Hamiltonian graph of minimum degree floor of (n minus 1) over 2.",
+    "If G is Hamiltonian, then for every nonempty set S of vertices the graph G minus S has at most as many components as the size of S.",
+    "A bipartite graph with two parts of size 10 can fail the component condition at a set of two vertices and therefore is not Hamiltonian. The Petersen graph meets the condition and is non-Hamiltonian as well.",
+    "A Hamiltonian graph on at least 3 vertices is 2-connected. A Hamiltonian bipartite graph has its two parts of equal size."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the result: Sharpness of the degree bound.",
+  "response_answer": "Two cliques that share one vertex, of orders floor of (n plus 1) over 2 and ceil of (n plus 1) over 2, give a non-Hamiltonian graph of minimum degree floor of (n minus 1) over 2.",
+  "self_grade": true,
+  "definition_id": "def-c7s2-sharp-extreme"
+}

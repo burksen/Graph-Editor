@@ -1,0 +1,32 @@
+{
+  "id": "formula-c4s1-harary-kappa-hard",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Theorem 17.10",
+  "term": "Harary connectivity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ gives ____ and the ____.",
+  "blanks": [
+    "2 is at most k",
+    "connectivity k",
+    "fewest edges"
+  ],
+  "statement": "If 2 is at most k and k is less than n, then the Harary graph has connectivity k and it has the fewest edges among k-connected graphs on n vertices.",
+  "choices": [
+    "digraph | matching | cover",
+    "loop | connectivity k | fewest edges",
+    "2 is at most k | connectivity k | chord",
+    "2 is at most k | connectivity k | fewest edges"
+  ],
+  "choice_index": 3,
+  "response_prompt": "____ gives ____ and the ____.",
+  "response_answer": "If 2 is at most k and k is less than n, then the Harary graph has connectivity k and it has the fewest edges among k-connected graphs on n vertices.",
+  "self_grade": true,
+  "definition_id": "def-c4s1-harary-kappa-hard"
+}

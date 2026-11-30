@@ -1,0 +1,31 @@
+{
+  "id": "formula-9.1-cycle-compute-extreme",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Proposition 9.1",
+  "term": "Cycle length bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Cycle length bound: ____.",
+  "blanks": [
+    "A simple graph with minimum degree at least 3 has a cycle of length at least 4."
+  ],
+  "statement": "A simple graph with minimum degree at least 3 has a cycle of length at least 4.",
+  "choices": [
+    "A simple graph with minimum degree at least 3 has a cycle of length at least 4.",
+    "For k=3, the largest n such that K_n is a union of k bipartite graphs is 8.",
+    "For a connected nontrivial graph with exactly 2k odd vertices, the minimum number of trails in a decomposition is max{k, 1}.",
+    "A simple graph with minimum degree at least 4 has a path of length at least 4."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the result: Cycle length bound.",
+  "response_answer": "A simple graph with minimum degree at least 3 has a cycle of length at least 4.",
+  "self_grade": true,
+  "definition_id": "def-9.1-cycle-extreme",
+  "compute": true
+}

@@ -1,0 +1,94 @@
+{
+  "id": "ident-c7s2-ore-medium",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Lemma 27.7",
+  "term": "Ore pair",
+  "prompt": "Find the unique nonadjacent pair whose degrees sum to at least n.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "k0",
+        "x": 0,
+        "y": -200
+      },
+      {
+        "id": "k1",
+        "x": 190,
+        "y": -62
+      },
+      {
+        "id": "k2",
+        "x": 118,
+        "y": 162
+      },
+      {
+        "id": "k3",
+        "x": -118,
+        "y": 162
+      },
+      {
+        "id": "k4",
+        "x": -190,
+        "y": -62
+      }
+    ],
+    "edges": [
+      {
+        "id": "k0-k2",
+        "u": "k0",
+        "v": "k2"
+      },
+      {
+        "id": "k0-k3",
+        "u": "k0",
+        "v": "k3"
+      },
+      {
+        "id": "k0-k4",
+        "u": "k0",
+        "v": "k4"
+      },
+      {
+        "id": "k1-k2",
+        "u": "k1",
+        "v": "k2"
+      },
+      {
+        "id": "k1-k3",
+        "u": "k1",
+        "v": "k3"
+      },
+      {
+        "id": "k1-k4",
+        "u": "k1",
+        "v": "k4"
+      },
+      {
+        "id": "k2-k3",
+        "u": "k2",
+        "v": "k3"
+      },
+      {
+        "id": "k2-k4",
+        "u": "k2",
+        "v": "k4"
+      },
+      {
+        "id": "k3-k4",
+        "u": "k3",
+        "v": "k4"
+      }
+    ]
+  },
+  "correct": [
+    "k0",
+    "k1"
+  ],
+  "count": 2,
+  "found_limit": 1,
+  "reason": "The graph is a complete graph minus one edge. That missing edge joins the only pair to which Ore's hypothesis applies."
+}

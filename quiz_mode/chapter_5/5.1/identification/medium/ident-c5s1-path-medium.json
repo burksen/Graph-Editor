@@ -1,0 +1,114 @@
+{
+  "id": "ident-c5s1-path-medium",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Theorem 20.19",
+  "term": "Directed path",
+  "prompt": "Find the edges of the unique longest directed path.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "v0",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "v1",
+        "x": 90,
+        "y": 0
+      },
+      {
+        "id": "v2",
+        "x": 180,
+        "y": 0
+      },
+      {
+        "id": "v3",
+        "x": 270,
+        "y": 0
+      },
+      {
+        "id": "v4",
+        "x": 360,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "v0>v1",
+        "u": "v0",
+        "v": "v1",
+        "directed": true
+      },
+      {
+        "id": "v0>v2",
+        "u": "v0",
+        "v": "v2",
+        "directed": true
+      },
+      {
+        "id": "v0>v3",
+        "u": "v0",
+        "v": "v3",
+        "directed": true
+      },
+      {
+        "id": "v0>v4",
+        "u": "v0",
+        "v": "v4",
+        "directed": true
+      },
+      {
+        "id": "v1>v2",
+        "u": "v1",
+        "v": "v2",
+        "directed": true
+      },
+      {
+        "id": "v1>v3",
+        "u": "v1",
+        "v": "v3",
+        "directed": true
+      },
+      {
+        "id": "v1>v4",
+        "u": "v1",
+        "v": "v4",
+        "directed": true
+      },
+      {
+        "id": "v2>v3",
+        "u": "v2",
+        "v": "v3",
+        "directed": true
+      },
+      {
+        "id": "v2>v4",
+        "u": "v2",
+        "v": "v4",
+        "directed": true
+      },
+      {
+        "id": "v3>v4",
+        "u": "v3",
+        "v": "v4",
+        "directed": true
+      }
+    ]
+  },
+  "correct": [
+    "v0>v1",
+    "v1>v2",
+    "v2>v3",
+    "v3>v4"
+  ],
+  "count": 4,
+  "found_limit": 1,
+  "reason": "The orientation is the transitive tournament. Its unique longest directed path follows the left-to-right order.",
+  "board": {
+    "arrows": true
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "formula-c4s2-fan-lemma-extreme",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 18.28",
+  "term": "Fan Lemma",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Fan Lemma: ____.",
+  "blanks": [
+    "A graph is k-connected exactly when it has at least k + 1 vertices and every vertex x has an x,U-fan of size k whenever U has at least k vertices other than x."
+  ],
+  "statement": "A graph is k-connected exactly when it has at least k + 1 vertices and every vertex x has an x,U-fan of size k whenever U has at least k vertices other than x.",
+  "choices": [
+    "A graph is k-connected exactly when it has at least k + 1 vertices and every vertex x has an x,U-fan of size k whenever U has at least k vertices other than x.",
+    "If G is k-connected and a new vertex is given at least k neighbors in G, then the enlarged graph keeps that connectivity.",
+    "When x and y are nonadjacent, the local connectivity kappa(x, y) is at least the path number lambda(x, y).",
+    "If x and y are distinct and nonadjacent, then kappa(x, y) equals lambda(x, y)."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the result: Fan Lemma.",
+  "response_answer": "A graph is k-connected exactly when it has at least k + 1 vertices and every vertex x has an x,U-fan of size k whenever U has at least k vertices other than x.",
+  "self_grade": true,
+  "definition_id": "def-c4s2-fan-lemma-extreme"
+}

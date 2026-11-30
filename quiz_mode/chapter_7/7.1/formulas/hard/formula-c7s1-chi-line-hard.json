@@ -1,0 +1,32 @@
+{
+  "id": "formula-c7s1-chi-line-hard",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Definition 26.2",
+  "term": "Index and the line graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "chromatic index",
+    "chromatic number of L(G)",
+    "maximum degree of G"
+  ],
+  "statement": "The chromatic index of G equals the chromatic number of L(G), and that number is at least the maximum degree of G.",
+  "choices": [
+    "loop | chromatic number of L(G) | maximum degree of G",
+    "chromatic index | chromatic number of L(G) | chord",
+    "digraph | matching | cover",
+    "chromatic index | chromatic number of L(G) | maximum degree of G"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "The chromatic index of G equals the chromatic number of L(G), and that number is at least the maximum degree of G.",
+  "self_grade": true,
+  "definition_id": "def-c7s1-chi-line-hard"
+}

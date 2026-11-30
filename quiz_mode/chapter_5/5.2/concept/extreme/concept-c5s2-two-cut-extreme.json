@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s2-two-cut-extreme",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 21.16",
+  "term": "Replacing the added edge",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "When the 4-critical subgraph has connectivity 2, a K4-subdivision that uses the added edge xy is repaired by a path through another lobe."
+  ],
+  "statement": "When the 4-critical subgraph has connectivity 2, a K4-subdivision that uses the added edge xy is repaired by a path through another lobe.",
+  "choices": [
+    "If a k-coloring of the Mycielski graph uses color k only at the apex, those original vertices are recolored with the color of their copies, and no triangle contains the apex because its neighborhood is independent.",
+    "In a complete multipartite graph, moving a vertex from a part of size at least two larger than another part to the smaller part increases the number of edges.",
+    "When the 4-critical subgraph has connectivity 2, a K4-subdivision that uses the added edge xy is repaired by a path through another lobe.",
+    "In an optimal coloring of a k-chromatic graph, every pair of color classes has an edge between them, since otherwise the two classes could be merged."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Replacing the added edge.",
+  "response_answer": "When the 4-critical subgraph has connectivity 2, a K4-subdivision that uses the added edge xy is repaired by a path through another lobe.",
+  "self_grade": true
+}

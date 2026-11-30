@@ -1,0 +1,31 @@
+{
+  "id": "formula-c7s1-greedy-compute-extreme",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Proposition 26.6",
+  "term": "Greedy edge coloring",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A graph of maximum degree 3 has chromatic index at most 5 by the greedy bound."
+  ],
+  "statement": "A graph of maximum degree 3 has chromatic index at most 5 by the greedy bound.",
+  "choices": [
+    "A star with three edges has chromatic index 3, equal to its maximum degree.",
+    "F_1 is a triangle, with chromatic index 3 and maximum degree 2.",
+    "A matching of two edges gives an independent set of two vertices in the line graph.",
+    "A graph of maximum degree 3 has chromatic index at most 5 by the greedy bound."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the result: Greedy edge coloring.",
+  "response_answer": "A graph of maximum degree 3 has chromatic index at most 5 by the greedy bound.",
+  "self_grade": true,
+  "definition_id": "def-c7s1-greedy-extreme",
+  "compute": true
+}

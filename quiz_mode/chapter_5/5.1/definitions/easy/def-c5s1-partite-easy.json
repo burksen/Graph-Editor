@@ -1,0 +1,29 @@
+{
+  "id": "def-c5s1-partite-easy",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 20.1",
+  "term": "k-partite",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A graph is k-colorable exactly when its vertices are a union of k independent sets, so k-colorable and ____ mean the same thing.",
+  "blanks": [
+    "k-partite"
+  ],
+  "statement": "A graph is k-colorable exactly when its vertices are a union of k independent sets, so k-colorable and k-partite mean the same thing.",
+  "choices": [
+    "loop",
+    "k-partite",
+    "chord",
+    "digraph"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A graph is k-colorable exactly when its vertices are a union of k independent sets, so k-colorable and ____ mean the same thing.",
+  "response_answer": "A graph is k-colorable exactly when its vertices are a union of k independent sets, so k-colorable and k-partite mean the same thing.",
+  "self_grade": true
+}

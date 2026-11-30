@@ -1,0 +1,29 @@
+{
+  "id": "def-7.2-union-decomposition-extreme",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Pitfall 7.2",
+  "term": "Union and decomposition",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Union and decomposition: ____.",
+  "blanks": [
+    "In a union, an edge may belong to more than one of the graphs. In a decomposition, every edge lies in exactly one subgraph of the list."
+  ],
+  "statement": "In a union, an edge may belong to more than one of the graphs. In a decomposition, every edge lies in exactly one subgraph of the list.",
+  "choices": [
+    "In a union, an edge may belong to more than one of the graphs. In a decomposition, every edge lies in exactly one subgraph of the list.",
+    "The union of graphs G1, ..., Gk is the graph whose vertex set is the union of their vertex sets and whose edge set is the union of their edge sets.",
+    "A circuit is a closed trail written in cyclic order, without a specified first vertex.",
+    "A graph is Eulerian if it has a closed trail containing all its edges."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Union and decomposition.",
+  "response_answer": "In a union, an edge may belong to more than one of the graphs. In a decomposition, every edge lies in exactly one subgraph of the list.",
+  "self_grade": true
+}

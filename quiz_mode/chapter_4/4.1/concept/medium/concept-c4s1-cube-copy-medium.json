@@ -1,0 +1,30 @@
+{
+  "id": "concept-c4s1-cube-copy-medium",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Example 17.4",
+  "term": "Cube copies",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "For k at least 2 the cube is ____ of the previous cube joined by a ____, and every separating set has at least k vertices.",
+  "blanks": [
+    "two copies",
+    "perfect matching"
+  ],
+  "statement": "For k at least 2 the cube is two copies of the previous cube joined by a perfect matching, and every separating set has at least k vertices.",
+  "choices": [
+    "digraph | matching",
+    "loop | perfect matching",
+    "two copies | chord",
+    "two copies | perfect matching"
+  ],
+  "choice_index": 3,
+  "response_prompt": "For k at least 2 the cube is ____ of the previous cube joined by a ____, and every separating set has at least k vertices.",
+  "response_answer": "For k at least 2 the cube is two copies of the previous cube joined by a perfect matching, and every separating set has at least k vertices.",
+  "self_grade": true
+}

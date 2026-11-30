@@ -1,0 +1,31 @@
+{
+  "id": "def-c4s3-inout-hard",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 19.1",
+  "term": "Flow in and out",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ totals the flow ____, and ____ totals the flow entering v.",
+  "blanks": [
+    "f+(v)",
+    "leaving v",
+    "f-(v)"
+  ],
+  "statement": "For a vertex v, f+(v) is the total flow on edges leaving v and f-(v) is the total flow on edges entering v.",
+  "choices": [
+    "f+(v) | leaving v | chord",
+    "loop | leaving v | f-(v)",
+    "digraph | matching | cover",
+    "f+(v) | leaving v | f-(v)"
+  ],
+  "choice_index": 3,
+  "response_prompt": "____ totals the flow ____, and ____ totals the flow entering v.",
+  "response_answer": "For a vertex v, f+(v) is the total flow on edges leaving v and f-(v) is the total flow on edges entering v.",
+  "self_grade": true
+}

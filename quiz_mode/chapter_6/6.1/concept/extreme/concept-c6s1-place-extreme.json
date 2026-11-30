@@ -1,0 +1,29 @@
+{
+  "id": "concept-c6s1-place-extreme",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Proposition 23.3",
+  "term": "Placing the chords",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The five chords of K5 have conflict graph a 5-cycle, so at most two go inside a spanning cycle and at most two go outside. The three chords of K3,3 pairwise conflict, so they cannot all be placed."
+  ],
+  "statement": "The five chords of K5 have conflict graph a 5-cycle, so at most two go inside a spanning cycle and at most two go outside. The three chords of K3,3 pairwise conflict, so they cannot all be placed.",
+  "choices": [
+    "Euler's formula gives a second proof that K5 and K3,3 are nonplanar: 10 exceeds 3 times 5 minus 6, and 9 exceeds 2 times 6 minus 4.",
+    "A cut-edge of a plane graph becomes a loop in the dual, and two faces that share several edges give multiple edges in the dual.",
+    "Conflicting chords of a cycle in a plane graph do not both lie in the interior, and they do not both lie in the exterior.",
+    "The five chords of K5 have conflict graph a 5-cycle, so at most two go inside a spanning cycle and at most two go outside. The three chords of K3,3 pairwise conflict, so they cannot all be placed."
+  ],
+  "choice_index": 3,
+  "response_prompt": "Explain: Placing the chords.",
+  "response_answer": "The five chords of K5 have conflict graph a 5-cycle, so at most two go inside a spanning cycle and at most two go outside. The three chords of K3,3 pairwise conflict, so they cannot all be placed.",
+  "self_grade": true
+}

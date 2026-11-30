@@ -1,0 +1,31 @@
+{
+  "id": "def-c4s2-xy-path-hard",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 18.17",
+  "term": "Bipartition path",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "An ____ starts in X, ends with its ____, and has ____ in X or Y.",
+  "blanks": [
+    "X,Y-path",
+    "last vertex in Y",
+    "no other vertex"
+  ],
+  "statement": "An X,Y-path has its first vertex in X, its last vertex in Y, and no other vertex in X or in Y.",
+  "choices": [
+    "X,Y-path | last vertex in Y | no other vertex",
+    "digraph | matching | cover",
+    "loop | last vertex in Y | no other vertex",
+    "X,Y-path | last vertex in Y | chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "An ____ starts in X, ends with its ____, and has ____ in X or Y.",
+  "response_answer": "An X,Y-path has its first vertex in X, its last vertex in Y, and no other vertex in X or in Y.",
+  "self_grade": true
+}

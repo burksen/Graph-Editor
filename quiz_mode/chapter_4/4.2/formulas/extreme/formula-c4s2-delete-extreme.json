@@ -1,0 +1,30 @@
+{
+  "id": "formula-c4s2-delete-extreme",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Lemma 18.24",
+  "term": "Edge deletion",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Edge deletion: ____.",
+  "blanks": [
+    "For every edge xy, kappa(G) - 1 is at most kappa(G - xy), and kappa(G - xy) is at most kappa(G)."
+  ],
+  "statement": "For every edge xy, kappa(G) - 1 is at most kappa(G - xy), and kappa(G - xy) is at most kappa(G).",
+  "choices": [
+    "For every edge xy, kappa(G) - 1 is at most kappa(G - xy), and kappa(G - xy) is at most kappa(G).",
+    "If x and y are distinct and nonadjacent, then kappa(x, y) equals lambda(x, y).",
+    "When x and y are nonadjacent, the local connectivity kappa(x, y) is at least the path number lambda(x, y).",
+    "If G is k-connected and a new vertex is given at least k neighbors in G, then the enlarged graph keeps that connectivity."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the result: Edge deletion.",
+  "response_answer": "For every edge xy, kappa(G) - 1 is at most kappa(G - xy), and kappa(G - xy) is at most kappa(G).",
+  "self_grade": true,
+  "definition_id": "def-c4s2-delete-extreme"
+}

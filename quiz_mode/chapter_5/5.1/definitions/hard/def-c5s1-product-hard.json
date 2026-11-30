@@ -1,0 +1,31 @@
+{
+  "id": "def-c5s1-product-hard",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 20.8",
+  "term": "Cartesian product",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "cartesian product",
+    "first coordinates agree",
+    "second coordinates agree"
+  ],
+  "statement": "In the cartesian product, (u, v) is adjacent to (u', v') when the first coordinates agree and the second coordinates are adjacent, or the second coordinates agree and the first coordinates are adjacent.",
+  "choices": [
+    "digraph | matching | cover",
+    "cartesian product | first coordinates agree | second coordinates agree",
+    "cartesian product | first coordinates agree | chord",
+    "loop | first coordinates agree | second coordinates agree"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "In the cartesian product, (u, v) is adjacent to (u', v') when the first coordinates agree and the second coordinates are adjacent, or the second coordinates agree and the first coordinates are adjacent.",
+  "self_grade": true
+}

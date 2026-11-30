@@ -1,0 +1,32 @@
+{
+  "id": "def-c4s1-five-hard",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Example 17.28",
+  "term": "Five blocks",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "There are ____, among them ____ and ____.",
+  "blanks": [
+    "five blocks",
+    "three copies of K2",
+    "K4 minus an edge"
+  ],
+  "statement": "The block example has five blocks: three copies of K2, one copy of K3, and one copy of K4 minus an edge.",
+  "choices": [
+    "digraph | matching | cover",
+    "five blocks | three copies of K2 | chord",
+    "five blocks | three copies of K2 | K4 minus an edge",
+    "loop | three copies of K2 | K4 minus an edge"
+  ],
+  "choice_index": 2,
+  "response_prompt": "There are ____, among them ____ and ____.",
+  "response_answer": "The block example has five blocks: three copies of K2, one copy of K3, and one copy of K4 minus an edge.",
+  "self_grade": true,
+  "formula_id": "formula-c4s1-five-hard"
+}

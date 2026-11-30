@@ -1,0 +1,30 @@
+{
+  "id": "concept-c4s3-dual-proof-medium",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Corollary 19.7",
+  "term": "Duality argument",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The value equals the ____ out of the ____, and that quantity is at most the total capacity of the edges that enter the sink side.",
+  "blanks": [
+    "net flow",
+    "source side"
+  ],
+  "statement": "The value equals the net flow out of the source side, and that quantity is at most the total capacity of the edges that enter the sink side.",
+  "choices": [
+    "loop | source side",
+    "net flow | source side",
+    "net flow | chord",
+    "digraph | matching"
+  ],
+  "choice_index": 1,
+  "response_prompt": "The value equals the ____ out of the ____, and that quantity is at most the total capacity of the edges that enter the sink side.",
+  "response_answer": "The value equals the net flow out of the source side, and that quantity is at most the total capacity of the edges that enter the sink side.",
+  "self_grade": true
+}

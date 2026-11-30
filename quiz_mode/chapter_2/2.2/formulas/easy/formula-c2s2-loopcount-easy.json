@@ -1,0 +1,31 @@
+{
+  "id": "formula-c2s2-loopcount-easy",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Proposition 3.4",
+  "term": "Loop count",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A single vertex with ____ loop has one spanning tree. Deleting the loop and contracting the loop would each contribute that same vertex, so those two counts add to 2.",
+  "blanks": [
+    "one"
+  ],
+  "statement": "A single vertex with one loop has one spanning tree. Deleting the loop and contracting the loop would each contribute that same vertex, so those two counts add to 2.",
+  "choices": [
+    "digraph",
+    "one",
+    "loop",
+    "chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A single vertex with ____ loop has one spanning tree. Deleting the loop and contracting the loop would each contribute that same vertex, so those two counts add to 2.",
+  "response_answer": "A single vertex with one loop has one spanning tree. Deleting the loop and contracting the loop would each contribute that same vertex, so those two counts add to 2.",
+  "self_grade": true,
+  "definition_id": "def-c2s2-loopcount-easy",
+  "cited": "Deletion-contraction is stated for an edge that is not a loop."
+}

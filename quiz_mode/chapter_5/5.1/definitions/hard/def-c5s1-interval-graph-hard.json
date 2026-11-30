@@ -1,0 +1,31 @@
+{
+  "id": "def-c5s1-interval-graph-hard",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 20.13",
+  "term": "Interval graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "interval representation",
+    "interval graph",
+    "has an interval representation"
+  ],
+  "statement": "A graph that has an interval representation is an interval graph.",
+  "choices": [
+    "digraph | matching | cover",
+    "interval representation | interval graph | chord",
+    "interval representation | interval graph | has an interval representation",
+    "loop | interval graph | has an interval representation"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "A graph that has an interval representation is an interval graph.",
+  "self_grade": true
+}

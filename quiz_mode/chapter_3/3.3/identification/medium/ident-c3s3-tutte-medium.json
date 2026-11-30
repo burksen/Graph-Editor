@@ -1,0 +1,78 @@
+{
+  "id": "ident-c3s3-tutte-medium",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Theorem 16.4",
+  "term": "Tutte vertex",
+  "prompt": "Find a vertex v with o(G - v) greater than 1.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "o",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "a",
+        "x": -160,
+        "y": 150
+      },
+      {
+        "id": "b",
+        "x": -80,
+        "y": 150
+      },
+      {
+        "id": "c",
+        "x": 0,
+        "y": 150
+      },
+      {
+        "id": "d",
+        "x": 80,
+        "y": 150
+      },
+      {
+        "id": "e",
+        "x": 160,
+        "y": 150
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-o",
+        "u": "o",
+        "v": "a"
+      },
+      {
+        "id": "b-o",
+        "u": "o",
+        "v": "b"
+      },
+      {
+        "id": "c-o",
+        "u": "o",
+        "v": "c"
+      },
+      {
+        "id": "d-o",
+        "u": "o",
+        "v": "d"
+      },
+      {
+        "id": "e-o",
+        "u": "o",
+        "v": "e"
+      }
+    ]
+  },
+  "correct": [
+    "o"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "Deleting the centre leaves that many isolated vertices, so o(G - v) is greater than 1. Deleting a leaf leaves one odd component."
+}

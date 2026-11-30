@@ -1,0 +1,31 @@
+{
+  "id": "formula-c4s3-iterations-compute-easy",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Lemma 19.8",
+  "term": "Labeling bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "On the lecture network of 6 vertices, labeling finishes after ____ iterations.",
+  "blanks": [
+    "at most 6"
+  ],
+  "statement": "On the lecture network of 6 vertices, labeling finishes after at most 6 iterations.",
+  "choices": [
+    "loop",
+    "chord",
+    "at most 6",
+    "digraph"
+  ],
+  "choice_index": 2,
+  "response_prompt": "On the lecture network of 6 vertices, labeling finishes after ____ iterations.",
+  "response_answer": "On the lecture network of 6 vertices, labeling finishes after at most 6 iterations.",
+  "self_grade": true,
+  "definition_id": "def-c4s3-iterations-easy",
+  "compute": true
+}

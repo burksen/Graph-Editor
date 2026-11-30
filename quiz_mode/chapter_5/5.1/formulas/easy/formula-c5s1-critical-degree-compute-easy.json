@@ -1,0 +1,31 @@
+{
+  "id": "formula-c5s1-critical-degree-compute-easy",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Lemma 20.17",
+  "term": "Critical minimum degree",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Every 3-critical graph has minimum degree ____, and an odd cycle meets the bound.",
+  "blanks": [
+    "at least 2"
+  ],
+  "statement": "Every 3-critical graph has minimum degree at least 2, and an odd cycle meets the bound.",
+  "choices": [
+    "digraph",
+    "at least 2",
+    "loop",
+    "chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Every 3-critical graph has minimum degree ____, and an odd cycle meets the bound.",
+  "response_answer": "Every 3-critical graph has minimum degree at least 2, and an odd cycle meets the bound.",
+  "self_grade": true,
+  "definition_id": "def-c5s1-critical-degree-easy",
+  "compute": true
+}

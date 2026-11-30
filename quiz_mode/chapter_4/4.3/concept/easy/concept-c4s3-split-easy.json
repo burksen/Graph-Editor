@@ -1,0 +1,29 @@
+{
+  "id": "concept-c4s3-split-easy",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Remark 19.17",
+  "term": "Vertex splitting",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Internally disjoint directed paths are modeled by replacing each intermediate vertex v with an edge from v- to v+ of ____.",
+  "blanks": [
+    "capacity 1"
+  ],
+  "statement": "Internally disjoint directed paths are modeled by replacing each intermediate vertex v with an edge from v- to v+ of capacity 1.",
+  "choices": [
+    "digraph",
+    "chord",
+    "loop",
+    "capacity 1"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Internally disjoint directed paths are modeled by replacing each intermediate vertex v with an edge from v- to v+ of ____.",
+  "response_answer": "Internally disjoint directed paths are modeled by replacing each intermediate vertex v with an edge from v- to v+ of capacity 1.",
+  "self_grade": true
+}

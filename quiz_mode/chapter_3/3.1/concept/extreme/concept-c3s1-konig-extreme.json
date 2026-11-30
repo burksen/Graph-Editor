@@ -1,0 +1,29 @@
+{
+  "id": "concept-c3s1-konig-extreme",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 13.25",
+  "term": "Konig-Egervary",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Konig-Egervary: ____.",
+  "blanks": [
+    "In a bipartite graph, the maximum number of edges in a matching equals the minimum number of vertices in a vertex cover."
+  ],
+  "statement": "In a bipartite graph, the maximum number of edges in a matching equals the minimum number of vertices in a vertex cover.",
+  "choices": [
+    "The path on four vertices is the smallest graph with a maximal matching that is not maximum. Its middle edge is maximal of size 1, and the two end edges form a matching of size 2.",
+    "A single unsaturated vertex is not an augmenting path. An augmenting path has at least one edge.",
+    "In a bipartite graph, the maximum number of edges in a matching equals the minimum number of vertices in a vertex cover.",
+    "Switching along an augmenting path deletes the matching edges on the path, adds the other edges, and raises the matching size by 1."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Konig-Egervary.",
+  "response_answer": "In a bipartite graph, the maximum number of edges in a matching equals the minimum number of vertices in a vertex cover.",
+  "self_grade": true
+}

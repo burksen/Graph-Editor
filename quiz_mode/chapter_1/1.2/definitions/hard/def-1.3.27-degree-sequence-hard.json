@@ -1,0 +1,32 @@
+{
+  "id": "def-1.3.27-degree-sequence-hard",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 1.3.27",
+  "term": "Degree sequence",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ sequence: the list of vertex ____, usually in ____ order ____.",
+  "blanks": [
+    "degree",
+    "degrees",
+    "nonincreasing",
+    "d_1 >= ... >= d_n"
+  ],
+  "statement": "The degree sequence of a graph is the list of its vertex degrees, usually written in nonincreasing order d_1 >= ... >= d_n.",
+  "choices": [
+    "degree | edges | sorted | n(G)",
+    "graphic | integers | increasing | d_n >= ... >= d_1",
+    "degree | degrees | nonincreasing | d_1 >= ... >= d_n",
+    "degree | degrees | increasing | d_1 <= ... <= d_n"
+  ],
+  "choice_index": 2,
+  "response_prompt": "____ sequence: the list of vertex ____, usually in ____ order ____.",
+  "response_answer": "The degree sequence of a graph is the list of its vertex degrees, usually written in nonincreasing order d_1 >= ... >= d_n.",
+  "self_grade": true
+}

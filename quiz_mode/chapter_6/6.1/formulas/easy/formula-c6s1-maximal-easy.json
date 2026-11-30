@@ -1,0 +1,30 @@
+{
+  "id": "formula-c6s1-maximal-easy",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Proposition 23.20",
+  "term": "Triangulations",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "For a simple plane graph with at least 3 vertices, having 3n minus 6 edges, being a triangulation, and being a maximal plane graph are equivalent. Such a graph has ____.",
+  "blanks": [
+    "2n minus 4 faces"
+  ],
+  "statement": "For a simple plane graph with at least 3 vertices, having 3n minus 6 edges, being a triangulation, and being a maximal plane graph are equivalent. Such a graph has 2n minus 4 faces.",
+  "choices": [
+    "digraph",
+    "loop",
+    "chord",
+    "2n minus 4 faces"
+  ],
+  "choice_index": 3,
+  "response_prompt": "For a simple plane graph with at least 3 vertices, having 3n minus 6 edges, being a triangulation, and being a maximal plane graph are equivalent. Such a graph has ____.",
+  "response_answer": "For a simple plane graph with at least 3 vertices, having 3n minus 6 edges, being a triangulation, and being a maximal plane graph are equivalent. Such a graph has 2n minus 4 faces.",
+  "self_grade": true,
+  "definition_id": "def-c6s1-maximal-easy"
+}

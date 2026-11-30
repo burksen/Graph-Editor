@@ -1,0 +1,29 @@
+{
+  "id": "def-c3s1-saturated-extreme",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 13.1",
+  "term": "Saturated",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Saturated: ____.",
+  "blanks": [
+    "The vertices on the edges of a matching are saturated, and the other vertices are unsaturated."
+  ],
+  "statement": "The vertices on the edges of a matching are saturated, and the other vertices are unsaturated.",
+  "choices": [
+    "A matching is a set of non-loop edges, no two of which share an endpoint.",
+    "A matching is maximal when no matching properly contains it, and maximum when no matching is larger.",
+    "The vertices on the edges of a matching are saturated, and the other vertices are unsaturated.",
+    "A perfect matching saturates every vertex."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Saturated.",
+  "response_answer": "The vertices on the edges of a matching are saturated, and the other vertices are unsaturated.",
+  "self_grade": true
+}

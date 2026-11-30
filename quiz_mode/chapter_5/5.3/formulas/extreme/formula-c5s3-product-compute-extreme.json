@@ -1,0 +1,31 @@
+{
+  "id": "formula-c5s3-product-compute-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Proposition 22.15",
+  "term": "Elimination product",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A tree's leaf-deletion ordering gives the product k(k - 1) to the power n - 1."
+  ],
+  "statement": "A tree's leaf-deletion ordering gives the product k(k - 1) to the power n - 1.",
+  "choices": [
+    "Counting K3 gives chi(K3; 3) = 6 and also chi(K3; 4) = 24.",
+    "The partition of all vertices into singletons is the unique partition into n(G) blocks, so the leading coefficient is 1.",
+    "A tree's leaf-deletion ordering gives the product k(k - 1) to the power n - 1.",
+    "A tree on 4 vertices has k(k - 1) cubed proper k-colorings, which equals 2 when k = 2."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Elimination product.",
+  "response_answer": "A tree's leaf-deletion ordering gives the product k(k - 1) to the power n - 1.",
+  "self_grade": true,
+  "definition_id": "def-c5s3-product-extreme",
+  "compute": true
+}

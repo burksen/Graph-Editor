@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s2-connected-easy",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Theorem 21.12",
+  "term": "Critical graphs are connected",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A k-critical graph is ____, because a component of chromatic number k would be a proper subgraph that still needs k colors.",
+  "blanks": [
+    "connected"
+  ],
+  "statement": "A k-critical graph is connected, because a component of chromatic number k would be a proper subgraph that still needs k colors.",
+  "choices": [
+    "digraph",
+    "loop",
+    "chord",
+    "connected"
+  ],
+  "choice_index": 3,
+  "response_prompt": "A k-critical graph is ____, because a component of chromatic number k would be a proper subgraph that still needs k colors.",
+  "response_answer": "A k-critical graph is connected, because a component of chromatic number k would be a proper subgraph that still needs k colors.",
+  "self_grade": true
+}

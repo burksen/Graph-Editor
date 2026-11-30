@@ -1,0 +1,30 @@
+{
+  "id": "concept-c6s1-why-not-outer-medium",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Proposition 23.14",
+  "term": "Why K4 and K2,3 fail",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "K2,3 has ____, because that cycle would have ____. In K4 the two chords of a spanning 4-cycle would both have to lie inside it.",
+  "blanks": [
+    "no spanning cycle",
+    "length 5"
+  ],
+  "statement": "K2,3 has no spanning cycle, because that cycle would have length 5. In K4 the two chords of a spanning 4-cycle would both have to lie inside it.",
+  "choices": [
+    "digraph | matching",
+    "no spanning cycle | chord",
+    "no spanning cycle | length 5",
+    "loop | length 5"
+  ],
+  "choice_index": 2,
+  "response_prompt": "K2,3 has ____, because that cycle would have ____. In K4 the two chords of a spanning 4-cycle would both have to lie inside it.",
+  "response_answer": "K2,3 has no spanning cycle, because that cycle would have length 5. In K4 the two chords of a spanning 4-cycle would both have to lie inside it.",
+  "self_grade": true
+}

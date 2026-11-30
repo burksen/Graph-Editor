@@ -1,0 +1,30 @@
+{
+  "id": "formula-c4s3-integral-max-easy",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Proposition 19.11",
+  "term": "Integral maximum",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If every capacity is an integer, then some maximum flow is ____.",
+  "blanks": [
+    "integral"
+  ],
+  "statement": "If every capacity is an integer, then some maximum flow is integral.",
+  "choices": [
+    "digraph",
+    "chord",
+    "integral",
+    "loop"
+  ],
+  "choice_index": 2,
+  "response_prompt": "If every capacity is an integer, then some maximum flow is ____.",
+  "response_answer": "If every capacity is an integer, then some maximum flow is integral.",
+  "self_grade": true,
+  "definition_id": "def-c4s3-integral-max-easy"
+}

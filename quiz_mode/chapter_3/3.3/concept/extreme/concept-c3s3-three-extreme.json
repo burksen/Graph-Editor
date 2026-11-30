@@ -1,0 +1,29 @@
+{
+  "id": "concept-c3s3-three-extreme",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Corollary 16.11",
+  "term": "Three exits",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Three exits: ____.",
+  "blanks": [
+    "From an odd component of a 3-regular graph with no cut-edge, the number of edges leaving the component is odd and at least 3."
+  ],
+  "statement": "From an odd component of a 3-regular graph with no cut-edge, the number of edges leaving the component is odd and at least 3.",
+  "choices": [
+    "From an odd component of a 3-regular graph with no cut-edge, the number of edges leaving the component is odd and at least 3.",
+    "Deleting loops, and all but one edge from each parallel class, changes neither the odd components of G - S nor the existence of a 1-factor.",
+    "Adding an edge does not increase o(G - S). The maximal simple graph with no 1-factor still satisfies Tutte's condition.",
+    "A 1-factor certifies that one exists. A set S with more odd components in G - S than vertices certifies that none exists."
+  ],
+  "choice_index": 0,
+  "response_prompt": "Explain: Three exits.",
+  "response_answer": "From an odd component of a 3-regular graph with no cut-edge, the number of edges leaving the component is odd and at least 3.",
+  "self_grade": true
+}

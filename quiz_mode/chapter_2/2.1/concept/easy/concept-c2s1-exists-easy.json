@@ -1,0 +1,29 @@
+{
+  "id": "concept-c2s1-exists-easy",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Corollary 4.1",
+  "term": "Existence",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Every connected graph has a ____ tree.",
+  "blanks": [
+    "spanning"
+  ],
+  "statement": "Every connected graph has a spanning tree.",
+  "choices": [
+    "chord",
+    "digraph",
+    "loop",
+    "spanning"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Every connected graph has a ____ tree.",
+  "response_answer": "Every connected graph has a spanning tree.",
+  "self_grade": true
+}

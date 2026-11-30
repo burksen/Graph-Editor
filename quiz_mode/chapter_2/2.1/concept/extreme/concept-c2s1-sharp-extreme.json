@@ -1,0 +1,29 @@
+{
+  "id": "concept-c2s1-sharp-extreme",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Remark 6.3",
+  "term": "Sharp degree",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Sharp degree: ____.",
+  "blanks": [
+    "The complete graph on k vertices has minimum degree k - 1 and contains no tree with k edges."
+  ],
+  "statement": "The complete graph on k vertices has minimum degree k - 1 and contains no tree with k edges.",
+  "choices": [
+    "Deleting a leaf from an n-vertex tree produces a tree with n - 1 vertices.",
+    "In an acyclic graph, the two endpoints of a maximal nontrivial path are leaves.",
+    "For an n-vertex graph, any two of the properties connected, acyclic, and n - 1 edges imply the third.",
+    "The complete graph on k vertices has minimum degree k - 1 and contains no tree with k edges."
+  ],
+  "choice_index": 3,
+  "response_prompt": "Explain: Sharp degree.",
+  "response_answer": "The complete graph on k vertices has minimum degree k - 1 and contains no tree with k edges.",
+  "self_grade": true
+}

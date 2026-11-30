@@ -1,0 +1,88 @@
+{
+  "id": "ident-max-degree-hard",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "identification",
+  "difficulty": "hard",
+  "source": "Definition 1.3.1",
+  "term": "Maximum degree",
+  "prompt": "Maximum.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "o",
+        "x": 200,
+        "y": 80
+      },
+      {
+        "id": "a",
+        "x": 80,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 320,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 80,
+        "y": 180
+      },
+      {
+        "id": "d",
+        "x": 320,
+        "y": 180
+      },
+      {
+        "id": "e",
+        "x": 80,
+        "y": 300
+      },
+      {
+        "id": "f",
+        "x": 320,
+        "y": 300
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-o",
+        "u": "o",
+        "v": "a"
+      },
+      {
+        "id": "b-o",
+        "u": "o",
+        "v": "b"
+      },
+      {
+        "id": "c-o",
+        "u": "o",
+        "v": "c"
+      },
+      {
+        "id": "d-o",
+        "u": "o",
+        "v": "d"
+      },
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "c-e",
+        "u": "c",
+        "v": "e"
+      }
+    ]
+  },
+  "correct": [
+    "o"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "The degrees are 4, 2, 2, 2, 1, 1, and 0, so the unique maximum is o."
+}

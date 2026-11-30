@@ -1,0 +1,29 @@
+{
+  "id": "def-2.1-closed-easy",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 2.1",
+  "term": "Closed walk",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A walk is closed if its endpoints are ____.",
+  "blanks": [
+    "equal"
+  ],
+  "statement": "A walk or trail is closed if its endpoints are equal.",
+  "choices": [
+    "of even degree",
+    "adjacent",
+    "equal",
+    "a cut-edge apart"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A walk is closed if its endpoints are ____.",
+  "response_answer": "A walk or trail is closed if its endpoints are equal.",
+  "self_grade": true
+}

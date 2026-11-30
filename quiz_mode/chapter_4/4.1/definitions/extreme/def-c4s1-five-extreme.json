@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s1-five-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Example 17.28",
+  "term": "Five blocks",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Five blocks: ____.",
+  "blanks": [
+    "The block example has five blocks: three copies of K2, one copy of K3, and one copy of K4 minus an edge."
+  ],
+  "statement": "The block example has five blocks: three copies of K2, one copy of K3, and one copy of K4 minus an edge.",
+  "choices": [
+    "For a set S of vertices, G - S is the subgraph induced by the vertices that remain, and a cut-vertex is a vertex whose deletion increases the number of components.",
+    "The connectivity kappa(G) is the minimum size of a vertex set S such that G - S is disconnected or has only one vertex, and G is k-connected when that number is at least k.",
+    "The block example has five blocks: three copies of K2, one copy of K3, and one copy of K4 minus an edge.",
+    "A separating set, or vertex cut, is a set of vertices whose deletion leaves more than one component."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Five blocks.",
+  "response_answer": "The block example has five blocks: three copies of K2, one copy of K3, and one copy of K4 minus an edge.",
+  "self_grade": true,
+  "formula_id": "formula-c4s1-five-extreme"
+}

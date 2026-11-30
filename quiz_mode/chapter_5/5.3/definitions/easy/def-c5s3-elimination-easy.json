@@ -1,0 +1,29 @@
+{
+  "id": "def-c5s3-elimination-easy",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 22.14",
+  "term": "Elimination ordering",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A simplicial elimination ordering deletes vertices so that each deleted vertex is simplicial in the subgraph induced by the vertices that have ____.",
+  "blanks": [
+    "not yet been deleted"
+  ],
+  "statement": "A simplicial elimination ordering deletes vertices so that each deleted vertex is simplicial in the subgraph induced by the vertices that have not yet been deleted.",
+  "choices": [
+    "not yet been deleted",
+    "chord",
+    "digraph",
+    "loop"
+  ],
+  "choice_index": 0,
+  "response_prompt": "A simplicial elimination ordering deletes vertices so that each deleted vertex is simplicial in the subgraph induced by the vertices that have ____.",
+  "response_answer": "A simplicial elimination ordering deletes vertices so that each deleted vertex is simplicial in the subgraph induced by the vertices that have not yet been deleted.",
+  "self_grade": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "concept-c2s2-one-hard",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Theorem 2.1",
+  "term": "One vertex",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ vertex gives ____ tree.",
+  "blanks": [
+    "one",
+    "1"
+  ],
+  "statement": "For one vertex there is one tree, and Cayley's count is taken to be 1.",
+  "choices": [
+    "one | chord",
+    "one | 1",
+    "digraph | matching",
+    "loop | 1"
+  ],
+  "choice_index": 1,
+  "response_prompt": "____ vertex gives ____ tree.",
+  "response_answer": "For one vertex there is one tree, and Cayley's count is taken to be 1.",
+  "self_grade": true
+}

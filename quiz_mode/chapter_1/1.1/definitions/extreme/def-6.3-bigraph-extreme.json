@@ -1,0 +1,29 @@
+{
+  "id": "def-6.3-bigraph-extreme",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 6.3",
+  "term": "X,Y-bigraph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "X,Y-bigraph: ____.",
+  "blanks": [
+    "An X,Y-bigraph is a bipartite graph with bipartition X, Y. The sets of a bipartition are the partite sets."
+  ],
+  "statement": "An X,Y-bigraph is a bipartite graph with bipartition X, Y. The sets of a bipartition are the partite sets.",
+  "choices": [
+    "The subgraph induced by a vertex set T, written G[T], consists of T together with every edge of G that has both endpoints in T.",
+    "The path with one vertex and no edges is the u,u-path of length 0.",
+    "A cut-vertex is a vertex whose deletion increases the number of components.",
+    "An X,Y-bigraph is a bipartite graph with bipartition X, Y. The sets of a bipartition are the partite sets."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: X,Y-bigraph.",
+  "response_answer": "An X,Y-bigraph is a bipartite graph with bipartition X, Y. The sets of a bipartition are the partite sets.",
+  "self_grade": true
+}

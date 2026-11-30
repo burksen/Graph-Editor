@@ -1,0 +1,31 @@
+{
+  "id": "def-c4s3-maximum-hard",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 19.1",
+  "term": "Maximum flow",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ is a ____ flow whose value is ____.",
+  "blanks": [
+    "maximum flow",
+    "feasible",
+    "as large as possible"
+  ],
+  "statement": "A maximum flow is a feasible flow whose value is as large as possible.",
+  "choices": [
+    "maximum flow | feasible | chord",
+    "digraph | matching | cover",
+    "loop | feasible | as large as possible",
+    "maximum flow | feasible | as large as possible"
+  ],
+  "choice_index": 3,
+  "response_prompt": "A ____ is a ____ flow whose value is ____.",
+  "response_answer": "A maximum flow is a feasible flow whose value is as large as possible.",
+  "self_grade": true
+}

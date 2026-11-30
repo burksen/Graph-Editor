@@ -1,0 +1,32 @@
+{
+  "id": "formula-c7s2-sequence-compute-medium",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Example 27.13",
+  "term": "The extreme sequence",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "For ____, deleting the one universal vertex leaves ____.",
+  "blanks": [
+    "n = 5 and i = 1",
+    "2 components"
+  ],
+  "statement": "For n = 5 and i = 1, deleting the one universal vertex leaves 2 components.",
+  "choices": [
+    "n = 5 and i = 1 | 2 components",
+    "loop | 2 components",
+    "digraph | matching",
+    "n = 5 and i = 1 | chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "For ____, deleting the one universal vertex leaves ____.",
+  "response_answer": "For n = 5 and i = 1, deleting the one universal vertex leaves 2 components.",
+  "self_grade": true,
+  "definition_id": "def-c7s2-sequence-medium",
+  "compute": true
+}

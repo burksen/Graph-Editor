@@ -1,0 +1,29 @@
+{
+  "id": "concept-c7s2-monotone-extreme",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Pitfall 27.14",
+  "term": "The monotone reading",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The sequence 2, 2, 2, 2, 2 fails Chvátal's condition, but its only realization is the 5-cycle, which is Hamiltonian. The proved reading is monotone: a sequence satisfies the condition exactly when every graph with a larger sorted degree sequence is Hamiltonian."
+  ],
+  "statement": "The sequence 2, 2, 2, 2, 2 fails Chvátal's condition, but its only realization is the 5-cycle, which is Hamiltonian. The proved reading is monotone: a sequence satisfies the condition exactly when every graph with a larger sorted degree sequence is Hamiltonian.",
+  "choices": [
+    "A Hamiltonian cycle of the Petersen graph would be a 2-factor isomorphic to a 10-cycle. Every 2-factor is two 5-cycles, by the edge-coloring argument of Lecture 26.",
+    "Three vertices of degree 2 can force all six of their edges into every Hamiltonian cycle, and three of those edges can meet one vertex. The component condition can hold and the graph can still fail to be Hamiltonian.",
+    "The sequence 2, 2, 2, 2, 2 fails Chvátal's condition, but its only realization is the 5-cycle, which is Hamiltonian. The proved reading is monotone: a sequence satisfies the condition exactly when every graph with a larger sorted degree sequence is Hamiltonian.",
+    "Deleting S from a Hamiltonian cycle leaves at most as many paths as the size of S, and every component of G minus S contains one of those paths."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: The monotone reading.",
+  "response_answer": "The sequence 2, 2, 2, 2, 2 fails Chvátal's condition, but its only realization is the 5-cycle, which is Hamiltonian. The proved reading is monotone: a sequence satisfies the condition exactly when every graph with a larger sorted degree sequence is Hamiltonian.",
+  "self_grade": true
+}

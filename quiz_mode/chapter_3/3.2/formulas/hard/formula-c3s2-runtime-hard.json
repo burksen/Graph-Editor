@@ -1,0 +1,32 @@
+{
+  "id": "formula-c3s2-runtime-hard",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Proposition 15.5",
+  "term": "Bipartite time",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "From the ____ matching, the time is ____.",
+  "blanks": [
+    "empty",
+    "O(nm)"
+  ],
+  "statement": "For an X, Y-bigraph with at least one vertex and at least one edge, repeated augmenting-path search from the empty matching runs in time O(nm).",
+  "choices": [
+    "empty | chord",
+    "digraph | matching",
+    "loop | O(nm)",
+    "empty | O(nm)"
+  ],
+  "choice_index": 3,
+  "response_prompt": "From the ____ matching, the time is ____.",
+  "response_answer": "For an X, Y-bigraph with at least one vertex and at least one edge, repeated augmenting-path search from the empty matching runs in time O(nm).",
+  "self_grade": true,
+  "definition_id": "def-c3s2-runtime-hard",
+  "cited": "The count asks for at least one edge. A faster algorithm is left in an omitted section."
+}

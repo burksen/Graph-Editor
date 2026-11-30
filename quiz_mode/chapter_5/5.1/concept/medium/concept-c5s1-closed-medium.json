@@ -1,0 +1,30 @@
+{
+  "id": "concept-c5s1-closed-medium",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Remark 20.16",
+  "term": "Closed intervals",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The ____ proof that an interval graph has equal chromatic and clique numbers uses ____.",
+  "blanks": [
+    "left-endpoint",
+    "closed intervals"
+  ],
+  "statement": "The left-endpoint proof that an interval graph has equal chromatic and clique numbers uses closed intervals.",
+  "choices": [
+    "loop | closed intervals",
+    "left-endpoint | closed intervals",
+    "left-endpoint | chord",
+    "digraph | matching"
+  ],
+  "choice_index": 1,
+  "response_prompt": "The ____ proof that an interval graph has equal chromatic and clique numbers uses ____.",
+  "response_answer": "The left-endpoint proof that an interval graph has equal chromatic and clique numbers uses closed intervals.",
+  "self_grade": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "def-c3s3-oddcomp-extreme",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 16.1",
+  "term": "Odd component",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Odd component: ____.",
+  "blanks": [
+    "An odd component is a component of odd order, and o(H) is the number of odd components of H."
+  ],
+  "statement": "An odd component is a component of odd order, and o(H) is the number of odd components of H.",
+  "choices": [
+    "A 1-factor is a spanning 1-regular subgraph, and a perfect matching is its set of edges. A loop contributes 2 to the degree, so a 1-factor contains no loop.",
+    "The join of two simple graphs is formed from their disjoint union by adding every edge with one end in each graph.",
+    "An odd component is a component of odd order, and o(H) is the number of odd components of H.",
+    "A factor of a graph is a spanning subgraph. A k-factor is a spanning k-regular subgraph."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Odd component.",
+  "response_answer": "An odd component is a component of odd order, and o(H) is the number of odd components of H.",
+  "self_grade": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "def-4.4-component-extreme",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 4.4",
+  "term": "Component",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Component: ____.",
+  "blanks": [
+    "The components of a graph G are its maximal connected subgraphs. Maximal means contained in no larger connected subgraph of G."
+  ],
+  "statement": "The components of a graph G are its maximal connected subgraphs. Maximal means contained in no larger connected subgraph of G.",
+  "choices": [
+    "The components of a graph G are its maximal connected subgraphs. Maximal means contained in no larger connected subgraph of G.",
+    "G-e is G with the edge e deleted. G-M deletes a set M of edges. G-v deletes the vertex v. G-S deletes a set S of vertices.",
+    "A bipartition of G is two disjoint independent sets whose union is V(G).",
+    "A graph G is connected if it has a u,v-path whenever u and v are vertices of G. Otherwise G is disconnected."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Component.",
+  "response_answer": "The components of a graph G are its maximal connected subgraphs. Maximal means contained in no larger connected subgraph of G.",
+  "self_grade": true
+}

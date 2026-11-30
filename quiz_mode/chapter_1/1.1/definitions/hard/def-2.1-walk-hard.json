@@ -1,0 +1,31 @@
+{
+  "id": "def-2.1-walk-hard",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 2.1",
+  "term": "Walk",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Walk: list ____; edge ei joins ____ and ____.",
+  "blanks": [
+    "v0, e1, v1, ..., ek, vk",
+    "v(i-1)",
+    "vi"
+  ],
+  "statement": "A walk is a list v0, e1, v1, ..., ek, vk of vertices and edges such that, for each i, the edge ei has endpoints v(i-1) and vi.",
+  "choices": [
+    "v0, e1, v1, ..., ek, vk | v(i-1) | vi",
+    "v0, v1, ..., vk | v0 | vk",
+    "edges only | an odd vertex | an even vertex",
+    "a cycle | its first vertex | its last vertex"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Walk: list ____; edge ei joins ____ and ____.",
+  "response_answer": "A walk is a list v0, e1, v1, ..., ek, vk of vertices and edges such that, for each i, the edge ei has endpoints v(i-1) and vi.",
+  "self_grade": true
+}

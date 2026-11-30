@@ -1,0 +1,32 @@
+{
+  "id": "formula-c5s1-three-compute-medium",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Example 20.3",
+  "term": "Three-chromatic examples",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Each of the 5-cycle and the Petersen graph has an ____, and each has a proper coloring with ____.",
+  "blanks": [
+    "odd cycle",
+    "3 colors"
+  ],
+  "statement": "Each of the 5-cycle and the Petersen graph has an odd cycle, and each has a proper coloring with 3 colors.",
+  "choices": [
+    "loop | 3 colors",
+    "odd cycle | chord",
+    "odd cycle | 3 colors",
+    "digraph | matching"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Each of the 5-cycle and the Petersen graph has an ____, and each has a proper coloring with ____.",
+  "response_answer": "Each of the 5-cycle and the Petersen graph has an odd cycle, and each has a proper coloring with 3 colors.",
+  "self_grade": true,
+  "definition_id": "def-c5s1-three-medium",
+  "compute": true
+}

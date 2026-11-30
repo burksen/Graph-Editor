@@ -1,0 +1,33 @@
+{
+  "id": "formula-c4s1-whitney-compute-hard",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Theorem 17.16",
+  "term": "Whitney inequality",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A loopless graph of ____ has ____ ____.",
+  "blanks": [
+    "minimum degree 3",
+    "edge-connectivity",
+    "at most 3"
+  ],
+  "statement": "In a loopless graph of minimum degree 3 on at least two vertices, the edge-connectivity is at most 3.",
+  "choices": [
+    "loop | edge-connectivity | at most 3",
+    "minimum degree 3 | edge-connectivity | at most 3",
+    "minimum degree 3 | edge-connectivity | chord",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A loopless graph of ____ has ____ ____.",
+  "response_answer": "In a loopless graph of minimum degree 3 on at least two vertices, the edge-connectivity is at most 3.",
+  "self_grade": true,
+  "definition_id": "def-c4s1-whitney-hard",
+  "compute": true
+}

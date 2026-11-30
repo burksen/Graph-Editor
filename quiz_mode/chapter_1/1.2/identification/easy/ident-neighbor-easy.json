@@ -1,0 +1,50 @@
+{
+  "id": "ident-neighbor-easy",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Definition 1.3.1",
+  "term": "Neighbor",
+  "prompt": "Identify a neighbor of a.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 90,
+        "y": 80
+      },
+      {
+        "id": "b",
+        "x": 0,
+        "y": 80
+      },
+      {
+        "id": "c",
+        "x": 180,
+        "y": 80
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-loop",
+        "u": "a",
+        "v": "a",
+        "loop_hx": 90,
+        "loop_hy": 10
+      },
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      }
+    ]
+  },
+  "correct": [
+    "b"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "The loop at a contributes 2 to the degree and does not put a in its own neighborhood. b is the neighbor, and c is not."
+}

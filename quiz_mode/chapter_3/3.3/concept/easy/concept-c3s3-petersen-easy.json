@@ -1,0 +1,29 @@
+{
+  "id": "concept-c3s3-petersen-easy",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Corollary 16.11",
+  "term": "No cut-edge",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Every 3-regular graph with no ____ has a 1-factor. A loop cannot occur, because the other edge at its vertex would be a cut-edge.",
+  "blanks": [
+    "cut-edge"
+  ],
+  "statement": "Every 3-regular graph with no cut-edge has a 1-factor. A loop cannot occur, because the other edge at its vertex would be a cut-edge.",
+  "choices": [
+    "loop",
+    "cut-edge",
+    "digraph",
+    "chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Every 3-regular graph with no ____ has a 1-factor. A loop cannot occur, because the other edge at its vertex would be a cut-edge.",
+  "response_answer": "Every 3-regular graph with no cut-edge has a 1-factor. A loop cannot occur, because the other edge at its vertex would be a cut-edge.",
+  "self_grade": true
+}

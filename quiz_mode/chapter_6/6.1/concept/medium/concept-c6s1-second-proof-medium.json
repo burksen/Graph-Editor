@@ -1,0 +1,30 @@
+{
+  "id": "concept-c6s1-second-proof-medium",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Example 23.18",
+  "term": "A second nonplanarity proof",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ gives a ____ that K5 and K3,3 are nonplanar: 10 exceeds 3 times 5 minus 6, and 9 exceeds 2 times 6 minus 4.",
+  "blanks": [
+    "Euler's formula",
+    "second proof"
+  ],
+  "statement": "Euler's formula gives a second proof that K5 and K3,3 are nonplanar: 10 exceeds 3 times 5 minus 6, and 9 exceeds 2 times 6 minus 4.",
+  "choices": [
+    "digraph | matching",
+    "Euler's formula | second proof",
+    "Euler's formula | chord",
+    "loop | second proof"
+  ],
+  "choice_index": 1,
+  "response_prompt": "____ gives a ____ that K5 and K3,3 are nonplanar: 10 exceeds 3 times 5 minus 6, and 9 exceeds 2 times 6 minus 4.",
+  "response_answer": "Euler's formula gives a second proof that K5 and K3,3 are nonplanar: 10 exceeds 3 times 5 minus 6, and 9 exceeds 2 times 6 minus 4.",
+  "self_grade": true
+}

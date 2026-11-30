@@ -1,0 +1,30 @@
+{
+  "id": "concept-well-ordering-extreme",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 1.1",
+  "term": "Well-ordering",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Well-ordering: ____.",
+  "blanks": [
+    "The proof of Theorem 1.1 assumes the Well-Ordering Property: every nonempty set of positive integers has a least element. It then takes a least n for which P(n) fails."
+  ],
+  "statement": "The proof of Theorem 1.1 assumes the Well-Ordering Property: every nonempty set of positive integers has a least element. It then takes a least n for which P(n) fails.",
+  "choices": [
+    "In strong induction, the induction step assumes P(k) for every k with 1 ≤ k < n and concludes P(n). The basis step is P(1). That assumption is the induction hypothesis, and n is the induction parameter.",
+    "The proof of Theorem 1.1 assumes the Well-Ordering Property: every nonempty set of positive integers has a least element. It then takes a least n for which P(n) fails.",
+    "Connection is an equivalence relation: reflexive by the u,u-path of length 0, symmetric by reversing a path, and transitive because two paths in series form a walk that contains a path by Lemma 3.1. A graph is connected when every vertex has a walk to one fixed vertex.",
+    "If a component has no odd cycle, fix u and let f(v) be the length of a shortest u,v-path. The even values of f and the odd values of f form independent sets. An edge inside one of them would give an odd closed walk, and Lemma 6.1 would turn that walk into an odd cycle."
+  ],
+  "choice_index": 1,
+  "response_prompt": "Explain: Well-ordering.",
+  "response_answer": "The proof of Theorem 1.1 assumes the Well-Ordering Property: every nonempty set of positive integers has a least element. It then takes a least n for which P(n) fails.",
+  "self_grade": true,
+  "cited": "The Well-Ordering Property is assumed in the proof of Theorem 1.1. It is not proved in section 1.1."
+}

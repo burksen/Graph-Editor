@@ -1,0 +1,29 @@
+{
+  "id": "concept-c3s3-k5-easy",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Example 16.15",
+  "term": "K5 circuit",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "In K5 the Eulerian circuit 1, 2, 3, 1, 4, 2, 5, 4, 3, 5, 1 produces a ____.",
+  "blanks": [
+    "2-factor"
+  ],
+  "statement": "In K5 the Eulerian circuit 1, 2, 3, 1, 4, 2, 5, 4, 3, 5, 1 produces a 2-factor.",
+  "choices": [
+    "loop",
+    "2-factor",
+    "chord",
+    "digraph"
+  ],
+  "choice_index": 1,
+  "response_prompt": "In K5 the Eulerian circuit 1, 2, 3, 1, 4, 2, 5, 4, 3, 5, 1 produces a ____.",
+  "response_answer": "In K5 the Eulerian circuit 1, 2, 3, 1, 4, 2, 5, 4, 3, 5, 1 produces a 2-factor.",
+  "self_grade": true
+}

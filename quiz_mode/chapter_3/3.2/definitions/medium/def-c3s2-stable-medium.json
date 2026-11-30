@@ -1,0 +1,30 @@
+{
+  "id": "def-c3s2-stable-medium",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 15.16",
+  "term": "Stable matching",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "An unmatched man and woman form an unstable pair when each ____ the other to his or her partner. A matching is stable when it has no ____ pair.",
+  "blanks": [
+    "prefers",
+    "unstable"
+  ],
+  "statement": "An unmatched man and woman form an unstable pair when each prefers the other to his or her partner. A matching is stable when it has no unstable pair.",
+  "choices": [
+    "prefers | chord",
+    "loop | unstable",
+    "digraph | matching",
+    "prefers | unstable"
+  ],
+  "choice_index": 3,
+  "response_prompt": "An unmatched man and woman form an unstable pair when each ____ the other to his or her partner. A matching is stable when it has no ____ pair.",
+  "response_answer": "An unmatched man and woman form an unstable pair when each prefers the other to his or her partner. A matching is stable when it has no unstable pair.",
+  "self_grade": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "def-c3s1-perfect-extreme",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 13.1",
+  "term": "Perfect",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Perfect: ____.",
+  "blanks": [
+    "A perfect matching saturates every vertex."
+  ],
+  "statement": "A perfect matching saturates every vertex.",
+  "choices": [
+    "A matching is a set of non-loop edges, no two of which share an endpoint.",
+    "The vertices on the edges of a matching are saturated, and the other vertices are unsaturated.",
+    "A perfect matching saturates every vertex.",
+    "A matching is maximal when no matching properly contains it, and maximum when no matching is larger."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Perfect.",
+  "response_answer": "A perfect matching saturates every vertex.",
+  "self_grade": true
+}

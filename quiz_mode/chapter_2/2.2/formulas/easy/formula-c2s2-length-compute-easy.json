@@ -1,0 +1,31 @@
+{
+  "id": "formula-c2s2-length-compute-easy",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Definition 1.1",
+  "term": "Code length",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The Prufer code of a tree on 6 vertices has length ____.",
+  "blanks": [
+    "4"
+  ],
+  "statement": "The Prufer code of a tree on 6 vertices has length 4.",
+  "choices": [
+    "4",
+    "loop",
+    "chord",
+    "digraph"
+  ],
+  "choice_index": 0,
+  "response_prompt": "The Prufer code of a tree on 6 vertices has length ____.",
+  "response_answer": "The Prufer code of a tree on 6 vertices has length 4.",
+  "self_grade": true,
+  "definition_id": "def-c2s2-length-easy",
+  "compute": true
+}

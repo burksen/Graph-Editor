@@ -1,0 +1,33 @@
+{
+  "id": "formula-1.3.10-petersen-hard",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Example 1.3.10",
+  "term": "Petersen count",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ graph: ten ____ and ten ____.",
+  "blanks": [
+    "Petersen",
+    "claws",
+    "6-cycles"
+  ],
+  "statement": "The Petersen graph has ten claws and ten 6-cycles.",
+  "choices": [
+    "complete | claws | 3-cycles",
+    "Petersen | claws | 6-cycles",
+    "Petersen | vertices | 6-cycles",
+    "Petersen | edges | 5-cycles"
+  ],
+  "choice_index": 1,
+  "response_prompt": "____ graph: ten ____ and ten ____.",
+  "response_answer": "The Petersen graph has ten claws and ten 6-cycles.",
+  "self_grade": true,
+  "definition_id": "def-1.3.10-petersen-hard",
+  "cited": "The count uses that the Petersen graph has girth 5 and that nonadjacent vertices have exactly one common neighbor. Those facts are Proposition 1.1.38 and are not proved in section 1.2."
+}

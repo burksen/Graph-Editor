@@ -1,0 +1,32 @@
+{
+  "id": "formula-c5s1-brooks-compute-medium",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Theorem 20.22",
+  "term": "Brooks bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The Petersen graph is connected, simple, and ____, and it is neither complete nor an odd cycle, so its chromatic number is ____.",
+  "blanks": [
+    "3-regular",
+    "at most 3"
+  ],
+  "statement": "The Petersen graph is connected, simple, and 3-regular, and it is neither complete nor an odd cycle, so its chromatic number is at most 3.",
+  "choices": [
+    "loop | at most 3",
+    "3-regular | chord",
+    "3-regular | at most 3",
+    "digraph | matching"
+  ],
+  "choice_index": 2,
+  "response_prompt": "The Petersen graph is connected, simple, and ____, and it is neither complete nor an odd cycle, so its chromatic number is ____.",
+  "response_answer": "The Petersen graph is connected, simple, and 3-regular, and it is neither complete nor an odd cycle, so its chromatic number is at most 3.",
+  "self_grade": true,
+  "definition_id": "def-c5s1-brooks-medium",
+  "compute": true
+}

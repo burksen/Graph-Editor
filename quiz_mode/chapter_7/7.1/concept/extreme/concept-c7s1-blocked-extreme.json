@@ -1,0 +1,29 @@
+{
+  "id": "concept-c7s1-blocked-extreme",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Proposition 26.6",
+  "term": "How many colors are blocked",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "When an edge is colored greedily, at most Delta minus 1 other edges are already colored at each end, so at most 2 Delta minus 2 colors are blocked."
+  ],
+  "statement": "When an edge is colored greedily, at most Delta minus 1 other edges are already colored at each end, so at most 2 Delta minus 2 colors are blocked.",
+  "choices": [
+    "An Eulerian circuit of G gives a spanning cycle of L(G), by reading the edges in the order of the circuit.",
+    "When an edge is colored greedily, at most Delta minus 1 other edges are already colored at each end, so at most 2 Delta minus 2 colors are blocked.",
+    "With multiple edges, Delta plus 1 colors need not suffice: the fat triangle F_k needs 3k colors and its maximum degree is 2k.",
+    "A loop has no proper edge coloring, because it meets itself at its vertex. Parallel edges are adjacent in the line graph."
+  ],
+  "choice_index": 1,
+  "response_prompt": "Explain: How many colors are blocked.",
+  "response_answer": "When an edge is colored greedily, at most Delta minus 1 other edges are already colored at each end, so at most 2 Delta minus 2 colors are blocked.",
+  "self_grade": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "formula-c7s2-erdos-hard",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Theorem 27.17",
+  "term": "Chvátal–Erdős",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "connectivity",
+    "independence number",
+    "not K2"
+  ],
+  "statement": "If the connectivity of G is at least its independence number, and G is not K2, then G is Hamiltonian.",
+  "choices": [
+    "connectivity | independence number | chord",
+    "loop | independence number | not K2",
+    "digraph | matching | cover",
+    "connectivity | independence number | not K2"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "If the connectivity of G is at least its independence number, and G is not K2, then G is Hamiltonian.",
+  "self_grade": true,
+  "definition_id": "def-c7s2-erdos-hard"
+}

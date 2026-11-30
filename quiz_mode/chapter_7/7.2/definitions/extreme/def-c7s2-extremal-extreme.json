@@ -1,0 +1,29 @@
+{
+  "id": "def-c7s2-extremal-extreme",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Example 27.13",
+  "term": "The extremal graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The extremal graph G_{n,i} is the join of K_i with the disjoint union of K_i and K_{n minus 2i}."
+  ],
+  "statement": "The extremal graph G_{n,i} is the join of K_i with the disjoint union of K_i and K_{n minus 2i}.",
+  "choices": [
+    "A Hamiltonian path is a spanning path through every vertex.",
+    "A Hamiltonian cycle is a spanning cycle, and a graph that has one is Hamiltonian.",
+    "The closure C(G) is obtained by repeatedly adding an edge between nonadjacent vertices whose current degrees sum to at least n, until no such pair remains.",
+    "The extremal graph G_{n,i} is the join of K_i with the disjoint union of K_i and K_{n minus 2i}."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: The extremal graph.",
+  "response_answer": "The extremal graph G_{n,i} is the join of K_i with the disjoint union of K_i and K_{n minus 2i}.",
+  "self_grade": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "concept-airline-cities-extreme",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Example 7.3",
+  "term": "Airline cities",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Airline cities: ____.",
+  "blanks": [
+    "With k airlines, service between every pair of cities, and no odd airline cycle, each airline graph is bipartite and the union is K_n. The largest possible number of cities is 2^k."
+  ],
+  "statement": "With k airlines, service between every pair of cities, and no odd airline cycle, each airline graph is bipartite and the union is K_n. The largest possible number of cities is 2^k.",
+  "choices": [
+    "With k airlines, service between every pair of cities, and no odd airline cycle, each airline graph is bipartite and the union is K_n. The largest possible number of cities is 2^k.",
+    "Every nontrivial component of G-E(C) meets the cycle C. A path from that component to C has a first vertex on C, and the edges before it survive in G-E(C), so that vertex lies in both.",
+    "A graph is Eulerian exactly when it has at most one nontrivial component and every degree is even. Necessity pairs the edge ends along the circuit. Sufficiency deletes the edges of a cycle and detours through Eulerian circuits of the even pieces.",
+    "Minimum degree at least 2 forces a cycle in a finite graph: an endpoint of a maximal path has another neighbor on the path, and that edge closes a cycle. The infinite path has degree 2 at every vertex, no cycle, and no maximal path, so finiteness is required."
+  ],
+  "choice_index": 0,
+  "response_prompt": "Explain: Airline cities.",
+  "response_answer": "With k airlines, service between every pair of cities, and no odd airline cycle, each airline graph is bipartite and the union is K_n. The largest possible number of cities is 2^k.",
+  "self_grade": true
+}

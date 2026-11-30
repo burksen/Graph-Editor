@@ -1,0 +1,31 @@
+{
+  "id": "formula-c3s1-gallai-compute-extreme",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 13.34",
+  "term": "Gallai sum",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Gallai sum: ____.",
+  "blanks": [
+    "A graph with 6 vertices, no isolated vertex, and matching number 2 has edge-cover number 4."
+  ],
+  "statement": "A graph with 6 vertices, no isolated vertex, and matching number 2 has edge-cover number 4.",
+  "choices": [
+    "The complete graph on 5 vertices has 0 perfect matchings.",
+    "A graph with 6 vertices, no isolated vertex, and matching number 2 has edge-cover number 4.",
+    "The complete bipartite graph with 4 vertices in each part has 24 perfect matchings.",
+    "The complete graph on 4 vertices has 3 perfect matchings."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the result: Gallai sum.",
+  "response_answer": "A graph with 6 vertices, no isolated vertex, and matching number 2 has edge-cover number 4.",
+  "self_grade": true,
+  "definition_id": "def-c3s1-gallai-extreme",
+  "compute": true
+}

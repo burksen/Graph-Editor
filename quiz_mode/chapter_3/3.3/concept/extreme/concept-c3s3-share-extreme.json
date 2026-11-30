@@ -1,0 +1,30 @@
+{
+  "id": "concept-c3s3-share-extreme",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Corollary 16.11",
+  "term": "Shared edge",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Shared edge: ____.",
+  "blanks": [
+    "Any two perfect matchings of the Petersen graph share an edge, so the graph has no two edge-disjoint 1-factors."
+  ],
+  "statement": "Any two perfect matchings of the Petersen graph share an edge, so the graph has no two edge-disjoint 1-factors.",
+  "choices": [
+    "A 1-factor certifies that one exists. A set S with more odd components in G - S than vertices certifies that none exists.",
+    "Deleting loops, and all but one edge from each parallel class, changes neither the odd components of G - S nor the existence of a 1-factor.",
+    "Adding an edge does not increase o(G - S). The maximal simple graph with no 1-factor still satisfies Tutte's condition.",
+    "Any two perfect matchings of the Petersen graph share an edge, so the graph has no two edge-disjoint 1-factors."
+  ],
+  "choice_index": 3,
+  "response_prompt": "Explain: Shared edge.",
+  "response_answer": "Any two perfect matchings of the Petersen graph share an edge, so the graph has no two edge-disjoint 1-factors.",
+  "self_grade": true,
+  "cited": "Verified by enumeration in the notes."
+}

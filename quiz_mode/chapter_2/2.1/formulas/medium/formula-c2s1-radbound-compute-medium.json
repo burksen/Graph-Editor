@@ -1,0 +1,32 @@
+{
+  "id": "formula-c2s1-radbound-compute-medium",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Definition 7.1",
+  "term": "Radius bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The path on 6 vertices has radius ____ and diameter ____.",
+  "blanks": [
+    "3",
+    "5"
+  ],
+  "statement": "The path on 6 vertices has radius 3 and diameter 5.",
+  "choices": [
+    "digraph | matching",
+    "loop | 5",
+    "3 | 5",
+    "3 | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "The path on 6 vertices has radius ____ and diameter ____.",
+  "response_answer": "The path on 6 vertices has radius 3 and diameter 5.",
+  "self_grade": true,
+  "definition_id": "def-c2s1-radbound-medium",
+  "compute": true
+}

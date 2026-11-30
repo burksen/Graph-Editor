@@ -1,0 +1,30 @@
+{
+  "id": "def-c3s1-maximal-hard",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 13.5",
+  "term": "Maximal matching",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ means not extendable. ____ means largest.",
+  "blanks": [
+    "maximal",
+    "maximum"
+  ],
+  "statement": "A matching is maximal when no matching properly contains it, and maximum when no matching is larger.",
+  "choices": [
+    "loop | maximum",
+    "maximal | chord",
+    "digraph | matching",
+    "maximal | maximum"
+  ],
+  "choice_index": 3,
+  "response_prompt": "____ means not extendable. ____ means largest.",
+  "response_answer": "A matching is maximal when no matching properly contains it, and maximum when no matching is larger.",
+  "self_grade": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "concept-c2s3-connected-extreme",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 3.4",
+  "term": "Connected Eulerian",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Connected Eulerian: ____.",
+  "blanks": [
+    "Even degrees yield an Eulerian circuit only when the graph is connected."
+  ],
+  "statement": "Even degrees yield an Eulerian circuit only when the graph is connected.",
+  "choices": [
+    "Breaking weight ties differently may return a different tree, and that tree is also a minimum spanning tree.",
+    "Each graph built by Kruskal's algorithm is a forest, because an accepted edge joins two different components and closes no cycle.",
+    "Even degrees yield an Eulerian circuit only when the graph is connected.",
+    "If the next accepted edge is missing from a minimum spanning tree, some other edge on the new cycle can replace it without raising the weight."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Connected Eulerian.",
+  "response_answer": "Even degrees yield an Eulerian circuit only when the graph is connected.",
+  "self_grade": true
+}

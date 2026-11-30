@@ -1,0 +1,30 @@
+{
+  "id": "concept-c7s2-preserve-medium",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Theorem 27.11",
+  "term": "The condition survives edges",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ does not decrease any term of the ____, so a graph that satisfies Chvátal's condition still satisfies it after the closure edges are added.",
+  "blanks": [
+    "Adding an edge",
+    "sorted degree sequence"
+  ],
+  "statement": "Adding an edge does not decrease any term of the sorted degree sequence, so a graph that satisfies Chvátal's condition still satisfies it after the closure edges are added.",
+  "choices": [
+    "Adding an edge | chord",
+    "Adding an edge | sorted degree sequence",
+    "loop | sorted degree sequence",
+    "digraph | matching"
+  ],
+  "choice_index": 1,
+  "response_prompt": "____ does not decrease any term of the ____, so a graph that satisfies Chvátal's condition still satisfies it after the closure edges are added.",
+  "response_answer": "Adding an edge does not decrease any term of the sorted degree sequence, so a graph that satisfies Chvátal's condition still satisfies it after the closure edges are added.",
+  "self_grade": true
+}

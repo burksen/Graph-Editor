@@ -1,0 +1,31 @@
+{
+  "id": "concept-c5s1-leaf-block-hard",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Remark 20.24",
+  "term": "Leaf-block neighbor",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "leaf block",
+    "off that block's cut-vertex",
+    "root"
+  ],
+  "statement": "In the 2-connected regular case, a neighbor of the root inside a leaf block of G minus the root must be chosen off that block's cut-vertex.",
+  "choices": [
+    "digraph | matching | cover",
+    "leaf block | off that block's cut-vertex | chord",
+    "leaf block | off that block's cut-vertex | root",
+    "loop | off that block's cut-vertex | root"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "In the 2-connected regular case, a neighbor of the root inside a leaf block of G minus the root must be chosen off that block's cut-vertex.",
+  "self_grade": true
+}

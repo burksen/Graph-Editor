@@ -1,0 +1,32 @@
+{
+  "id": "formula-c7s2-path-cond-compute-medium",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Theorem 27.16",
+  "term": "A degree condition for paths",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ has a Hamiltonian path, and the join with K1 is a ____.",
+  "blanks": [
+    "path on 3 vertices",
+    "fan on 4 vertices"
+  ],
+  "statement": "A path on 3 vertices has a Hamiltonian path, and the join with K1 is a fan on 4 vertices.",
+  "choices": [
+    "path on 3 vertices | chord",
+    "loop | fan on 4 vertices",
+    "path on 3 vertices | fan on 4 vertices",
+    "digraph | matching"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A ____ has a Hamiltonian path, and the join with K1 is a ____.",
+  "response_answer": "A path on 3 vertices has a Hamiltonian path, and the join with K1 is a fan on 4 vertices.",
+  "self_grade": true,
+  "definition_id": "def-c7s2-path-cond-medium",
+  "compute": true
+}

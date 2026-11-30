@@ -1,0 +1,30 @@
+{
+  "id": "concept-c3s1-swap-hard",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Lemma 13.10",
+  "term": "Augment by one",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "An ____ path raises the size by ____.",
+  "blanks": [
+    "augmenting",
+    "1"
+  ],
+  "statement": "Switching along an augmenting path deletes the matching edges on the path, adds the other edges, and raises the matching size by 1.",
+  "choices": [
+    "augmenting | 1",
+    "augmenting | chord",
+    "digraph | matching",
+    "loop | 1"
+  ],
+  "choice_index": 0,
+  "response_prompt": "An ____ path raises the size by ____.",
+  "response_answer": "Switching along an augmenting path deletes the matching edges on the path, adds the other edges, and raises the matching size by 1.",
+  "self_grade": true
+}

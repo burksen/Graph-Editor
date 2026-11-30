@@ -1,0 +1,31 @@
+{
+  "id": "formula-c5s2-kainen-medium",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Lemma 21.11",
+  "term": "Kainen cut",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If the chromatic number exceeds k and the two sides of a partition are ____, then ____ edges cross the partition.",
+  "blanks": [
+    "k-colorable",
+    "at least k"
+  ],
+  "statement": "If the chromatic number exceeds k and the two sides of a partition are k-colorable, then at least k edges cross the partition.",
+  "choices": [
+    "loop | at least k",
+    "k-colorable | at least k",
+    "k-colorable | chord",
+    "digraph | matching"
+  ],
+  "choice_index": 1,
+  "response_prompt": "If the chromatic number exceeds k and the two sides of a partition are ____, then ____ edges cross the partition.",
+  "response_answer": "If the chromatic number exceeds k and the two sides of a partition are k-colorable, then at least k edges cross the partition.",
+  "self_grade": true,
+  "definition_id": "def-c5s2-kainen-medium"
+}

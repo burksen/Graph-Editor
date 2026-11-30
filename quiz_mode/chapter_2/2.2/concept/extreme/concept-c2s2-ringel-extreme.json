@@ -1,0 +1,30 @@
+{
+  "id": "concept-c2s2-ringel-extreme",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Conjecture 5.2",
+  "term": "Ringel conjecture",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Ringel conjecture: ____.",
+  "blanks": [
+    "Ringel's conjecture says that every tree with m edges decomposes the complete graph on 2m + 1 vertices. These notes state it as a conjecture. Rosa's theorem proves it when the tree is graceful."
+  ],
+  "statement": "Ringel's conjecture says that every tree with m edges decomposes the complete graph on 2m + 1 vertices. These notes state it as a conjecture. Rosa's theorem proves it when the tree is graceful.",
+  "choices": [
+    "On two vertices the only tree is a single edge, and the only Prufer code is the empty list.",
+    "In the inductive step for Cayley's formula, the least vertex missing from the code is a leaf, and it is joined to the first code entry.",
+    "Ringel's conjecture says that every tree with m edges decomposes the complete graph on 2m + 1 vertices. These notes state it as a conjecture. Rosa's theorem proves it when the tree is graceful.",
+    "For one vertex there is one tree, and Cayley's count is taken to be 1."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Ringel conjecture.",
+  "response_answer": "Ringel's conjecture says that every tree with m edges decomposes the complete graph on 2m + 1 vertices. These notes state it as a conjecture. Rosa's theorem proves it when the tree is graceful.",
+  "self_grade": true,
+  "cited": "Ringel's conjecture, 1964. Not proved in these notes."
+}

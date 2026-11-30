@@ -1,0 +1,31 @@
+{
+  "id": "def-c5s1-coloring-hard",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 20.1",
+  "term": "k-coloring",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "k-coloring",
+    "k colors",
+    "color class"
+  ],
+  "statement": "A k-coloring is a map from the vertices to a set of k colors, and the vertices of one color form a color class.",
+  "choices": [
+    "k-coloring | k colors | color class",
+    "k-coloring | k colors | chord",
+    "loop | k colors | color class",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "A k-coloring is a map from the vertices to a set of k colors, and the vertices of one color form a color class.",
+  "self_grade": true
+}

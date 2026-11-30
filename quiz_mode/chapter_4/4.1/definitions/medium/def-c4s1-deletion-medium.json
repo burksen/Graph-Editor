@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s1-deletion-medium",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 17.1",
+  "term": "Cut-vertex",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "For a set S of vertices, ____ is the subgraph induced by the vertices that remain, and a ____ is a vertex whose deletion increases the number of components.",
+  "blanks": [
+    "G - S",
+    "cut-vertex"
+  ],
+  "statement": "For a set S of vertices, G - S is the subgraph induced by the vertices that remain, and a cut-vertex is a vertex whose deletion increases the number of components.",
+  "choices": [
+    "loop | cut-vertex",
+    "G - S | cut-vertex",
+    "G - S | chord",
+    "digraph | matching"
+  ],
+  "choice_index": 1,
+  "response_prompt": "For a set S of vertices, ____ is the subgraph induced by the vertices that remain, and a ____ is a vertex whose deletion increases the number of components.",
+  "response_answer": "For a set S of vertices, G - S is the subgraph induced by the vertices that remain, and a cut-vertex is a vertex whose deletion increases the number of components.",
+  "self_grade": true
+}

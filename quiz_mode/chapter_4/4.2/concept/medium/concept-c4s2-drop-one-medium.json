@@ -1,0 +1,30 @@
+{
+  "id": "concept-c4s2-drop-one-medium",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Lemma 18.24",
+  "term": "Drop by one",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ lowers the connectivity by ____ and never raises it.",
+  "blanks": [
+    "Deleting one edge",
+    "at most 1"
+  ],
+  "statement": "Deleting one edge lowers the connectivity by at most 1 and never raises it.",
+  "choices": [
+    "Deleting one edge | at most 1",
+    "loop | at most 1",
+    "digraph | matching",
+    "Deleting one edge | chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "____ lowers the connectivity by ____ and never raises it.",
+  "response_answer": "Deleting one edge lowers the connectivity by at most 1 and never raises it.",
+  "self_grade": true
+}

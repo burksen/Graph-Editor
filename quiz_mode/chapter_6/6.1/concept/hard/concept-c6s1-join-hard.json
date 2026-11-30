@@ -1,0 +1,31 @@
+{
+  "id": "concept-c6s1-join-hard",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Theorem 23.17",
+  "term": "Joining components",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "join components",
+    "cut-edges",
+    "no triangle"
+  ],
+  "statement": "Edges added to join components of a plane graph can be chosen as cut-edges, so they create no triangle and the triangle-free bound still applies.",
+  "choices": [
+    "digraph | matching | cover",
+    "join components | cut-edges | chord",
+    "loop | cut-edges | no triangle",
+    "join components | cut-edges | no triangle"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "Edges added to join components of a plane graph can be chosen as cut-edges, so they create no triangle and the triangle-free bound still applies.",
+  "self_grade": true
+}

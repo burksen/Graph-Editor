@@ -1,0 +1,30 @@
+{
+  "id": "formula-c4s2-local-ineq-extreme",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Definition 18.17",
+  "term": "Local inequality",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Local inequality: ____.",
+  "blanks": [
+    "When x and y are nonadjacent, the local connectivity kappa(x, y) is at least the path number lambda(x, y)."
+  ],
+  "statement": "When x and y are nonadjacent, the local connectivity kappa(x, y) is at least the path number lambda(x, y).",
+  "choices": [
+    "For distinct vertices x and y of a graph or a digraph, kappa'(x, y) equals lambda'(x, y).",
+    "If G is k-connected and a new vertex is given at least k neighbors in G, then the enlarged graph keeps that connectivity.",
+    "When x and y are nonadjacent, the local connectivity kappa(x, y) is at least the path number lambda(x, y).",
+    "If x and y are distinct and nonadjacent, then kappa(x, y) equals lambda(x, y)."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Local inequality.",
+  "response_answer": "When x and y are nonadjacent, the local connectivity kappa(x, y) is at least the path number lambda(x, y).",
+  "self_grade": true,
+  "definition_id": "def-c4s2-local-ineq-extreme"
+}

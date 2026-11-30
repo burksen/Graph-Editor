@@ -1,0 +1,29 @@
+{
+  "id": "def-2.2-length0-extreme",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Convention 2.2",
+  "term": "Path of length 0",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Path of length 0: ____.",
+  "blanks": [
+    "The path with one vertex and no edges is the u,u-path of length 0."
+  ],
+  "statement": "The path with one vertex and no edges is the u,u-path of length 0.",
+  "choices": [
+    "An X,Y-bigraph is a bipartite graph with bipartition X, Y. The sets of a bipartition are the partite sets.",
+    "A bipartition of G is two disjoint independent sets whose union is V(G).",
+    "The path with one vertex and no edges is the u,u-path of length 0.",
+    "A component is trivial if it has no edges, and nontrivial otherwise."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Path of length 0.",
+  "response_answer": "The path with one vertex and no edges is the u,u-path of length 0.",
+  "self_grade": true
+}

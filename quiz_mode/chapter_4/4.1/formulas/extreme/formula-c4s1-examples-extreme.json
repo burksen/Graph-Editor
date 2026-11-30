@@ -1,0 +1,30 @@
+{
+  "id": "formula-c4s1-examples-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Example 17.18",
+  "term": "Whitney examples",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Whitney examples: ____.",
+  "blanks": [
+    "Two disjoint copies of K_m have connectivity 0 and kappa' equal to 0, with minimum degree m - 1, while two copies of K_m that share one vertex have connectivity 1 and have both kappa' and the minimum degree equal to m - 1. Separately, some loopless graph has those three numbers equal to 1, 2, and 3 in that order, and no minimum edge cut isolates a vertex."
+  ],
+  "statement": "Two disjoint copies of K_m have connectivity 0 and kappa' equal to 0, with minimum degree m - 1, while two copies of K_m that share one vertex have connectivity 1 and have both kappa' and the minimum degree equal to m - 1. Separately, some loopless graph has those three numbers equal to 1, 2, and 3 in that order, and no minimum edge cut isolates a vertex.",
+  "choices": [
+    "Two disjoint copies of K_m have connectivity 0 and kappa' equal to 0, with minimum degree m - 1, while two copies of K_m that share one vertex have connectivity 1 and have both kappa' and the minimum degree equal to m - 1. Separately, some loopless graph has those three numbers equal to 1, 2, and 3 in that order, and no minimum edge cut isolates a vertex.",
+    "The connectivity kappa(G) is at most n(G) - 1, and if two vertices are nonadjacent then kappa(G) is at most n(G) - 2.",
+    "The complete graph on n vertices has connectivity n - 1.",
+    "The complete bipartite graph with part sizes m and n has connectivity equal to the minimum of m and n."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the result: Whitney examples.",
+  "response_answer": "Two disjoint copies of K_m have connectivity 0 and kappa' equal to 0, with minimum degree m - 1, while two copies of K_m that share one vertex have connectivity 1 and have both kappa' and the minimum degree equal to m - 1. Separately, some loopless graph has those three numbers equal to 1, 2, and 3 in that order, and no minimum edge cut isolates a vertex.",
+  "self_grade": true,
+  "definition_id": "def-c4s1-examples-extreme"
+}

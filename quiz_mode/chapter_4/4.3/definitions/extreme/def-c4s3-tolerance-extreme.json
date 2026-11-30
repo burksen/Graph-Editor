@@ -1,0 +1,29 @@
+{
+  "id": "def-c4s3-tolerance-extreme",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 19.3",
+  "term": "Tolerance",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Tolerance: ____.",
+  "blanks": [
+    "The tolerance of an augmenting path is the minimum of the residual capacity on its forward edges and the flow on its backward edges."
+  ],
+  "statement": "The tolerance of an augmenting path is the minimum of the residual capacity on its forward edges and the flow on its backward edges.",
+  "choices": [
+    "A flow assigns a real number to each edge of the network.",
+    "For a vertex v, f+(v) is the total flow on edges leaving v and f-(v) is the total flow on edges entering v.",
+    "The tolerance of an augmenting path is the minimum of the residual capacity on its forward edges and the flow on its backward edges.",
+    "A network is a loopless digraph with a nonnegative capacity on each edge, a source s, and a sink t distinct from s."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Tolerance.",
+  "response_answer": "The tolerance of an augmenting path is the minimum of the residual capacity on its forward edges and the flow on its backward edges.",
+  "self_grade": true
+}

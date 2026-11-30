@@ -1,0 +1,30 @@
+{
+  "id": "def-c7s1-chi-line-extreme",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 26.2",
+  "term": "Index and the line graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The chromatic index of G equals the chromatic number of L(G), and that number is at least the maximum degree of G."
+  ],
+  "statement": "The chromatic index of G equals the chromatic number of L(G), and that number is at least the maximum degree of G.",
+  "choices": [
+    "An edge coloring is proper when edges that share a vertex receive different colors.",
+    "The line graph L(G) has a vertex for each edge of G, and two of those vertices are adjacent when the edges share an endpoint.",
+    "The chromatic index of G equals the chromatic number of L(G), and that number is at least the maximum degree of G.",
+    "A k-edge-coloring assigns each edge a color from a set of k colors."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Index and the line graph.",
+  "response_answer": "The chromatic index of G equals the chromatic number of L(G), and that number is at least the maximum degree of G.",
+  "self_grade": true,
+  "formula_id": "formula-c7s1-chi-line-extreme"
+}

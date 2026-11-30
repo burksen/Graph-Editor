@@ -1,0 +1,29 @@
+{
+  "id": "def-c7s2-simple-extreme",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 27.1",
+  "term": "Simple graphs in this section",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "In this section a graph is Hamiltonian exactly when the simple graph obtained by deleting loops and extra copies of edges is Hamiltonian."
+  ],
+  "statement": "In this section a graph is Hamiltonian exactly when the simple graph obtained by deleting loops and extra copies of edges is Hamiltonian.",
+  "choices": [
+    "A Hamiltonian path is a spanning path through every vertex.",
+    "A Hamiltonian cycle is a spanning cycle, and a graph that has one is Hamiltonian.",
+    "In this section a graph is Hamiltonian exactly when the simple graph obtained by deleting loops and extra copies of edges is Hamiltonian.",
+    "The closure C(G) is obtained by repeatedly adding an edge between nonadjacent vertices whose current degrees sum to at least n, until no such pair remains."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Simple graphs in this section.",
+  "response_answer": "In this section a graph is Hamiltonian exactly when the simple graph obtained by deleting loops and extra copies of edges is Hamiltonian.",
+  "self_grade": true
+}

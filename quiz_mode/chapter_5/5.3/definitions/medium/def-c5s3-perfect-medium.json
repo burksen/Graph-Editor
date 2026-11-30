@@ -1,0 +1,30 @@
+{
+  "id": "def-c5s3-perfect-medium",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 22.22",
+  "term": "Perfect graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A graph is ____ when every ____ has chromatic number equal to its clique number.",
+  "blanks": [
+    "perfect",
+    "induced subgraph"
+  ],
+  "statement": "A graph is perfect when every induced subgraph has chromatic number equal to its clique number.",
+  "choices": [
+    "digraph | matching",
+    "perfect | induced subgraph",
+    "perfect | chord",
+    "loop | induced subgraph"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A graph is ____ when every ____ has chromatic number equal to its clique number.",
+  "response_answer": "A graph is perfect when every induced subgraph has chromatic number equal to its clique number.",
+  "self_grade": true
+}

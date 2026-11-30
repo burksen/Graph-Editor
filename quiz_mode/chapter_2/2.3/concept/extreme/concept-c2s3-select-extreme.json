@@ -1,0 +1,29 @@
+{
+  "id": "concept-c2s3-select-extreme",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 2.4",
+  "term": "Dijkstra selection",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Dijkstra selection: ____.",
+  "blanks": [
+    "When Dijkstra's algorithm adds v, the tentative value t(v) equals the distance d(u, v)."
+  ],
+  "statement": "When Dijkstra's algorithm adds v, the tentative value t(v) equals the distance d(u, v).",
+  "choices": [
+    "Breaking weight ties differently may return a different tree, and that tree is also a minimum spanning tree.",
+    "When Dijkstra's algorithm adds v, the tentative value t(v) equals the distance d(u, v).",
+    "Each graph built by Kruskal's algorithm is a forest, because an accepted edge joins two different components and closes no cycle.",
+    "If the next accepted edge is missing from a minimum spanning tree, some other edge on the new cycle can replace it without raising the weight."
+  ],
+  "choice_index": 1,
+  "response_prompt": "Explain: Dijkstra selection.",
+  "response_answer": "When Dijkstra's algorithm adds v, the tentative value t(v) equals the distance d(u, v).",
+  "self_grade": true
+}

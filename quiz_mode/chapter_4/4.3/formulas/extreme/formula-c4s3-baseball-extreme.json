@@ -1,0 +1,30 @@
+{
+  "id": "formula-c4s3-baseball-extreme",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 19.19",
+  "term": "Elimination inequality",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Elimination inequality: ____.",
+  "blanks": [
+    "Team X is in contention exactly when every nonempty set of the other teams has the sum of W minus wi at least the sum of the remaining games inside that set."
+  ],
+  "statement": "Team X is in contention exactly when every nonempty set of the other teams has the sum of W minus wi at least the sum of the remaining games inside that set.",
+  "choices": [
+    "For a feasible flow and a source/sink cut, the net flow out of the source side equals the value of the flow.",
+    "The value of a flow equals the flow entering the sink minus the flow leaving the sink.",
+    "Team X is in contention exactly when every nonempty set of the other teams has the sum of W minus wi at least the sum of the remaining games inside that set.",
+    "Augmenting along a path of tolerance z raises the value of the flow by z."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Elimination inequality.",
+  "response_answer": "Team X is in contention exactly when every nonempty set of the other teams has the sum of W minus wi at least the sum of the remaining games inside that set.",
+  "self_grade": true,
+  "definition_id": "def-c4s3-baseball-extreme"
+}

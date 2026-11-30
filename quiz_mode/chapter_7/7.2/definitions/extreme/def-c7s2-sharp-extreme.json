@@ -1,0 +1,30 @@
+{
+  "id": "def-c7s2-sharp-extreme",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Example 27.5",
+  "term": "Sharpness of the degree bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Two cliques that share one vertex, of orders floor of (n plus 1) over 2 and ceil of (n plus 1) over 2, give a non-Hamiltonian graph of minimum degree floor of (n minus 1) over 2."
+  ],
+  "statement": "Two cliques that share one vertex, of orders floor of (n plus 1) over 2 and ceil of (n plus 1) over 2, give a non-Hamiltonian graph of minimum degree floor of (n minus 1) over 2.",
+  "choices": [
+    "The closure C(G) is obtained by repeatedly adding an edge between nonadjacent vertices whose current degrees sum to at least n, until no such pair remains.",
+    "A Hamiltonian path is a spanning path through every vertex.",
+    "A Hamiltonian cycle is a spanning cycle, and a graph that has one is Hamiltonian.",
+    "Two cliques that share one vertex, of orders floor of (n plus 1) over 2 and ceil of (n plus 1) over 2, give a non-Hamiltonian graph of minimum degree floor of (n minus 1) over 2."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: Sharpness of the degree bound.",
+  "response_answer": "Two cliques that share one vertex, of orders floor of (n plus 1) over 2 and ceil of (n plus 1) over 2, give a non-Hamiltonian graph of minimum degree floor of (n minus 1) over 2.",
+  "self_grade": true,
+  "formula_id": "formula-c7s2-sharp-extreme"
+}

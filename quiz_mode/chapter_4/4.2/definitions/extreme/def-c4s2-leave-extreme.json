@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s2-leave-extreme",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Remark 18.13",
+  "term": "Leaving edges",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Leaving edges: ____.",
+  "blanks": [
+    "A graph or a digraph is k-edge-connected exactly when every nonempty proper vertex set has at least k edges leaving it."
+  ],
+  "statement": "A graph or a digraph is k-edge-connected exactly when every nonempty proper vertex set has at least k edges leaving it.",
+  "choices": [
+    "Subdividing an edge uv replaces that edge by a path through a new vertex w from u to v.",
+    "A graph or a digraph is k-edge-connected exactly when every nonempty proper vertex set has at least k edges leaving it.",
+    "An ear is a maximal path whose internal vertices have degree 2 in the graph.",
+    "Two paths are internally disjoint when they share no internal vertex."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Leaving edges.",
+  "response_answer": "A graph or a digraph is k-edge-connected exactly when every nonempty proper vertex set has at least k edges leaving it.",
+  "self_grade": true,
+  "formula_id": "formula-c4s2-leave-extreme"
+}

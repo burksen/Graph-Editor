@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s1-brooks-cases-easy",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Theorem 20.22",
+  "term": "Brooks cases",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Brooks' proof treats a nonregular graph by rooting at a low-degree vertex, a ____ by coloring the blocks through that vertex, and the 2-connected regular case by a triple v1, v2, vn.",
+  "blanks": [
+    "cut-vertex"
+  ],
+  "statement": "Brooks' proof treats a nonregular graph by rooting at a low-degree vertex, a cut-vertex by coloring the blocks through that vertex, and the 2-connected regular case by a triple v1, v2, vn.",
+  "choices": [
+    "digraph",
+    "cut-vertex",
+    "chord",
+    "loop"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Brooks' proof treats a nonregular graph by rooting at a low-degree vertex, a ____ by coloring the blocks through that vertex, and the 2-connected regular case by a triple v1, v2, vn.",
+  "response_answer": "Brooks' proof treats a nonregular graph by rooting at a low-degree vertex, a cut-vertex by coloring the blocks through that vertex, and the 2-connected regular case by a triple v1, v2, vn.",
+  "self_grade": true
+}

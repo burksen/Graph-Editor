@@ -1,0 +1,31 @@
+{
+  "id": "concept-c4s1-block-edge-medium",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Proposition 17.29",
+  "term": "Block or cut-edge",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A block on at least three vertices is ____, and a single edge is a block exactly when that edge is a ____.",
+  "blanks": [
+    "2-connected",
+    "cut-edge"
+  ],
+  "statement": "A block on at least three vertices is 2-connected, and a single edge is a block exactly when that edge is a cut-edge.",
+  "choices": [
+    "digraph | matching",
+    "2-connected | chord",
+    "2-connected | cut-edge",
+    "loop | cut-edge"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A block on at least three vertices is ____, and a single edge is a block exactly when that edge is a ____.",
+  "response_answer": "A block on at least three vertices is 2-connected, and a single edge is a block exactly when that edge is a cut-edge.",
+  "self_grade": true,
+  "cited": "Two or more parallel edges on two vertices form a block that is neither a cut-edge nor 2-connected."
+}

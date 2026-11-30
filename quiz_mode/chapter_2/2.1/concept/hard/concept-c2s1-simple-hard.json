@@ -1,0 +1,30 @@
+{
+  "id": "concept-c2s1-simple-hard",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Remark 6.2",
+  "term": "Embedding host",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The host must be ____, and the degree bound is ____.",
+  "blanks": [
+    "simple",
+    "k"
+  ],
+  "statement": "Minimum degree k forces a copy of every tree with k edges only when the host is simple.",
+  "choices": [
+    "simple | k",
+    "loop | k",
+    "digraph | matching",
+    "simple | chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "The host must be ____, and the degree bound is ____.",
+  "response_answer": "Minimum degree k forces a copy of every tree with k edges only when the host is simple.",
+  "self_grade": true
+}

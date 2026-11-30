@@ -1,0 +1,33 @@
+{
+  "id": "formula-1.3.6-regular-size-compute-hard",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Corollary 1.3.6",
+  "term": "Regular size",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____-regular graph on ____ vertices has ____ edges.",
+  "blanks": [
+    "3",
+    "6",
+    "9"
+  ],
+  "statement": "A 3-regular graph with 6 vertices has 9 edges.",
+  "choices": [
+    "3 | 4 | 9",
+    "2 | 6 | 9",
+    "3 | 6 | 9",
+    "3 | 6 | 18"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A ____-regular graph on ____ vertices has ____ edges.",
+  "response_answer": "A 3-regular graph with 6 vertices has 9 edges.",
+  "self_grade": true,
+  "definition_id": "def-1.3.6-regular-size-hard",
+  "compute": true
+}

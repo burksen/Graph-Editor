@@ -1,0 +1,30 @@
+{
+  "id": "def-c6s1-sum-extreme",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Proposition 23.8",
+  "term": "Sum of face lengths",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "In every plane graph the face lengths sum to twice the number of edges."
+  ],
+  "statement": "In every plane graph the face lengths sum to twice the number of edges.",
+  "choices": [
+    "In every plane graph the face lengths sum to twice the number of edges.",
+    "A curve is the image of a continuous map from the unit interval into the plane. A polygonal curve is made of finitely many line segments.",
+    "A drawing assigns distinct points to the vertices and a polygonal curve to each edge.",
+    "A crossing is a point common to two edges that is not a common endpoint."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Sum of face lengths.",
+  "response_answer": "In every plane graph the face lengths sum to twice the number of edges.",
+  "self_grade": true,
+  "formula_id": "formula-c6s1-sum-extreme"
+}

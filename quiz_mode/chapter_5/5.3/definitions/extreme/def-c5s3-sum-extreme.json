@@ -1,0 +1,30 @@
+{
+  "id": "def-c5s3-sum-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Proposition 22.4",
+  "term": "Partition expansion",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "chi(G; k) equals the sum over r of p_r(G) times the falling factorial k_(r)."
+  ],
+  "statement": "chi(G; k) equals the sum over r of p_r(G) times the falling factorial k_(r).",
+  "choices": [
+    "The falling factorial k_(r) is the product k(k - 1) through (k - r + 1), and k_(0) equals 1.",
+    "For a positive integer k, chi(G; k) is the number of proper colorings of the vertices with colors from 1 through k.",
+    "chi(G; k) equals the sum over r of p_r(G) times the falling factorial k_(r).",
+    "p_r(G) is the number of partitions of the vertex set into r nonempty independent sets."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Partition expansion.",
+  "response_answer": "chi(G; k) equals the sum over r of p_r(G) times the falling factorial k_(r).",
+  "self_grade": true,
+  "formula_id": "formula-c5s3-sum-extreme"
+}

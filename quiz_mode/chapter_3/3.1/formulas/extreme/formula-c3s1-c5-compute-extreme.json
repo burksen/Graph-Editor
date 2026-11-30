@@ -1,0 +1,31 @@
+{
+  "id": "formula-c3s1-c5-compute-extreme",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Lemma 13.23",
+  "term": "Cycle gap",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "On the 5-cycle the two optimal sizes are 2 and 3."
+  ],
+  "statement": "On the 5-cycle the two optimal sizes are 2 and 3.",
+  "choices": [
+    "The complete graph on 5 vertices has 0 perfect matchings.",
+    "The complete graph on 4 vertices has 3 perfect matchings.",
+    "The complete bipartite graph with 4 vertices in each part has 24 perfect matchings.",
+    "On the 5-cycle the two optimal sizes are 2 and 3."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the result: Cycle gap.",
+  "response_answer": "On the 5-cycle the two optimal sizes are 2 and 3.",
+  "self_grade": true,
+  "definition_id": "def-c3s1-c5-extreme",
+  "compute": true
+}

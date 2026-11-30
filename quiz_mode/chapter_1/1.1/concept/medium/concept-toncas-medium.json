@@ -1,0 +1,30 @@
+{
+  "id": "concept-toncas-medium",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Remark 8.8",
+  "term": "TONCAS",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "TONCAS puts the content in the ____ direction. The notes name it for Theorems ____ and 6.4.",
+  "blanks": [
+    "sufficient",
+    "8.5"
+  ],
+  "statement": "TONCAS means the obvious necessary conditions are also sufficient. The notes name it for Theorem 8.5 and Theorem 6.4, where necessity is the easy direction.",
+  "choices": [
+    "easy | 9.1",
+    "sufficient | 11.1",
+    "sufficient | 8.5",
+    "necessary | 8.5"
+  ],
+  "choice_index": 2,
+  "response_prompt": "TONCAS puts the content in the ____ direction. The notes name it for Theorems ____ and 6.4.",
+  "response_answer": "TONCAS means the obvious necessary conditions are also sufficient. The notes name it for Theorem 8.5 and Theorem 6.4, where necessity is the easy direction.",
+  "self_grade": true
+}

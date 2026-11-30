@@ -1,0 +1,29 @@
+{
+  "id": "concept-c7s2-petersen-easy",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Example 27.3",
+  "term": "Petersen is not Hamiltonian",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A Hamiltonian cycle of the Petersen graph would be a 2-factor isomorphic to a 10-cycle. Every 2-factor is ____, by the edge-coloring argument of Lecture 26.",
+  "blanks": [
+    "two 5-cycles"
+  ],
+  "statement": "A Hamiltonian cycle of the Petersen graph would be a 2-factor isomorphic to a 10-cycle. Every 2-factor is two 5-cycles, by the edge-coloring argument of Lecture 26.",
+  "choices": [
+    "digraph",
+    "loop",
+    "chord",
+    "two 5-cycles"
+  ],
+  "choice_index": 3,
+  "response_prompt": "A Hamiltonian cycle of the Petersen graph would be a 2-factor isomorphic to a 10-cycle. Every 2-factor is ____, by the edge-coloring argument of Lecture 26.",
+  "response_answer": "A Hamiltonian cycle of the Petersen graph would be a 2-factor isomorphic to a 10-cycle. Every 2-factor is two 5-cycles, by the edge-coloring argument of Lecture 26.",
+  "self_grade": true
+}

@@ -1,0 +1,34 @@
+{
+  "id": "formula-1.3.28-graphic-compute-hard",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Proposition 1.3.28",
+  "term": "Graphic sum",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "List ____ has sum ____, and no ____ graph realizes it.",
+  "blanks": [
+    "2, 0, 0",
+    "2",
+    "loopless"
+  ],
+  "statement": "The list 2, 0, 0 has sum 2, so some graph has those degrees, and no loopless graph does.",
+  "choices": [
+    "2, 0, 0 | 2 | simple",
+    "1, 0, 0 | 2 | loopless",
+    "2, 0, 0 | 1 | loopless",
+    "2, 0, 0 | 2 | loopless"
+  ],
+  "choice_index": 3,
+  "response_prompt": "List ____ has sum ____, and no ____ graph realizes it.",
+  "response_answer": "The list 2, 0, 0 has sum 2, so some graph has those degrees, and no loopless graph does.",
+  "self_grade": true,
+  "definition_id": "def-1.3.28-graphic-hard",
+  "cited": "The same statement for loopless graphs is Exercise 1.3.63 and is not proved in section 1.2.",
+  "compute": true
+}

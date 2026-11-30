@@ -1,0 +1,30 @@
+{
+  "id": "formula-c4s1-whitney-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 17.16",
+  "term": "Whitney inequality",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Whitney inequality: ____.",
+  "blanks": [
+    "For every loopless graph on at least two vertices, the connectivity is at most the edge-connectivity, which is at most the minimum degree."
+  ],
+  "statement": "For every loopless graph on at least two vertices, the connectivity is at most the edge-connectivity, which is at most the minimum degree.",
+  "choices": [
+    "The complete bipartite graph with part sizes m and n has connectivity equal to the minimum of m and n.",
+    "The complete graph on n vertices has connectivity n - 1.",
+    "The connectivity kappa(G) is at most n(G) - 1, and if two vertices are nonadjacent then kappa(G) is at most n(G) - 2.",
+    "For every loopless graph on at least two vertices, the connectivity is at most the edge-connectivity, which is at most the minimum degree."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the result: Whitney inequality.",
+  "response_answer": "For every loopless graph on at least two vertices, the connectivity is at most the edge-connectivity, which is at most the minimum degree.",
+  "self_grade": true,
+  "definition_id": "def-c4s1-whitney-extreme"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "concept-c7s1-simple-extreme",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 26.10",
+  "term": "Why simplicity is used",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Vizing's theorem is stated for simple graphs. A repeated edge at the uncolored pair would be a second edge of a color the fan treats as missing."
+  ],
+  "statement": "Vizing's theorem is stated for simple graphs. A repeated edge at the uncolored pair would be a second edge of a color the fan treats as missing.",
+  "choices": [
+    "A loop has no proper edge coloring, because it meets itself at its vertex. Parallel edges are adjacent in the line graph.",
+    "With multiple edges, Delta plus 1 colors need not suffice: the fat triangle F_k needs 3k colors and its maximum degree is 2k.",
+    "Vizing's theorem is stated for simple graphs. A repeated edge at the uncolored pair would be a second edge of a color the fan treats as missing.",
+    "An Eulerian circuit of G gives a spanning cycle of L(G), by reading the edges in the order of the circuit."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Why simplicity is used.",
+  "response_answer": "Vizing's theorem is stated for simple graphs. A repeated edge at the uncolored pair would be a second edge of a color the fan treats as missing.",
+  "self_grade": true
+}

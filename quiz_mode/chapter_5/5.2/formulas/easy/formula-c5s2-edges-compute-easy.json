@@ -1,0 +1,31 @@
+{
+  "id": "formula-c5s2-edges-compute-easy",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Proposition 21.4",
+  "term": "Edges in a k-chromatic graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Every 3-chromatic graph has ____ edges, and K3 meets the bound.",
+  "blanks": [
+    "at least 3"
+  ],
+  "statement": "Every 3-chromatic graph has at least 3 edges, and K3 meets the bound.",
+  "choices": [
+    "digraph",
+    "at least 3",
+    "chord",
+    "loop"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Every 3-chromatic graph has ____ edges, and K3 meets the bound.",
+  "response_answer": "Every 3-chromatic graph has at least 3 edges, and K3 meets the bound.",
+  "self_grade": true,
+  "definition_id": "def-c5s2-edges-easy",
+  "compute": true
+}

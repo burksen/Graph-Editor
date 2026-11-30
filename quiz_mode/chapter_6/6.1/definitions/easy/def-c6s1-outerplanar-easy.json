@@ -1,0 +1,29 @@
+{
+  "id": "def-c6s1-outerplanar-easy",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 23.12",
+  "term": "Outerplanar graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A graph is ____ when it has an embedding in which every vertex lies on the outer face.",
+  "blanks": [
+    "outerplanar"
+  ],
+  "statement": "A graph is outerplanar when it has an embedding in which every vertex lies on the outer face.",
+  "choices": [
+    "digraph",
+    "outerplanar",
+    "loop",
+    "chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A graph is ____ when it has an embedding in which every vertex lies on the outer face.",
+  "response_answer": "A graph is outerplanar when it has an embedding in which every vertex lies on the outer face.",
+  "self_grade": true
+}

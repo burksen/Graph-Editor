@@ -1,0 +1,31 @@
+{
+  "id": "formula-c2s1-embed-easy",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Proposition 6.1",
+  "term": "Tree embedding",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If T is a tree with ____ edges and G is a simple graph with minimum degree at least k, then T is a subgraph of G.",
+  "blanks": [
+    "k"
+  ],
+  "statement": "If T is a tree with k edges and G is a simple graph with minimum degree at least k, then T is a subgraph of G.",
+  "choices": [
+    "chord",
+    "loop",
+    "digraph",
+    "k"
+  ],
+  "choice_index": 3,
+  "response_prompt": "If T is a tree with ____ edges and G is a simple graph with minimum degree at least k, then T is a subgraph of G.",
+  "response_answer": "If T is a tree with k edges and G is a simple graph with minimum degree at least k, then T is a subgraph of G.",
+  "self_grade": true,
+  "definition_id": "def-c2s1-embed-easy",
+  "cited": "Simplicity is required. The complete graph on k vertices shows that minimum degree k - 1 is not enough."
+}

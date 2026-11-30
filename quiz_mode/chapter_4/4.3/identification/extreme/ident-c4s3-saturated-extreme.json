@@ -1,0 +1,179 @@
+{
+  "id": "ident-c4s3-saturated-extreme",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "identification",
+  "difficulty": "extreme",
+  "source": "Example 19.2",
+  "term": "Saturated edge",
+  "prompt": ".",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "s",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "u",
+        "x": 160,
+        "y": -110
+      },
+      {
+        "id": "v",
+        "x": 340,
+        "y": -110
+      },
+      {
+        "id": "t",
+        "x": 520,
+        "y": 0
+      },
+      {
+        "id": "x",
+        "x": 160,
+        "y": 110
+      },
+      {
+        "id": "y",
+        "x": 340,
+        "y": 110
+      }
+    ],
+    "edges": [
+      {
+        "id": "su",
+        "u": "s",
+        "v": "u",
+        "directed": true,
+        "capacity": 2,
+        "flow": 1,
+        "label": "1/2"
+      },
+      {
+        "id": "uv",
+        "u": "u",
+        "v": "v",
+        "directed": true,
+        "capacity": 1,
+        "flow": 1,
+        "label": "1/1"
+      },
+      {
+        "id": "vt",
+        "u": "v",
+        "v": "t",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      },
+      {
+        "id": "sx",
+        "u": "s",
+        "v": "x",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      },
+      {
+        "id": "vx",
+        "u": "v",
+        "v": "x",
+        "directed": true,
+        "capacity": 2,
+        "flow": 1,
+        "label": "1/2"
+      },
+      {
+        "id": "xy",
+        "u": "x",
+        "v": "y",
+        "directed": true,
+        "capacity": 1,
+        "flow": 1,
+        "label": "1/1"
+      },
+      {
+        "id": "yt",
+        "u": "y",
+        "v": "t",
+        "directed": true,
+        "capacity": 2,
+        "flow": 1,
+        "label": "1/2"
+      },
+      {
+        "id": "ux",
+        "u": "u",
+        "v": "x",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      },
+      {
+        "id": "sv",
+        "u": "s",
+        "v": "v",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      },
+      {
+        "id": "uy",
+        "u": "u",
+        "v": "y",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      },
+      {
+        "id": "xt",
+        "u": "x",
+        "v": "t",
+        "directed": true,
+        "capacity": 3,
+        "flow": 0,
+        "label": "0/3"
+      },
+      {
+        "id": "yv",
+        "u": "y",
+        "v": "v",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      },
+      {
+        "id": "sy",
+        "u": "s",
+        "v": "y",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      }
+    ]
+  },
+  "correct": [
+    "uv",
+    "xy"
+  ],
+  "count": 2,
+  "found_limit": 1,
+  "reason": "The lecture saturated edges are now a smaller share of a larger network.",
+  "marked": [
+    "s",
+    "t"
+  ],
+  "board": {
+    "arrows": true,
+    "labels": true
+  }
+}

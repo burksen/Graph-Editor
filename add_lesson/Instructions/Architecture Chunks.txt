@@ -1,0 +1,112 @@
+ARCHITECTURE CHUNKS
+==================
+Self-growing Learn Mode for the Graph Editor.
+Target: prove the full loop with Chapter 1, then support later chapters via data + scripts only.
+Feed one chunk at a time to Grok Build. Each chunk assumes the previous ones exist.
+
+--------------------------------------------------
+CHUNK 1 — Structured Data Model for Chapters
+--------------------------------------------------
+Create a clean data layer (Python classes or dataclasses + JSON serialization) that can represent a chapter from West’s Graph Theory.
+
+Required structure:
+- Chapter: number, title, list of LearnableItems
+- LearnableItem: id, type (definition | theorem | corollary | lemma), name, statement_text, proof_text (optional), animation_script
+- AnimationScript: ordered list of steps. Each step has:
+  - duration_ms (or step index for discrete mode)
+  - canvas_actions: list of simple actions the existing Graph Editor can already do (add_vertex, add_edge, highlight_edges, set_label, show_textbox, clear_highlight, etc.)
+  - highlight_ranges: list of (start_char, end_char) in the statement_text that should be highlighted during this step
+
+Add a simple loader that can read a chapter from a JSON file. Include a minimal Chapter 1 example (one definition + one short theorem) so the rest of the system can be tested. Do not build UI yet.
+
+--------------------------------------------------
+CHUNK 2 — Learn Mode Window + Chapter Toolbar Skeleton
+--------------------------------------------------
+Add a “Learn Mode” entry point that opens a second Graph Editor window (or a mode inside the existing one) with:
+- The normal canvas on the main area
+- A narrow vertical toolbar on the left (or right) titled “Chapters”
+- Placeholder chapter buttons stacked vertically (load real chapters from the data model in Chunk 1)
+- Scroll area so many chapters can be listed
+- Plus button next to each chapter (label it “+” for now)
+
+No expand popup, no animations, no PDF yet. Just the window, toolbar, and ability to load chapter metadata. Keep the existing Graph Editor tools available when no lesson is running.
+
+--------------------------------------------------
+CHUNK 3 — Expand Chapter Popup + Bullet List
+--------------------------------------------------
+When the user clicks the “+” next to a chapter, open a non-modal popup window containing:
+- Title of the chapter
+- Scrollable bullet list of all LearnableItems in that chapter
+- Under each item: a “Proof” button that toggles visibility of the stored proof_text (initially collapsed)
+- Eye button (use an eye icon or the text “👁”) next to each item name
+
+Wire the eye button to a stub function that prints “Play lesson: <item name>” for now. Do not implement animation yet. Make the popup resizable and remember its size.
+
+--------------------------------------------------
+CHUNK 4 — Animation Engine (Canvas Driver)
+--------------------------------------------------
+Implement a lesson player that can execute an AnimationScript against the existing Graph Editor canvas.
+
+Requirements:
+- Before starting, snapshot and hide any user-drawn graphs currently on the canvas
+- Play steps in order (prefer discrete steps for efficiency; speed control can make them look continuous)
+- Each step applies its canvas_actions and sets the corresponding text highlights
+- Provide a simple API: play(item), pause(), resume(), set_speed(factor), rewind_to_start(), stop()
+- During playback the canvas must be non-interactive
+- When the script finishes, emit a signal so the UI can show Exit / Exit With Notes
+
+Test with the Chapter 1 example from Chunk 1. The player should build a small graph over time and highlight text in a statement box.
+
+--------------------------------------------------
+CHUNK 5 — Transport Controls + Exit Behavior
+--------------------------------------------------
+Add the playback UI that appears at the bottom-center of the Learn Mode canvas only while a lesson is running:
+- Rewind | Pause/Play | Fast-Forward buttons (use triangle / square-or-bars / triangle symbols)
+- Multiple Fast-Forward clicks increase speed; Rewind first returns to 1× then rewinds
+- After the lesson ends, replace or supplement the transport controls with two buttons:
+  - Exit: discard all generated lesson content, restore the previously hidden user graphs, hide transport controls
+  - Exit With Notes: keep the generated content, place it off to the side of any restored user drawings (simple bounding-box offset is fine), restore user graphs, hide transport controls
+
+Wire these buttons to the animation engine from Chunk 4. Ensure the user cannot interact with the canvas while a lesson is playing.
+
+--------------------------------------------------
+CHUNK 6 — Synchronized Text Highlighting + Statement Box
+--------------------------------------------------
+During a lesson:
+- Show a text box (use existing text-box capability or a simple overlay) containing the LearnableItem’s statement_text
+- Highlight the character ranges specified by the current animation step in a bright color
+- When the user rewinds or changes speed, the highlights must stay in sync with the visual steps
+- Clear the statement box and highlights on Exit; keep them on Exit With Notes
+
+Integrate with the player from Chunk 4 and the controls from Chunk 5.
+
+--------------------------------------------------
+CHUNK 7 — Chapter 1 Proof of Concept
+--------------------------------------------------
+Populate a real Chapter 1 JSON file with 2–3 foundational items (e.g., basic definitions of graph, vertex, edge, and one simple theorem or example).
+Write concrete AnimationScripts for each so that clicking the eye button produces a clear, timed visual lesson.
+Verify the full loop:
+- Open Learn Mode
+- Expand Chapter 1
+- Click eye
+- Watch timed construction + synchronized highlights
+- Use transport controls
+- Exit and Exit With Notes both behave correctly
+- User’s prior drawings are hidden during the lesson and restored afterward
+
+This chunk proves the architecture works before any more chapters are added.
+
+--------------------------------------------------
+CHUNK 8 — Embedded PDF Viewer (Stub + Integration Point)
+--------------------------------------------------
+Inside the Expand Chapter popup, add a fully embedded PDF viewer pane (or a clear placeholder widget with a documented integration point if the PDF library choice is still open).
+Add a basic mechanism so that clicking a known location or bookmark in the PDF can select and expand the matching bullet in the list (stub the mapping for now; real mapping will come from later “Add Chapter” files).
+Document the exact API the PDF viewer must expose so future chapters can register clickable regions.
+
+--------------------------------------------------
+NOTES FOR ALL CHUNKS
+- Keep changes modular and reviewable.
+- Do not break existing Graph Editor functionality outside Learn Mode.
+- Prefer small, testable increments.
+- After Chunk 7 the system should be able to accept new chapter JSON + animation scripts with minimal or no code changes.
+- Physics remains disabled / irrelevant while a lesson is playing.

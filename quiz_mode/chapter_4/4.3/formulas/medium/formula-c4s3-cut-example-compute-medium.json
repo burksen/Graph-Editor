@@ -1,0 +1,32 @@
+{
+  "id": "formula-c4s3-cut-example-compute-medium",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Example 19.9",
+  "term": "Lecture cut",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "That lecture cut has ____, ____ of the larger lecture flow.",
+  "blanks": [
+    "capacity 2",
+    "equal to the value"
+  ],
+  "statement": "That lecture cut has capacity 2, equal to the value of the larger lecture flow.",
+  "choices": [
+    "loop | equal to the value",
+    "digraph | matching",
+    "capacity 2 | equal to the value",
+    "capacity 2 | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "That lecture cut has ____, ____ of the larger lecture flow.",
+  "response_answer": "That lecture cut has capacity 2, equal to the value of the larger lecture flow.",
+  "self_grade": true,
+  "definition_id": "def-c4s3-cut-example-medium",
+  "compute": true
+}

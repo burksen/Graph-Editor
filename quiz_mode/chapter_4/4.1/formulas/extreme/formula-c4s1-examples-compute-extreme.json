@@ -1,0 +1,31 @@
+{
+  "id": "formula-c4s1-examples-compute-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Example 17.18",
+  "term": "Whitney examples",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Whitney examples: ____.",
+  "blanks": [
+    "Two disjoint copies of K4 have connectivity 0 and kappa' equal to 0, with minimum degree 3, while two copies of K4 that share one vertex have connectivity 1, kappa' equal to 3, and minimum degree 3."
+  ],
+  "statement": "Two disjoint copies of K4 have connectivity 0 and kappa' equal to 0, with minimum degree 3, while two copies of K4 that share one vertex have connectivity 1, kappa' equal to 3, and minimum degree 3.",
+  "choices": [
+    "The complete graph on 5 vertices has connectivity 4.",
+    "Two disjoint copies of K4 have connectivity 0 and kappa' equal to 0, with minimum degree 3, while two copies of K4 that share one vertex have connectivity 1, kappa' equal to 3, and minimum degree 3.",
+    "A graph on 6 vertices has connectivity at most 5, and if it has two nonadjacent vertices then its connectivity is at most 4.",
+    "The complete bipartite graph K3,3 has connectivity 3, so it is 3-connected and not 4-connected."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the result: Whitney examples.",
+  "response_answer": "Two disjoint copies of K4 have connectivity 0 and kappa' equal to 0, with minimum degree 3, while two copies of K4 that share one vertex have connectivity 1, kappa' equal to 3, and minimum degree 3.",
+  "self_grade": true,
+  "definition_id": "def-c4s1-examples-extreme",
+  "compute": true
+}

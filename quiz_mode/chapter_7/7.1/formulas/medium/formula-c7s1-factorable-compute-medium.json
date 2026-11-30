@@ -1,0 +1,32 @@
+{
+  "id": "formula-c7s1-factorable-compute-medium",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Definition 26.8",
+  "term": "Regular graphs and 1-factors",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "An even cycle is ____ and 1-factorable, and its ____.",
+  "blanks": [
+    "2-regular",
+    "chromatic index is 2"
+  ],
+  "statement": "An even cycle is 2-regular and 1-factorable, and its chromatic index is 2.",
+  "choices": [
+    "digraph | matching",
+    "2-regular | chromatic index is 2",
+    "2-regular | chord",
+    "loop | chromatic index is 2"
+  ],
+  "choice_index": 1,
+  "response_prompt": "An even cycle is ____ and 1-factorable, and its ____.",
+  "response_answer": "An even cycle is 2-regular and 1-factorable, and its chromatic index is 2.",
+  "self_grade": true,
+  "definition_id": "def-c7s1-factorable-medium",
+  "compute": true
+}

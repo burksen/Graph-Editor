@@ -1,0 +1,31 @@
+{
+  "id": "concept-c4s2-not-converse-hard",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Theorem 18.11",
+  "term": "Not the converse",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ implies ____, and the ____ is the counterexample to the converse.",
+  "blanks": [
+    "2-connected",
+    "2-edge-connected",
+    "bowtie"
+  ],
+  "statement": "Every 2-connected graph is 2-edge-connected, and the bowtie shows that the converse fails.",
+  "choices": [
+    "2-connected | 2-edge-connected | bowtie",
+    "loop | 2-edge-connected | bowtie",
+    "2-connected | 2-edge-connected | chord",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 0,
+  "response_prompt": "____ implies ____, and the ____ is the counterexample to the converse.",
+  "response_answer": "Every 2-connected graph is 2-edge-connected, and the bowtie shows that the converse fails.",
+  "self_grade": true
+}

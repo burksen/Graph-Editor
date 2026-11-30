@@ -1,0 +1,29 @@
+{
+  "id": "concept-c6s1-k5-face-easy",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Proposition 23.20",
+  "term": "A face with four vertices",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "In a maximal plane graph the vertices on a face form a clique of size at most 3. Four vertices on one face would let a new interior vertex form ____.",
+  "blanks": [
+    "a planar K5"
+  ],
+  "statement": "In a maximal plane graph the vertices on a face form a clique of size at most 3. Four vertices on one face would let a new interior vertex form a planar K5.",
+  "choices": [
+    "chord",
+    "loop",
+    "digraph",
+    "a planar K5"
+  ],
+  "choice_index": 3,
+  "response_prompt": "In a maximal plane graph the vertices on a face form a clique of size at most 3. Four vertices on one face would let a new interior vertex form ____.",
+  "response_answer": "In a maximal plane graph the vertices on a face form a clique of size at most 3. Four vertices on one face would let a new interior vertex form a planar K5.",
+  "self_grade": true
+}

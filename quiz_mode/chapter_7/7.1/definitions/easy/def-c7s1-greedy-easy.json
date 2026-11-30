@@ -1,0 +1,30 @@
+{
+  "id": "def-c7s1-greedy-easy",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Proposition 26.6",
+  "term": "Greedy edge coloring",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Greedy coloring of the line graph uses at most ____ colors, so the chromatic index is at most that number.",
+  "blanks": [
+    "2 Delta minus 1"
+  ],
+  "statement": "Greedy coloring of the line graph uses at most 2 Delta minus 1 colors, so the chromatic index is at most that number.",
+  "choices": [
+    "chord",
+    "2 Delta minus 1",
+    "digraph",
+    "loop"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Greedy coloring of the line graph uses at most ____ colors, so the chromatic index is at most that number.",
+  "response_answer": "Greedy coloring of the line graph uses at most 2 Delta minus 1 colors, so the chromatic index is at most that number.",
+  "self_grade": true,
+  "formula_id": "formula-c7s1-greedy-easy"
+}

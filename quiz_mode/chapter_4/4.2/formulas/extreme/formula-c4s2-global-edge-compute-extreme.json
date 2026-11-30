@@ -1,0 +1,31 @@
+{
+  "id": "formula-c4s2-global-edge-compute-extreme",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 18.25",
+  "term": "Global edge-connectivity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A path on 3 vertices has edge-connectivity 1, which equals the minimum of lambda' over its vertex pairs."
+  ],
+  "statement": "A path on 3 vertices has edge-connectivity 1, which equals the minimum of lambda' over its vertex pairs.",
+  "choices": [
+    "If xy is not an edge and there are 2 internally disjoint x,y-paths, then kappa(x, y) is at least 2.",
+    "On the 5-cycle, two nonadjacent vertices have kappa and lambda both equal to 2.",
+    "A cycle on 4 vertices is 2-connected, and a new vertex with at least 2 neighbors keeps the connectivity from falling.",
+    "A path on 3 vertices has edge-connectivity 1, which equals the minimum of lambda' over its vertex pairs."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the result: Global edge-connectivity.",
+  "response_answer": "A path on 3 vertices has edge-connectivity 1, which equals the minimum of lambda' over its vertex pairs.",
+  "self_grade": true,
+  "definition_id": "def-c4s2-global-edge-extreme",
+  "compute": true
+}

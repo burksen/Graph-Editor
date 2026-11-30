@@ -1,0 +1,29 @@
+{
+  "id": "def-c3s1-maximal-extreme",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 13.5",
+  "term": "Maximal matching",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Maximal matching: ____.",
+  "blanks": [
+    "A matching is maximal when no matching properly contains it, and maximum when no matching is larger."
+  ],
+  "statement": "A matching is maximal when no matching properly contains it, and maximum when no matching is larger.",
+  "choices": [
+    "A perfect matching saturates every vertex.",
+    "A matching is a set of non-loop edges, no two of which share an endpoint.",
+    "A matching is maximal when no matching properly contains it, and maximum when no matching is larger.",
+    "The vertices on the edges of a matching are saturated, and the other vertices are unsaturated."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Maximal matching.",
+  "response_answer": "A matching is maximal when no matching properly contains it, and maximum when no matching is larger.",
+  "self_grade": true
+}

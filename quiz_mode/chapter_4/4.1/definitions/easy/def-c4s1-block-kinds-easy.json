@@ -1,0 +1,29 @@
+{
+  "id": "def-c4s1-block-kinds-easy",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Proposition 17.29",
+  "term": "Block kinds",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The blocks of a loopless graph are its isolated vertices, its ____, its blocks on two vertices formed by at least two parallel edges, and its maximal 2-connected subgraphs.",
+  "blanks": [
+    "cut-edges"
+  ],
+  "statement": "The blocks of a loopless graph are its isolated vertices, its cut-edges, its blocks on two vertices formed by at least two parallel edges, and its maximal 2-connected subgraphs.",
+  "choices": [
+    "cut-edges",
+    "chord",
+    "digraph",
+    "loop"
+  ],
+  "choice_index": 0,
+  "response_prompt": "The blocks of a loopless graph are its isolated vertices, its ____, its blocks on two vertices formed by at least two parallel edges, and its maximal 2-connected subgraphs.",
+  "response_answer": "The blocks of a loopless graph are its isolated vertices, its cut-edges, its blocks on two vertices formed by at least two parallel edges, and its maximal 2-connected subgraphs.",
+  "self_grade": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "def-c3s2-search-medium",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 15.1",
+  "term": "Augmenting search",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "In an ____, Y-bigraph the augmenting-path search starts from every ____ vertex of X at once and grows a set S in X and a set T in Y.",
+  "blanks": [
+    "X",
+    "unsaturated"
+  ],
+  "statement": "In an X, Y-bigraph the augmenting-path search starts from every unsaturated vertex of X at once and grows a set S in X and a set T in Y.",
+  "choices": [
+    "loop | unsaturated",
+    "X | unsaturated",
+    "digraph | matching",
+    "X | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "In an ____, Y-bigraph the augmenting-path search starts from every ____ vertex of X at once and grows a set S in X and a set T in Y.",
+  "response_answer": "In an X, Y-bigraph the augmenting-path search starts from every unsaturated vertex of X at once and grows a set S in X and a set T in Y.",
+  "self_grade": true
+}

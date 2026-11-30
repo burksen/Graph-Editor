@@ -1,0 +1,29 @@
+{
+  "id": "def-2.2-length0-easy",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Convention 2.2",
+  "term": "Path of length 0",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The path with one vertex and no edges is the u,u-path of length ____.",
+  "blanks": [
+    "0"
+  ],
+  "statement": "The path with one vertex and no edges is the u,u-path of length 0.",
+  "choices": [
+    "2",
+    "undefined",
+    "0",
+    "1"
+  ],
+  "choice_index": 2,
+  "response_prompt": "The path with one vertex and no edges is the u,u-path of length ____.",
+  "response_answer": "The path with one vertex and no edges is the u,u-path of length 0.",
+  "self_grade": true
+}

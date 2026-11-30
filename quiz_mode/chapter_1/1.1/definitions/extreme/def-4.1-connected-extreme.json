@@ -1,0 +1,29 @@
+{
+  "id": "def-4.1-connected-extreme",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 4.1",
+  "term": "Connected graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Connected graph: ____.",
+  "blanks": [
+    "A graph G is connected if it has a u,v-path whenever u and v are vertices of G. Otherwise G is disconnected."
+  ],
+  "statement": "A graph G is connected if it has a u,v-path whenever u and v are vertices of G. Otherwise G is disconnected.",
+  "choices": [
+    "The components of a graph G are its maximal connected subgraphs. Maximal means contained in no larger connected subgraph of G.",
+    "A graph G is connected if it has a u,v-path whenever u and v are vertices of G. Otherwise G is disconnected.",
+    "A cut-vertex is a vertex whose deletion increases the number of components.",
+    "A u,v-path is a path whose vertices of degree 1, its endpoints, are u and v. The other vertices are internal."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Connected graph.",
+  "response_answer": "A graph G is connected if it has a u,v-path whenever u and v are vertices of G. Otherwise G is disconnected.",
+  "self_grade": true
+}

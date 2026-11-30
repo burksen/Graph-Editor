@@ -1,0 +1,30 @@
+{
+  "id": "formula-c4s1-leaving-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Proposition 17.22",
+  "term": "Edges leaving a set",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Edges leaving a set: ____.",
+  "blanks": [
+    "For every set S of vertices, the number of edges leaving S equals the degree sum of S minus twice the number of edges inside S."
+  ],
+  "statement": "For every set S of vertices, the number of edges leaving S equals the degree sum of S minus twice the number of edges inside S.",
+  "choices": [
+    "The connectivity kappa(G) is at most n(G) - 1, and if two vertices are nonadjacent then kappa(G) is at most n(G) - 2.",
+    "For every set S of vertices, the number of edges leaving S equals the degree sum of S minus twice the number of edges inside S.",
+    "The complete graph on n vertices has connectivity n - 1.",
+    "The complete bipartite graph with part sizes m and n has connectivity equal to the minimum of m and n."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the result: Edges leaving a set.",
+  "response_answer": "For every set S of vertices, the number of edges leaving S equals the degree sum of S minus twice the number of edges inside S.",
+  "self_grade": true,
+  "definition_id": "def-c4s1-leaving-extreme"
+}

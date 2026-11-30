@@ -1,0 +1,31 @@
+{
+  "id": "def-c4s1-dipole-hard",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 17.7",
+  "term": "3-dipole",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The ____ has ____ joined by ____.",
+  "blanks": [
+    "3-dipole",
+    "two vertices",
+    "three parallel edges"
+  ],
+  "statement": "The 3-dipole is the loopless graph on two vertices joined by three parallel edges.",
+  "choices": [
+    "loop | two vertices | three parallel edges",
+    "3-dipole | two vertices | chord",
+    "digraph | matching | cover",
+    "3-dipole | two vertices | three parallel edges"
+  ],
+  "choice_index": 3,
+  "response_prompt": "The ____ has ____ joined by ____.",
+  "response_answer": "The 3-dipole is the loopless graph on two vertices joined by three parallel edges.",
+  "self_grade": true
+}

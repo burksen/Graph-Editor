@@ -1,0 +1,30 @@
+{
+  "id": "def-c2s3-kruskal-size-extreme",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Theorem 1.4",
+  "term": "Kruskal size",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Kruskal size: ____.",
+  "blanks": [
+    "Kruskal's algorithm returns a spanning tree, so on n vertices the tree it returns has n - 1 edges."
+  ],
+  "statement": "Kruskal's algorithm returns a spanning tree, so on n vertices the tree it returns has n - 1 edges.",
+  "choices": [
+    "Kruskal's algorithm returns a spanning tree, so on n vertices the tree it returns has n - 1 edges.",
+    "A minimum spanning tree of a connected weighted graph is a spanning tree whose total weight is least.",
+    "From the shortest-path section on, every weight is nonnegative. The distance is the least length of a path, or infinite if none exists, and the distance from a vertex to itself is 0.",
+    "Kruskal's algorithm sorts edges into nondecreasing order of weight and accepts the next edge exactly when its endpoints lie in different components."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Kruskal size.",
+  "response_answer": "Kruskal's algorithm returns a spanning tree, so on n vertices the tree it returns has n - 1 edges.",
+  "self_grade": true,
+  "formula_id": "formula-c2s3-kruskal-size-extreme"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "ident-c2s3-far-medium",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Theorem 2.10",
+  "term": "Farthest vertex",
+  "prompt": "Find a farthest vertex.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 80,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 160,
+        "y": 0
+      },
+      {
+        "id": "d",
+        "x": 240,
+        "y": 0
+      },
+      {
+        "id": "e",
+        "x": 320,
+        "y": 0
+      },
+      {
+        "id": "f",
+        "x": 400,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "c-d",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "d-e",
+        "u": "d",
+        "v": "e"
+      },
+      {
+        "id": "e-f",
+        "u": "e",
+        "v": "f"
+      }
+    ]
+  },
+  "correct": [
+    "f"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "Breadth-first distance from the marked endpoint is largest at the other end.",
+  "marked": [
+    "a"
+  ]
+}

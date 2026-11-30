@@ -1,0 +1,30 @@
+{
+  "id": "concept-c3s1-loops-extreme",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Pitfall 13.35",
+  "term": "Gallai and loops",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Gallai and loops: ____.",
+  "blanks": [
+    "Gallai's identity still holds when loops are present, but the star decomposition used for the loopless case does not apply to a component that is a single loop."
+  ],
+  "statement": "Gallai's identity still holds when loops are present, but the star decomposition used for the loopless case does not apply to a component that is a single loop.",
+  "choices": [
+    "The path on four vertices is the smallest graph with a maximal matching that is not maximum. Its middle edge is maximal of size 1, and the two end edges form a matching of size 2.",
+    "Gallai's identity still holds when loops are present, but the star decomposition used for the loopless case does not apply to a component that is a single loop.",
+    "A single unsaturated vertex is not an augmenting path. An augmenting path has at least one edge.",
+    "Switching along an augmenting path deletes the matching edges on the path, adds the other edges, and raises the matching size by 1."
+  ],
+  "choice_index": 1,
+  "response_prompt": "Explain: Gallai and loops.",
+  "response_answer": "Gallai's identity still holds when loops are present, but the star decomposition used for the loopless case does not apply to a component that is a single loop.",
+  "self_grade": true,
+  "cited": "West's proof is stated for every graph without isolated vertices but fails when a loop is the only edge at a vertex. The notes supply a separate reduction."
+}

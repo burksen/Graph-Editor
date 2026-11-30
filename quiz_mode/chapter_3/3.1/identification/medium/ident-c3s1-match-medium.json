@@ -1,0 +1,80 @@
+{
+  "id": "ident-c3s1-match-medium",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Theorem 13.14",
+  "term": "Matching edge",
+  "prompt": "Find such a matching edge.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 80,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 160,
+        "y": 0
+      },
+      {
+        "id": "d",
+        "x": 240,
+        "y": 0
+      },
+      {
+        "id": "e",
+        "x": 320,
+        "y": 0
+      },
+      {
+        "id": "f",
+        "x": 400,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "c-d",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "d-e",
+        "u": "d",
+        "v": "e"
+      },
+      {
+        "id": "e-f",
+        "u": "e",
+        "v": "f"
+      }
+    ]
+  },
+  "correct": [
+    "a-b",
+    "c-d",
+    "e-f"
+  ],
+  "count": 3,
+  "found_limit": 1,
+  "reason": "A maximum matching of a path takes every other edge, starting at an end. An edge between two of those edges cannot be added to a maximum matching."
+}

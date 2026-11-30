@@ -1,0 +1,30 @@
+{
+  "id": "def-c7s2-connected-extreme",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 27.1",
+  "term": "Necessary connectivity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A Hamiltonian graph on at least 3 vertices is 2-connected. A Hamiltonian bipartite graph has its two parts of equal size."
+  ],
+  "statement": "A Hamiltonian graph on at least 3 vertices is 2-connected. A Hamiltonian bipartite graph has its two parts of equal size.",
+  "choices": [
+    "A Hamiltonian graph on at least 3 vertices is 2-connected. A Hamiltonian bipartite graph has its two parts of equal size.",
+    "A Hamiltonian cycle is a spanning cycle, and a graph that has one is Hamiltonian.",
+    "A Hamiltonian path is a spanning path through every vertex.",
+    "The closure C(G) is obtained by repeatedly adding an edge between nonadjacent vertices whose current degrees sum to at least n, until no such pair remains."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Necessary connectivity.",
+  "response_answer": "A Hamiltonian graph on at least 3 vertices is 2-connected. A Hamiltonian bipartite graph has its two parts of equal size.",
+  "self_grade": true,
+  "formula_id": "formula-c7s2-connected-extreme"
+}

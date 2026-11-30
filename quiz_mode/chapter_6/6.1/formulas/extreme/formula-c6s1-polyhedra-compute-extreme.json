@@ -1,0 +1,31 @@
+{
+  "id": "formula-c6s1-polyhedra-compute-extreme",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Proposition 23.22",
+  "term": "Five regular polyhedra",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The tetrahedron has 4 vertices, 6 edges and 4 faces."
+  ],
+  "statement": "The tetrahedron has 4 vertices, 6 edges and 4 faces.",
+  "choices": [
+    "Those two embeddings have 8 edges, so twice the number of edges is 16.",
+    "The pendant edge of the paw is a cut-edge, so the corresponding dual edge is a loop.",
+    "The tetrahedron has 4 vertices, 6 edges and 4 faces.",
+    "At most two of the five chords of K5 can lie inside a spanning cycle, and at most two can lie outside."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Five regular polyhedra.",
+  "response_answer": "The tetrahedron has 4 vertices, 6 edges and 4 faces.",
+  "self_grade": true,
+  "definition_id": "def-c6s1-polyhedra-extreme",
+  "compute": true
+}

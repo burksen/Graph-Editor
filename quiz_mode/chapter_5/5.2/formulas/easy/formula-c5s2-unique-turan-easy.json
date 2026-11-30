@@ -1,0 +1,30 @@
+{
+  "id": "formula-c5s2-unique-turan-easy",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Lemma 21.7",
+  "term": "Unique r-colorable maximum",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Among r-colorable simple graphs on n vertices, the Turan graph is the unique graph with the ____.",
+  "blanks": [
+    "most edges"
+  ],
+  "statement": "Among r-colorable simple graphs on n vertices, the Turan graph is the unique graph with the most edges.",
+  "choices": [
+    "digraph",
+    "most edges",
+    "loop",
+    "chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Among r-colorable simple graphs on n vertices, the Turan graph is the unique graph with the ____.",
+  "response_answer": "Among r-colorable simple graphs on n vertices, the Turan graph is the unique graph with the most edges.",
+  "self_grade": true,
+  "definition_id": "def-c5s2-unique-turan-easy"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "formula-c4s2-global-edge-compute-medium",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Theorem 18.25",
+  "term": "Global edge-connectivity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A path on ____ has ____, which equals the minimum of lambda' over its vertex pairs.",
+  "blanks": [
+    "3 vertices",
+    "edge-connectivity 1"
+  ],
+  "statement": "A path on 3 vertices has edge-connectivity 1, which equals the minimum of lambda' over its vertex pairs.",
+  "choices": [
+    "3 vertices | chord",
+    "3 vertices | edge-connectivity 1",
+    "digraph | matching",
+    "loop | edge-connectivity 1"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A path on ____ has ____, which equals the minimum of lambda' over its vertex pairs.",
+  "response_answer": "A path on 3 vertices has edge-connectivity 1, which equals the minimum of lambda' over its vertex pairs.",
+  "self_grade": true,
+  "definition_id": "def-c4s2-global-edge-medium",
+  "compute": true
+}

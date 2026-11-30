@@ -1,0 +1,30 @@
+{
+  "id": "def-c2s1-star-extreme",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Theorem 10.3",
+  "term": "Star Wiener index",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Star Wiener index: ____.",
+  "blanks": [
+    "Among trees on n vertices, the star alone minimizes the Wiener index, and that minimum is (n - 1)^2."
+  ],
+  "statement": "Among trees on n vertices, the star alone minimizes the Wiener index, and that minimum is (n - 1)^2.",
+  "choices": [
+    "Among trees on n vertices, the star alone minimizes the Wiener index, and that minimum is (n - 1)^2.",
+    "A forest is an acyclic graph.",
+    "A tree is a connected acyclic graph.",
+    "A graph with no cycle is acyclic."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Star Wiener index.",
+  "response_answer": "Among trees on n vertices, the star alone minimizes the Wiener index, and that minimum is (n - 1)^2.",
+  "self_grade": true,
+  "formula_id": "formula-c2s1-star-extreme"
+}

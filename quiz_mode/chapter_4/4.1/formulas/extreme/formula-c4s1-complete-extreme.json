@@ -1,0 +1,30 @@
+{
+  "id": "formula-c4s1-complete-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Example 17.3",
+  "term": "Complete connectivity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Complete connectivity: ____.",
+  "blanks": [
+    "The complete graph on n vertices has connectivity n - 1."
+  ],
+  "statement": "The complete graph on n vertices has connectivity n - 1.",
+  "choices": [
+    "The connectivity kappa(G) is at most n(G) - 1, and if two vertices are nonadjacent then kappa(G) is at most n(G) - 2.",
+    "The complete graph on n vertices has connectivity n - 1.",
+    "The k-dimensional cube has connectivity k for every k at least 0.",
+    "The complete bipartite graph with part sizes m and n has connectivity equal to the minimum of m and n."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the result: Complete connectivity.",
+  "response_answer": "The complete graph on n vertices has connectivity n - 1.",
+  "self_grade": true,
+  "definition_id": "def-c4s1-complete-extreme"
+}

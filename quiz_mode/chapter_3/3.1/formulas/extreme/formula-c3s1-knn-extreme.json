@@ -1,0 +1,30 @@
+{
+  "id": "formula-c3s1-knn-extreme",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Proposition 13.2",
+  "term": "Bipartite matchings",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Bipartite matchings: ____.",
+  "blanks": [
+    "The complete bipartite graph with n vertices in each part has n! perfect matchings."
+  ],
+  "statement": "The complete bipartite graph with n vertices in each part has n! perfect matchings.",
+  "choices": [
+    "The complete bipartite graph with n vertices in each part has n! perfect matchings.",
+    "On the 5-cycle the maximum matching has 2 edges and a minimum vertex cover has 3 vertices.",
+    "A complete graph of odd order has no perfect matching, because a matching meets an even number of vertices.",
+    "The complete graph on 2n vertices has (2n)! / (2^n n!) perfect matchings."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the result: Bipartite matchings.",
+  "response_answer": "The complete bipartite graph with n vertices in each part has n! perfect matchings.",
+  "self_grade": true,
+  "definition_id": "def-c3s1-knn-extreme"
+}

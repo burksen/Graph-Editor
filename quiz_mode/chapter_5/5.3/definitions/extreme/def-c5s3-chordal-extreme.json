@@ -1,0 +1,29 @@
+{
+  "id": "def-c5s3-chordal-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 22.17",
+  "term": "Chordal",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A chordless cycle has length at least 4 and no chord, and a graph is chordal when it is simple and has no such cycle."
+  ],
+  "statement": "A chordless cycle has length at least 4 and no chord, and a graph is chordal when it is simple and has no such cycle.",
+  "choices": [
+    "For a positive integer k, chi(G; k) is the number of proper colorings of the vertices with colors from 1 through k.",
+    "The falling factorial k_(r) is the product k(k - 1) through (k - r + 1), and k_(0) equals 1.",
+    "p_r(G) is the number of partitions of the vertex set into r nonempty independent sets.",
+    "A chordless cycle has length at least 4 and no chord, and a graph is chordal when it is simple and has no such cycle."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: Chordal.",
+  "response_answer": "A chordless cycle has length at least 4 and no chord, and a graph is chordal when it is simple and has no such cycle.",
+  "self_grade": true
+}

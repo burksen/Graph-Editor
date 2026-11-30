@@ -1,0 +1,30 @@
+{
+  "id": "concept-induction-equivalence-extreme",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Remark 1.2",
+  "term": "Induction equivalence",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Induction equivalence: ____.",
+  "blanks": [
+    "These notes do not prove that strong induction and ordinary induction are equivalent. The equivalence is cited from Appendix A. Ordinary induction uses only P(n-1). Strong induction may use several earlier cases."
+  ],
+  "statement": "These notes do not prove that strong induction and ordinary induction are equivalent. The equivalence is cited from Appendix A. Ordinary induction uses only P(n-1). Strong induction may use several earlier cases.",
+  "choices": [
+    "These notes do not prove that strong induction and ordinary induction are equivalent. The equivalence is cited from Appendix A. Ordinary induction uses only P(n-1). Strong induction may use several earlier cases.",
+    "Lemma 3.1 inducts on the length of the walk. The length-0 walk is a path. If a vertex repeats, the edges and vertices strictly between two appearances are deleted, leaving a shorter u,v-walk, and the induction hypothesis supplies a u,v-path inside it.",
+    "To show that a graph is not bipartite, exhibit one odd cycle. To show that it is bipartite, exhibit a bipartition into two independent sets.",
+    "The notes state that a connected bipartite graph has only one bipartition, up to swapping the two sets. The proof is Exercise 6.4 and is not written in the section."
+  ],
+  "choice_index": 0,
+  "response_prompt": "Explain: Induction equivalence.",
+  "response_answer": "These notes do not prove that strong induction and ordinary induction are equivalent. The equivalence is cited from Appendix A. Ordinary induction uses only P(n-1). Strong induction may use several earlier cases.",
+  "self_grade": true,
+  "cited": "The equivalence of strong and ordinary induction is cited from Appendix A. It is not proved in section 1.1."
+}

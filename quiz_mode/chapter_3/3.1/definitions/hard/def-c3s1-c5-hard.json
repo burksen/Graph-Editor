@@ -1,0 +1,31 @@
+{
+  "id": "def-c3s1-c5-hard",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Lemma 13.23",
+  "term": "Cycle gap",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Matching size ____ and cover size ____.",
+  "blanks": [
+    "2",
+    "3"
+  ],
+  "statement": "On the 5-cycle the maximum matching has 2 edges and a minimum vertex cover has 3 vertices.",
+  "choices": [
+    "loop | 3",
+    "digraph | matching",
+    "2 | chord",
+    "2 | 3"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Matching size ____ and cover size ____.",
+  "response_answer": "On the 5-cycle the maximum matching has 2 edges and a minimum vertex cover has 3 vertices.",
+  "self_grade": true,
+  "formula_id": "formula-c3s1-c5-hard"
+}

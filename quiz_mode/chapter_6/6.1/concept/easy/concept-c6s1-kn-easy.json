@@ -1,0 +1,29 @@
+{
+  "id": "concept-c6s1-kn-easy",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Proposition 23.22",
+  "term": "Handshakes for polyhedra",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "For a k-regular plane graph with every face of length l, the degree sum and the face-length sum give k n equals 2e equals ____.",
+  "blanks": [
+    "l f"
+  ],
+  "statement": "For a k-regular plane graph with every face of length l, the degree sum and the face-length sum give k n equals 2e equals l f.",
+  "choices": [
+    "chord",
+    "loop",
+    "digraph",
+    "l f"
+  ],
+  "choice_index": 3,
+  "response_prompt": "For a k-regular plane graph with every face of length l, the degree sum and the face-length sum give k n equals 2e equals ____.",
+  "response_answer": "For a k-regular plane graph with every face of length l, the degree sum and the face-length sum give k n equals 2e equals l f.",
+  "self_grade": true
+}

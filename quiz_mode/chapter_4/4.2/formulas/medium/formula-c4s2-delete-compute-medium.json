@@ -1,0 +1,32 @@
+{
+  "id": "formula-c4s2-delete-compute-medium",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Lemma 18.24",
+  "term": "Edge deletion",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The ____, and deleting one edge leaves ____.",
+  "blanks": [
+    "connectivity of K4 is 3",
+    "connectivity 2"
+  ],
+  "statement": "The connectivity of K4 is 3, and deleting one edge leaves connectivity 2.",
+  "choices": [
+    "connectivity of K4 is 3 | connectivity 2",
+    "loop | connectivity 2",
+    "digraph | matching",
+    "connectivity of K4 is 3 | chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "The ____, and deleting one edge leaves ____.",
+  "response_answer": "The connectivity of K4 is 3, and deleting one edge leaves connectivity 2.",
+  "self_grade": true,
+  "definition_id": "def-c4s2-delete-medium",
+  "compute": true
+}

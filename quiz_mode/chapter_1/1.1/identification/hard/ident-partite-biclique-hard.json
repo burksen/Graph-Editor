@@ -1,0 +1,94 @@
+{
+  "id": "ident-partite-biclique-hard",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "identification",
+  "difficulty": "hard",
+  "source": "Definition 6.3",
+  "term": "Partite set",
+  "prompt": "Set of a.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 0,
+        "y": 70
+      },
+      {
+        "id": "c",
+        "x": 160,
+        "y": 0
+      },
+      {
+        "id": "d",
+        "x": 160,
+        "y": 50
+      },
+      {
+        "id": "e",
+        "x": 160,
+        "y": 100
+      },
+      {
+        "id": "f",
+        "x": 160,
+        "y": 150
+      }
+    ],
+    "edges": [
+      {
+        "id": "ac",
+        "u": "a",
+        "v": "c"
+      },
+      {
+        "id": "ad",
+        "u": "a",
+        "v": "d"
+      },
+      {
+        "id": "ae",
+        "u": "a",
+        "v": "e"
+      },
+      {
+        "id": "af",
+        "u": "a",
+        "v": "f"
+      },
+      {
+        "id": "bc",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "bd",
+        "u": "b",
+        "v": "d"
+      },
+      {
+        "id": "be",
+        "u": "b",
+        "v": "e"
+      },
+      {
+        "id": "bf",
+        "u": "b",
+        "v": "f"
+      }
+    ]
+  },
+  "correct": [
+    "a",
+    "b"
+  ],
+  "count": 2,
+  "found_limit": 1,
+  "reason": "K_{2,4} is connected and bipartite. The partite set of a is {a,b}."
+}

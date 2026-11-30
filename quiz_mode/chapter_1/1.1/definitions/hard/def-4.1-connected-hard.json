@@ -1,0 +1,31 @@
+{
+  "id": "def-4.1-connected-hard",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 4.1",
+  "term": "Connected graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____: a ____ joins every vertex pair; otherwise ____.",
+  "blanks": [
+    "Connected",
+    "u,v-path",
+    "disconnected"
+  ],
+  "statement": "A graph G is connected if it has a u,v-path whenever u and v are vertices of G. Otherwise G is disconnected.",
+  "choices": [
+    "Connected | u,v-path | disconnected",
+    "Connected | edge | a component",
+    "Bipartite | edge | an odd cycle",
+    "Eulerian | closed trail | odd"
+  ],
+  "choice_index": 0,
+  "response_prompt": "____: a ____ joins every vertex pair; otherwise ____.",
+  "response_answer": "A graph G is connected if it has a u,v-path whenever u and v are vertices of G. Otherwise G is disconnected.",
+  "self_grade": true
+}

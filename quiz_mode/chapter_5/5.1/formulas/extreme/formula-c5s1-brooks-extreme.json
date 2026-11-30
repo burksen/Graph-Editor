@@ -1,0 +1,30 @@
+{
+  "id": "formula-c5s1-brooks-extreme",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 20.22",
+  "term": "Brooks bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A connected simple graph that is neither complete nor an odd cycle has chromatic number at most its maximum degree."
+  ],
+  "statement": "A connected simple graph that is neither complete nor an odd cycle has chromatic number at most its maximum degree.",
+  "choices": [
+    "A connected simple graph that is neither complete nor an odd cycle has chromatic number at most its maximum degree.",
+    "The 5-cycle and the Petersen graph both have chromatic number 3.",
+    "K1 is the only 1-critical graph, and K2 is the only 2-critical graph.",
+    "For every graph with at least one vertex, the chromatic number is at least the clique number and at least n(G) divided by the independence number."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the result: Brooks bound.",
+  "response_answer": "A connected simple graph that is neither complete nor an odd cycle has chromatic number at most its maximum degree.",
+  "self_grade": true,
+  "definition_id": "def-c5s1-brooks-extreme"
+}

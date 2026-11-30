@@ -1,0 +1,31 @@
+{
+  "id": "formula-c3s1-gallai-compute-easy",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Theorem 13.34",
+  "term": "Gallai sum",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A graph with 6 vertices, no isolated vertex, and matching number 2 has edge-cover number ____.",
+  "blanks": [
+    "4"
+  ],
+  "statement": "A graph with 6 vertices, no isolated vertex, and matching number 2 has edge-cover number 4.",
+  "choices": [
+    "loop",
+    "4",
+    "digraph",
+    "chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A graph with 6 vertices, no isolated vertex, and matching number 2 has edge-cover number ____.",
+  "response_answer": "A graph with 6 vertices, no isolated vertex, and matching number 2 has edge-cover number 4.",
+  "self_grade": true,
+  "definition_id": "def-c3s1-gallai-easy",
+  "compute": true
+}

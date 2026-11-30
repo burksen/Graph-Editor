@@ -1,0 +1,30 @@
+{
+  "id": "def-c5s2-triangle-free-medium",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Theorem 21.2",
+  "term": "Triangle-free",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A graph is ____ when it contains no clique of ____.",
+  "blanks": [
+    "triangle-free",
+    "three vertices"
+  ],
+  "statement": "A graph is triangle-free when it contains no clique of three vertices.",
+  "choices": [
+    "digraph | matching",
+    "triangle-free | three vertices",
+    "loop | three vertices",
+    "triangle-free | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A graph is ____ when it contains no clique of ____.",
+  "response_answer": "A graph is triangle-free when it contains no clique of three vertices.",
+  "self_grade": true
+}

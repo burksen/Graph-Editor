@@ -1,0 +1,29 @@
+{
+  "id": "def-7.2-union-decomposition-easy",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Pitfall 7.2",
+  "term": "Union and decomposition",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "In a union, an edge may belong to ____ of the graphs.",
+  "blanks": [
+    "more than one"
+  ],
+  "statement": "In a union, an edge may belong to more than one of the graphs. In a decomposition, every edge lies in exactly one subgraph of the list.",
+  "choices": [
+    "at most one",
+    "exactly one",
+    "more than one",
+    "none"
+  ],
+  "choice_index": 2,
+  "response_prompt": "In a union, an edge may belong to ____ of the graphs.",
+  "response_answer": "In a union, an edge may belong to more than one of the graphs. In a decomposition, every edge lies in exactly one subgraph of the list.",
+  "self_grade": true
+}

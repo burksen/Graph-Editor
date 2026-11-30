@@ -1,0 +1,32 @@
+{
+  "id": "concept-trail-pairing-hard",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Theorem 11.1",
+  "term": "Trail pairing",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Pair the ____ vertices, add edges, take an Eulerian ____, and the deletion leaves ____.",
+  "blanks": [
+    "odd",
+    "circuit",
+    "trails"
+  ],
+  "statement": "Pair the odd vertices, add an edge for each pair, take an Eulerian circuit, and delete the added edges. Those pieces are the trails in the decomposition. The even number of odd vertices is proved in section 1.2.",
+  "choices": [
+    "even | circuit | cycles",
+    "isolated | trail | edges",
+    "odd | circuit | trails",
+    "odd | path | components"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Pair the ____ vertices, add edges, take an Eulerian ____, and the deletion leaves ____.",
+  "response_answer": "Pair the odd vertices, add an edge for each pair, take an Eulerian circuit, and delete the added edges. Those pieces are the trails in the decomposition. The even number of odd vertices is proved in section 1.2.",
+  "self_grade": true,
+  "cited": "The even number of odd-degree vertices is proved in section 1.2, not in section 1.1."
+}

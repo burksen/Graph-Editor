@@ -1,0 +1,29 @@
+{
+  "id": "def-c5s3-contract-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Theorem 22.6",
+  "term": "Contraction",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Contracting an edge identifies its ends and discards any parallel edges that the identification creates, so the result is simple when the original graph is simple."
+  ],
+  "statement": "Contracting an edge identifies its ends and discards any parallel edges that the identification creates, so the result is simple when the original graph is simple.",
+  "choices": [
+    "The falling factorial k_(r) is the product k(k - 1) through (k - r + 1), and k_(0) equals 1.",
+    "p_r(G) is the number of partitions of the vertex set into r nonempty independent sets.",
+    "For a positive integer k, chi(G; k) is the number of proper colorings of the vertices with colors from 1 through k.",
+    "Contracting an edge identifies its ends and discards any parallel edges that the identification creates, so the result is simple when the original graph is simple."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: Contraction.",
+  "response_answer": "Contracting an edge identifies its ends and discards any parallel edges that the identification creates, so the result is simple when the original graph is simple.",
+  "self_grade": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "def-c5s2-grotzsch-extreme",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Theorem 21.2",
+  "term": "Grotzsch graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The Grotzsch graph is the Mycielski graph of the 5-cycle."
+  ],
+  "statement": "The Grotzsch graph is the Mycielski graph of the 5-cycle.",
+  "choices": [
+    "The Grotzsch graph is the Mycielski graph of the 5-cycle.",
+    "A graph is triangle-free when it contains no clique of three vertices.",
+    "A complete multipartite graph joins two vertices exactly when they lie in different parts of a vertex partition.",
+    "Mycielski's construction adds a copy ui of each vertex vi and one further vertex w, joins ui to the neighbors of vi and to w, and produces a graph on 2n + 1 vertices."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Grotzsch graph.",
+  "response_answer": "The Grotzsch graph is the Mycielski graph of the 5-cycle.",
+  "self_grade": true
+}

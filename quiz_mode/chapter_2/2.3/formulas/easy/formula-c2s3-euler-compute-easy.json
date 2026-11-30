@@ -1,0 +1,32 @@
+{
+  "id": "formula-c2s3-euler-compute-easy",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Theorem 3.4",
+  "term": "Eulerian tour",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "An Eulerian connected graph of total weight ____ has shortest postman tour 10.",
+  "blanks": [
+    "10"
+  ],
+  "statement": "An Eulerian connected graph of total weight 10 has shortest postman tour 10.",
+  "choices": [
+    "chord",
+    "digraph",
+    "10",
+    "loop"
+  ],
+  "choice_index": 2,
+  "response_prompt": "An Eulerian connected graph of total weight ____ has shortest postman tour 10.",
+  "response_answer": "An Eulerian connected graph of total weight 10 has shortest postman tour 10.",
+  "self_grade": true,
+  "definition_id": "def-c2s3-euler-easy",
+  "cited": "Even degrees yield an Eulerian circuit only when the graph is connected.",
+  "compute": true
+}

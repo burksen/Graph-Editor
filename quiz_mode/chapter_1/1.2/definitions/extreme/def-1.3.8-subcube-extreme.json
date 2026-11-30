@@ -1,0 +1,31 @@
+{
+  "id": "def-1.3.8-subcube-extreme",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Example 1.3.8",
+  "term": "Subcube count",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Subcube count: ____.",
+  "blanks": [
+    "Fixing any k-j coordinates of Q_k produces C(k, j)*2^{k-j} copies of Q_j."
+  ],
+  "statement": "Fixing any k-j coordinates of Q_k produces C(k, j)*2^{k-j} copies of Q_j.",
+  "choices": [
+    "If k > 0, then a k-regular bipartite graph has the same number of vertices in each part.",
+    "The Petersen graph has ten claws and ten 6-cycles.",
+    "The sum of all vertex degrees of a graph G equals 2e(G).",
+    "Fixing any k-j coordinates of Q_k produces C(k, j)*2^{k-j} copies of Q_j."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the result: Subcube count.",
+  "response_answer": "Fixing any k-j coordinates of Q_k produces C(k, j)*2^{k-j} copies of Q_j.",
+  "self_grade": true,
+  "formula_id": "formula-1.3.8-subcube-extreme",
+  "cited": "These are the subcubes obtained by fixing coordinates. The notes do not prove that every subcube arises in this way. That claim is Exercise 1.3.29."
+}

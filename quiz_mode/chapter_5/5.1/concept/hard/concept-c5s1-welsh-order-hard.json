@@ -1,0 +1,31 @@
+{
+  "id": "concept-c5s1-welsh-order-hard",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Proposition 20.12",
+  "term": "Welsh-Powell order",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "Welsh-Powell",
+    "nonincreasing degree order",
+    "maximum degree"
+  ],
+  "statement": "Welsh-Powell runs greedy coloring on a nonincreasing degree order, and the resulting bound never exceeds one more than the maximum degree.",
+  "choices": [
+    "digraph | matching | cover",
+    "Welsh-Powell | nonincreasing degree order | maximum degree",
+    "Welsh-Powell | nonincreasing degree order | chord",
+    "loop | nonincreasing degree order | maximum degree"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "Welsh-Powell runs greedy coloring on a nonincreasing degree order, and the resulting bound never exceeds one more than the maximum degree.",
+  "self_grade": true
+}

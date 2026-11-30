@@ -1,0 +1,31 @@
+{
+  "id": "formula-c7s1-konig-compute-extreme",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 26.7",
+  "term": "König's theorem",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "An even cycle is bipartite of maximum degree 2, so its chromatic index is 2."
+  ],
+  "statement": "An even cycle is bipartite of maximum degree 2, so its chromatic index is 2.",
+  "choices": [
+    "F_1 is a triangle, with chromatic index 3 and maximum degree 2.",
+    "An even cycle is bipartite of maximum degree 2, so its chromatic index is 2.",
+    "A star with three edges has chromatic index 3, equal to its maximum degree.",
+    "A matching of two edges gives an independent set of two vertices in the line graph."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the result: König's theorem.",
+  "response_answer": "An even cycle is bipartite of maximum degree 2, so its chromatic index is 2.",
+  "self_grade": true,
+  "definition_id": "def-c7s1-konig-extreme",
+  "compute": true
+}

@@ -1,0 +1,33 @@
+{
+  "id": "formula-c5s3-complete-empty-compute-hard",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Example 22.2",
+  "term": "Empty and complete counts",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "Counting K3",
+    "chi(K3; 3) = 6",
+    "chi(K3; 4) = 24"
+  ],
+  "statement": "Counting K3 gives chi(K3; 3) = 6 and also chi(K3; 4) = 24.",
+  "choices": [
+    "Counting K3 | chi(K3; 3) = 6 | chi(K3; 4) = 24",
+    "Counting K3 | chi(K3; 3) = 6 | chord",
+    "loop | chi(K3; 3) = 6 | chi(K3; 4) = 24",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "Counting K3 gives chi(K3; 3) = 6 and also chi(K3; 4) = 24.",
+  "self_grade": true,
+  "definition_id": "def-c5s3-complete-empty-hard",
+  "compute": true
+}

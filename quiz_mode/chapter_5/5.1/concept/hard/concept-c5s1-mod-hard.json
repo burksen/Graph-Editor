@@ -1,0 +1,31 @@
+{
+  "id": "concept-c5s1-mod-hard",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Pitfall 20.10",
+  "term": "Modular coloring",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "g(u) + h(v)",
+    "modulo k",
+    "k - 1"
+  ],
+  "statement": "The product coloring g(u) + h(v) modulo k is proper because the two relevant colors differ by an integer from 1 to k - 1, not by k.",
+  "choices": [
+    "g(u) + h(v) | modulo k | chord",
+    "digraph | matching | cover",
+    "g(u) + h(v) | modulo k | k - 1",
+    "loop | modulo k | k - 1"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "The product coloring g(u) + h(v) modulo k is proper because the two relevant colors differ by an integer from 1 to k - 1, not by k.",
+  "self_grade": true
+}

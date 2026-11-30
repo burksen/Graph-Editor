@@ -1,0 +1,67 @@
+{
+  "id": "ident-c7s1-single-easy",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Definition 26.2",
+  "term": "Singleton color",
+  "prompt": "Identify the edges of the color that is used only once.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "p0",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "p1",
+        "x": 110,
+        "y": 0
+      },
+      {
+        "id": "p2",
+        "x": 220,
+        "y": 0
+      },
+      {
+        "id": "p3",
+        "x": 330,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "p0-p1",
+        "u": "p0",
+        "v": "p1",
+        "label": "red",
+        "color": "#c23b3b"
+      },
+      {
+        "id": "p1-p2",
+        "u": "p1",
+        "v": "p2",
+        "label": "blue",
+        "color": "#2f6fdb"
+      },
+      {
+        "id": "p2-p3",
+        "u": "p2",
+        "v": "p3",
+        "label": "blue",
+        "color": "#2f6fdb"
+      }
+    ]
+  },
+  "correct": [
+    "p0-p1"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "One edge is red and the path edges are blue, so red is the only color used once.",
+  "board": {
+    "labels": true
+  }
+}

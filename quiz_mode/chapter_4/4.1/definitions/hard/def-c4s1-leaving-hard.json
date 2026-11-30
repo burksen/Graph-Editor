@@ -1,0 +1,32 @@
+{
+  "id": "def-c4s1-leaving-hard",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Proposition 17.22",
+  "term": "Edges leaving a set",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Edges ____ equal the ____ minus ____ the inside edges.",
+  "blanks": [
+    "leaving S",
+    "degree sum of S",
+    "twice"
+  ],
+  "statement": "For every set S of vertices, the number of edges leaving S equals the degree sum of S minus twice the number of edges inside S.",
+  "choices": [
+    "leaving S | degree sum of S | chord",
+    "leaving S | degree sum of S | twice",
+    "loop | degree sum of S | twice",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Edges ____ equal the ____ minus ____ the inside edges.",
+  "response_answer": "For every set S of vertices, the number of edges leaving S equals the degree sum of S minus twice the number of edges inside S.",
+  "self_grade": true,
+  "formula_id": "formula-c4s1-leaving-hard"
+}

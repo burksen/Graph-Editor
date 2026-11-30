@@ -1,0 +1,30 @@
+{
+  "id": "def-c2s1-leaf-hard",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 1.1",
+  "term": "Leaf",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____: ____ equal to 1.",
+  "blanks": [
+    "leaf",
+    "degree"
+  ],
+  "statement": "A leaf is a vertex of degree 1.",
+  "choices": [
+    "loop | degree",
+    "leaf | degree",
+    "leaf | chord",
+    "digraph | matching"
+  ],
+  "choice_index": 1,
+  "response_prompt": "____: ____ equal to 1.",
+  "response_answer": "A leaf is a vertex of degree 1.",
+  "self_grade": true
+}

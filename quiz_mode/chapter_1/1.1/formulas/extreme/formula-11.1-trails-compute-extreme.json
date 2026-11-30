@@ -1,0 +1,32 @@
+{
+  "id": "formula-11.1-trails-compute-extreme",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 11.1",
+  "term": "Trail count",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Trail count: ____.",
+  "blanks": [
+    "A connected nontrivial graph with 4 odd vertices needs at least 2 trails."
+  ],
+  "statement": "A connected nontrivial graph with 4 odd vertices needs at least 2 trails.",
+  "choices": [
+    "A simple graph with minimum degree at least 3 has a cycle of length at least 4.",
+    "A simple graph with minimum degree at least k has a path of length at least k.",
+    "A connected nontrivial graph with 4 odd vertices needs at least 2 trails.",
+    "The complete graph K_n is the union of k bipartite graphs if and only if n is at most 2^k."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Trail count.",
+  "response_answer": "A connected nontrivial graph with 4 odd vertices needs at least 2 trails.",
+  "self_grade": true,
+  "definition_id": "def-11.1-trails-extreme",
+  "cited": "The notes use that the number of odd-degree vertices is even. That fact is proved in section 1.2, not in section 1.1.",
+  "compute": true
+}

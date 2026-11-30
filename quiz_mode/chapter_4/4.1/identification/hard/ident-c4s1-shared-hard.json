@@ -1,0 +1,168 @@
+{
+  "id": "ident-c4s1-shared-hard",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "identification",
+  "difficulty": "hard",
+  "source": "Lemma 17.33",
+  "term": "Cut-vertex",
+  "prompt": "Cut-vertex.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": -420,
+        "y": -100
+      },
+      {
+        "id": "b",
+        "x": -325,
+        "y": -31
+      },
+      {
+        "id": "c",
+        "x": -361,
+        "y": 81
+      },
+      {
+        "id": "d",
+        "x": -479,
+        "y": 81
+      },
+      {
+        "id": "m",
+        "x": -515,
+        "y": -31
+      },
+      {
+        "id": "e",
+        "x": 95,
+        "y": -31
+      },
+      {
+        "id": "f",
+        "x": 59,
+        "y": 81
+      },
+      {
+        "id": "g",
+        "x": -59,
+        "y": 81
+      },
+      {
+        "id": "h",
+        "x": -95,
+        "y": -31
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "a-c",
+        "u": "a",
+        "v": "c"
+      },
+      {
+        "id": "a-d",
+        "u": "a",
+        "v": "d"
+      },
+      {
+        "id": "a-m",
+        "u": "a",
+        "v": "m"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "b-d",
+        "u": "b",
+        "v": "d"
+      },
+      {
+        "id": "b-m",
+        "u": "b",
+        "v": "m"
+      },
+      {
+        "id": "c-d",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "c-m",
+        "u": "c",
+        "v": "m"
+      },
+      {
+        "id": "d-m",
+        "u": "d",
+        "v": "m"
+      },
+      {
+        "id": "e-m",
+        "u": "m",
+        "v": "e"
+      },
+      {
+        "id": "f-m",
+        "u": "m",
+        "v": "f"
+      },
+      {
+        "id": "g-m",
+        "u": "m",
+        "v": "g"
+      },
+      {
+        "id": "h-m",
+        "u": "m",
+        "v": "h"
+      },
+      {
+        "id": "e-f",
+        "u": "e",
+        "v": "f"
+      },
+      {
+        "id": "e-g",
+        "u": "e",
+        "v": "g"
+      },
+      {
+        "id": "e-h",
+        "u": "e",
+        "v": "h"
+      },
+      {
+        "id": "f-g",
+        "u": "f",
+        "v": "g"
+      },
+      {
+        "id": "f-h",
+        "u": "f",
+        "v": "h"
+      },
+      {
+        "id": "g-h",
+        "u": "g",
+        "v": "h"
+      }
+    ]
+  },
+  "correct": [
+    "m"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "Pasting K5 onto the same vertex keeps a single shared cut-vertex."
+}

@@ -1,0 +1,29 @@
+{
+  "id": "def-c2s1-spantree-easy",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 1.1",
+  "term": "Spanning tree",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A spanning ____ is a spanning subgraph that is a tree.",
+  "blanks": [
+    "tree"
+  ],
+  "statement": "A spanning tree is a spanning subgraph that is a tree.",
+  "choices": [
+    "chord",
+    "loop",
+    "tree",
+    "digraph"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A spanning ____ is a spanning subgraph that is a tree.",
+  "response_answer": "A spanning tree is a spanning subgraph that is a tree.",
+  "self_grade": true
+}

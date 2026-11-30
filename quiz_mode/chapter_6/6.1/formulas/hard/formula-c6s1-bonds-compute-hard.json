@@ -1,0 +1,33 @@
+{
+  "id": "formula-c6s1-bonds-compute-hard",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Theorem 23.9",
+  "term": "Cycles and bonds",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "4-cycle",
+    "every edge",
+    "is 2"
+  ],
+  "statement": "When D is every edge of a drawn 4-cycle, that count of dual components is 2.",
+  "choices": [
+    "4-cycle | every edge | chord",
+    "digraph | matching | cover",
+    "loop | every edge | is 2",
+    "4-cycle | every edge | is 2"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "When D is every edge of a drawn 4-cycle, that count of dual components is 2.",
+  "self_grade": true,
+  "definition_id": "def-c6s1-bonds-hard",
+  "compute": true
+}

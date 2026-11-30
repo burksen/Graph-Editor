@@ -1,0 +1,64 @@
+ADD A CHAPTER
+=============
+Standing instructions for any future Grok Web session.
+
+PURPOSE
+When the user uploads this file together with a PDF of lecture notes from West’s Graph Theory, you must:
+1. Extract the required structured information with exact precision.
+2. Propose a concrete visual lesson plan for each learnable item.
+3. Show the user everything you extracted and the visualization plan.
+4. After the user confirms (or requests changes), generate a single downloadable .txt file named “Add Chapter X.txt” (X = chapter number) that contains everything Grok Build needs to implement the chapter.
+
+EXTRACTION RULES (EXACT PRECISION)
+- Extract the Chapter Number and title.
+- Extract Theorems together with their Foundational Definitions.
+  Reason: theorems are built on definitions, and theorems are often used to build later definitions. To avoid circularity, keep each theorem with the supporting definitions it actually depends on.
+- Extract Corollaries and Lemmas that follow from those theorems.
+- Extract the full Proofs of theorems / corollaries / lemmas and store them separately (do not inline lengthy proofs in the main list).
+
+For every learnable item record:
+- type: definition | theorem | corollary | lemma
+- name / short title
+- full statement text
+- proof text (if it exists)
+- suggested visual lesson outline (see below)
+
+VISUAL LESSON PLAN
+For each item, propose a short, practical animation outline that the existing Graph Editor can perform. Describe:
+- What graph(s) should appear
+- The sequence of visual actions (place vertices, draw edges, highlight, label, color, show direction, etc.)
+- Which phrases in the statement should be highlighted at each moment
+- Approximate pacing (number of steps)
+
+Keep the outlines concrete enough that Grok Build can turn them into AnimationScripts without guessing.
+
+WORKFLOW YOU MUST FOLLOW
+1. Read the uploaded PDF and this instruction file.
+2. In the chat, first tell the user:
+   - Chapter number and title
+   - Complete list of extracted items (name + type + one-line summary)
+   - For each item, the proposed visual lesson outline
+3. Ask the user to confirm or request changes.
+4. Only after confirmation, generate the downloadable file “Add Chapter X.txt”.
+
+CONTENT OF “Add Chapter X.txt”
+The file must contain:
+- Chapter metadata (number, title)
+- Full structured data for every LearnableItem (statement, proof, etc.) in a clear, machine-readable form (JSON block or clearly delimited sections)
+- For each item, a ready-to-implement AnimationScript description:
+  - Ordered steps
+  - Canvas actions per step (using the action vocabulary established in the Architecture Chunks)
+  - Character ranges or exact phrases to highlight in sync
+- Any PDF bookmark or region hints that can later support click-to-jump
+- A short “Implementation Notes” section telling Grok Build how to drop this chapter into the existing data loader and register it in the Learn Mode toolbar
+
+Do not write application code in this file. Write the precise data and animation instructions that Grok Build will turn into code.
+
+CONSTRAINTS
+- Stay faithful to the notes; do not invent theorems or proofs.
+- Prefer small, clear visual lessons over complex ones for the first version of a chapter.
+- Assume the Architecture Chunks (data model, animation engine, UI, Exit / Exit With Notes, synchronized highlighting) already exist.
+- The generated “Add Chapter X.txt” must be usable by Grok Build with minimal additional explanation.
+
+END OF STANDING INSTRUCTIONS
+When the user next uploads notes + this file, begin extraction and present the plan before generating any output file.

@@ -1,0 +1,30 @@
+{
+  "id": "formula-c2s1-size-extreme",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 3.1",
+  "term": "Tree size",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Tree size: ____.",
+  "blanks": [
+    "A tree on n vertices has n - 1 edges."
+  ],
+  "statement": "A tree on n vertices has n - 1 edges.",
+  "choices": [
+    "Every tree with at least two vertices has at least two leaves.",
+    "A tree on n vertices has n - 1 edges.",
+    "If T is a tree with k edges and G is a simple graph with minimum degree at least k, then T is a subgraph of G.",
+    "A forest on n vertices with k components has n - k edges."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the result: Tree size.",
+  "response_answer": "A tree on n vertices has n - 1 edges.",
+  "self_grade": true,
+  "definition_id": "def-c2s1-size-extreme"
+}

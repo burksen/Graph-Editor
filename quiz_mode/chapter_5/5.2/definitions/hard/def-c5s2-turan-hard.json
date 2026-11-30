@@ -1,0 +1,31 @@
+{
+  "id": "def-c5s2-turan-hard",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Example 21.6",
+  "term": "Turan graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "Turan graph",
+    "complete r-partite",
+    "at most 1"
+  ],
+  "statement": "The Turan graph T_n,r is the complete r-partite graph on n vertices whose part sizes differ by at most 1.",
+  "choices": [
+    "digraph | matching | cover",
+    "Turan graph | complete r-partite | at most 1",
+    "loop | complete r-partite | at most 1",
+    "Turan graph | complete r-partite | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "The Turan graph T_n,r is the complete r-partite graph on n vertices whose part sizes differ by at most 1.",
+  "self_grade": true
+}

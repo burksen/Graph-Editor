@@ -1,0 +1,29 @@
+{
+  "id": "def-c6s1-maximal-plane-extreme",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 23.19",
+  "term": "Maximal plane graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A maximal plane graph is a simple plane graph to which no edge can be added in the drawing without a crossing or a multiple edge."
+  ],
+  "statement": "A maximal plane graph is a simple plane graph to which no edge can be added in the drawing without a crossing or a multiple edge.",
+  "choices": [
+    "A drawing assigns distinct points to the vertices and a polygonal curve to each edge.",
+    "A crossing is a point common to two edges that is not a common endpoint.",
+    "A curve is the image of a continuous map from the unit interval into the plane. A polygonal curve is made of finitely many line segments.",
+    "A maximal plane graph is a simple plane graph to which no edge can be added in the drawing without a crossing or a multiple edge."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: Maximal plane graph.",
+  "response_answer": "A maximal plane graph is a simple plane graph to which no edge can be added in the drawing without a crossing or a multiple edge.",
+  "self_grade": true
+}

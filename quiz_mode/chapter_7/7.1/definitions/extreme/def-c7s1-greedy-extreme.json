@@ -1,0 +1,30 @@
+{
+  "id": "def-c7s1-greedy-extreme",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Proposition 26.6",
+  "term": "Greedy edge coloring",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Greedy coloring of the line graph uses at most 2 Delta minus 1 colors, so the chromatic index is at most that number."
+  ],
+  "statement": "Greedy coloring of the line graph uses at most 2 Delta minus 1 colors, so the chromatic index is at most that number.",
+  "choices": [
+    "Greedy coloring of the line graph uses at most 2 Delta minus 1 colors, so the chromatic index is at most that number.",
+    "The line graph L(G) has a vertex for each edge of G, and two of those vertices are adjacent when the edges share an endpoint.",
+    "A k-edge-coloring assigns each edge a color from a set of k colors.",
+    "An edge coloring is proper when edges that share a vertex receive different colors."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Greedy edge coloring.",
+  "response_answer": "Greedy coloring of the line graph uses at most 2 Delta minus 1 colors, so the chromatic index is at most that number.",
+  "self_grade": true,
+  "formula_id": "formula-c7s1-greedy-extreme"
+}

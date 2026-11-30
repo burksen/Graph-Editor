@@ -1,0 +1,31 @@
+{
+  "id": "formula-c4s1-degree-compute-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Proposition 17.6",
+  "term": "Degree bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Degree bound: ____.",
+  "blanks": [
+    "A 3-connected graph on 5 vertices has at least 8 edges."
+  ],
+  "statement": "A 3-connected graph on 5 vertices has at least 8 edges.",
+  "choices": [
+    "A 3-connected graph on 5 vertices has at least 8 edges.",
+    "The complete bipartite graph K3,3 has connectivity 3, so it is 3-connected and not 4-connected.",
+    "A graph on 6 vertices has connectivity at most 5, and if it has two nonadjacent vertices then its connectivity is at most 4.",
+    "The complete graph on 5 vertices has connectivity 4."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the result: Degree bound.",
+  "response_answer": "A 3-connected graph on 5 vertices has at least 8 edges.",
+  "self_grade": true,
+  "definition_id": "def-c4s1-degree-extreme",
+  "compute": true
+}

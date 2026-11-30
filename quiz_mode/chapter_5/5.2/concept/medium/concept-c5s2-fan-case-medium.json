@@ -1,0 +1,30 @@
+{
+  "id": "concept-c5s2-fan-case-medium",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Pitfall 21.17",
+  "term": "Fan inside the critical subgraph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "When the 4-critical subgraph is at least ____, three paths from a vertex x of that subgraph to a cycle form a ____, and x must be one of its vertices.",
+  "blanks": [
+    "3-connected",
+    "K4-subdivision"
+  ],
+  "statement": "When the 4-critical subgraph is at least 3-connected, three paths from a vertex x of that subgraph to a cycle form a K4-subdivision, and x must be one of its vertices.",
+  "choices": [
+    "digraph | matching",
+    "3-connected | K4-subdivision",
+    "loop | K4-subdivision",
+    "3-connected | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "When the 4-critical subgraph is at least ____, three paths from a vertex x of that subgraph to a cycle form a ____, and x must be one of its vertices.",
+  "response_answer": "When the 4-critical subgraph is at least 3-connected, three paths from a vertex x of that subgraph to a cycle form a K4-subdivision, and x must be one of its vertices.",
+  "self_grade": true
+}

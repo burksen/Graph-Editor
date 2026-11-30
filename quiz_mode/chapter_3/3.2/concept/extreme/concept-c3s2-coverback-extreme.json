@@ -1,0 +1,29 @@
+{
+  "id": "concept-c3s2-coverback-extreme",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Lemma 15.1",
+  "term": "Returned cover",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Returned cover: ____.",
+  "blanks": [
+    "If the search returns no path, the set it returns is a vertex cover of the same size as the current matching."
+  ],
+  "statement": "If the search returns no path, the set it returns is a vertex cover of the same size as the current matching.",
+  "choices": [
+    "If the search returns no path, the set it returns is a vertex cover of the same size as the current matching.",
+    "The repeated search proves the Konig-Egervary theorem, because it stops with a matching and a cover of equal size.",
+    "A path returned by the augmenting-path search is an augmenting path for the current matching.",
+    "Start from any matching and repeat the search. At most one more search than the matching number is used, and the final matching is maximum."
+  ],
+  "choice_index": 0,
+  "response_prompt": "Explain: Returned cover.",
+  "response_answer": "If the search returns no path, the set it returns is a vertex cover of the same size as the current matching.",
+  "self_grade": true
+}

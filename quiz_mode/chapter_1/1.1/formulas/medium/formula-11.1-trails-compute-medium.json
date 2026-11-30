@@ -1,0 +1,33 @@
+{
+  "id": "formula-11.1-trails-compute-medium",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Theorem 11.1",
+  "term": "Trail count",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Exactly 4 odd vertices, and the graph is connected and nontrivial: k=____, so at least max{k, 1}=____ trails.",
+  "blanks": [
+    "2",
+    "2"
+  ],
+  "statement": "A connected nontrivial graph with 4 odd vertices needs at least 2 trails.",
+  "choices": [
+    "2 | 4",
+    "4 | 4",
+    "2 | 2",
+    "1 | 1"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Exactly 4 odd vertices, and the graph is connected and nontrivial: k=____, so at least max{k, 1}=____ trails.",
+  "response_answer": "A connected nontrivial graph with 4 odd vertices needs at least 2 trails.",
+  "self_grade": true,
+  "definition_id": "def-11.1-trails-medium",
+  "cited": "The notes use that the number of odd-degree vertices is even. That fact is proved in section 1.2, not in section 1.1.",
+  "compute": true
+}

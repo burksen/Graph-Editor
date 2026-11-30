@@ -1,0 +1,29 @@
+{
+  "id": "def-8.1-eulerian-circuit-easy",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 8.1",
+  "term": "Eulerian circuit",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "An Eulerian circuit is a circuit containing all the ____.",
+  "blanks": [
+    "edges"
+  ],
+  "statement": "An Eulerian circuit is a circuit containing all the edges.",
+  "choices": [
+    "edges",
+    "components",
+    "vertices",
+    "odd vertices"
+  ],
+  "choice_index": 0,
+  "response_prompt": "An Eulerian circuit is a circuit containing all the ____.",
+  "response_answer": "An Eulerian circuit is a circuit containing all the edges.",
+  "self_grade": true
+}

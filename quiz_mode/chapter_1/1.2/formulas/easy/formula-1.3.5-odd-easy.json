@@ -1,0 +1,30 @@
+{
+  "id": "formula-1.3.5-odd-easy",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Corollary 1.3.5",
+  "term": "Odd-degree count",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Every graph has an even number of vertices of odd degree, and no graph of odd order is regular of ____ degree.",
+  "blanks": [
+    "odd"
+  ],
+  "statement": "Every graph has an even number of vertices of odd degree, and no graph of odd order is regular of odd degree.",
+  "choices": [
+    "positive",
+    "even",
+    "maximum",
+    "odd"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Every graph has an even number of vertices of odd degree, and no graph of odd order is regular of ____ degree.",
+  "response_answer": "Every graph has an even number of vertices of odd degree, and no graph of odd order is regular of odd degree.",
+  "self_grade": true,
+  "definition_id": "def-1.3.5-odd-easy"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "formula-c5s2-k4-sub-compute-easy",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Theorem 21.16",
+  "term": "Forced K4-subdivision",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "K4 itself is a K4-subdivision, and its ____.",
+  "blanks": [
+    "chromatic number is 4"
+  ],
+  "statement": "K4 itself is a K4-subdivision, and its chromatic number is 4.",
+  "choices": [
+    "digraph",
+    "loop",
+    "chord",
+    "chromatic number is 4"
+  ],
+  "choice_index": 3,
+  "response_prompt": "K4 itself is a K4-subdivision, and its ____.",
+  "response_answer": "K4 itself is a K4-subdivision, and its chromatic number is 4.",
+  "self_grade": true,
+  "definition_id": "def-c5s2-k4-sub-easy",
+  "compute": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "concept-connected-min-hard",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Proposition 1.3.13",
+  "term": "Connected minimum",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Below the bound: at least ____ components. The path ____ is ____.",
+  "blanks": [
+    "two",
+    "P_n",
+    "connected"
+  ],
+  "statement": "Fewer than n-1 edges in an n-vertex graph leaves at least two components, by the component bound proved in section 1.1. The path P_n is connected and has n-1 edges.",
+  "choices": [
+    "two | C_n | connected",
+    "n | P_n | bipartite",
+    "one | P_n | disconnected",
+    "two | P_n | connected"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Below the bound: at least ____ components. The path ____ is ____.",
+  "response_answer": "Fewer than n-1 edges in an n-vertex graph leaves at least two components, by the component bound proved in section 1.1. The path P_n is connected and has n-1 edges.",
+  "self_grade": true,
+  "cited": "The lower bound uses that an n-vertex graph with k edges has at least n-k components. That fact is Proposition 4.7 in section 1.1."
+}

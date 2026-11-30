@@ -1,0 +1,120 @@
+{
+  "id": "ident-trail-routes-extreme",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "identification",
+  "difficulty": "extreme",
+  "source": "Pitfall 2.6",
+  "term": "Trail",
+  "prompt": ".",
+  "target": "route",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 80,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 160,
+        "y": 0
+      },
+      {
+        "id": "d",
+        "x": 80,
+        "y": 90
+      },
+      {
+        "id": "e",
+        "x": 240,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "ab",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "bc",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "cd",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "db",
+        "u": "d",
+        "v": "b"
+      },
+      {
+        "id": "ce",
+        "u": "c",
+        "v": "e"
+      }
+    ],
+    "routes": [
+      {
+        "id": "repeat-ab",
+        "vertices": [
+          "a",
+          "b",
+          "a"
+        ]
+      },
+      {
+        "id": "repeat-cd",
+        "vertices": [
+          "c",
+          "d",
+          "c"
+        ]
+      },
+      {
+        "id": "path",
+        "vertices": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      {
+        "id": "repeat-vertex",
+        "vertices": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "b"
+        ]
+      },
+      {
+        "id": "repeat-both",
+        "vertices": [
+          "a",
+          "b",
+          "c",
+          "b",
+          "a"
+        ]
+      }
+    ]
+  },
+  "correct": [
+    "path",
+    "repeat-vertex"
+  ],
+  "count": 2,
+  "found_limit": 1,
+  "reason": "The trails are a-b-c and a-b-c-d-b. The other three routes repeat an edge."
+}

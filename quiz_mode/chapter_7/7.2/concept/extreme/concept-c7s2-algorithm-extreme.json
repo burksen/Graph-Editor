@@ -1,0 +1,29 @@
+{
+  "id": "concept-c7s2-algorithm-extreme",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Algorithm 27.3",
+  "term": "Cycle or certificate",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The extension algorithm lengthens a cycle or stops with a separating set U and an independent set of size one more than the size of U. In the second case the connectivity is less than the independence number."
+  ],
+  "statement": "The extension algorithm lengthens a cycle or stops with a separating set U and an independent set of size one more than the size of U. In the second case the connectivity is less than the independence number.",
+  "choices": [
+    "Three vertices of degree 2 can force all six of their edges into every Hamiltonian cycle, and three of those edges can meet one vertex. The component condition can hold and the graph can still fail to be Hamiltonian.",
+    "Deleting S from a Hamiltonian cycle leaves at most as many paths as the size of S, and every component of G minus S contains one of those paths.",
+    "The extension algorithm lengthens a cycle or stops with a separating set U and an independent set of size one more than the size of U. In the second case the connectivity is less than the independence number.",
+    "A Hamiltonian cycle of the Petersen graph would be a 2-factor isomorphic to a 10-cycle. Every 2-factor is two 5-cycles, by the edge-coloring argument of Lecture 26."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Cycle or certificate.",
+  "response_answer": "The extension algorithm lengthens a cycle or stops with a separating set U and an independent set of size one more than the size of U. In the second case the connectivity is less than the independence number.",
+  "self_grade": true
+}

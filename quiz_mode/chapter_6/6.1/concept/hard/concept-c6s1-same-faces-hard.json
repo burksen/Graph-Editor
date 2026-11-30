@@ -1,0 +1,31 @@
+{
+  "id": "concept-c6s1-same-faces-hard",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Theorem 23.16",
+  "term": "The same number of faces",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "connected planar graph",
+    "n minus e plus f equals 2",
+    "the same number of faces"
+  ],
+  "statement": "Every embedding of a connected planar graph has the same number of faces, because n minus e plus f equals 2 fixes f.",
+  "choices": [
+    "connected planar graph | n minus e plus f equals 2 | the same number of faces",
+    "connected planar graph | n minus e plus f equals 2 | chord",
+    "loop | n minus e plus f equals 2 | the same number of faces",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "Every embedding of a connected planar graph has the same number of faces, because n minus e plus f equals 2 fixes f.",
+  "self_grade": true
+}

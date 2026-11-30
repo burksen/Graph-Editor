@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s1-welsh-order-extreme",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Proposition 20.12",
+  "term": "Welsh-Powell order",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Welsh-Powell runs greedy coloring on a nonincreasing degree order, and the resulting bound never exceeds one more than the maximum degree."
+  ],
+  "statement": "Welsh-Powell runs greedy coloring on a nonincreasing degree order, and the resulting bound never exceeds one more than the maximum degree.",
+  "choices": [
+    "Welsh-Powell runs greedy coloring on a nonincreasing degree order, and the resulting bound never exceeds one more than the maximum degree.",
+    "The 3-critical graphs are exactly the odd cycles, and a pair of parallel edges is not critical.",
+    "For r at least 2 the join of a cycle of length 2r + 1 with a clique has chromatic number one larger than its clique number.",
+    "Breadth-first search 2-colors a component by the parity of distance from a root, and equal parity on an edge produces an odd cycle."
+  ],
+  "choice_index": 0,
+  "response_prompt": "Explain: Welsh-Powell order.",
+  "response_answer": "Welsh-Powell runs greedy coloring on a nonincreasing degree order, and the resulting bound never exceeds one more than the maximum degree.",
+  "self_grade": true
+}

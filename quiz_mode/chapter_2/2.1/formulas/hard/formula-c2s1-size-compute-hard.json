@@ -1,0 +1,32 @@
+{
+  "id": "formula-c2s1-size-compute-hard",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Theorem 3.1",
+  "term": "Tree size",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ vertices give ____ edges.",
+  "blanks": [
+    "6",
+    "5"
+  ],
+  "statement": "A tree on 6 vertices has 5 edges.",
+  "choices": [
+    "6 | 5",
+    "loop | 5",
+    "6 | chord",
+    "digraph | matching"
+  ],
+  "choice_index": 0,
+  "response_prompt": "____ vertices give ____ edges.",
+  "response_answer": "A tree on 6 vertices has 5 edges.",
+  "self_grade": true,
+  "definition_id": "def-c2s1-size-hard",
+  "compute": true
+}

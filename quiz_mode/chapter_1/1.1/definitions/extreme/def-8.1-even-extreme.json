@@ -1,0 +1,29 @@
+{
+  "id": "def-8.1-even-extreme",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 8.1",
+  "term": "Even graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Even graph: ____.",
+  "blanks": [
+    "An even graph is a graph in which every vertex degree is even."
+  ],
+  "statement": "An even graph is a graph in which every vertex degree is even.",
+  "choices": [
+    "A graph is Eulerian if it has a closed trail containing all its edges.",
+    "An even graph is a graph in which every vertex degree is even.",
+    "An Eulerian circuit is a circuit containing all the edges.",
+    "A vertex is odd or even according to the parity of its degree."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Even graph.",
+  "response_answer": "An even graph is a graph in which every vertex degree is even.",
+  "self_grade": true
+}

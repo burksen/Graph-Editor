@@ -1,0 +1,31 @@
+{
+  "id": "def-1.3.28-graphic-easy",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Proposition 1.3.28",
+  "term": "Graphic sum",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Nonnegative integers are the degrees of some graph if and only if their sum is ____. Loops are allowed.",
+  "blanks": [
+    "even"
+  ],
+  "statement": "Nonnegative integers are the degrees of some graph if and only if their sum is even. Loops are allowed.",
+  "choices": [
+    "zero",
+    "positive",
+    "even",
+    "odd"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Nonnegative integers are the degrees of some graph if and only if their sum is ____. Loops are allowed.",
+  "response_answer": "Nonnegative integers are the degrees of some graph if and only if their sum is even. Loops are allowed.",
+  "self_grade": true,
+  "formula_id": "formula-1.3.28-graphic-easy",
+  "cited": "The same statement for loopless graphs is Exercise 1.3.63 and is not proved in section 1.2."
+}

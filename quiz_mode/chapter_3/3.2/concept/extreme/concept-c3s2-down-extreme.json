@@ -1,0 +1,29 @@
+{
+  "id": "concept-c3s2-down-extreme",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Lemma 15.18",
+  "term": "Lists move down",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Lists move down: ____.",
+  "blanks": [
+    "The woman a man proposes to moves down his list or stays. A woman who receives a proposal receives one in every later round."
+  ],
+  "statement": "The woman a man proposes to moves down his list or stays. A woman who receives a proposal receives one in every later round.",
+  "choices": [
+    "If the search returns no path, the set it returns is a vertex cover of the same size as the current matching.",
+    "A path returned by the augmenting-path search is an augmenting path for the current matching.",
+    "The woman a man proposes to moves down his list or stays. A woman who receives a proposal receives one in every later round.",
+    "Start from any matching and repeat the search. At most one more search than the matching number is used, and the final matching is maximum."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Lists move down.",
+  "response_answer": "The woman a man proposes to moves down his list or stays. A woman who receives a proposal receives one in every later round.",
+  "self_grade": true
+}

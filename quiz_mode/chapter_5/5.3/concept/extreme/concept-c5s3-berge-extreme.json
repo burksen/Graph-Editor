@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s3-berge-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 22.26",
+  "term": "Chordal graphs are perfect",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Chordal graphs are perfect because greedy coloring in the reverse of a simplicial elimination ordering uses only the clique number of colors."
+  ],
+  "statement": "Chordal graphs are perfect because greedy coloring in the reverse of a simplicial elimination ordering uses only the clique number of colors.",
+  "choices": [
+    "Two proper colorings that use different names for the same partition are counted as distinct values of chi(G; k).",
+    "The chromatic number is the least k for which chi(G; k) is positive.",
+    "Chordal graphs are perfect because greedy coloring in the reverse of a simplicial elimination ordering uses only the clique number of colors.",
+    "A polynomial is determined by its values at infinitely many integers, so the chromatic polynomial is well defined."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Chordal graphs are perfect.",
+  "response_answer": "Chordal graphs are perfect because greedy coloring in the reverse of a simplicial elimination ordering uses only the clique number of colors.",
+  "self_grade": true
+}

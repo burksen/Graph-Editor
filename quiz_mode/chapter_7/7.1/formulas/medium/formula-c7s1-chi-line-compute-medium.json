@@ -1,0 +1,32 @@
+{
+  "id": "formula-c7s1-chi-line-compute-medium",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Definition 26.2",
+  "term": "Index and the line graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A star with ____ has ____, equal to its maximum degree.",
+  "blanks": [
+    "three edges",
+    "chromatic index 3"
+  ],
+  "statement": "A star with three edges has chromatic index 3, equal to its maximum degree.",
+  "choices": [
+    "digraph | matching",
+    "three edges | chromatic index 3",
+    "three edges | chord",
+    "loop | chromatic index 3"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A star with ____ has ____, equal to its maximum degree.",
+  "response_answer": "A star with three edges has chromatic index 3, equal to its maximum degree.",
+  "self_grade": true,
+  "definition_id": "def-c7s1-chi-line-medium",
+  "compute": true
+}

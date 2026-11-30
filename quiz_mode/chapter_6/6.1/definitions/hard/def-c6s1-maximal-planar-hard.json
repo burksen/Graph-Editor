@@ -1,0 +1,31 @@
+{
+  "id": "def-c6s1-maximal-planar-hard",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 23.19",
+  "term": "Maximal planar",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "maximal planar",
+    "simple planar graph",
+    "spanning subgraph"
+  ],
+  "statement": "A maximal planar graph is a simple planar graph that is not a spanning subgraph of any other simple planar graph.",
+  "choices": [
+    "digraph | matching | cover",
+    "maximal planar | simple planar graph | spanning subgraph",
+    "maximal planar | simple planar graph | chord",
+    "loop | simple planar graph | spanning subgraph"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "A maximal planar graph is a simple planar graph that is not a spanning subgraph of any other simple planar graph.",
+  "self_grade": true
+}

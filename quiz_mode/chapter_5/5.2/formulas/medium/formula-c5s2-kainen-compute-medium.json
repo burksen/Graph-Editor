@@ -1,0 +1,32 @@
+{
+  "id": "formula-c5s2-kainen-compute-medium",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Lemma 21.11",
+  "term": "Kainen cut",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "On the ____, two adjacent vertices and the complementary path have ____ edges between them.",
+  "blanks": [
+    "5-cycle",
+    "exactly 2"
+  ],
+  "statement": "On the 5-cycle, two adjacent vertices and the complementary path have exactly 2 edges between them.",
+  "choices": [
+    "loop | exactly 2",
+    "5-cycle | chord",
+    "5-cycle | exactly 2",
+    "digraph | matching"
+  ],
+  "choice_index": 2,
+  "response_prompt": "On the ____, two adjacent vertices and the complementary path have ____ edges between them.",
+  "response_answer": "On the 5-cycle, two adjacent vertices and the complementary path have exactly 2 edges between them.",
+  "self_grade": true,
+  "definition_id": "def-c5s2-kainen-medium",
+  "compute": true
+}

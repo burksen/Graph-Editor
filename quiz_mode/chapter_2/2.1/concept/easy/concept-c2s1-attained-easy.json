@@ -1,0 +1,29 @@
+{
+  "id": "concept-c2s1-attained-easy",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Remark 8.2",
+  "term": "Bound attained",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The complement-diameter bound of 3 is attained by the path on ____ vertices.",
+  "blanks": [
+    "4"
+  ],
+  "statement": "The complement-diameter bound of 3 is attained by the path on 4 vertices.",
+  "choices": [
+    "chord",
+    "loop",
+    "digraph",
+    "4"
+  ],
+  "choice_index": 3,
+  "response_prompt": "The complement-diameter bound of 3 is attained by the path on ____ vertices.",
+  "response_answer": "The complement-diameter bound of 3 is attained by the path on 4 vertices.",
+  "self_grade": true
+}

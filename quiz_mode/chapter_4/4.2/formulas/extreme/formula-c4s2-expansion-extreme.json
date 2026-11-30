@@ -1,0 +1,30 @@
+{
+  "id": "formula-c4s2-expansion-extreme",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Lemma 18.2",
+  "term": "Expansion Lemma",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Expansion Lemma: ____.",
+  "blanks": [
+    "If G is k-connected and a new vertex is given at least k neighbors in G, then the enlarged graph keeps that connectivity."
+  ],
+  "statement": "If G is k-connected and a new vertex is given at least k neighbors in G, then the enlarged graph keeps that connectivity.",
+  "choices": [
+    "For distinct vertices x and y of a graph or a digraph, kappa'(x, y) equals lambda'(x, y).",
+    "When x and y are nonadjacent, the local connectivity kappa(x, y) is at least the path number lambda(x, y).",
+    "If G is k-connected and a new vertex is given at least k neighbors in G, then the enlarged graph keeps that connectivity.",
+    "If x and y are distinct and nonadjacent, then kappa(x, y) equals lambda(x, y)."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Expansion Lemma.",
+  "response_answer": "If G is k-connected and a new vertex is given at least k neighbors in G, then the enlarged graph keeps that connectivity.",
+  "self_grade": true,
+  "definition_id": "def-c4s2-expansion-extreme"
+}

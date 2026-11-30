@@ -1,0 +1,30 @@
+{
+  "id": "formula-c4s3-iterations-extreme",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Lemma 19.8",
+  "term": "Labeling bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Labeling bound: ____.",
+  "blanks": [
+    "Ford-Fulkerson labeling finishes after at most n iterations, where n is the number of vertices."
+  ],
+  "statement": "Ford-Fulkerson labeling finishes after at most n iterations, where n is the number of vertices.",
+  "choices": [
+    "Ford-Fulkerson labeling finishes after at most n iterations, where n is the number of vertices.",
+    "For a feasible flow and a source/sink cut, the net flow out of the source side equals the value of the flow.",
+    "The value of a flow equals the flow entering the sink minus the flow leaving the sink.",
+    "Augmenting along a path of tolerance z raises the value of the flow by z."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the result: Labeling bound.",
+  "response_answer": "Ford-Fulkerson labeling finishes after at most n iterations, where n is the number of vertices.",
+  "self_grade": true,
+  "definition_id": "def-c4s3-iterations-extreme"
+}

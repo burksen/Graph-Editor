@@ -1,0 +1,58 @@
+{
+  "id": "ident-c3s2-iso-medium",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Lemma 15.1",
+  "term": "Isolated vertex",
+  "prompt": "Find a vertex missed by every maximum matching.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "k0",
+        "x": 0,
+        "y": -130
+      },
+      {
+        "id": "k1",
+        "x": 113,
+        "y": 65
+      },
+      {
+        "id": "k2",
+        "x": -113,
+        "y": 65
+      },
+      {
+        "id": "z",
+        "x": 360,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "k0-k1",
+        "u": "k0",
+        "v": "k1"
+      },
+      {
+        "id": "k0-k2",
+        "u": "k0",
+        "v": "k2"
+      },
+      {
+        "id": "k1-k2",
+        "u": "k1",
+        "v": "k2"
+      }
+    ]
+  },
+  "correct": [
+    "z"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "An isolated vertex lies on no edge, so every maximum matching misses it. Every vertex of a clique edge lies in some maximum matching."
+}

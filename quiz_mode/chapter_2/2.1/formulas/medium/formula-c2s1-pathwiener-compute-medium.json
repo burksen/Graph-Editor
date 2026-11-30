@@ -1,0 +1,32 @@
+{
+  "id": "formula-c2s1-pathwiener-compute-medium",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Theorem 10.3",
+  "term": "Path Wiener index",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The path on ____ vertices has Wiener index ____.",
+  "blanks": [
+    "4",
+    "10"
+  ],
+  "statement": "The path on 4 vertices has Wiener index 10.",
+  "choices": [
+    "4 | chord",
+    "digraph | matching",
+    "4 | 10",
+    "loop | 10"
+  ],
+  "choice_index": 2,
+  "response_prompt": "The path on ____ vertices has Wiener index ____.",
+  "response_answer": "The path on 4 vertices has Wiener index 10.",
+  "self_grade": true,
+  "definition_id": "def-c2s1-pathwiener-medium",
+  "compute": true
+}

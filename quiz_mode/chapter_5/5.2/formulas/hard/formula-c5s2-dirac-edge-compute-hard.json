@@ -1,0 +1,33 @@
+{
+  "id": "formula-c5s2-dirac-edge-compute-hard",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Theorem 21.12",
+  "term": "Dirac edge-connectivity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "K4",
+    "4-critical",
+    "3-edge-connected"
+  ],
+  "statement": "K4 is 4-critical and 3-edge-connected.",
+  "choices": [
+    "K4 | 4-critical | 3-edge-connected",
+    "K4 | 4-critical | chord",
+    "loop | 4-critical | 3-edge-connected",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "K4 is 4-critical and 3-edge-connected.",
+  "self_grade": true,
+  "definition_id": "def-c5s2-dirac-edge-hard",
+  "compute": true
+}

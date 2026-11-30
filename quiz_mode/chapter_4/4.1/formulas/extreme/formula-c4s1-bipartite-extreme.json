@@ -1,0 +1,30 @@
+{
+  "id": "formula-c4s1-bipartite-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Example 17.3",
+  "term": "Bipartite connectivity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Bipartite connectivity: ____.",
+  "blanks": [
+    "The complete bipartite graph with part sizes m and n has connectivity equal to the minimum of m and n."
+  ],
+  "statement": "The complete bipartite graph with part sizes m and n has connectivity equal to the minimum of m and n.",
+  "choices": [
+    "The complete graph on n vertices has connectivity n - 1.",
+    "The k-dimensional cube has connectivity k for every k at least 0.",
+    "The complete bipartite graph with part sizes m and n has connectivity equal to the minimum of m and n.",
+    "The connectivity kappa(G) is at most n(G) - 1, and if two vertices are nonadjacent then kappa(G) is at most n(G) - 2."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Bipartite connectivity.",
+  "response_answer": "The complete bipartite graph with part sizes m and n has connectivity equal to the minimum of m and n.",
+  "self_grade": true,
+  "definition_id": "def-c4s1-bipartite-extreme"
+}

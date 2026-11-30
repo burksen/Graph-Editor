@@ -1,0 +1,31 @@
+{
+  "id": "formula-c4s3-paths-medium",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Theorem 19.13",
+  "term": "Path decomposition",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If every capacity is ____, some integral maximum flow is the sum of that many unit flows along ____, the number of paths being the value.",
+  "blanks": [
+    "an integer",
+    "directed s,t-paths"
+  ],
+  "statement": "If every capacity is an integer, some integral maximum flow is the sum of that many unit flows along directed s,t-paths, the number of paths being the value.",
+  "choices": [
+    "an integer | directed s,t-paths",
+    "loop | directed s,t-paths",
+    "digraph | matching",
+    "an integer | chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "If every capacity is ____, some integral maximum flow is the sum of that many unit flows along ____, the number of paths being the value.",
+  "response_answer": "If every capacity is an integer, some integral maximum flow is the sum of that many unit flows along directed s,t-paths, the number of paths being the value.",
+  "self_grade": true,
+  "definition_id": "def-c4s3-paths-medium"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s3-network-medium",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 19.1",
+  "term": "Network",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A network is a loopless digraph with a ____ on each edge, a source s, and a sink t ____.",
+  "blanks": [
+    "nonnegative capacity",
+    "distinct from s"
+  ],
+  "statement": "A network is a loopless digraph with a nonnegative capacity on each edge, a source s, and a sink t distinct from s.",
+  "choices": [
+    "nonnegative capacity | distinct from s",
+    "loop | distinct from s",
+    "nonnegative capacity | chord",
+    "digraph | matching"
+  ],
+  "choice_index": 0,
+  "response_prompt": "A network is a loopless digraph with a ____ on each edge, a source s, and a sink t ____.",
+  "response_answer": "A network is a loopless digraph with a nonnegative capacity on each edge, a source s, and a sink t distinct from s.",
+  "self_grade": true
+}

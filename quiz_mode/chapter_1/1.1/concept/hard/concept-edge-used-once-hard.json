@@ -1,0 +1,31 @@
+{
+  "id": "concept-edge-used-once-hard",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Remark 6.2",
+  "term": "Edge used once",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Used once: Lemma ____, then a ____. A closed even walk ____ a cycle.",
+  "blanks": [
+    "3.1",
+    "cycle",
+    "need not contain"
+  ],
+  "statement": "If an edge appears exactly once in a closed walk, the walk contains a cycle through that edge: delete that use, apply Lemma 3.1 to the remaining walk between its endpoints, and put the edge back. A closed even walk need not contain a cycle.",
+  "choices": [
+    "3.1 | component | always contains",
+    "6.4 | bipartition | must contain",
+    "3.1 | cycle | need not contain",
+    "5.3 | cut-edge | cannot be"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Used once: Lemma ____, then a ____. A closed even walk ____ a cycle.",
+  "response_answer": "If an edge appears exactly once in a closed walk, the walk contains a cycle through that edge: delete that use, apply Lemma 3.1 to the remaining walk between its endpoints, and put the edge back. A closed even walk need not contain a cycle.",
+  "self_grade": true
+}

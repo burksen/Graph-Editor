@@ -1,0 +1,31 @@
+{
+  "id": "def-4.4-trivial-hard",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 4.4",
+  "term": "Trivial component",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ component: no ____. Any component with an edge is ____.",
+  "blanks": [
+    "Trivial",
+    "edges",
+    "nontrivial"
+  ],
+  "statement": "A component is trivial if it has no edges, and nontrivial otherwise.",
+  "choices": [
+    "Even | odd vertices | Eulerian",
+    "Connected | vertices | a path",
+    "Trivial | vertices | isolated",
+    "Trivial | edges | nontrivial"
+  ],
+  "choice_index": 3,
+  "response_prompt": "____ component: no ____. Any component with an edge is ____.",
+  "response_answer": "A component is trivial if it has no edges, and nontrivial otherwise.",
+  "self_grade": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "concept-c3s1-alpha-extreme",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Corollary 13.37",
+  "term": "Bipartite alpha",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Bipartite alpha: ____.",
+  "blanks": [
+    "If G is bipartite and has no isolated vertex, then the independence number equals the edge-cover number."
+  ],
+  "statement": "If G is bipartite and has no isolated vertex, then the independence number equals the edge-cover number.",
+  "choices": [
+    "If G is bipartite and has no isolated vertex, then the independence number equals the edge-cover number.",
+    "Switching along an augmenting path deletes the matching edges on the path, adds the other edges, and raises the matching size by 1.",
+    "A single unsaturated vertex is not an augmenting path. An augmenting path has at least one edge.",
+    "The path on four vertices is the smallest graph with a maximal matching that is not maximum. Its middle edge is maximal of size 1, and the two end edges form a matching of size 2."
+  ],
+  "choice_index": 0,
+  "response_prompt": "Explain: Bipartite alpha.",
+  "response_answer": "If G is bipartite and has no isolated vertex, then the independence number equals the edge-cover number.",
+  "self_grade": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "concept-havel-necessity-extreme",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 1.3.31",
+  "term": "Havel necessity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Havel necessity: ____.",
+  "blanks": [
+    "Start from a vertex w of degree Delta and a set S of Delta other vertices carrying the next degrees. While a neighbor of w lies outside S, Lemma S2.5 supplies a 2-switch that puts one more vertex of S into the neighborhood and preserves every degree. Deleting w then realizes the reduced list."
+  ],
+  "statement": "Start from a vertex w of degree Delta and a set S of Delta other vertices carrying the next degrees. While a neighbor of w lies outside S, Lemma S2.5 supplies a 2-switch that puts one more vertex of S into the neighborhood and preserves every degree. Deleting w then realizes the reduced list.",
+  "choices": [
+    "A 2-switch preserves every degree, and it is reversible by a 2-switch on the same four vertices. The swap in the proof of Theorem 1.3.31 is a 2-switch on the edges wz and xy.",
+    "In a simple graph, if w is adjacent to z, w is not adjacent to x, and d(x) is at least d(z), then some vertex y outside {w, x, z} is adjacent to x and not to z. The count omits z, so z is not chosen as y.",
+    "Start from a vertex w of degree Delta and a set S of Delta other vertices carrying the next degrees. While a neighbor of w lies outside S, Lemma S2.5 supplies a 2-switch that puts one more vertex of S into the neighborhood and preserves every degree. Deleting w then realizes the reduced list.",
+    "The deletion is undefined when Delta >= n, and a simple graph on n vertices has maximum degree at most n-1, so that list is not graphic. A negative entry also means the list is not graphic, as when (2, 1, 0, 0) reduces to (0, -1, 0). The reduced list need not be sorted, so the next step reorders it. The sum of the reduced list equals the old sum minus 2*Delta, so the two lists have the same parity."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Havel necessity.",
+  "response_answer": "Start from a vertex w of degree Delta and a set S of Delta other vertices carrying the next degrees. While a neighbor of w lies outside S, Lemma S2.5 supplies a 2-switch that puts one more vertex of S into the neighborhood and preserves every degree. Deleting w then realizes the reduced list.",
+  "self_grade": true
+}

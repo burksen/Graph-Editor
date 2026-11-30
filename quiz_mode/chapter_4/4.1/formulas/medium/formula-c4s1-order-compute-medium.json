@@ -1,0 +1,32 @@
+{
+  "id": "formula-c4s1-order-compute-medium",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Remark 17.2",
+  "term": "Order bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A graph on 6 vertices has connectivity ____, and if it has two nonadjacent vertices then its connectivity is ____.",
+  "blanks": [
+    "at most 5",
+    "at most 4"
+  ],
+  "statement": "A graph on 6 vertices has connectivity at most 5, and if it has two nonadjacent vertices then its connectivity is at most 4.",
+  "choices": [
+    "at most 5 | chord",
+    "at most 5 | at most 4",
+    "digraph | matching",
+    "loop | at most 4"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A graph on 6 vertices has connectivity ____, and if it has two nonadjacent vertices then its connectivity is ____.",
+  "response_answer": "A graph on 6 vertices has connectivity at most 5, and if it has two nonadjacent vertices then its connectivity is at most 4.",
+  "self_grade": true,
+  "definition_id": "def-c4s1-order-medium",
+  "compute": true
+}

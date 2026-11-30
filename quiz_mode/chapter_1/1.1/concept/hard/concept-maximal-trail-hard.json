@@ -1,0 +1,31 @@
+{
+  "id": "concept-maximal-trail-hard",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Lemma 10.1",
+  "term": "Maximal trail",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Arrival uses an ____ number: a ____ trail is ____.",
+  "blanks": [
+    "odd",
+    "maximal",
+    "closed"
+  ],
+  "statement": "In an even graph every maximal trail is closed. Arriving at a vertex other than the start uses an odd number of incident edges, so even degree leaves an unused edge and the trail continues until it returns to the start.",
+  "choices": [
+    "even | longest | open",
+    "odd | shortest | a path",
+    "odd | maximal | closed",
+    "positive | Eulerian | disconnected"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Arrival uses an ____ number: a ____ trail is ____.",
+  "response_answer": "In an even graph every maximal trail is closed. Arriving at a vertex other than the start uses an odd number of incident edges, so even degree leaves an unused edge and the trail continues until it returns to the start.",
+  "self_grade": true
+}

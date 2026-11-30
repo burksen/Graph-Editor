@@ -1,0 +1,30 @@
+{
+  "id": "formula-c5s2-grotzsch-size-easy",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Theorem 21.2",
+  "term": "Grotzsch order",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The Grotzsch graph has 11 vertices and ____.",
+  "blanks": [
+    "20 edges"
+  ],
+  "statement": "The Grotzsch graph has 11 vertices and 20 edges.",
+  "choices": [
+    "digraph",
+    "20 edges",
+    "chord",
+    "loop"
+  ],
+  "choice_index": 1,
+  "response_prompt": "The Grotzsch graph has 11 vertices and ____.",
+  "response_answer": "The Grotzsch graph has 11 vertices and 20 edges.",
+  "self_grade": true,
+  "definition_id": "def-c5s2-grotzsch-size-easy"
+}

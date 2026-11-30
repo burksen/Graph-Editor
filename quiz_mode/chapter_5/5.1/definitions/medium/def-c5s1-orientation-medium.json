@@ -1,0 +1,30 @@
+{
+  "id": "def-c5s1-orientation-medium",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Theorem 20.19",
+  "term": "Orientation",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "An ____ of a loopless graph assigns ____ to each edge.",
+  "blanks": [
+    "orientation",
+    "one direction"
+  ],
+  "statement": "An orientation of a loopless graph assigns one direction to each edge.",
+  "choices": [
+    "orientation | chord",
+    "digraph | matching",
+    "loop | one direction",
+    "orientation | one direction"
+  ],
+  "choice_index": 3,
+  "response_prompt": "An ____ of a loopless graph assigns ____ to each edge.",
+  "response_answer": "An orientation of a loopless graph assigns one direction to each edge.",
+  "self_grade": true
+}

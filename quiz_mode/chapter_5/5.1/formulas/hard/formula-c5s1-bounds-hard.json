@@ -1,0 +1,32 @@
+{
+  "id": "formula-c5s1-bounds-hard",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Proposition 20.6",
+  "term": "Clique and cover bounds",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "at least one vertex",
+    "clique number",
+    "independence number"
+  ],
+  "statement": "For every graph with at least one vertex, the chromatic number is at least the clique number and at least n(G) divided by the independence number.",
+  "choices": [
+    "loop | clique number | independence number",
+    "at least one vertex | clique number | independence number",
+    "at least one vertex | clique number | chord",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "For every graph with at least one vertex, the chromatic number is at least the clique number and at least n(G) divided by the independence number.",
+  "self_grade": true,
+  "definition_id": "def-c5s1-bounds-hard"
+}

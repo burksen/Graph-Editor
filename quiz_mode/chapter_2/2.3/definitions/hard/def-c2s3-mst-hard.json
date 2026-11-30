@@ -1,0 +1,30 @@
+{
+  "id": "def-c2s3-mst-hard",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 1.1",
+  "term": "Minimum spanning tree",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ tree of ____ total weight.",
+  "blanks": [
+    "spanning",
+    "least"
+  ],
+  "statement": "A minimum spanning tree of a connected weighted graph is a spanning tree whose total weight is least.",
+  "choices": [
+    "spanning | least",
+    "digraph | matching",
+    "loop | least",
+    "spanning | chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "A ____ tree of ____ total weight.",
+  "response_answer": "A minimum spanning tree of a connected weighted graph is a spanning tree whose total weight is least.",
+  "self_grade": true
+}

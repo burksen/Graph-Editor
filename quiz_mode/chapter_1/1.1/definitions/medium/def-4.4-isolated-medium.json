@@ -1,0 +1,30 @@
+{
+  "id": "def-4.4-isolated-medium",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 4.4",
+  "term": "Isolated vertex",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "An isolated vertex has degree ____ and forms a ____ component.",
+  "blanks": [
+    "0",
+    "trivial"
+  ],
+  "statement": "An isolated vertex is a vertex of degree 0. An isolated vertex forms a trivial component.",
+  "choices": [
+    "1 | nontrivial",
+    "2 | trivial",
+    "0 | bipartite",
+    "0 | trivial"
+  ],
+  "choice_index": 3,
+  "response_prompt": "An isolated vertex has degree ____ and forms a ____ component.",
+  "response_answer": "An isolated vertex is a vertex of degree 0. An isolated vertex forms a trivial component.",
+  "self_grade": true
+}

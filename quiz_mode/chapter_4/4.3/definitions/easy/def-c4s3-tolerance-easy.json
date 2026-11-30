@@ -1,0 +1,29 @@
+{
+  "id": "def-c4s3-tolerance-easy",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 19.3",
+  "term": "Tolerance",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The tolerance of an augmenting path is the minimum of the ____ on its forward edges and the flow on its backward edges.",
+  "blanks": [
+    "residual capacity"
+  ],
+  "statement": "The tolerance of an augmenting path is the minimum of the residual capacity on its forward edges and the flow on its backward edges.",
+  "choices": [
+    "chord",
+    "residual capacity",
+    "digraph",
+    "loop"
+  ],
+  "choice_index": 1,
+  "response_prompt": "The tolerance of an augmenting path is the minimum of the ____ on its forward edges and the flow on its backward edges.",
+  "response_answer": "The tolerance of an augmenting path is the minimum of the residual capacity on its forward edges and the flow on its backward edges.",
+  "self_grade": true
+}

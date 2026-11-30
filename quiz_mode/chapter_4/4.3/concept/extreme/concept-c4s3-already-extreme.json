@@ -1,0 +1,29 @@
+{
+  "id": "concept-c4s3-already-extreme",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Remark 19.20",
+  "term": "Already eliminated",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Already eliminated: ____.",
+  "blanks": [
+    "If W is less than the current wins of some other team, the one-team set containing that team shows that X is already eliminated."
+  ],
+  "statement": "If W is less than the current wins of some other team, the one-team set containing that team shows that X is already eliminated.",
+  "choices": [
+    "The value equals the net flow out of the source side, and that quantity is at most the total capacity of the edges that enter the sink side.",
+    "An augmenting path may traverse an edge backward, and the update then decreases the flow on that edge.",
+    "If W is less than the current wins of some other team, the one-team set containing that team shows that X is already eliminated.",
+    "A feasible flow can be maximal without being a maximum flow: the lecture flow of value 1 has that property, and another feasible flow has value 2."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Already eliminated.",
+  "response_answer": "If W is less than the current wins of some other team, the one-team set containing that team shows that X is already eliminated.",
+  "self_grade": true
+}

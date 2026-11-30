@@ -1,0 +1,31 @@
+{
+  "id": "def-2.1-closed-hard",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 2.1",
+  "term": "Closed walk",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ walk or trail: its ____ are ____.",
+  "blanks": [
+    "Closed",
+    "endpoints",
+    "equal"
+  ],
+  "statement": "A walk or trail is closed if its endpoints are equal.",
+  "choices": [
+    "Closed | internal vertices | distinct",
+    "Open | edges | repeated",
+    "Closed | endpoints | equal",
+    "Even | degrees | odd"
+  ],
+  "choice_index": 2,
+  "response_prompt": "____ walk or trail: its ____ are ____.",
+  "response_answer": "A walk or trail is closed if its endpoints are equal.",
+  "self_grade": true
+}

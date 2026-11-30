@@ -1,0 +1,29 @@
+{
+  "id": "def-7.1-union-extreme",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 7.1",
+  "term": "Union",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Union: ____.",
+  "blanks": [
+    "The union of graphs G1, ..., Gk is the graph whose vertex set is the union of their vertex sets and whose edge set is the union of their edge sets."
+  ],
+  "statement": "The union of graphs G1, ..., Gk is the graph whose vertex set is the union of their vertex sets and whose edge set is the union of their edge sets.",
+  "choices": [
+    "In a union, an edge may belong to more than one of the graphs. In a decomposition, every edge lies in exactly one subgraph of the list.",
+    "A graph is Eulerian if it has a closed trail containing all its edges.",
+    "An Eulerian circuit is a circuit containing all the edges.",
+    "The union of graphs G1, ..., Gk is the graph whose vertex set is the union of their vertex sets and whose edge set is the union of their edge sets."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: Union.",
+  "response_answer": "The union of graphs G1, ..., Gk is the graph whose vertex set is the union of their vertex sets and whose edge set is the union of their edge sets.",
+  "self_grade": true
+}

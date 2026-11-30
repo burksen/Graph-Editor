@@ -1,0 +1,30 @@
+{
+  "id": "def-c2s3-weight-medium",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 2.1",
+  "term": "Weighted distance",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "From the shortest-path section on, every weight is ____. The distance is the least length of a path, or infinite if none exists, and the distance from a vertex to itself is ____.",
+  "blanks": [
+    "nonnegative",
+    "0"
+  ],
+  "statement": "From the shortest-path section on, every weight is nonnegative. The distance is the least length of a path, or infinite if none exists, and the distance from a vertex to itself is 0.",
+  "choices": [
+    "nonnegative | 0",
+    "loop | 0",
+    "nonnegative | chord",
+    "digraph | matching"
+  ],
+  "choice_index": 0,
+  "response_prompt": "From the shortest-path section on, every weight is ____. The distance is the least length of a path, or infinite if none exists, and the distance from a vertex to itself is ____.",
+  "response_answer": "From the shortest-path section on, every weight is nonnegative. The distance is the least length of a path, or infinite if none exists, and the distance from a vertex to itself is 0.",
+  "self_grade": true
+}

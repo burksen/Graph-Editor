@@ -1,0 +1,31 @@
+{
+  "id": "formula-c7s2-bondy-compute-easy",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Theorem 27.10",
+  "term": "Bondy–Chvátal",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The closure of a 4-cycle is K4, which is Hamiltonian, so ____.",
+  "blanks": [
+    "the 4-cycle is Hamiltonian"
+  ],
+  "statement": "The closure of a 4-cycle is K4, which is Hamiltonian, so the 4-cycle is Hamiltonian.",
+  "choices": [
+    "the 4-cycle is Hamiltonian",
+    "chord",
+    "loop",
+    "digraph"
+  ],
+  "choice_index": 0,
+  "response_prompt": "The closure of a 4-cycle is K4, which is Hamiltonian, so ____.",
+  "response_answer": "The closure of a 4-cycle is K4, which is Hamiltonian, so the 4-cycle is Hamiltonian.",
+  "self_grade": true,
+  "definition_id": "def-c7s2-bondy-easy",
+  "compute": true
+}

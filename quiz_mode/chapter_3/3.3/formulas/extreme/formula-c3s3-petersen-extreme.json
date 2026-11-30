@@ -1,0 +1,31 @@
+{
+  "id": "formula-c3s3-petersen-extreme",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Corollary 16.11",
+  "term": "Petersen count",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Petersen count: ____.",
+  "blanks": [
+    "The Petersen graph is 3-regular and has no cut-edge. It has 6 perfect matchings, and any two of them share an edge."
+  ],
+  "statement": "The Petersen graph is 3-regular and has no cut-edge. It has 6 perfect matchings, and any two of them share an edge.",
+  "choices": [
+    "For every set S of vertices, o(G - S) minus the size of S and n(G) have the same parity. If n(G) is even and G has no 1-factor, then for some S the difference is at least 2.",
+    "Twice the matching number equals n(G) minus the maximum of o(G - S) minus the size of S.",
+    "The Petersen graph is 3-regular and has no cut-edge. It has 6 perfect matchings, and any two of them share an edge.",
+    "Joining a central vertex to three copies of K4 minus an edge, each copy through a new vertex adjacent to both ends of the missing edge, gives a 3-regular graph on 16 vertices with no 1-factor."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Petersen count.",
+  "response_answer": "The Petersen graph is 3-regular and has no cut-edge. It has 6 perfect matchings, and any two of them share an edge.",
+  "self_grade": true,
+  "definition_id": "def-c3s3-petersen-extreme",
+  "cited": "The count of 6 perfect matchings, and that any two share an edge, is verified by enumeration in the notes rather than by a written counting proof."
+}

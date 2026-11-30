@@ -1,0 +1,30 @@
+{
+  "id": "def-c5s2-k4-sub-extreme",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Theorem 21.16",
+  "term": "Forced K4-subdivision",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Every graph of chromatic number at least 4 has a K4-subdivision inside it."
+  ],
+  "statement": "Every graph of chromatic number at least 4 has a K4-subdivision inside it.",
+  "choices": [
+    "Every graph of chromatic number at least 4 has a K4-subdivision inside it.",
+    "Mycielski's construction adds a copy ui of each vertex vi and one further vertex w, joins ui to the neighbors of vi and to w, and produces a graph on 2n + 1 vertices.",
+    "The Grotzsch graph is the Mycielski graph of the 5-cycle.",
+    "A graph is triangle-free when it contains no clique of three vertices."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Forced K4-subdivision.",
+  "response_answer": "Every graph of chromatic number at least 4 has a K4-subdivision inside it.",
+  "self_grade": true,
+  "formula_id": "formula-c5s2-k4-sub-extreme"
+}

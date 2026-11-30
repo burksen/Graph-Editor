@@ -1,0 +1,31 @@
+{
+  "id": "formula-c3s1-knn-hard",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Proposition 13.2",
+  "term": "Bipartite matchings",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ vertices in each part give ____ perfect matchings.",
+  "blanks": [
+    "n",
+    "n!"
+  ],
+  "statement": "The complete bipartite graph with n vertices in each part has n! perfect matchings.",
+  "choices": [
+    "loop | n!",
+    "digraph | matching",
+    "n | chord",
+    "n | n!"
+  ],
+  "choice_index": 3,
+  "response_prompt": "____ vertices in each part give ____ perfect matchings.",
+  "response_answer": "The complete bipartite graph with n vertices in each part has n! perfect matchings.",
+  "self_grade": true,
+  "definition_id": "def-c3s1-knn-hard"
+}

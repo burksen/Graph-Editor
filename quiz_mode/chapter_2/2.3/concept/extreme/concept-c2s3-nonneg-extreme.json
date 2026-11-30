@@ -1,0 +1,29 @@
+{
+  "id": "concept-c2s3-nonneg-extreme",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Lemma 2.2",
+  "term": "Nonnegative walk",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Nonnegative walk: ____.",
+  "blanks": [
+    "The subpath proof needs nonnegative weights, so a shorter walk contains a path no longer than that walk."
+  ],
+  "statement": "The subpath proof needs nonnegative weights, so a shorter walk contains a path no longer than that walk.",
+  "choices": [
+    "Each graph built by Kruskal's algorithm is a forest, because an accepted edge joins two different components and closes no cycle.",
+    "Breaking weight ties differently may return a different tree, and that tree is also a minimum spanning tree.",
+    "The subpath proof needs nonnegative weights, so a shorter walk contains a path no longer than that walk.",
+    "If the next accepted edge is missing from a minimum spanning tree, some other edge on the new cycle can replace it without raising the weight."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Nonnegative walk.",
+  "response_answer": "The subpath proof needs nonnegative weights, so a shorter walk contains a path no longer than that walk.",
+  "self_grade": true
+}

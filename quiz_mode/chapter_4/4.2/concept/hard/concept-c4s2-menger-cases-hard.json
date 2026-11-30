@@ -1,0 +1,31 @@
+{
+  "id": "concept-c4s2-menger-cases-hard",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Remark 18.20",
+  "term": "Menger cases",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "One case builds ____ from a cut that is ____, and the other case is when every minimum cut is a ____.",
+  "blanks": [
+    "two smaller graphs",
+    "neither neighborhood",
+    "neighborhood"
+  ],
+  "statement": "Menger's argument treats a minimum x,y-cut that is neither neighborhood by building two smaller graphs, and it treats separately the case in which every minimum x,y-cut is a neighborhood of x or of y.",
+  "choices": [
+    "digraph | matching | cover",
+    "loop | neither neighborhood | neighborhood",
+    "two smaller graphs | neither neighborhood | neighborhood",
+    "two smaller graphs | neither neighborhood | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "One case builds ____ from a cut that is ____, and the other case is when every minimum cut is a ____.",
+  "response_answer": "Menger's argument treats a minimum x,y-cut that is neither neighborhood by building two smaller graphs, and it treats separately the case in which every minimum x,y-cut is a neighborhood of x or of y.",
+  "self_grade": true
+}

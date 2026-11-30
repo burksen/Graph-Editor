@@ -1,0 +1,32 @@
+{
+  "id": "formula-c2s2-loopcount-compute-extreme",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Proposition 3.4",
+  "term": "Loop count",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Loop count: ____.",
+  "blanks": [
+    "One vertex with one loop has 1 spanning tree, not 2."
+  ],
+  "statement": "One vertex with one loop has 1 spanning tree, not 2.",
+  "choices": [
+    "The Prufer code of a tree on 6 vertices has length 4.",
+    "A vertex of degree 4 appears 3 times in the Prufer code.",
+    "One vertex with one loop has 1 spanning tree, not 2.",
+    "There are exactly 16 trees on a fixed set of 4 vertices."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Loop count.",
+  "response_answer": "One vertex with one loop has 1 spanning tree, not 2.",
+  "self_grade": true,
+  "definition_id": "def-c2s2-loopcount-extreme",
+  "cited": "Deletion-contraction is stated for an edge that is not a loop.",
+  "compute": true
+}

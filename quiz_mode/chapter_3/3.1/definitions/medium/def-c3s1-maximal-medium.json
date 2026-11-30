@@ -1,0 +1,30 @@
+{
+  "id": "def-c3s1-maximal-medium",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 13.5",
+  "term": "Maximal matching",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A matching is ____ when no matching properly contains it, and ____ when no matching is larger.",
+  "blanks": [
+    "maximal",
+    "maximum"
+  ],
+  "statement": "A matching is maximal when no matching properly contains it, and maximum when no matching is larger.",
+  "choices": [
+    "digraph | matching",
+    "maximal | chord",
+    "maximal | maximum",
+    "loop | maximum"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A matching is ____ when no matching properly contains it, and ____ when no matching is larger.",
+  "response_answer": "A matching is maximal when no matching properly contains it, and maximum when no matching is larger.",
+  "self_grade": true
+}

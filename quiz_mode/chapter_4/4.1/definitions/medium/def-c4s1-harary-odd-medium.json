@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s1-harary-odd-medium",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 17.7",
+  "term": "Odd Harary graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "When k and n are ____ and h = (n - 1)/2, the Harary graph is the previous even graph plus the edges that join i to ____ for every i from 0 through h.",
+  "blanks": [
+    "both odd",
+    "i + h"
+  ],
+  "statement": "When k and n are both odd and h = (n - 1)/2, the Harary graph is the previous even graph plus the edges that join i to i + h for every i from 0 through h.",
+  "choices": [
+    "loop | i + h",
+    "both odd | i + h",
+    "digraph | matching",
+    "both odd | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "When k and n are ____ and h = (n - 1)/2, the Harary graph is the previous even graph plus the edges that join i to ____ for every i from 0 through h.",
+  "response_answer": "When k and n are both odd and h = (n - 1)/2, the Harary graph is the previous even graph plus the edges that join i to i + h for every i from 0 through h.",
+  "self_grade": true
+}

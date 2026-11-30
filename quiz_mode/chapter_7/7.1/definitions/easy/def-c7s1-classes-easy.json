@@ -1,0 +1,30 @@
+{
+  "id": "def-c7s1-classes-easy",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 26.13",
+  "term": "Which graphs are Class 1",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Bipartite graphs and K_{2n} are Class 1. Odd cycles, K_{2n+1} and the Petersen graph are ____.",
+  "blanks": [
+    "Class 2"
+  ],
+  "statement": "Bipartite graphs and K_{2n} are Class 1. Odd cycles, K_{2n+1} and the Petersen graph are Class 2.",
+  "choices": [
+    "loop",
+    "digraph",
+    "chord",
+    "Class 2"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Bipartite graphs and K_{2n} are Class 1. Odd cycles, K_{2n+1} and the Petersen graph are ____.",
+  "response_answer": "Bipartite graphs and K_{2n} are Class 1. Odd cycles, K_{2n+1} and the Petersen graph are Class 2.",
+  "self_grade": true,
+  "formula_id": "formula-c7s1-classes-easy"
+}

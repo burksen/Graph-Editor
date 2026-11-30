@@ -1,0 +1,30 @@
+{
+  "id": "formula-c4s2-edge-menger-extreme",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 18.22",
+  "term": "Edge Menger",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Edge Menger: ____.",
+  "blanks": [
+    "For distinct vertices x and y of a graph or a digraph, kappa'(x, y) equals lambda'(x, y)."
+  ],
+  "statement": "For distinct vertices x and y of a graph or a digraph, kappa'(x, y) equals lambda'(x, y).",
+  "choices": [
+    "If G is k-connected and a new vertex is given at least k neighbors in G, then the enlarged graph keeps that connectivity.",
+    "If x and y are distinct and nonadjacent, then kappa(x, y) equals lambda(x, y).",
+    "When x and y are nonadjacent, the local connectivity kappa(x, y) is at least the path number lambda(x, y).",
+    "For distinct vertices x and y of a graph or a digraph, kappa'(x, y) equals lambda'(x, y)."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the result: Edge Menger.",
+  "response_answer": "For distinct vertices x and y of a graph or a digraph, kappa'(x, y) equals lambda'(x, y).",
+  "self_grade": true,
+  "definition_id": "def-c4s2-edge-menger-extreme"
+}

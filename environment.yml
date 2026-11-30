@@ -1,0 +1,10 @@
+name: graph-editor
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.10
+  - tk
+  - pip
+  - pip:
+      - PyMuPDF>=1.24
+      - networkx>=3.2

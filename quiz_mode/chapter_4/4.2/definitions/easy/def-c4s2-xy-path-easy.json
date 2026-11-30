@@ -1,0 +1,29 @@
+{
+  "id": "def-c4s2-xy-path-easy",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 18.17",
+  "term": "Bipartition path",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "An X,Y-path has its first vertex in X, its ____, and no other vertex in X or in Y.",
+  "blanks": [
+    "last vertex in Y"
+  ],
+  "statement": "An X,Y-path has its first vertex in X, its last vertex in Y, and no other vertex in X or in Y.",
+  "choices": [
+    "chord",
+    "last vertex in Y",
+    "digraph",
+    "loop"
+  ],
+  "choice_index": 1,
+  "response_prompt": "An X,Y-path has its first vertex in X, its ____, and no other vertex in X or in Y.",
+  "response_answer": "An X,Y-path has its first vertex in X, its last vertex in Y, and no other vertex in X or in Y.",
+  "self_grade": true
+}

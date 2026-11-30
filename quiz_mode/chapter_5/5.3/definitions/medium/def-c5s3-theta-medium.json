@@ -1,0 +1,30 @@
+{
+  "id": "def-c5s3-theta-medium",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 22.22",
+  "term": "Clique cover",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The ____ theta(G) is the minimum number of cliques that ____.",
+  "blanks": [
+    "clique cover number",
+    "cover every vertex"
+  ],
+  "statement": "The clique cover number theta(G) is the minimum number of cliques that cover every vertex.",
+  "choices": [
+    "clique cover number | cover every vertex",
+    "digraph | matching",
+    "clique cover number | chord",
+    "loop | cover every vertex"
+  ],
+  "choice_index": 0,
+  "response_prompt": "The ____ theta(G) is the minimum number of cliques that ____.",
+  "response_answer": "The clique cover number theta(G) is the minimum number of cliques that cover every vertex.",
+  "self_grade": true
+}

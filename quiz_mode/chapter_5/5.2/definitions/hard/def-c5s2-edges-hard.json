@@ -1,0 +1,32 @@
+{
+  "id": "def-c5s2-edges-hard",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Proposition 21.4",
+  "term": "Edges in a k-chromatic graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "k-chromatic",
+    "k(k - 1)/2",
+    "isolated vertices"
+  ],
+  "statement": "Every k-chromatic graph has at least k(k - 1)/2 edges, with equality for Kk plus isolated vertices.",
+  "choices": [
+    "loop | k(k - 1)/2 | isolated vertices",
+    "digraph | matching | cover",
+    "k-chromatic | k(k - 1)/2 | chord",
+    "k-chromatic | k(k - 1)/2 | isolated vertices"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "Every k-chromatic graph has at least k(k - 1)/2 edges, with equality for Kk plus isolated vertices.",
+  "self_grade": true,
+  "formula_id": "formula-c5s2-edges-hard"
+}

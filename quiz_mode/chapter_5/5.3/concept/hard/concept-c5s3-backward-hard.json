@@ -1,0 +1,31 @@
+{
+  "id": "concept-c5s3-backward-hard",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Example 22.10",
+  "term": "Reading the recurrence backward",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "deletion-contraction",
+    "G - e",
+    "edgeless graphs"
+  ],
+  "statement": "The deletion-contraction recurrence rearranges to the count for G - e as the sum of the counts for G and for the contraction, and iteration ends at edgeless graphs.",
+  "choices": [
+    "digraph | matching | cover",
+    "loop | G - e | edgeless graphs",
+    "deletion-contraction | G - e | edgeless graphs",
+    "deletion-contraction | G - e | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "The deletion-contraction recurrence rearranges to the count for G - e as the sum of the counts for G and for the contraction, and iteration ends at edgeless graphs.",
+  "self_grade": true
+}

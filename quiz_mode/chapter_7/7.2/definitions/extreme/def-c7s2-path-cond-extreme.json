@@ -1,0 +1,30 @@
+{
+  "id": "def-c7s2-path-cond-extreme",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Theorem 27.16",
+  "term": "A degree condition for paths",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "If for every i with 1 at most i and i less than (n plus 1) over 2, the ith degree is at least i or the degree in position n plus 1 minus i is at least n minus i, then G has a Hamiltonian path."
+  ],
+  "statement": "If for every i with 1 at most i and i less than (n plus 1) over 2, the ith degree is at least i or the degree in position n plus 1 minus i is at least n minus i, then G has a Hamiltonian path.",
+  "choices": [
+    "A Hamiltonian cycle is a spanning cycle, and a graph that has one is Hamiltonian.",
+    "A Hamiltonian path is a spanning path through every vertex.",
+    "If for every i with 1 at most i and i less than (n plus 1) over 2, the ith degree is at least i or the degree in position n plus 1 minus i is at least n minus i, then G has a Hamiltonian path.",
+    "The closure C(G) is obtained by repeatedly adding an edge between nonadjacent vertices whose current degrees sum to at least n, until no such pair remains."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: A degree condition for paths.",
+  "response_answer": "If for every i with 1 at most i and i less than (n plus 1) over 2, the ith degree is at least i or the degree in position n plus 1 minus i is at least n minus i, then G has a Hamiltonian path.",
+  "self_grade": true,
+  "formula_id": "formula-c7s2-path-cond-extreme"
+}

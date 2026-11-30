@@ -1,0 +1,29 @@
+{
+  "id": "concept-c7s2-k2-easy",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Theorem 27.6",
+  "term": "Why at least 3 vertices",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Dirac's hypothesis needs at least 3 vertices. K2 has minimum degree equal to n over 2 and has ____.",
+  "blanks": [
+    "no cycle"
+  ],
+  "statement": "Dirac's hypothesis needs at least 3 vertices. K2 has minimum degree equal to n over 2 and has no cycle.",
+  "choices": [
+    "loop",
+    "no cycle",
+    "chord",
+    "digraph"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Dirac's hypothesis needs at least 3 vertices. K2 has minimum degree equal to n over 2 and has ____.",
+  "response_answer": "Dirac's hypothesis needs at least 3 vertices. K2 has minimum degree equal to n over 2 and has no cycle.",
+  "self_grade": true
+}

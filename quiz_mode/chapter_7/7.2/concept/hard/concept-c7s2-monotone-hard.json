@@ -1,0 +1,31 @@
+{
+  "id": "concept-c7s2-monotone-hard",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Pitfall 27.14",
+  "term": "The monotone reading",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "2, 2, 2, 2, 2",
+    "fails Chvátal's condition",
+    "the 5-cycle"
+  ],
+  "statement": "The sequence 2, 2, 2, 2, 2 fails Chvátal's condition, but its only realization is the 5-cycle, which is Hamiltonian. The proved reading is monotone: a sequence satisfies the condition exactly when every graph with a larger sorted degree sequence is Hamiltonian.",
+  "choices": [
+    "loop | fails Chvátal's condition | the 5-cycle",
+    "digraph | matching | cover",
+    "2, 2, 2, 2, 2 | fails Chvátal's condition | chord",
+    "2, 2, 2, 2, 2 | fails Chvátal's condition | the 5-cycle"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "The sequence 2, 2, 2, 2, 2 fails Chvátal's condition, but its only realization is the 5-cycle, which is Hamiltonian. The proved reading is monotone: a sequence satisfies the condition exactly when every graph with a larger sorted degree sequence is Hamiltonian.",
+  "self_grade": true
+}

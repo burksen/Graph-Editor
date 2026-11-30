@@ -1,0 +1,30 @@
+{
+  "id": "concept-c4s3-backward-medium",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Example 19.2",
+  "term": "Backward edge",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "An augmenting path may traverse an edge ____, and the update then ____ on that edge.",
+  "blanks": [
+    "backward",
+    "decreases the flow"
+  ],
+  "statement": "An augmenting path may traverse an edge backward, and the update then decreases the flow on that edge.",
+  "choices": [
+    "loop | decreases the flow",
+    "backward | chord",
+    "digraph | matching",
+    "backward | decreases the flow"
+  ],
+  "choice_index": 3,
+  "response_prompt": "An augmenting path may traverse an edge ____, and the update then ____ on that edge.",
+  "response_answer": "An augmenting path may traverse an edge backward, and the update then decreases the flow on that edge.",
+  "self_grade": true
+}

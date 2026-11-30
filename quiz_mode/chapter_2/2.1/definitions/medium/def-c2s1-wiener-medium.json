@@ -1,0 +1,30 @@
+{
+  "id": "def-c2s1-wiener-medium",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 10.1",
+  "term": "Wiener index",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The Wiener index D(G) is the ____ of the distances d(u, v) over all unordered pairs of distinct vertices. Each pair is counted ____.",
+  "blanks": [
+    "sum",
+    "once"
+  ],
+  "statement": "The Wiener index D(G) is the sum of the distances d(u, v) over all unordered pairs of distinct vertices. Each pair is counted once.",
+  "choices": [
+    "sum | chord",
+    "digraph | matching",
+    "sum | once",
+    "loop | once"
+  ],
+  "choice_index": 2,
+  "response_prompt": "The Wiener index D(G) is the ____ of the distances d(u, v) over all unordered pairs of distinct vertices. Each pair is counted ____.",
+  "response_answer": "The Wiener index D(G) is the sum of the distances d(u, v) over all unordered pairs of distinct vertices. Each pair is counted once.",
+  "self_grade": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "def-c5s3-perfect-hard",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 22.22",
+  "term": "Perfect graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "perfect",
+    "chromatic number",
+    "clique number"
+  ],
+  "statement": "A graph is perfect when every induced subgraph has chromatic number equal to its clique number.",
+  "choices": [
+    "digraph | matching | cover",
+    "perfect | chromatic number | chord",
+    "loop | chromatic number | clique number",
+    "perfect | chromatic number | clique number"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "A graph is perfect when every induced subgraph has chromatic number equal to its clique number.",
+  "self_grade": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s2-fan-lemma-extreme",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Theorem 18.28",
+  "term": "Fan Lemma",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Fan Lemma: ____.",
+  "blanks": [
+    "A graph is k-connected exactly when it has at least k + 1 vertices and every vertex x has an x,U-fan of size k whenever U has at least k vertices other than x."
+  ],
+  "statement": "A graph is k-connected exactly when it has at least k + 1 vertices and every vertex x has an x,U-fan of size k whenever U has at least k vertices other than x.",
+  "choices": [
+    "A graph is k-connected exactly when it has at least k + 1 vertices and every vertex x has an x,U-fan of size k whenever U has at least k vertices other than x.",
+    "Subdividing an edge uv replaces that edge by a path through a new vertex w from u to v.",
+    "An ear is a maximal path whose internal vertices have degree 2 in the graph.",
+    "Two paths are internally disjoint when they share no internal vertex."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Fan Lemma.",
+  "response_answer": "A graph is k-connected exactly when it has at least k + 1 vertices and every vertex x has an x,U-fan of size k whenever U has at least k vertices other than x.",
+  "self_grade": true,
+  "formula_id": "formula-c4s2-fan-lemma-extreme"
+}

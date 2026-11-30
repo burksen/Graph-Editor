@@ -1,0 +1,31 @@
+{
+  "id": "def-8.1-even-hard",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 8.1",
+  "term": "Even graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ graph: every vertex ____ is ____.",
+  "blanks": [
+    "Even",
+    "degree",
+    "even"
+  ],
+  "statement": "An even graph is a graph in which every vertex degree is even.",
+  "choices": [
+    "Odd | degree | odd",
+    "Even | degree | even",
+    "Connected | path | closed",
+    "Even | component | trivial"
+  ],
+  "choice_index": 1,
+  "response_prompt": "____ graph: every vertex ____ is ____.",
+  "response_answer": "An even graph is a graph in which every vertex degree is even.",
+  "self_grade": true
+}

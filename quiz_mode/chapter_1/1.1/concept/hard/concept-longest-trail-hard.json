@@ -1,0 +1,31 @@
+{
+  "id": "concept-longest-trail-hard",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Theorem 8.5",
+  "term": "Longest trail",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A longest trail is ____ by Lemma ____, so it includes every ____.",
+  "blanks": [
+    "closed",
+    "10.1",
+    "edge"
+  ],
+  "statement": "In the second proof of Theorem 8.5 a longest trail is closed by Lemma 10.1. If it omitted an edge, a shortest path from that edge to the trail would end on an unused edge incident to the trail, and extending the closed trail along that edge would be longer.",
+  "choices": [
+    "open | 8.3 | vertex",
+    "maximal | 9.1 | cycle",
+    "closed | 10.1 | edge",
+    "even | 11.1 | component"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A longest trail is ____ by Lemma ____, so it includes every ____.",
+  "response_answer": "In the second proof of Theorem 8.5 a longest trail is closed by Lemma 10.1. If it omitted an edge, a shortest path from that edge to the trail would end on an unused edge incident to the trail, and extending the closed trail along that edge would be longer.",
+  "self_grade": true
+}

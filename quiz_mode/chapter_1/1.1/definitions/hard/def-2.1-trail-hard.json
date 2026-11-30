@@ -1,0 +1,31 @@
+{
+  "id": "def-2.1-trail-hard",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 2.1",
+  "term": "Trail",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____: a ____ with no ____.",
+  "blanks": [
+    "Trail",
+    "walk",
+    "repeated edge"
+  ],
+  "statement": "A trail is a walk with no repeated edge.",
+  "choices": [
+    "Path | trail | repeated vertex",
+    "Walk | path | repeated edge",
+    "Trail | path | repeated vertex",
+    "Trail | walk | repeated edge"
+  ],
+  "choice_index": 3,
+  "response_prompt": "____: a ____ with no ____.",
+  "response_answer": "A trail is a walk with no repeated edge.",
+  "self_grade": true
+}

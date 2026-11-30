@@ -1,0 +1,152 @@
+{
+  "id": "ident-c4s3-backward-hard",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "identification",
+  "difficulty": "hard",
+  "source": "Example 19.9",
+  "term": "Backward edge",
+  "prompt": "Backward edge.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "s",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "a",
+        "x": 200,
+        "y": -150
+      },
+      {
+        "id": "b",
+        "x": 200,
+        "y": 150
+      },
+      {
+        "id": "t",
+        "x": 420,
+        "y": 0
+      },
+      {
+        "id": "q0",
+        "x": 40,
+        "y": -320
+      },
+      {
+        "id": "q1",
+        "x": 140,
+        "y": -320
+      },
+      {
+        "id": "q2",
+        "x": 240,
+        "y": -320
+      },
+      {
+        "id": "q3",
+        "x": 340,
+        "y": -320
+      }
+    ],
+    "edges": [
+      {
+        "id": "sb",
+        "u": "s",
+        "v": "b",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      },
+      {
+        "id": "ab",
+        "u": "a",
+        "v": "b",
+        "directed": true,
+        "capacity": 2,
+        "flow": 1,
+        "label": "1/2"
+      },
+      {
+        "id": "at",
+        "u": "a",
+        "v": "t",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      },
+      {
+        "id": "sa",
+        "u": "s",
+        "v": "a",
+        "directed": true,
+        "capacity": 1,
+        "flow": 1,
+        "label": "1/1"
+      },
+      {
+        "id": "bt",
+        "u": "b",
+        "v": "t",
+        "directed": true,
+        "capacity": 1,
+        "flow": 1,
+        "label": "1/1"
+      },
+      {
+        "id": "sq0",
+        "u": "s",
+        "v": "q0",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      },
+      {
+        "id": "sq1",
+        "u": "s",
+        "v": "q1",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      },
+      {
+        "id": "sq2",
+        "u": "s",
+        "v": "q2",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      },
+      {
+        "id": "sq3",
+        "u": "s",
+        "v": "q3",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      }
+    ]
+  },
+  "correct": [
+    "ab"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "The same one-edge backward step is a smaller share once dead-end edges are added.",
+  "marked": [
+    "s",
+    "t"
+  ],
+  "board": {
+    "arrows": true,
+    "labels": true
+  }
+}

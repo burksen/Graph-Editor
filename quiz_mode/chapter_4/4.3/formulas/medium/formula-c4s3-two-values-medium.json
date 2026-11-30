@@ -1,0 +1,31 @@
+{
+  "id": "formula-c4s3-two-values-medium",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Example 19.2",
+  "term": "Two flow values",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The lecture network has a feasible flow of ____ that is not maximum and a feasible flow of ____.",
+  "blanks": [
+    "value 1",
+    "value 2"
+  ],
+  "statement": "The lecture network has a feasible flow of value 1 that is not maximum and a feasible flow of value 2.",
+  "choices": [
+    "value 1 | chord",
+    "digraph | matching",
+    "value 1 | value 2",
+    "loop | value 2"
+  ],
+  "choice_index": 2,
+  "response_prompt": "The lecture network has a feasible flow of ____ that is not maximum and a feasible flow of ____.",
+  "response_answer": "The lecture network has a feasible flow of value 1 that is not maximum and a feasible flow of value 2.",
+  "self_grade": true,
+  "definition_id": "def-c4s3-two-values-medium"
+}

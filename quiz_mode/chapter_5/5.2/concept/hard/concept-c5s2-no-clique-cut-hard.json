@@ -1,0 +1,31 @@
+{
+  "id": "concept-c5s2-no-clique-cut-hard",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Proposition 21.14",
+  "term": "No clique cut",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "k-critical",
+    "separating set",
+    "nonadjacent"
+  ],
+  "statement": "A k-critical graph has no separating set that is a clique, and a separating pair of vertices is therefore nonadjacent.",
+  "choices": [
+    "k-critical | separating set | nonadjacent",
+    "digraph | matching | cover",
+    "k-critical | separating set | chord",
+    "loop | separating set | nonadjacent"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "A k-critical graph has no separating set that is a clique, and a separating pair of vertices is therefore nonadjacent.",
+  "self_grade": true
+}

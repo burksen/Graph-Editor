@@ -1,0 +1,30 @@
+{
+  "id": "formula-c6s1-outer-degree-extreme",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Proposition 23.15",
+  "term": "Outerplanar degree",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Every simple outerplanar graph has a vertex of degree at most 2, and a connected one with at least 4 vertices has two nonadjacent vertices of that same degree."
+  ],
+  "statement": "Every simple outerplanar graph has a vertex of degree at most 2, and a connected one with at least 4 vertices has two nonadjacent vertices of that same degree.",
+  "choices": [
+    "Every embedding of K4 has dual isomorphic to K4, the dual of the cube is K2,2,2, and the dual of the paw has 2 vertices and 4 edges.",
+    "K5 and K3,3 are not planar. On a 5-cycle the conflict graph of the five chords is a 5-cycle, and the three chords of K3,3 pairwise conflict.",
+    "Every simple outerplanar graph has a vertex of degree at most 2, and a connected one with at least 4 vertices has two nonadjacent vertices of that same degree.",
+    "One graph has an embedding with face lengths 3, 6, 7 and another with face lengths 3, 4, 9, and both lists sum to 16."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Outerplanar degree.",
+  "response_answer": "Every simple outerplanar graph has a vertex of degree at most 2, and a connected one with at least 4 vertices has two nonadjacent vertices of that same degree.",
+  "self_grade": true,
+  "definition_id": "def-c6s1-outer-degree-extreme"
+}

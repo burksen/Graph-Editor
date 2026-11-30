@@ -1,0 +1,31 @@
+{
+  "id": "def-c5s1-chromatic-hard",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 20.2",
+  "term": "k-chromatic",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "k-chromatic",
+    "chi(G) equals k",
+    "optimal"
+  ],
+  "statement": "A graph is k-chromatic when chi(G) equals k, and a proper coloring that uses exactly those k colors is called optimal.",
+  "choices": [
+    "loop | chi(G) equals k | optimal",
+    "k-chromatic | chi(G) equals k | optimal",
+    "k-chromatic | chi(G) equals k | chord",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "A graph is k-chromatic when chi(G) equals k, and a proper coloring that uses exactly those k colors is called optimal.",
+  "self_grade": true
+}

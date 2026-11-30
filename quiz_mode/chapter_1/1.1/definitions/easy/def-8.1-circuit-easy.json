@@ -1,0 +1,29 @@
+{
+  "id": "def-8.1-circuit-easy",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 8.1",
+  "term": "Circuit",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A circuit is a closed trail written in ____ order.",
+  "blanks": [
+    "cyclic"
+  ],
+  "statement": "A circuit is a closed trail written in cyclic order, without a specified first vertex.",
+  "choices": [
+    "component",
+    "path",
+    "vertex",
+    "cyclic"
+  ],
+  "choice_index": 3,
+  "response_prompt": "A circuit is a closed trail written in ____ order.",
+  "response_answer": "A circuit is a closed trail written in cyclic order, without a specified first vertex.",
+  "self_grade": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "concept-c4s3-rational-medium",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Proposition 19.11",
+  "term": "Rational and real",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ make repeated augmentation terminate at a maximum flow and a minimum cut, and for real capacities a maximum flow exists because the set of feasible flows is nonempty and ____.",
+  "blanks": [
+    "Rational capacities",
+    "compact"
+  ],
+  "statement": "Rational capacities make repeated augmentation terminate at a maximum flow and a minimum cut, and for real capacities a maximum flow exists because the set of feasible flows is nonempty and compact.",
+  "choices": [
+    "Rational capacities | compact",
+    "digraph | matching",
+    "loop | compact",
+    "Rational capacities | chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "____ make repeated augmentation terminate at a maximum flow and a minimum cut, and for real capacities a maximum flow exists because the set of feasible flows is nonempty and ____.",
+  "response_answer": "Rational capacities make repeated augmentation terminate at a maximum flow and a minimum cut, and for real capacities a maximum flow exists because the set of feasible flows is nonempty and compact.",
+  "self_grade": true,
+  "cited": "The Edmonds-Karp bound and the irrational non-terminating example are cited only and are not asked. Compactness is the existence argument; its analytic details are not asked."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "def-c7s1-class-hard",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 26.13",
+  "term": "Class 1 and Class 2",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "Class 1",
+    "maximum degree",
+    "Class 2"
+  ],
+  "statement": "A simple graph is Class 1 when its chromatic index equals its maximum degree, and Class 2 when the index is one larger.",
+  "choices": [
+    "Class 1 | maximum degree | Class 2",
+    "loop | maximum degree | Class 2",
+    "Class 1 | maximum degree | chord",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "A simple graph is Class 1 when its chromatic index equals its maximum degree, and Class 2 when the index is one larger.",
+  "self_grade": true
+}

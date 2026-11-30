@@ -1,0 +1,29 @@
+{
+  "id": "concept-mantel-bound-extreme",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 1.3.23",
+  "term": "Mantel upper bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Mantel upper bound: ____.",
+  "blanks": [
+    "In a triangle-free simple graph, no two neighbors of a maximum-degree vertex x are adjacent, so every edge meets the n-k vertices outside N(x), where k = d(x). The size is at most (n-k)k. Moving one vertex from the part of size k to the other part changes the biclique size by 2k-1-n. The maximum is floor(n^2/4), at k = floor(n/2) or k = ceil(n/2)."
+  ],
+  "statement": "In a triangle-free simple graph, no two neighbors of a maximum-degree vertex x are adjacent, so every edge meets the n-k vertices outside N(x), where k = d(x). The size is at most (n-k)k. Moving one vertex from the part of size k to the other part changes the biclique size by 2k-1-n. The maximum is floor(n^2/4), at k = floor(n/2) or k = ceil(n/2).",
+  "choices": [
+    "The attempted induction builds only those triangle-free graphs on the larger order that contain the extremal graph of the smaller order. It does not start from an arbitrary triangle-free graph of the larger order. A correct induction is Exercise 1.3.51 and is not written here.",
+    "For an integer k, k(n-k) equals (n^2 - (n-2k)^2)/4, and that quantity is at most floor(n^2/4). This is another route to the Mantel bound. The switching computation is used again for Turan's theorem on graphs forbidding K_{r+1}.",
+    "The complete bipartite graph K_floor(n/2),ceil(n/2) is bipartite, hence triangle-free, and it has floor(n/2)*ceil(n/2) = floor(n^2/4) edges.",
+    "In a triangle-free simple graph, no two neighbors of a maximum-degree vertex x are adjacent, so every edge meets the n-k vertices outside N(x), where k = d(x). The size is at most (n-k)k. Moving one vertex from the part of size k to the other part changes the biclique size by 2k-1-n. The maximum is floor(n^2/4), at k = floor(n/2) or k = ceil(n/2)."
+  ],
+  "choice_index": 3,
+  "response_prompt": "Explain: Mantel upper bound.",
+  "response_answer": "In a triangle-free simple graph, no two neighbors of a maximum-degree vertex x are adjacent, so every edge meets the n-k vertices outside N(x), where k = d(x). The size is at most (n-k)k. Moving one vertex from the part of size k to the other part changes the biclique size by 2k-1-n. The maximum is floor(n^2/4), at k = floor(n/2) or k = ceil(n/2).",
+  "self_grade": true
+}

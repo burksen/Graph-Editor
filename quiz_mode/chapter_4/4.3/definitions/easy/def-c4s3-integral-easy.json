@@ -1,0 +1,29 @@
+{
+  "id": "def-c4s3-integral-easy",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Theorem 19.13",
+  "term": "Integral flow",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "An integral flow assigns an ____ to every edge.",
+  "blanks": [
+    "integer"
+  ],
+  "statement": "An integral flow assigns an integer to every edge.",
+  "choices": [
+    "integer",
+    "chord",
+    "digraph",
+    "loop"
+  ],
+  "choice_index": 0,
+  "response_prompt": "An integral flow assigns an ____ to every edge.",
+  "response_answer": "An integral flow assigns an integer to every edge.",
+  "self_grade": true
+}

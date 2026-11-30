@@ -1,0 +1,31 @@
+{
+  "id": "formula-c7s2-chvatal-thm-compute-extreme",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 27.11",
+  "term": "Chvátal's theorem",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "K3 has degrees 2, 2, 2. The only index below 3 over 2 is 1, and the first degree 2 exceeds 1."
+  ],
+  "statement": "K3 has degrees 2, 2, 2. The only index below 3 over 2 is 1, and the first degree 2 exceeds 1.",
+  "choices": [
+    "Deleting the two vertices a and b of that bipartite example leaves three components.",
+    "A bipartite graph with parts of sizes 2 and 3 has no spanning cycle.",
+    "Deleting one vertex of a cycle leaves a path, which is one component.",
+    "K3 has degrees 2, 2, 2. The only index below 3 over 2 is 1, and the first degree 2 exceeds 1."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the result: Chvátal's theorem.",
+  "response_answer": "K3 has degrees 2, 2, 2. The only index below 3 over 2 is 1, and the first degree 2 exceeds 1.",
+  "self_grade": true,
+  "definition_id": "def-c7s2-chvatal-thm-extreme",
+  "compute": true
+}

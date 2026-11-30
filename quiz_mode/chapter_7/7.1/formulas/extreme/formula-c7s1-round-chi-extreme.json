@@ -1,0 +1,30 @@
+{
+  "id": "formula-c7s1-round-chi-extreme",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Proposition 26.5",
+  "term": "Coloring the even complete graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The chromatic index of K_{2n} is 2n minus 1."
+  ],
+  "statement": "The chromatic index of K_{2n} is 2n minus 1.",
+  "choices": [
+    "The chromatic index of G equals the chromatic number of L(G), and that number is at least the maximum degree of G.",
+    "F_k has chromatic index 3k, maximum degree 2k and multiplicity k, so the index equals 3 Delta over 2 and also Delta plus mu.",
+    "The chromatic index of K_{2n} is 2n minus 1.",
+    "The matching number of G equals the independence number of L(G)."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Coloring the even complete graph.",
+  "response_answer": "The chromatic index of K_{2n} is 2n minus 1.",
+  "self_grade": true,
+  "definition_id": "def-c7s1-round-chi-extreme"
+}

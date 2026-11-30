@@ -1,0 +1,29 @@
+{
+  "id": "concept-c4s1-degree-gap-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Proposition 17.6",
+  "term": "Degree gap",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Degree gap: ____.",
+  "blanks": [
+    "The neighbors of a minimum-degree vertex form a set whose deletion disconnects the graph or leaves one vertex, but two disjoint copies of K_m have minimum degree m - 1 and connectivity 0."
+  ],
+  "statement": "The neighbors of a minimum-degree vertex form a set whose deletion disconnects the graph or leaves one vertex, but two disjoint copies of K_m have minimum degree m - 1 and connectivity 0.",
+  "choices": [
+    "For k at least 2 the cube is two copies of the previous cube joined by a perfect matching, and every separating set has at least k vertices.",
+    "The empty set shows that the connectivity of K1 is 0, and multiple edges never change the connectivity.",
+    "The neighbors of a minimum-degree vertex form a set whose deletion disconnects the graph or leaves one vertex, but two disjoint copies of K_m have minimum degree m - 1 and connectivity 0.",
+    "In a complete bipartite graph, deleting the smaller part leaves an independent set, and every disconnecting vertex set contains one entire part."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Degree gap.",
+  "response_answer": "The neighbors of a minimum-degree vertex form a set whose deletion disconnects the graph or leaves one vertex, but two disjoint copies of K_m have minimum degree m - 1 and connectivity 0.",
+  "self_grade": true
+}

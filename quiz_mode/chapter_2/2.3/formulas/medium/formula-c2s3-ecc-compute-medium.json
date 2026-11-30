@@ -1,0 +1,32 @@
+{
+  "id": "formula-c2s3-ecc-compute-medium",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Theorem 2.10",
+  "term": "Search eccentricity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "On the path of ____ vertices, breadth-first search from an endpoint records eccentricity ____.",
+  "blanks": [
+    "5",
+    "4"
+  ],
+  "statement": "On the path of 5 vertices, breadth-first search from an endpoint records eccentricity 4.",
+  "choices": [
+    "digraph | matching",
+    "5 | 4",
+    "loop | 4",
+    "5 | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "On the path of ____ vertices, breadth-first search from an endpoint records eccentricity ____.",
+  "response_answer": "On the path of 5 vertices, breadth-first search from an endpoint records eccentricity 4.",
+  "self_grade": true,
+  "definition_id": "def-c2s3-ecc-medium",
+  "compute": true
+}

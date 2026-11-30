@@ -1,0 +1,30 @@
+{
+  "id": "def-c7s2-cycle-medium",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 27.1",
+  "term": "Hamiltonian cycle",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ is a ____, and a graph that has one is Hamiltonian.",
+  "blanks": [
+    "Hamiltonian cycle",
+    "spanning cycle"
+  ],
+  "statement": "A Hamiltonian cycle is a spanning cycle, and a graph that has one is Hamiltonian.",
+  "choices": [
+    "Hamiltonian cycle | chord",
+    "digraph | matching",
+    "Hamiltonian cycle | spanning cycle",
+    "loop | spanning cycle"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A ____ is a ____, and a graph that has one is Hamiltonian.",
+  "response_answer": "A Hamiltonian cycle is a spanning cycle, and a graph that has one is Hamiltonian.",
+  "self_grade": true
+}

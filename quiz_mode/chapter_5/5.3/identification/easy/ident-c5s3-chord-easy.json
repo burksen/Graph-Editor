@@ -1,0 +1,80 @@
+{
+  "id": "ident-c5s3-chord-easy",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Definition 22.17",
+  "term": "Chord",
+  "prompt": "Identify the chords of the cycle drawn by the built edges.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "c0",
+        "x": 0,
+        "y": -130
+      },
+      {
+        "id": "c1",
+        "x": 130,
+        "y": 0
+      },
+      {
+        "id": "c2",
+        "x": 0,
+        "y": 130
+      },
+      {
+        "id": "c3",
+        "x": -130,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "c0-c1",
+        "u": "c0",
+        "v": "c1"
+      },
+      {
+        "id": "c1-c2",
+        "u": "c1",
+        "v": "c2"
+      },
+      {
+        "id": "c2-c3",
+        "u": "c2",
+        "v": "c3"
+      },
+      {
+        "id": "c0-c3",
+        "u": "c3",
+        "v": "c0"
+      },
+      {
+        "id": "chord0",
+        "u": "c0",
+        "v": "c2"
+      },
+      {
+        "id": "chord1",
+        "u": "c1",
+        "v": "c3"
+      }
+    ]
+  },
+  "correct": [
+    "chord0",
+    "chord1"
+  ],
+  "count": 2,
+  "found_limit": 1,
+  "reason": "The built edges are the cycle. Every other edge joins two vertices of that cycle and is a chord.",
+  "built": [
+    "c0-c1",
+    "c1-c2",
+    "c2-c3",
+    "c0-c3"
+  ]
+}

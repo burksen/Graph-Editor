@@ -1,0 +1,293 @@
+{
+  "id": "ident-c4s3-backward-extreme",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "identification",
+  "difficulty": "extreme",
+  "source": "Example 19.9",
+  "term": "Backward edge",
+  "prompt": ".",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "s",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "p",
+        "x": 180,
+        "y": 0
+      },
+      {
+        "id": "a",
+        "x": 180,
+        "y": 170
+      },
+      {
+        "id": "b",
+        "x": 380,
+        "y": 170
+      },
+      {
+        "id": "t",
+        "x": 560,
+        "y": 0
+      },
+      {
+        "id": "z",
+        "x": 380,
+        "y": 340
+      },
+      {
+        "id": "q0",
+        "x": 40,
+        "y": -180
+      },
+      {
+        "id": "q1",
+        "x": 140,
+        "y": -180
+      },
+      {
+        "id": "q2",
+        "x": 240,
+        "y": -180
+      },
+      {
+        "id": "q3",
+        "x": 340,
+        "y": -180
+      },
+      {
+        "id": "q4",
+        "x": 40,
+        "y": -270
+      },
+      {
+        "id": "q5",
+        "x": 140,
+        "y": -270
+      },
+      {
+        "id": "q6",
+        "x": 240,
+        "y": -270
+      },
+      {
+        "id": "q7",
+        "x": 340,
+        "y": -270
+      },
+      {
+        "id": "q8",
+        "x": 40,
+        "y": -360
+      },
+      {
+        "id": "q9",
+        "x": 140,
+        "y": -360
+      },
+      {
+        "id": "q10",
+        "x": 240,
+        "y": -360
+      },
+      {
+        "id": "q11",
+        "x": 340,
+        "y": -360
+      }
+    ],
+    "edges": [
+      {
+        "id": "sp",
+        "u": "s",
+        "v": "p",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      },
+      {
+        "id": "ap",
+        "u": "a",
+        "v": "p",
+        "directed": true,
+        "capacity": 2,
+        "flow": 1,
+        "label": "1/2"
+      },
+      {
+        "id": "ba",
+        "u": "b",
+        "v": "a",
+        "directed": true,
+        "capacity": 2,
+        "flow": 1,
+        "label": "1/2"
+      },
+      {
+        "id": "bt",
+        "u": "b",
+        "v": "t",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      },
+      {
+        "id": "sb",
+        "u": "s",
+        "v": "b",
+        "directed": true,
+        "capacity": 1,
+        "flow": 1,
+        "label": "1/1"
+      },
+      {
+        "id": "pz",
+        "u": "p",
+        "v": "z",
+        "directed": true,
+        "capacity": 1,
+        "flow": 1,
+        "label": "1/1"
+      },
+      {
+        "id": "zt",
+        "u": "z",
+        "v": "t",
+        "directed": true,
+        "capacity": 1,
+        "flow": 1,
+        "label": "1/1"
+      },
+      {
+        "id": "zq0",
+        "u": "z",
+        "v": "q0",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      },
+      {
+        "id": "zq1",
+        "u": "z",
+        "v": "q1",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      },
+      {
+        "id": "zq2",
+        "u": "z",
+        "v": "q2",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      },
+      {
+        "id": "zq3",
+        "u": "z",
+        "v": "q3",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      },
+      {
+        "id": "zq4",
+        "u": "z",
+        "v": "q4",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      },
+      {
+        "id": "zq5",
+        "u": "z",
+        "v": "q5",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      },
+      {
+        "id": "zq6",
+        "u": "z",
+        "v": "q6",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      },
+      {
+        "id": "zq7",
+        "u": "z",
+        "v": "q7",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      },
+      {
+        "id": "zq8",
+        "u": "z",
+        "v": "q8",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      },
+      {
+        "id": "zq9",
+        "u": "z",
+        "v": "q9",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      },
+      {
+        "id": "zq10",
+        "u": "z",
+        "v": "q10",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      },
+      {
+        "id": "zq11",
+        "u": "z",
+        "v": "q11",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      }
+    ]
+  },
+  "correct": [
+    "ap",
+    "ba"
+  ],
+  "count": 2,
+  "found_limit": 1,
+  "reason": "The only augmenting path uses two backward edges, ap and ba.",
+  "marked": [
+    "s",
+    "t"
+  ],
+  "board": {
+    "arrows": true,
+    "labels": true
+  }
+}

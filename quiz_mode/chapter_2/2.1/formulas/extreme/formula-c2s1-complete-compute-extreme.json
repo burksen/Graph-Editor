@@ -1,0 +1,31 @@
+{
+  "id": "formula-c2s1-complete-compute-extreme",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Corollary 10.6",
+  "term": "Complete Wiener index",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Complete Wiener index: ____.",
+  "blanks": [
+    "The complete graph on 5 vertices has Wiener index 10."
+  ],
+  "statement": "The complete graph on 5 vertices has Wiener index 10.",
+  "choices": [
+    "A tree on 7 vertices has at least 2 leaves.",
+    "A tree on 6 vertices has 5 edges.",
+    "The complete graph on 5 vertices has Wiener index 10.",
+    "A forest on 8 vertices with 3 components has 5 edges."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Complete Wiener index.",
+  "response_answer": "The complete graph on 5 vertices has Wiener index 10.",
+  "self_grade": true,
+  "definition_id": "def-c2s1-complete-extreme",
+  "compute": true
+}

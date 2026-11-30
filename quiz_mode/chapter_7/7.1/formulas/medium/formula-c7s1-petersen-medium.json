@@ -1,0 +1,31 @@
+{
+  "id": "formula-c7s1-petersen-medium",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Example 26.9",
+  "term": "The Petersen graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The Petersen graph has ____, and every 2-factor is ____.",
+  "blanks": [
+    "chromatic index 4",
+    "two 5-cycles"
+  ],
+  "statement": "The Petersen graph has chromatic index 4, and every 2-factor is two 5-cycles.",
+  "choices": [
+    "chromatic index 4 | two 5-cycles",
+    "digraph | matching",
+    "loop | two 5-cycles",
+    "chromatic index 4 | chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "The Petersen graph has ____, and every 2-factor is ____.",
+  "response_answer": "The Petersen graph has chromatic index 4, and every 2-factor is two 5-cycles.",
+  "self_grade": true,
+  "definition_id": "def-c7s1-petersen-medium"
+}

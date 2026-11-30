@@ -1,0 +1,30 @@
+{
+  "id": "def-c5s3-span-medium",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Theorem 22.11",
+  "term": "Spanning subgraph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "For an edge set S, G angle S is the ____ with edge set S, and c(G angle S) is its ____.",
+  "blanks": [
+    "spanning subgraph",
+    "number of components"
+  ],
+  "statement": "For an edge set S, G angle S is the spanning subgraph with edge set S, and c(G angle S) is its number of components.",
+  "choices": [
+    "digraph | matching",
+    "spanning subgraph | number of components",
+    "loop | number of components",
+    "spanning subgraph | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "For an edge set S, G angle S is the ____ with edge set S, and c(G angle S) is its ____.",
+  "response_answer": "For an edge set S, G angle S is the spanning subgraph with edge set S, and c(G angle S) is its number of components.",
+  "self_grade": true
+}

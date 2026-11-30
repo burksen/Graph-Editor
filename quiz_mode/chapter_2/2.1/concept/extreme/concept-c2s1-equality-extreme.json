@@ -1,0 +1,29 @@
+{
+  "id": "concept-c2s1-equality-extreme",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Corollary 10.6",
+  "term": "Complete equality",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Complete equality: ____.",
+  "blanks": [
+    "A connected graph has Wiener index n(n - 1)/2 exactly when it is complete."
+  ],
+  "statement": "A connected graph has Wiener index n(n - 1)/2 exactly when it is complete.",
+  "choices": [
+    "A connected graph has Wiener index n(n - 1)/2 exactly when it is complete.",
+    "Deleting a leaf from an n-vertex tree produces a tree with n - 1 vertices.",
+    "For an n-vertex graph, any two of the properties connected, acyclic, and n - 1 edges imply the third.",
+    "In an acyclic graph, the two endpoints of a maximal nontrivial path are leaves."
+  ],
+  "choice_index": 0,
+  "response_prompt": "Explain: Complete equality.",
+  "response_answer": "A connected graph has Wiener index n(n - 1)/2 exactly when it is complete.",
+  "self_grade": true
+}

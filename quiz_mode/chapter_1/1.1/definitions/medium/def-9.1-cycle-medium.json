@@ -1,0 +1,31 @@
+{
+  "id": "def-9.1-cycle-medium",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Proposition 9.1",
+  "term": "Cycle length bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If k is at least ____, a simple graph with minimum degree at least k has a cycle of length at least ____.",
+  "blanks": [
+    "2",
+    "k+1"
+  ],
+  "statement": "If k is at least 2, a simple graph with minimum degree at least k has a cycle of length at least k+1.",
+  "choices": [
+    "0 | 2k",
+    "2 | k+1",
+    "1 | k",
+    "k | k"
+  ],
+  "choice_index": 1,
+  "response_prompt": "If k is at least ____, a simple graph with minimum degree at least k has a cycle of length at least ____.",
+  "response_answer": "If k is at least 2, a simple graph with minimum degree at least k has a cycle of length at least k+1.",
+  "self_grade": true,
+  "formula_id": "formula-9.1-cycle-medium"
+}

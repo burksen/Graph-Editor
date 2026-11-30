@@ -1,0 +1,29 @@
+{
+  "id": "def-c4s2-strong-or-extreme",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Theorem 18.15",
+  "term": "Strong orientation",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Strong orientation: ____.",
+  "blanks": [
+    "A strong orientation assigns a direction to every edge so that the resulting digraph is strongly connected."
+  ],
+  "statement": "A strong orientation assigns a direction to every edge so that the resulting digraph is strongly connected.",
+  "choices": [
+    "Two paths are internally disjoint when they share no internal vertex.",
+    "Subdividing an edge uv replaces that edge by a path through a new vertex w from u to v.",
+    "A strong orientation assigns a direction to every edge so that the resulting digraph is strongly connected.",
+    "An ear is a maximal path whose internal vertices have degree 2 in the graph."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Strong orientation.",
+  "response_answer": "A strong orientation assigns a direction to every edge so that the resulting digraph is strongly connected.",
+  "self_grade": true
+}

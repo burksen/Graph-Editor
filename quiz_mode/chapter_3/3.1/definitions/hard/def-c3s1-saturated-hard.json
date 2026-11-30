@@ -1,0 +1,30 @@
+{
+  "id": "def-c3s1-saturated-hard",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 13.1",
+  "term": "Saturated",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Covered vertices are ____. The others are ____.",
+  "blanks": [
+    "saturated",
+    "unsaturated"
+  ],
+  "statement": "The vertices on the edges of a matching are saturated, and the other vertices are unsaturated.",
+  "choices": [
+    "saturated | unsaturated",
+    "digraph | matching",
+    "saturated | chord",
+    "loop | unsaturated"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Covered vertices are ____. The others are ____.",
+  "response_answer": "The vertices on the edges of a matching are saturated, and the other vertices are unsaturated.",
+  "self_grade": true
+}

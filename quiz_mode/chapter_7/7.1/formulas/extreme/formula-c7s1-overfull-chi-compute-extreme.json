@@ -1,0 +1,31 @@
+{
+  "id": "formula-c7s1-overfull-chi-compute-extreme",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Proposition 26.15",
+  "term": "Overfull graphs are Class 2",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "K5 has 10 edges and maximum degree 4. Twice 10 exceeds 4 times 4, and 5 is odd, so K5 is overfull and Class 2."
+  ],
+  "statement": "K5 has 10 edges and maximum degree 4. Twice 10 exceeds 4 times 4, and 5 is odd, so K5 is overfull and Class 2.",
+  "choices": [
+    "K5 has 10 edges and maximum degree 4. Twice 10 exceeds 4 times 4, and 5 is odd, so K5 is overfull and Class 2.",
+    "A star with three edges has chromatic index 3, equal to its maximum degree.",
+    "F_1 is a triangle, with chromatic index 3 and maximum degree 2.",
+    "A matching of two edges gives an independent set of two vertices in the line graph."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the result: Overfull graphs are Class 2.",
+  "response_answer": "K5 has 10 edges and maximum degree 4. Twice 10 exceeds 4 times 4, and 5 is odd, so K5 is overfull and Class 2.",
+  "self_grade": true,
+  "definition_id": "def-c7s1-overfull-chi-extreme",
+  "compute": true
+}

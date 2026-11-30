@@ -1,0 +1,29 @@
+{
+  "id": "def-c4s3-inout-extreme",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 19.1",
+  "term": "Flow in and out",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Flow in and out: ____.",
+  "blanks": [
+    "For a vertex v, f+(v) is the total flow on edges leaving v and f-(v) is the total flow on edges entering v."
+  ],
+  "statement": "For a vertex v, f+(v) is the total flow on edges leaving v and f-(v) is the total flow on edges entering v.",
+  "choices": [
+    "A flow assigns a real number to each edge of the network.",
+    "A flow is feasible when the flow on each edge lies between 0 and its capacity and every vertex other than the source and the sink has flow in equal to flow out.",
+    "A network is a loopless digraph with a nonnegative capacity on each edge, a source s, and a sink t distinct from s.",
+    "For a vertex v, f+(v) is the total flow on edges leaving v and f-(v) is the total flow on edges entering v."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: Flow in and out.",
+  "response_answer": "For a vertex v, f+(v) is the total flow on edges leaving v and f-(v) is the total flow on edges entering v.",
+  "self_grade": true
+}

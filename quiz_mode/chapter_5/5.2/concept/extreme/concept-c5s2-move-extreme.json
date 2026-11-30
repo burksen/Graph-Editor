@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s2-move-extreme",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Lemma 21.7",
+  "term": "Moving a vertex",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "In a complete multipartite graph, moving a vertex from a part of size at least two larger than another part to the smaller part increases the number of edges."
+  ],
+  "statement": "In a complete multipartite graph, moving a vertex from a part of size at least two larger than another part to the smaller part increases the number of edges.",
+  "choices": [
+    "In an optimal coloring of a k-chromatic graph, every pair of color classes has an edge between them, since otherwise the two classes could be merged.",
+    "If a k-coloring of the Mycielski graph uses color k only at the apex, those original vertices are recolored with the color of their copies, and no triangle contains the apex because its neighborhood is independent.",
+    "Turan's proof takes a vertex x of maximum degree and applies induction to the subgraph induced by the neighbors of x.",
+    "In a complete multipartite graph, moving a vertex from a part of size at least two larger than another part to the smaller part increases the number of edges."
+  ],
+  "choice_index": 3,
+  "response_prompt": "Explain: Moving a vertex.",
+  "response_answer": "In a complete multipartite graph, moving a vertex from a part of size at least two larger than another part to the smaller part increases the number of edges.",
+  "self_grade": true
+}

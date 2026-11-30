@@ -1,0 +1,34 @@
+{
+  "id": "formula-c4s1-order-compute-hard",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Remark 17.2",
+  "term": "Order bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "On ____ the connectivity is ____, and a ____ pair forces ____.",
+  "blanks": [
+    "6 vertices",
+    "at most 5",
+    "nonadjacent",
+    "at most 4"
+  ],
+  "statement": "A graph on 6 vertices has connectivity at most 5, and if it has two nonadjacent vertices then its connectivity is at most 4.",
+  "choices": [
+    "loop | at most 5 | nonadjacent | at most 4",
+    "6 vertices | at most 5 | nonadjacent | at most 4",
+    "6 vertices | at most 5 | nonadjacent | chord",
+    "digraph | matching | cover | flow"
+  ],
+  "choice_index": 1,
+  "response_prompt": "On ____ the connectivity is ____, and a ____ pair forces ____.",
+  "response_answer": "A graph on 6 vertices has connectivity at most 5, and if it has two nonadjacent vertices then its connectivity is at most 4.",
+  "self_grade": true,
+  "definition_id": "def-c4s1-order-hard",
+  "compute": true
+}

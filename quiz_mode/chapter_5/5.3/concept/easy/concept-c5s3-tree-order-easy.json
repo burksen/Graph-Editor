@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s3-tree-order-easy",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Example 22.16",
+  "term": "Leaves of a tree",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Deleting leaves one at a time is a ____ of a tree.",
+  "blanks": [
+    "simplicial elimination ordering"
+  ],
+  "statement": "Deleting leaves one at a time is a simplicial elimination ordering of a tree.",
+  "choices": [
+    "digraph",
+    "chord",
+    "loop",
+    "simplicial elimination ordering"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Deleting leaves one at a time is a ____ of a tree.",
+  "response_answer": "Deleting leaves one at a time is a simplicial elimination ordering of a tree.",
+  "self_grade": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "def-8.2-loop-medium",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Convention 8.2",
+  "term": "Loop degree",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A loop contributes ____ to the ____ of its vertex.",
+  "blanks": [
+    "2",
+    "degree"
+  ],
+  "statement": "A loop contributes 2 to the degree of its vertex.",
+  "choices": [
+    "2 | length",
+    "0 | component count",
+    "1 | order",
+    "2 | degree"
+  ],
+  "choice_index": 3,
+  "response_prompt": "A loop contributes ____ to the ____ of its vertex.",
+  "response_answer": "A loop contributes 2 to the degree of its vertex.",
+  "self_grade": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s2-expansion-extreme",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Lemma 18.2",
+  "term": "Expansion Lemma",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Expansion Lemma: ____.",
+  "blanks": [
+    "If G is k-connected and a new vertex is given at least k neighbors in G, then the enlarged graph keeps that connectivity."
+  ],
+  "statement": "If G is k-connected and a new vertex is given at least k neighbors in G, then the enlarged graph keeps that connectivity.",
+  "choices": [
+    "Two paths are internally disjoint when they share no internal vertex.",
+    "An ear is a maximal path whose internal vertices have degree 2 in the graph.",
+    "If G is k-connected and a new vertex is given at least k neighbors in G, then the enlarged graph keeps that connectivity.",
+    "Subdividing an edge uv replaces that edge by a path through a new vertex w from u to v."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Expansion Lemma.",
+  "response_answer": "If G is k-connected and a new vertex is given at least k neighbors in G, then the enlarged graph keeps that connectivity.",
+  "self_grade": true,
+  "formula_id": "formula-c4s2-expansion-extreme"
+}

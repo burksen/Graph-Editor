@@ -1,0 +1,31 @@
+{
+  "id": "formula-c4s3-two-values-compute-easy",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Example 19.2",
+  "term": "Two flow values",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "On that network the zero flow has value 0, and the two displayed flows have ____.",
+  "blanks": [
+    "values 1 and 2"
+  ],
+  "statement": "On that network the zero flow has value 0, and the two displayed flows have values 1 and 2.",
+  "choices": [
+    "values 1 and 2",
+    "loop",
+    "digraph",
+    "chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "On that network the zero flow has value 0, and the two displayed flows have ____.",
+  "response_answer": "On that network the zero flow has value 0, and the two displayed flows have values 1 and 2.",
+  "self_grade": true,
+  "definition_id": "def-c4s3-two-values-easy",
+  "compute": true
+}

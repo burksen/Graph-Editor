@@ -1,0 +1,31 @@
+{
+  "id": "def-c5s3-c4-medium",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Example 22.5",
+  "term": "The 4-cycle polynomial",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "For the 4-cycle, p1 = 0, ____, p3 = 2, and p4 = 1, and chi(C4; k) = k(k - 1)(____).",
+  "blanks": [
+    "p2 = 1",
+    "k squared - 3k + 3"
+  ],
+  "statement": "For the 4-cycle, p1 = 0, p2 = 1, p3 = 2, and p4 = 1, and chi(C4; k) = k(k - 1)(k squared - 3k + 3).",
+  "choices": [
+    "digraph | matching",
+    "p2 = 1 | chord",
+    "loop | k squared - 3k + 3",
+    "p2 = 1 | k squared - 3k + 3"
+  ],
+  "choice_index": 3,
+  "response_prompt": "For the 4-cycle, p1 = 0, ____, p3 = 2, and p4 = 1, and chi(C4; k) = k(k - 1)(____).",
+  "response_answer": "For the 4-cycle, p1 = 0, p2 = 1, p3 = 2, and p4 = 1, and chi(C4; k) = k(k - 1)(k squared - 3k + 3).",
+  "self_grade": true,
+  "formula_id": "formula-c5s3-c4-medium"
+}

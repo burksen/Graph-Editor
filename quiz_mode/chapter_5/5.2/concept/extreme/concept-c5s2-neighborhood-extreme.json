@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s2-neighborhood-extreme",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 21.8",
+  "term": "Turan induction",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Turan's proof takes a vertex x of maximum degree and applies induction to the subgraph induced by the neighbors of x."
+  ],
+  "statement": "Turan's proof takes a vertex x of maximum degree and applies induction to the subgraph induced by the neighbors of x.",
+  "choices": [
+    "Turan's proof takes a vertex x of maximum degree and applies induction to the subgraph induced by the neighbors of x.",
+    "In a complete multipartite graph, moving a vertex from a part of size at least two larger than another part to the smaller part increases the number of edges.",
+    "If a k-coloring of the Mycielski graph uses color k only at the apex, those original vertices are recolored with the color of their copies, and no triangle contains the apex because its neighborhood is independent.",
+    "In an optimal coloring of a k-chromatic graph, every pair of color classes has an edge between them, since otherwise the two classes could be merged."
+  ],
+  "choice_index": 0,
+  "response_prompt": "Explain: Turan induction.",
+  "response_answer": "Turan's proof takes a vertex x of maximum degree and applies induction to the subgraph induced by the neighbors of x.",
+  "self_grade": true
+}

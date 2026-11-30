@@ -1,0 +1,31 @@
+{
+  "id": "formula-c3s3-parity-medium",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Remark 16.7",
+  "term": "Tutte parity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "For every set S of vertices, o(G - S) minus the size of S and n(G) have the same parity. If n(G) is ____ and G has no 1-factor, then for some S the difference is at least ____.",
+  "blanks": [
+    "even",
+    "2"
+  ],
+  "statement": "For every set S of vertices, o(G - S) minus the size of S and n(G) have the same parity. If n(G) is even and G has no 1-factor, then for some S the difference is at least 2.",
+  "choices": [
+    "digraph | matching",
+    "even | 2",
+    "loop | 2",
+    "even | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "For every set S of vertices, o(G - S) minus the size of S and n(G) have the same parity. If n(G) is ____ and G has no 1-factor, then for some S the difference is at least ____.",
+  "response_answer": "For every set S of vertices, o(G - S) minus the size of S and n(G) have the same parity. If n(G) is even and G has no 1-factor, then for some S the difference is at least 2.",
+  "self_grade": true,
+  "definition_id": "def-c3s3-parity-medium"
+}

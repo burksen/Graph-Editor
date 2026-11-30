@@ -1,0 +1,30 @@
+{
+  "id": "formula-c6s1-two-embeddings-extreme",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Example 23.7",
+  "term": "Nonisomorphic duals",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "One graph has an embedding with face lengths 3, 6, 7 and another with face lengths 3, 4, 9, and both lists sum to 16."
+  ],
+  "statement": "One graph has an embedding with face lengths 3, 6, 7 and another with face lengths 3, 4, 9, and both lists sum to 16.",
+  "choices": [
+    "Every embedding of K4 has dual isomorphic to K4, the dual of the cube is K2,2,2, and the dual of the paw has 2 vertices and 4 edges.",
+    "K5 and K3,3 are not planar. On a 5-cycle the conflict graph of the five chords is a 5-cycle, and the three chords of K3,3 pairwise conflict.",
+    "In every plane graph the face lengths sum to twice the number of edges.",
+    "One graph has an embedding with face lengths 3, 6, 7 and another with face lengths 3, 4, 9, and both lists sum to 16."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the result: Nonisomorphic duals.",
+  "response_answer": "One graph has an embedding with face lengths 3, 6, 7 and another with face lengths 3, 4, 9, and both lists sum to 16.",
+  "self_grade": true,
+  "definition_id": "def-c6s1-two-embeddings-extreme"
+}

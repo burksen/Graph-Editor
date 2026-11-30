@@ -1,0 +1,63 @@
+{
+  "id": "ident-c3s2-cover-easy",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Lemma 15.1",
+  "term": "Vertex cover",
+  "prompt": "Identify a vertex in every minimum vertex cover.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 90,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 45,
+        "y": 100
+      },
+      {
+        "id": "d",
+        "x": 45,
+        "y": 200
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "a-c",
+        "u": "c",
+        "v": "a"
+      },
+      {
+        "id": "c-d",
+        "u": "c",
+        "v": "d"
+      }
+    ]
+  },
+  "correct": [
+    "c"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "The minimum vertex covers of the triangle with a pendant are {a, c} and {b, c}. Their intersection is c. Isolated vertices are not required."
+}

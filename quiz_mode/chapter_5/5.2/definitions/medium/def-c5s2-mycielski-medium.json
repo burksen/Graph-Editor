@@ -1,0 +1,30 @@
+{
+  "id": "def-c5s2-mycielski-medium",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 21.1",
+  "term": "Mycielski construction",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ adds a copy ui of each vertex vi and one further vertex w, joins ui to the neighbors of vi and to w, and produces a graph on ____ vertices.",
+  "blanks": [
+    "Mycielski's construction",
+    "2n + 1"
+  ],
+  "statement": "Mycielski's construction adds a copy ui of each vertex vi and one further vertex w, joins ui to the neighbors of vi and to w, and produces a graph on 2n + 1 vertices.",
+  "choices": [
+    "Mycielski's construction | chord",
+    "digraph | matching",
+    "loop | 2n + 1",
+    "Mycielski's construction | 2n + 1"
+  ],
+  "choice_index": 3,
+  "response_prompt": "____ adds a copy ui of each vertex vi and one further vertex w, joins ui to the neighbors of vi and to w, and produces a graph on ____ vertices.",
+  "response_answer": "Mycielski's construction adds a copy ui of each vertex vi and one further vertex w, joins ui to the neighbors of vi and to w, and produces a graph on 2n + 1 vertices.",
+  "self_grade": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "concept-connection-equivalence-hard",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Remark 4.3",
+  "term": "Connection equivalence",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Reflexive: length ____. Symmetric: ____ the path. Transitive: Lemma ____.",
+  "blanks": [
+    "0",
+    "reversing",
+    "3.1"
+  ],
+  "statement": "Connection is an equivalence relation: reflexive by the u,u-path of length 0, symmetric by reversing a path, and transitive because two paths in series form a walk that contains a path by Lemma 3.1. A graph is connected when every vertex has a walk to one fixed vertex.",
+  "choices": [
+    "0 | reversing | 3.1",
+    "2 | alternating | 6.4",
+    "1 | deleting | 6.1",
+    "0 | repeating | 5.3"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Reflexive: length ____. Symmetric: ____ the path. Transitive: Lemma ____.",
+  "response_answer": "Connection is an equivalence relation: reflexive by the u,u-path of length 0, symmetric by reversing a path, and transitive because two paths in series form a walk that contains a path by Lemma 3.1. A graph is connected when every vertex has a walk to one fixed vertex.",
+  "self_grade": true
+}

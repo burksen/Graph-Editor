@@ -1,0 +1,29 @@
+{
+  "id": "def-1.3.1-regular-extreme",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 1.3.1",
+  "term": "Regular",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Regular: ____.",
+  "blanks": [
+    "A graph G is regular if Delta(G) = delta(G), and k-regular if the common degree is k."
+  ],
+  "statement": "A graph G is regular if Delta(G) = delta(G), and k-regular if the common degree is k.",
+  "choices": [
+    "The order of a graph G, written n(G), is the number of vertices of G. An n-vertex graph is a graph of order n.",
+    "A graph G is regular if Delta(G) = delta(G), and k-regular if the common degree is k.",
+    "The size of a graph G, written e(G), is the number of edges of G.",
+    "The neighborhood of a vertex v, written N(v), is the set of vertices adjacent to v. The vertex v is not a member of N(v)."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Regular.",
+  "response_answer": "A graph G is regular if Delta(G) = delta(G), and k-regular if the common degree is k.",
+  "self_grade": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "concept-c3s1-swap-extreme",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Lemma 13.10",
+  "term": "Augment by one",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Augment by one: ____.",
+  "blanks": [
+    "Switching along an augmenting path deletes the matching edges on the path, adds the other edges, and raises the matching size by 1."
+  ],
+  "statement": "Switching along an augmenting path deletes the matching edges on the path, adds the other edges, and raises the matching size by 1.",
+  "choices": [
+    "A single unsaturated vertex is not an augmenting path. An augmenting path has at least one edge.",
+    "Switching along an augmenting path deletes the matching edges on the path, adds the other edges, and raises the matching size by 1.",
+    "The path on four vertices is the smallest graph with a maximal matching that is not maximum. Its middle edge is maximal of size 1, and the two end edges form a matching of size 2.",
+    "The symmetric difference of two matchings has components that are paths or cycles of even length, and the edges alternate between the two matchings."
+  ],
+  "choice_index": 1,
+  "response_prompt": "Explain: Augment by one.",
+  "response_answer": "Switching along an augmenting path deletes the matching edges on the path, adds the other edges, and raises the matching size by 1.",
+  "self_grade": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "concept-c3s2-path-hard",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Lemma 15.1",
+  "term": "Returned path",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A returned ____ is ____.",
+  "blanks": [
+    "path",
+    "augmenting"
+  ],
+  "statement": "A path returned by the augmenting-path search is an augmenting path for the current matching.",
+  "choices": [
+    "loop | augmenting",
+    "path | chord",
+    "digraph | matching",
+    "path | augmenting"
+  ],
+  "choice_index": 3,
+  "response_prompt": "A returned ____ is ____.",
+  "response_answer": "A path returned by the augmenting-path search is an augmenting path for the current matching.",
+  "self_grade": true
+}

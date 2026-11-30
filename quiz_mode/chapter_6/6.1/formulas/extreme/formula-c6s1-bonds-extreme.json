@@ -1,0 +1,30 @@
+{
+  "id": "formula-c6s1-bonds-extreme",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 23.9",
+  "term": "Cycles and bonds",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "An edge set D of a plane graph is a cycle if and only if the corresponding dual edges form a bond of the dual. With H the spanning subgraph of those edges, the number of components of the dual minus those dual edges is 1 plus the size of D, minus n, plus the number of components of H."
+  ],
+  "statement": "An edge set D of a plane graph is a cycle if and only if the corresponding dual edges form a bond of the dual. With H the spanning subgraph of those edges, the number of components of the dual minus those dual edges is 1 plus the size of D, minus n, plus the number of components of H.",
+  "choices": [
+    "K5 and K3,3 are not planar. On a 5-cycle the conflict graph of the five chords is a 5-cycle, and the three chords of K3,3 pairwise conflict.",
+    "An edge set D of a plane graph is a cycle if and only if the corresponding dual edges form a bond of the dual. With H the spanning subgraph of those edges, the number of components of the dual minus those dual edges is 1 plus the size of D, minus n, plus the number of components of H.",
+    "One graph has an embedding with face lengths 3, 6, 7 and another with face lengths 3, 4, 9, and both lists sum to 16.",
+    "Every embedding of K4 has dual isomorphic to K4, the dual of the cube is K2,2,2, and the dual of the paw has 2 vertices and 4 edges."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the result: Cycles and bonds.",
+  "response_answer": "An edge set D of a plane graph is a cycle if and only if the corresponding dual edges form a bond of the dual. With H the spanning subgraph of those edges, the number of components of the dual minus those dual edges is 1 plus the size of D, minus n, plus the number of components of H.",
+  "self_grade": true,
+  "definition_id": "def-c6s1-bonds-extreme"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "concept-c6s1-k5-face-extreme",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Proposition 23.20",
+  "term": "A face with four vertices",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "In a maximal plane graph the vertices on a face form a clique of size at most 3. Four vertices on one face would let a new interior vertex form a planar K5."
+  ],
+  "statement": "In a maximal plane graph the vertices on a face form a clique of size at most 3. Four vertices on one face would let a new interior vertex form a planar K5.",
+  "choices": [
+    "Euler's formula gives a second proof that K5 and K3,3 are nonplanar: 10 exceeds 3 times 5 minus 6, and 9 exceeds 2 times 6 minus 4.",
+    "In a maximal plane graph the vertices on a face form a clique of size at most 3. Four vertices on one face would let a new interior vertex form a planar K5.",
+    "The five chords of K5 have conflict graph a 5-cycle, so at most two go inside a spanning cycle and at most two go outside. The three chords of K3,3 pairwise conflict, so they cannot all be placed.",
+    "Conflicting chords of a cycle in a plane graph do not both lie in the interior, and they do not both lie in the exterior."
+  ],
+  "choice_index": 1,
+  "response_prompt": "Explain: A face with four vertices.",
+  "response_answer": "In a maximal plane graph the vertices on a face form a clique of size at most 3. Four vertices on one face would let a new interior vertex form a planar K5.",
+  "self_grade": true
+}

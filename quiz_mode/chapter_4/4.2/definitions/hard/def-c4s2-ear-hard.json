@@ -1,0 +1,31 @@
+{
+  "id": "def-c4s2-ear-hard",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 18.6",
+  "term": "Ear",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "An ____ is a ____ whose internal vertices have ____.",
+  "blanks": [
+    "ear",
+    "maximal path",
+    "degree 2"
+  ],
+  "statement": "An ear is a maximal path whose internal vertices have degree 2 in the graph.",
+  "choices": [
+    "digraph | matching | cover",
+    "loop | maximal path | degree 2",
+    "ear | maximal path | degree 2",
+    "ear | maximal path | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "An ____ is a ____ whose internal vertices have ____.",
+  "response_answer": "An ear is a maximal path whose internal vertices have degree 2 in the graph.",
+  "self_grade": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "formula-4.7-components-compute-easy",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Proposition 4.7",
+  "term": "Component bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "By the bound of at least n-k components, a graph with 6 vertices and 4 edges has at least ____ components.",
+  "blanks": [
+    "2"
+  ],
+  "statement": "A graph with 6 vertices and 4 edges has at least 2 components.",
+  "choices": [
+    "1",
+    "4",
+    "2",
+    "10"
+  ],
+  "choice_index": 2,
+  "response_prompt": "By the bound of at least n-k components, a graph with 6 vertices and 4 edges has at least ____ components.",
+  "response_answer": "A graph with 6 vertices and 4 edges has at least 2 components.",
+  "self_grade": true,
+  "definition_id": "def-4.7-components-easy",
+  "compute": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "concept-c3s3-zero-hard",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Pitfall 16.14",
+  "term": "Degree zero",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ graph is the case k = 0, and the theorem needs k at least ____.",
+  "blanks": [
+    "0-regular",
+    "1"
+  ],
+  "statement": "A 0-regular graph with at least one vertex has no 2-factor. The hypothesis k at least 1 cannot be dropped.",
+  "choices": [
+    "0-regular | chord",
+    "0-regular | 1",
+    "loop | 1",
+    "digraph | matching"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A ____ graph is the case k = 0, and the theorem needs k at least ____.",
+  "response_answer": "A 0-regular graph with at least one vertex has no 2-factor. The hypothesis k at least 1 cannot be dropped.",
+  "self_grade": true,
+  "cited": "West stated the theorem for every regular graph of even degree. The notes correct the degree-0 case."
+}

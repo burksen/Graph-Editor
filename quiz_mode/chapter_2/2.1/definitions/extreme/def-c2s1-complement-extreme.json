@@ -1,0 +1,30 @@
+{
+  "id": "def-c2s1-complement-extreme",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Theorem 8.1",
+  "term": "Complement diameter",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Complement diameter: ____.",
+  "blanks": [
+    "If G is a simple graph and its diameter is at least 3, then the diameter of its complement is at most 3."
+  ],
+  "statement": "If G is a simple graph and its diameter is at least 3, then the diameter of its complement is at most 3.",
+  "choices": [
+    "A forest is an acyclic graph.",
+    "If G is a simple graph and its diameter is at least 3, then the diameter of its complement is at most 3.",
+    "A graph with no cycle is acyclic.",
+    "A tree is a connected acyclic graph."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Complement diameter.",
+  "response_answer": "If G is a simple graph and its diameter is at least 3, then the diameter of its complement is at most 3.",
+  "self_grade": true,
+  "formula_id": "formula-c2s1-complement-extreme"
+}

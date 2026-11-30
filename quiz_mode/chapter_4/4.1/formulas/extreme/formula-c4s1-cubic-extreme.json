@@ -1,0 +1,30 @@
+{
+  "id": "formula-c4s1-cubic-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 17.20",
+  "term": "Cubic connectivity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Cubic connectivity: ____.",
+  "blanks": [
+    "A loopless 3-regular graph other than the 3-dipole has connectivity equal to its edge-connectivity."
+  ],
+  "statement": "A loopless 3-regular graph other than the 3-dipole has connectivity equal to its edge-connectivity.",
+  "choices": [
+    "The complete bipartite graph with part sizes m and n has connectivity equal to the minimum of m and n.",
+    "A loopless 3-regular graph other than the 3-dipole has connectivity equal to its edge-connectivity.",
+    "The complete graph on n vertices has connectivity n - 1.",
+    "The connectivity kappa(G) is at most n(G) - 1, and if two vertices are nonadjacent then kappa(G) is at most n(G) - 2."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the result: Cubic connectivity.",
+  "response_answer": "A loopless 3-regular graph other than the 3-dipole has connectivity equal to its edge-connectivity.",
+  "self_grade": true,
+  "definition_id": "def-c4s1-cubic-extreme"
+}

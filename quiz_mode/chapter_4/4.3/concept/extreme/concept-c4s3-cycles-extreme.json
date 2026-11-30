@@ -1,0 +1,29 @@
+{
+  "id": "concept-c4s3-cycles-extreme",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Remark 19.14",
+  "term": "Cancel cycles",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Cancel cycles: ____.",
+  "blanks": [
+    "Flow decomposition first decreases the flow around each directed cycle of positive edges, because a feasible flow may send a unit out of the sink around a cycle."
+  ],
+  "statement": "Flow decomposition first decreases the flow around each directed cycle of positive edges, because a feasible flow may send a unit out of the sink around a cycle.",
+  "choices": [
+    "An augmenting path may traverse an edge backward, and the update then decreases the flow on that edge.",
+    "The value equals the net flow out of the source side, and that quantity is at most the total capacity of the edges that enter the sink side.",
+    "Flow decomposition first decreases the flow around each directed cycle of positive edges, because a feasible flow may send a unit out of the sink around a cycle.",
+    "A feasible flow can be maximal without being a maximum flow: the lecture flow of value 1 has that property, and another feasible flow has value 2."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Cancel cycles.",
+  "response_answer": "Flow decomposition first decreases the flow around each directed cycle of positive edges, because a feasible flow may send a unit out of the sink around a cycle.",
+  "self_grade": true
+}

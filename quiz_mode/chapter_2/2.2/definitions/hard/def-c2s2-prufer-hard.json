@@ -1,0 +1,30 @@
+{
+  "id": "def-c2s2-prufer-hard",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 1.1",
+  "term": "Prufer code",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ code: delete the least leaf and record ____ neighbors.",
+  "blanks": [
+    "Prufer",
+    "n - 2"
+  ],
+  "statement": "The Prufer code of a tree on n at least 2 labeled vertices is the list of n - 2 neighbors recorded by repeatedly deleting the least remaining leaf.",
+  "choices": [
+    "loop | n - 2",
+    "digraph | matching",
+    "Prufer | chord",
+    "Prufer | n - 2"
+  ],
+  "choice_index": 3,
+  "response_prompt": "____ code: delete the least leaf and record ____ neighbors.",
+  "response_answer": "The Prufer code of a tree on n at least 2 labeled vertices is the list of n - 2 neighbors recorded by repeatedly deleting the least remaining leaf.",
+  "self_grade": true
+}

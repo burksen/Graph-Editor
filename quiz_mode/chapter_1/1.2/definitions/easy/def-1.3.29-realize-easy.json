@@ -1,0 +1,29 @@
+{
+  "id": "def-1.3.29-realize-easy",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 1.3.29",
+  "term": "Realize",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A simple graph with degree sequence d ____ d.",
+  "blanks": [
+    "realizes"
+  ],
+  "statement": "A simple graph with degree sequence d realizes d.",
+  "choices": [
+    "contains",
+    "switches",
+    "copies",
+    "realizes"
+  ],
+  "choice_index": 3,
+  "response_prompt": "A simple graph with degree sequence d ____ d.",
+  "response_answer": "A simple graph with degree sequence d realizes d.",
+  "self_grade": true
+}

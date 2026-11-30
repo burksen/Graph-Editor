@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s1-tree-order-extreme",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Lemma 20.21",
+  "term": "Tree ordering",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Reversing a breadth-first search order puts the root last, and every other vertex has a later neighbor, so it has at most one fewer earlier neighbor than its degree."
+  ],
+  "statement": "Reversing a breadth-first search order puts the root last, and every other vertex has a later neighbor, so it has at most one fewer earlier neighbor than its degree.",
+  "choices": [
+    "For r at least 2 the join of a cycle of length 2r + 1 with a clique has chromatic number one larger than its clique number.",
+    "Reversing a breadth-first search order puts the root last, and every other vertex has a later neighbor, so it has at most one fewer earlier neighbor than its degree.",
+    "Breadth-first search 2-colors a component by the parity of distance from a root, and equal parity on an edge produces an odd cycle.",
+    "The 3-critical graphs are exactly the odd cycles, and a pair of parallel edges is not critical."
+  ],
+  "choice_index": 1,
+  "response_prompt": "Explain: Tree ordering.",
+  "response_answer": "Reversing a breadth-first search order puts the root last, and every other vertex has a later neighbor, so it has at most one fewer earlier neighbor than its degree.",
+  "self_grade": true
+}

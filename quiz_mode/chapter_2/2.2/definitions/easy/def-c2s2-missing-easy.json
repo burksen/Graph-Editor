@@ -1,0 +1,29 @@
+{
+  "id": "def-c2s2-missing-easy",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Lemma 1.4",
+  "term": "Code leaves",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The ____ are exactly the vertices that do not appear in the Prufer code.",
+  "blanks": [
+    "leaves"
+  ],
+  "statement": "The leaves are exactly the vertices that do not appear in the Prufer code.",
+  "choices": [
+    "chord",
+    "leaves",
+    "digraph",
+    "loop"
+  ],
+  "choice_index": 1,
+  "response_prompt": "The ____ are exactly the vertices that do not appear in the Prufer code.",
+  "response_answer": "The leaves are exactly the vertices that do not appear in the Prufer code.",
+  "self_grade": true
+}

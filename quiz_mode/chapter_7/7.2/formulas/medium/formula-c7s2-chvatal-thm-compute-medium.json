@@ -1,0 +1,32 @@
+{
+  "id": "formula-c7s2-chvatal-thm-compute-medium",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Theorem 27.11",
+  "term": "Chvátal's theorem",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "K3 has ____. The only index below 3 over 2 is 1, and the first degree 2 ____.",
+  "blanks": [
+    "degrees 2, 2, 2",
+    "exceeds 1"
+  ],
+  "statement": "K3 has degrees 2, 2, 2. The only index below 3 over 2 is 1, and the first degree 2 exceeds 1.",
+  "choices": [
+    "degrees 2, 2, 2 | chord",
+    "digraph | matching",
+    "degrees 2, 2, 2 | exceeds 1",
+    "loop | exceeds 1"
+  ],
+  "choice_index": 2,
+  "response_prompt": "K3 has ____. The only index below 3 over 2 is 1, and the first degree 2 ____.",
+  "response_answer": "K3 has degrees 2, 2, 2. The only index below 3 over 2 is 1, and the first degree 2 exceeds 1.",
+  "self_grade": true,
+  "definition_id": "def-c7s2-chvatal-thm-medium",
+  "compute": true
+}

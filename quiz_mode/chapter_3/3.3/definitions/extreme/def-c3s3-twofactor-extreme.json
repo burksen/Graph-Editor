@@ -1,0 +1,31 @@
+{
+  "id": "def-c3s3-twofactor-extreme",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Theorem 16.13",
+  "term": "Two-factor",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Two-factor: ____.",
+  "blanks": [
+    "For every integer k at least 1, every 2k-regular graph has a 2-factor. A 0-regular graph with at least one vertex has no 2-factor."
+  ],
+  "statement": "For every integer k at least 1, every 2k-regular graph has a 2-factor. A 0-regular graph with at least one vertex has no 2-factor.",
+  "choices": [
+    "A 1-factor is a spanning 1-regular subgraph, and a perfect matching is its set of edges. A loop contributes 2 to the degree, so a 1-factor contains no loop.",
+    "A factor of a graph is a spanning subgraph. A k-factor is a spanning k-regular subgraph.",
+    "For every integer k at least 1, every 2k-regular graph has a 2-factor. A 0-regular graph with at least one vertex has no 2-factor.",
+    "An odd component is a component of odd order, and o(H) is the number of odd components of H."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Two-factor.",
+  "response_answer": "For every integer k at least 1, every 2k-regular graph has a 2-factor. A 0-regular graph with at least one vertex has no 2-factor.",
+  "self_grade": true,
+  "formula_id": "formula-c3s3-twofactor-extreme",
+  "cited": "Degree 0 is even, but the theorem requires a positive even degree. West's unrestricted statement is corrected in the notes."
+}

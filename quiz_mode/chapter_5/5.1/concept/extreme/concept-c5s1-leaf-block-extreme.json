@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s1-leaf-block-extreme",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Remark 20.24",
+  "term": "Leaf-block neighbor",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "In the 2-connected regular case, a neighbor of the root inside a leaf block of G minus the root must be chosen off that block's cut-vertex."
+  ],
+  "statement": "In the 2-connected regular case, a neighbor of the root inside a leaf block of G minus the root must be chosen off that block's cut-vertex.",
+  "choices": [
+    "The 3-critical graphs are exactly the odd cycles, and a pair of parallel edges is not critical.",
+    "In the 2-connected regular case, a neighbor of the root inside a leaf block of G minus the root must be chosen off that block's cut-vertex.",
+    "Breadth-first search 2-colors a component by the parity of distance from a root, and equal parity on an edge produces an odd cycle.",
+    "For r at least 2 the join of a cycle of length 2r + 1 with a clique has chromatic number one larger than its clique number."
+  ],
+  "choice_index": 1,
+  "response_prompt": "Explain: Leaf-block neighbor.",
+  "response_answer": "In the 2-connected regular case, a neighbor of the root inside a leaf block of G minus the root must be chosen off that block's cut-vertex.",
+  "self_grade": true
+}

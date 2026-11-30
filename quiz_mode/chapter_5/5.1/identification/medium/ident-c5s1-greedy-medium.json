@@ -1,0 +1,53 @@
+{
+  "id": "ident-c5s1-greedy-medium",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Algorithm 20.2",
+  "term": "Greedy vertex",
+  "prompt": "Find the vertices that receive the largest color under greedy coloring from left to right.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "g0",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1",
+        "x": 100,
+        "y": 0
+      },
+      {
+        "id": "g2",
+        "x": 200,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "g0-g1",
+        "u": "g0",
+        "v": "g1"
+      },
+      {
+        "id": "g1-g2",
+        "u": "g1",
+        "v": "g2"
+      },
+      {
+        "id": "g0-g2",
+        "u": "g2",
+        "v": "g0"
+      }
+    ]
+  },
+  "correct": [
+    "g2"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "Vertices are colored in increasing x-order. The answer is every vertex that receives the largest color used."
+}

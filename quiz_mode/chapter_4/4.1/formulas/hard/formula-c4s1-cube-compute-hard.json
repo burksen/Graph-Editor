@@ -1,0 +1,33 @@
+{
+  "id": "formula-c4s1-cube-compute-hard",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Example 17.4",
+  "term": "Cube connectivity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Fill ____ ____ ____.",
+  "blanks": [
+    "3-dimensional",
+    "cube",
+    "connectivity 3"
+  ],
+  "statement": "The 3-dimensional cube has connectivity 3.",
+  "choices": [
+    "digraph | matching | cover",
+    "loop | cube | connectivity 3",
+    "3-dimensional | cube | connectivity 3",
+    "3-dimensional | cube | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Fill ____ ____ ____.",
+  "response_answer": "The 3-dimensional cube has connectivity 3.",
+  "self_grade": true,
+  "definition_id": "def-c4s1-cube-hard",
+  "compute": true
+}

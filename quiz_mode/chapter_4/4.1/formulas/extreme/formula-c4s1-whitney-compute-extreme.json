@@ -1,0 +1,31 @@
+{
+  "id": "formula-c4s1-whitney-compute-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 17.16",
+  "term": "Whitney inequality",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Whitney inequality: ____.",
+  "blanks": [
+    "In a loopless graph of minimum degree 3 on at least two vertices, the edge-connectivity is at most 3."
+  ],
+  "statement": "In a loopless graph of minimum degree 3 on at least two vertices, the edge-connectivity is at most 3.",
+  "choices": [
+    "A graph on 6 vertices has connectivity at most 5, and if it has two nonadjacent vertices then its connectivity is at most 4.",
+    "In a loopless graph of minimum degree 3 on at least two vertices, the edge-connectivity is at most 3.",
+    "The complete bipartite graph K3,3 has connectivity 3, so it is 3-connected and not 4-connected.",
+    "The complete graph on 5 vertices has connectivity 4."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the result: Whitney inequality.",
+  "response_answer": "In a loopless graph of minimum degree 3 on at least two vertices, the edge-connectivity is at most 3.",
+  "self_grade": true,
+  "definition_id": "def-c4s1-whitney-extreme",
+  "compute": true
+}

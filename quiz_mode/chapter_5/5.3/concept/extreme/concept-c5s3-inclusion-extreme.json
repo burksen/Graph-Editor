@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s3-inclusion-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Remark 22.12",
+  "term": "Inclusion-exclusion",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The subset expansion is proved by inclusion-exclusion on the maps that give the two ends of an edge the same color, and this argument allows multiple edges."
+  ],
+  "statement": "The subset expansion is proved by inclusion-exclusion on the maps that give the two ends of an edge the same color, and this argument allows multiple edges.",
+  "choices": [
+    "The chromatic number is the least k for which chi(G; k) is positive.",
+    "Two proper colorings that use different names for the same partition are counted as distinct values of chi(G; k).",
+    "The subset expansion is proved by inclusion-exclusion on the maps that give the two ends of an edge the same color, and this argument allows multiple edges.",
+    "A polynomial is determined by its values at infinitely many integers, so the chromatic polynomial is well defined."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Inclusion-exclusion.",
+  "response_answer": "The subset expansion is proved by inclusion-exclusion on the maps that give the two ends of an edge the same color, and this argument allows multiple edges.",
+  "self_grade": true
+}

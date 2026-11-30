@@ -1,0 +1,30 @@
+{
+  "id": "formula-c5s1-box-extreme",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Proposition 20.9",
+  "term": "Product chromatic number",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The chromatic number of a cartesian product equals the larger of the chromatic numbers of the factors."
+  ],
+  "statement": "The chromatic number of a cartesian product equals the larger of the chromatic numbers of the factors.",
+  "choices": [
+    "K1 is the only 1-critical graph, and K2 is the only 2-critical graph.",
+    "For every graph with at least one vertex, the chromatic number is at least the clique number and at least n(G) divided by the independence number.",
+    "The chromatic number of a cartesian product equals the larger of the chromatic numbers of the factors.",
+    "The 5-cycle and the Petersen graph both have chromatic number 3."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Product chromatic number.",
+  "response_answer": "The chromatic number of a cartesian product equals the larger of the chromatic numbers of the factors.",
+  "self_grade": true,
+  "definition_id": "def-c5s1-box-extreme"
+}

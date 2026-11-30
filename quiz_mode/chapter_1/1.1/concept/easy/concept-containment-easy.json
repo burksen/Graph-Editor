@@ -1,0 +1,29 @@
+{
+  "id": "concept-containment-easy",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Lemma 3.1",
+  "term": "Path containment",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A walk contains a path when the path occurs in the walk in order, but not necessarily as ____ steps.",
+  "blanks": [
+    "consecutive"
+  ],
+  "statement": "A walk contains a path when the vertices and edges of the path occur in the walk in order, not necessarily as consecutive steps. A u,v-path followed by a v,w-path is a u,w-walk, and that walk need not be a path.",
+  "choices": [
+    "repeated",
+    "consecutive",
+    "adjacent",
+    "closed"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A walk contains a path when the path occurs in the walk in order, but not necessarily as ____ steps.",
+  "response_answer": "A walk contains a path when the vertices and edges of the path occur in the walk in order, not necessarily as consecutive steps. A u,v-path followed by a v,w-path is a u,w-walk, and that walk need not be a path.",
+  "self_grade": true
+}

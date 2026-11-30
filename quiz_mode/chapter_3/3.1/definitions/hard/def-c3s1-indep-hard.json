@@ -1,0 +1,30 @@
+{
+  "id": "def-c3s1-indep-hard",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 13.30",
+  "term": "Independent set",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "An ____ set contains no edge, and a ____ forbids its vertex.",
+  "blanks": [
+    "independent",
+    "loop"
+  ],
+  "statement": "A set of vertices is independent when no edge has all of its ends in the set. A loop forbids its vertex.",
+  "choices": [
+    "chord | loop",
+    "matching | cover",
+    "independent | digraph",
+    "independent | loop"
+  ],
+  "choice_index": 3,
+  "response_prompt": "An ____ set contains no edge, and a ____ forbids its vertex.",
+  "response_answer": "A set of vertices is independent when no edge has all of its ends in the set. A loop forbids its vertex.",
+  "self_grade": true
+}

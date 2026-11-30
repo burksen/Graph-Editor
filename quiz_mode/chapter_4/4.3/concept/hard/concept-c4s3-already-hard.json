@@ -1,0 +1,31 @@
+{
+  "id": "concept-c4s3-already-hard",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Remark 19.20",
+  "term": "Already eliminated",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The ____ shows X is ____ from the ____.",
+  "blanks": [
+    "one-team set",
+    "already eliminated",
+    "current wins"
+  ],
+  "statement": "If W is less than the current wins of some other team, the one-team set containing that team shows that X is already eliminated.",
+  "choices": [
+    "one-team set | already eliminated | current wins",
+    "loop | already eliminated | current wins",
+    "one-team set | already eliminated | chord",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 0,
+  "response_prompt": "The ____ shows X is ____ from the ____.",
+  "response_answer": "If W is less than the current wins of some other team, the one-team set containing that team shows that X is already eliminated.",
+  "self_grade": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "concept-c2s1-starunique-extreme",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 10.3",
+  "term": "Unique star",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Unique star: ____.",
+  "blanks": [
+    "The star is the only tree on n vertices whose Wiener index equals (n - 1)^2."
+  ],
+  "statement": "The star is the only tree on n vertices whose Wiener index equals (n - 1)^2.",
+  "choices": [
+    "For an n-vertex graph, any two of the properties connected, acyclic, and n - 1 edges imply the third.",
+    "The star is the only tree on n vertices whose Wiener index equals (n - 1)^2.",
+    "In an acyclic graph, the two endpoints of a maximal nontrivial path are leaves.",
+    "Deleting a leaf from an n-vertex tree produces a tree with n - 1 vertices."
+  ],
+  "choice_index": 1,
+  "response_prompt": "Explain: Unique star.",
+  "response_answer": "The star is the only tree on n vertices whose Wiener index equals (n - 1)^2.",
+  "self_grade": true
+}

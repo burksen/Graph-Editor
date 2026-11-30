@@ -1,0 +1,30 @@
+{
+  "id": "formula-c4s2-leave-extreme",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Remark 18.13",
+  "term": "Leaving edges",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Leaving edges: ____.",
+  "blanks": [
+    "A graph or a digraph is k-edge-connected exactly when every nonempty proper vertex set has at least k edges leaving it."
+  ],
+  "statement": "A graph or a digraph is k-edge-connected exactly when every nonempty proper vertex set has at least k edges leaving it.",
+  "choices": [
+    "If x and y are distinct and nonadjacent, then kappa(x, y) equals lambda(x, y).",
+    "If G is k-connected and a new vertex is given at least k neighbors in G, then the enlarged graph keeps that connectivity.",
+    "A graph or a digraph is k-edge-connected exactly when every nonempty proper vertex set has at least k edges leaving it.",
+    "When x and y are nonadjacent, the local connectivity kappa(x, y) is at least the path number lambda(x, y)."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Leaving edges.",
+  "response_answer": "A graph or a digraph is k-edge-connected exactly when every nonempty proper vertex set has at least k edges leaving it.",
+  "self_grade": true,
+  "definition_id": "def-c4s2-leave-extreme"
+}

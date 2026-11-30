@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s2-no-isolate-extreme",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Remark 21.9",
+  "term": "No isolated vertices",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Without isolated vertices, color-critical means that every edge deletion lowers the chromatic number, because a proper subgraph that keeps every edge would have to drop a vertex and that vertex would be isolated."
+  ],
+  "statement": "Without isolated vertices, color-critical means that every edge deletion lowers the chromatic number, because a proper subgraph that keeps every edge would have to drop a vertex and that vertex would be isolated.",
+  "choices": [
+    "In an optimal coloring of a k-chromatic graph, every pair of color classes has an edge between them, since otherwise the two classes could be merged.",
+    "In a complete multipartite graph, moving a vertex from a part of size at least two larger than another part to the smaller part increases the number of edges.",
+    "If a k-coloring of the Mycielski graph uses color k only at the apex, those original vertices are recolored with the color of their copies, and no triangle contains the apex because its neighborhood is independent.",
+    "Without isolated vertices, color-critical means that every edge deletion lowers the chromatic number, because a proper subgraph that keeps every edge would have to drop a vertex and that vertex would be isolated."
+  ],
+  "choice_index": 3,
+  "response_prompt": "Explain: No isolated vertices.",
+  "response_answer": "Without isolated vertices, color-critical means that every edge deletion lowers the chromatic number, because a proper subgraph that keeps every edge would have to drop a vertex and that vertex would be isolated.",
+  "self_grade": true
+}

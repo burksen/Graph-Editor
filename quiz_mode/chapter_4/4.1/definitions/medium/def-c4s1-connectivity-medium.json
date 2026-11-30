@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s1-connectivity-medium",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 17.1",
+  "term": "Connectivity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The connectivity ____ is the minimum size of a vertex set S such that G - S is disconnected or has only one vertex, and G is ____ when that number is at least k.",
+  "blanks": [
+    "kappa(G)",
+    "k-connected"
+  ],
+  "statement": "The connectivity kappa(G) is the minimum size of a vertex set S such that G - S is disconnected or has only one vertex, and G is k-connected when that number is at least k.",
+  "choices": [
+    "loop | k-connected",
+    "kappa(G) | k-connected",
+    "digraph | matching",
+    "kappa(G) | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "The connectivity ____ is the minimum size of a vertex set S such that G - S is disconnected or has only one vertex, and G is ____ when that number is at least k.",
+  "response_answer": "The connectivity kappa(G) is the minimum size of a vertex set S such that G - S is disconnected or has only one vertex, and G is k-connected when that number is at least k.",
+  "self_grade": true
+}

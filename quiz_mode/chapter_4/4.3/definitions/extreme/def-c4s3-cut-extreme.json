@@ -1,0 +1,29 @@
+{
+  "id": "def-c4s3-cut-extreme",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 19.5",
+  "term": "Source/sink cut",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Source/sink cut: ____.",
+  "blanks": [
+    "A source/sink cut partitions the vertices into S and T with the source in S and the sink in T, and its capacity is the total capacity of the edges from S to T."
+  ],
+  "statement": "A source/sink cut partitions the vertices into S and T with the source in S and the sink in T, and its capacity is the total capacity of the edges from S to T.",
+  "choices": [
+    "For a vertex v, f+(v) is the total flow on edges leaving v and f-(v) is the total flow on edges entering v.",
+    "A flow assigns a real number to each edge of the network.",
+    "A network is a loopless digraph with a nonnegative capacity on each edge, a source s, and a sink t distinct from s.",
+    "A source/sink cut partitions the vertices into S and T with the source in S and the sink in T, and its capacity is the total capacity of the edges from S to T."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: Source/sink cut.",
+  "response_answer": "A source/sink cut partitions the vertices into S and T with the source in S and the sink in T, and its capacity is the total capacity of the edges from S to T.",
+  "self_grade": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "concept-c7s1-order-extreme",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Remark 26.12",
+  "term": "Switch, then shift",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "In the augmentation, the two-colored path is switched before the fan is shifted. Reversing that order can color an edge with a color still present at its other end."
+  ],
+  "statement": "In the augmentation, the two-colored path is switched before the fan is shifted. Reversing that order can color an edge with a color still present at its other end.",
+  "choices": [
+    "In the augmentation, the two-colored path is switched before the fan is shifted. Reversing that order can color an edge with a color still present at its other end.",
+    "With multiple edges, Delta plus 1 colors need not suffice: the fat triangle F_k needs 3k colors and its maximum degree is 2k.",
+    "An Eulerian circuit of G gives a spanning cycle of L(G), by reading the edges in the order of the circuit.",
+    "A loop has no proper edge coloring, because it meets itself at its vertex. Parallel edges are adjacent in the line graph."
+  ],
+  "choice_index": 0,
+  "response_prompt": "Explain: Switch, then shift.",
+  "response_answer": "In the augmentation, the two-colored path is switched before the fan is shifted. Reversing that order can color an edge with a color still present at its other end.",
+  "self_grade": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "formula-c5s2-k4-sub-extreme",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 21.16",
+  "term": "Forced K4-subdivision",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Every graph of chromatic number at least 4 has a K4-subdivision inside it."
+  ],
+  "statement": "Every graph of chromatic number at least 4 has a K4-subdivision inside it.",
+  "choices": [
+    "Every k-chromatic graph has at least k(k - 1)/2 edges, with equality for Kk plus isolated vertices.",
+    "If G is a k-chromatic triangle-free simple graph, then the Mycielski graph G' is (k + 1)-chromatic, still has no triangle, and has 2n(G) + 1 vertices.",
+    "Every graph of chromatic number at least 4 has a K4-subdivision inside it.",
+    "The Grotzsch graph has 11 vertices and 20 edges."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Forced K4-subdivision.",
+  "response_answer": "Every graph of chromatic number at least 4 has a K4-subdivision inside it.",
+  "self_grade": true,
+  "definition_id": "def-c5s2-k4-sub-extreme"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "def-c4s3-value-hard",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 19.1",
+  "term": "Value",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The ____ is the flow ____ minus the flow ____.",
+  "blanks": [
+    "value",
+    "entering the sink",
+    "leaving the sink"
+  ],
+  "statement": "The value of a flow is the flow entering the sink minus the flow leaving the sink.",
+  "choices": [
+    "value | entering the sink | leaving the sink",
+    "digraph | matching | cover",
+    "value | entering the sink | chord",
+    "loop | entering the sink | leaving the sink"
+  ],
+  "choice_index": 0,
+  "response_prompt": "The ____ is the flow ____ minus the flow ____.",
+  "response_answer": "The value of a flow is the flow entering the sink minus the flow leaving the sink.",
+  "self_grade": true
+}

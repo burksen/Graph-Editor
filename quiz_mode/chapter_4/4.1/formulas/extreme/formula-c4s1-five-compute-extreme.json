@@ -1,0 +1,31 @@
+{
+  "id": "formula-c4s1-five-compute-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Example 17.28",
+  "term": "Five blocks",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "That block example has exactly 5 blocks."
+  ],
+  "statement": "That block example has exactly 5 blocks.",
+  "choices": [
+    "A graph on 6 vertices has connectivity at most 5, and if it has two nonadjacent vertices then its connectivity is at most 4.",
+    "The complete graph on 5 vertices has connectivity 4.",
+    "That block example has exactly 5 blocks.",
+    "The complete bipartite graph K3,3 has connectivity 3, so it is 3-connected and not 4-connected."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Five blocks.",
+  "response_answer": "That block example has exactly 5 blocks.",
+  "self_grade": true,
+  "definition_id": "def-c4s1-five-extreme",
+  "compute": true
+}

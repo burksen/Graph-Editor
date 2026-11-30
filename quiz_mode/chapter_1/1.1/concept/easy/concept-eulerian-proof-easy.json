@@ -1,0 +1,29 @@
+{
+  "id": "concept-eulerian-proof-easy",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Theorem 8.5",
+  "term": "Eulerian characterization",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "An Eulerian circuit forces every vertex degree to be ____.",
+  "blanks": [
+    "even"
+  ],
+  "statement": "A graph is Eulerian exactly when it has at most one nontrivial component and every degree is even. Necessity pairs the edge ends along the circuit. Sufficiency deletes the edges of a cycle and detours through Eulerian circuits of the even pieces.",
+  "choices": [
+    "equal to the number of components",
+    "even",
+    "odd",
+    "at least 2"
+  ],
+  "choice_index": 1,
+  "response_prompt": "An Eulerian circuit forces every vertex degree to be ____.",
+  "response_answer": "A graph is Eulerian exactly when it has at most one nontrivial component and every degree is even. Necessity pairs the edge ends along the circuit. Sufficiency deletes the edges of a cycle and detours through Eulerian circuits of the even pieces.",
+  "self_grade": true
+}

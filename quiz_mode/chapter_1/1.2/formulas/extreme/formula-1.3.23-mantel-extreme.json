@@ -1,0 +1,30 @@
+{
+  "id": "formula-1.3.23-mantel-extreme",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 1.3.23",
+  "term": "Mantel bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Mantel bound: ____.",
+  "blanks": [
+    "The maximum number of edges in an n-vertex triangle-free simple graph is floor(n^2/4)."
+  ],
+  "statement": "The maximum number of edges in an n-vertex triangle-free simple graph is floor(n^2/4).",
+  "choices": [
+    "A simple graph on 5 vertices with minimum degree at least 2 is connected.",
+    "Nonnegative integers are the degrees of some graph if and only if their sum is even. Loops are allowed.",
+    "A connected graph on 6 vertices has at least 5 edges.",
+    "The maximum number of edges in an n-vertex triangle-free simple graph is floor(n^2/4)."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the result: Mantel bound.",
+  "response_answer": "The maximum number of edges in an n-vertex triangle-free simple graph is floor(n^2/4).",
+  "self_grade": true,
+  "definition_id": "def-1.3.23-mantel-extreme"
+}

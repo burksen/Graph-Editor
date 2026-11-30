@@ -1,0 +1,139 @@
+{
+  "id": "ident-c5s1-critical-medium",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Definition 20.2",
+  "term": "Critical subgraph",
+  "prompt": "Find the vertices of the unique critical subgraph with the same chromatic number.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "c0",
+        "x": 0,
+        "y": -120
+      },
+      {
+        "id": "c1",
+        "x": 94,
+        "y": -75
+      },
+      {
+        "id": "c2",
+        "x": 117,
+        "y": 27
+      },
+      {
+        "id": "c3",
+        "x": 52,
+        "y": 108
+      },
+      {
+        "id": "c4",
+        "x": -52,
+        "y": 108
+      },
+      {
+        "id": "c5",
+        "x": -117,
+        "y": 27
+      },
+      {
+        "id": "c6",
+        "x": -94,
+        "y": -75
+      },
+      {
+        "id": "t0",
+        "x": -280,
+        "y": 0
+      },
+      {
+        "id": "t1",
+        "x": -380,
+        "y": 0
+      },
+      {
+        "id": "t2",
+        "x": -480,
+        "y": 0
+      },
+      {
+        "id": "t3",
+        "x": -580,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "c0-c1",
+        "u": "c0",
+        "v": "c1"
+      },
+      {
+        "id": "c1-c2",
+        "u": "c1",
+        "v": "c2"
+      },
+      {
+        "id": "c2-c3",
+        "u": "c2",
+        "v": "c3"
+      },
+      {
+        "id": "c3-c4",
+        "u": "c3",
+        "v": "c4"
+      },
+      {
+        "id": "c4-c5",
+        "u": "c4",
+        "v": "c5"
+      },
+      {
+        "id": "c5-c6",
+        "u": "c5",
+        "v": "c6"
+      },
+      {
+        "id": "c0-c6",
+        "u": "c6",
+        "v": "c0"
+      },
+      {
+        "id": "c0-t0",
+        "u": "c0",
+        "v": "t0"
+      },
+      {
+        "id": "t0-t1",
+        "u": "t0",
+        "v": "t1"
+      },
+      {
+        "id": "t1-t2",
+        "u": "t1",
+        "v": "t2"
+      },
+      {
+        "id": "t2-t3",
+        "u": "t2",
+        "v": "t3"
+      }
+    ]
+  },
+  "correct": [
+    "c0",
+    "c1",
+    "c2",
+    "c3",
+    "c4",
+    "c5",
+    "c6"
+  ],
+  "count": 7,
+  "found_limit": 1,
+  "reason": "The odd cycle is the unique 3-critical induced subgraph. The tail is not needed for the chromatic number."
+}

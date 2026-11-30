@@ -1,0 +1,82 @@
+{
+  "id": "ident-c2s3-pair-medium",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Lemma 2.2",
+  "term": "Path-cut edge",
+  "prompt": "Find an edge on every marked path.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 80,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 160,
+        "y": 0
+      },
+      {
+        "id": "d",
+        "x": 240,
+        "y": 0
+      },
+      {
+        "id": "e",
+        "x": 320,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "c-d",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "d-e",
+        "u": "d",
+        "v": "e"
+      },
+      {
+        "id": "a-c",
+        "u": "a",
+        "v": "c"
+      },
+      {
+        "id": "a-d",
+        "u": "a",
+        "v": "d"
+      }
+    ]
+  },
+  "correct": [
+    "d-e"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "Chords from a reach d, so only d-e is common to every a, e-path.",
+  "marked": [
+    "a",
+    "e"
+  ]
+}

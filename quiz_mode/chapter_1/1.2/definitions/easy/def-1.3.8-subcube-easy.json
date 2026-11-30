@@ -1,0 +1,31 @@
+{
+  "id": "def-1.3.8-subcube-easy",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Example 1.3.8",
+  "term": "Subcube count",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Fixing any k-j coordinates of Q_k produces ____ copies of Q_j.",
+  "blanks": [
+    "C(k, j)*2^{k-j}"
+  ],
+  "statement": "Fixing any k-j coordinates of Q_k produces C(k, j)*2^{k-j} copies of Q_j.",
+  "choices": [
+    "C(k, j)*2^{k-j}",
+    "2^{k-j}",
+    "k*2^{k-1}",
+    "C(k, j)"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Fixing any k-j coordinates of Q_k produces ____ copies of Q_j.",
+  "response_answer": "Fixing any k-j coordinates of Q_k produces C(k, j)*2^{k-j} copies of Q_j.",
+  "self_grade": true,
+  "formula_id": "formula-1.3.8-subcube-easy",
+  "cited": "These are the subcubes obtained by fixing coordinates. The notes do not prove that every subcube arises in this way. That claim is Exercise 1.3.29."
+}

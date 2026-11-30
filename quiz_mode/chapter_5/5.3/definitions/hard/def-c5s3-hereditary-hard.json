@@ -1,0 +1,31 @@
+{
+  "id": "def-c5s3-hereditary-hard",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 22.23",
+  "term": "Hereditary family",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "family of graphs",
+    "induced subgraph",
+    "hereditary"
+  ],
+  "statement": "A family of graphs is hereditary when every induced subgraph of a member is again a member.",
+  "choices": [
+    "family of graphs | induced subgraph | hereditary",
+    "loop | induced subgraph | hereditary",
+    "digraph | matching | cover",
+    "family of graphs | induced subgraph | chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "A family of graphs is hereditary when every induced subgraph of a member is again a member.",
+  "self_grade": true
+}

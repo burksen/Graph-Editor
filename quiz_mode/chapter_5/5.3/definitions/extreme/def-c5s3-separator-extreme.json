@@ -1,0 +1,29 @@
+{
+  "id": "def-c5s3-separator-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Lemma 22.18",
+  "term": "Pair separator",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "An x,y-separating set is a set of vertices, containing neither x nor y, whose deletion puts x and y in different components."
+  ],
+  "statement": "An x,y-separating set is a set of vertices, containing neither x nor y, whose deletion puts x and y in different components.",
+  "choices": [
+    "p_r(G) is the number of partitions of the vertex set into r nonempty independent sets.",
+    "The falling factorial k_(r) is the product k(k - 1) through (k - r + 1), and k_(0) equals 1.",
+    "For a positive integer k, chi(G; k) is the number of proper colorings of the vertices with colors from 1 through k.",
+    "An x,y-separating set is a set of vertices, containing neither x nor y, whose deletion puts x and y in different components."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: Pair separator.",
+  "response_answer": "An x,y-separating set is a set of vertices, containing neither x nor y, whose deletion puts x and y in different components.",
+  "self_grade": true
+}

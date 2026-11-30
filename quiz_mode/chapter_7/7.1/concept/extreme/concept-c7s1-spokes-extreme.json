@@ -1,0 +1,29 @@
+{
+  "id": "concept-c7s1-spokes-extreme",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Example 26.9",
+  "term": "Spokes in a 2-factor",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The five spokes of the Petersen graph form an edge cut. A cycle crosses that cut an even number of times, so a 2-factor uses 0, 2, or 4 spokes."
+  ],
+  "statement": "The five spokes of the Petersen graph form an edge cut. A cycle crosses that cut an even number of times, so a 2-factor uses 0, 2, or 4 spokes.",
+  "choices": [
+    "An Eulerian circuit of G gives a spanning cycle of L(G), by reading the edges in the order of the circuit.",
+    "The five spokes of the Petersen graph form an edge cut. A cycle crosses that cut an even number of times, so a 2-factor uses 0, 2, or 4 spokes.",
+    "A loop has no proper edge coloring, because it meets itself at its vertex. Parallel edges are adjacent in the line graph.",
+    "With multiple edges, Delta plus 1 colors need not suffice: the fat triangle F_k needs 3k colors and its maximum degree is 2k."
+  ],
+  "choice_index": 1,
+  "response_prompt": "Explain: Spokes in a 2-factor.",
+  "response_answer": "The five spokes of the Petersen graph form an edge cut. A cycle crosses that cut an even number of times, so a 2-factor uses 0, 2, or 4 spokes.",
+  "self_grade": true
+}

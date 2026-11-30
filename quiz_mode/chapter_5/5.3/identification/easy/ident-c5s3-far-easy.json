@@ -1,0 +1,61 @@
+{
+  "id": "ident-c5s3-far-easy",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Lemma 22.19",
+  "term": "Far simplicial",
+  "prompt": "Identify the simplicial vertex farthest from the marked vertex.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "x",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "s",
+        "x": 0,
+        "y": 140
+      },
+      {
+        "id": "a0",
+        "x": 110,
+        "y": 0
+      },
+      {
+        "id": "a1",
+        "x": 220,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "s-x",
+        "u": "x",
+        "v": "s"
+      },
+      {
+        "id": "a0-x",
+        "u": "x",
+        "v": "a0"
+      },
+      {
+        "id": "a0-a1",
+        "u": "a0",
+        "v": "a1"
+      }
+    ]
+  },
+  "correct": [
+    "a1"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "The graph is a tree, hence chordal. The end of the long arm is the unique vertex at maximum distance, and it is a leaf.",
+  "marked": [
+    "x"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "formula-c4s2-global-vertex-compute-extreme",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 18.25",
+  "term": "Global connectivity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Global connectivity: ____.",
+  "blanks": [
+    "The 5-cycle is simple and has connectivity 2, so the minimum of lambda(x, y) is 2."
+  ],
+  "statement": "The 5-cycle is simple and has connectivity 2, so the minimum of lambda(x, y) is 2.",
+  "choices": [
+    "A cycle on 4 vertices is 2-connected, and a new vertex with at least 2 neighbors keeps the connectivity from falling.",
+    "On the 5-cycle, two nonadjacent vertices have kappa and lambda both equal to 2.",
+    "The 5-cycle is simple and has connectivity 2, so the minimum of lambda(x, y) is 2.",
+    "If xy is not an edge and there are 2 internally disjoint x,y-paths, then kappa(x, y) is at least 2."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Global connectivity.",
+  "response_answer": "The 5-cycle is simple and has connectivity 2, so the minimum of lambda(x, y) is 2.",
+  "self_grade": true,
+  "definition_id": "def-c4s2-global-vertex-extreme",
+  "cited": "The equality can fail for a multigraph whose underlying simple graph is complete. The 3-dipole has lambda 3 and connectivity 1.",
+  "compute": true
+}

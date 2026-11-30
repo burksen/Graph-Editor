@@ -1,0 +1,29 @@
+{
+  "id": "def-c5s2-subdivision-easy",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 21.15",
+  "term": "Subdivision of a graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "An H-subdivision is obtained by replacing the edges of H with pairwise ____.",
+  "blanks": [
+    "internally disjoint paths"
+  ],
+  "statement": "An H-subdivision is obtained by replacing the edges of H with pairwise internally disjoint paths.",
+  "choices": [
+    "loop",
+    "digraph",
+    "internally disjoint paths",
+    "chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "An H-subdivision is obtained by replacing the edges of H with pairwise ____.",
+  "response_answer": "An H-subdivision is obtained by replacing the edges of H with pairwise internally disjoint paths.",
+  "self_grade": true
+}

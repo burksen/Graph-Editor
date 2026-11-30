@@ -1,0 +1,30 @@
+{
+  "id": "formula-9.1-path-easy",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Proposition 9.1",
+  "term": "Path length bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A simple graph with minimum degree at least k has a path of length at least ____.",
+  "blanks": [
+    "k"
+  ],
+  "statement": "A simple graph with minimum degree at least k has a path of length at least k.",
+  "choices": [
+    "k",
+    "k-1",
+    "k+1",
+    "2k"
+  ],
+  "choice_index": 0,
+  "response_prompt": "A simple graph with minimum degree at least k has a path of length at least ____.",
+  "response_answer": "A simple graph with minimum degree at least k has a path of length at least k.",
+  "self_grade": true,
+  "definition_id": "def-9.1-path-easy"
+}

@@ -1,0 +1,164 @@
+{
+  "id": "ident-trail-ex25-medium",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Example 2.5",
+  "term": "Trail",
+  "prompt": "A trail.",
+  "target": "route",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "u",
+        "x": 90,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 180,
+        "y": 0
+      },
+      {
+        "id": "x",
+        "x": 45,
+        "y": 80
+      },
+      {
+        "id": "y",
+        "x": 135,
+        "y": 80
+      },
+      {
+        "id": "b",
+        "x": 0,
+        "y": 160
+      },
+      {
+        "id": "v",
+        "x": 90,
+        "y": 160
+      },
+      {
+        "id": "d",
+        "x": 180,
+        "y": 160
+      }
+    ],
+    "edges": [
+      {
+        "id": "ab",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "bx",
+        "u": "b",
+        "v": "x"
+      },
+      {
+        "id": "ax",
+        "u": "a",
+        "v": "x"
+      },
+      {
+        "id": "cy",
+        "u": "c",
+        "v": "y"
+      },
+      {
+        "id": "yd",
+        "u": "y",
+        "v": "d"
+      },
+      {
+        "id": "cd",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "ux",
+        "u": "u",
+        "v": "x"
+      },
+      {
+        "id": "xy",
+        "u": "x",
+        "v": "y"
+      },
+      {
+        "id": "uy",
+        "u": "u",
+        "v": "y"
+      },
+      {
+        "id": "xv",
+        "u": "x",
+        "v": "v"
+      },
+      {
+        "id": "yv",
+        "u": "y",
+        "v": "v"
+      }
+    ],
+    "routes": [
+      {
+        "id": "repeat-edge",
+        "vertices": [
+          "a",
+          "x",
+          "a",
+          "x",
+          "u",
+          "y",
+          "c",
+          "d",
+          "y",
+          "v",
+          "x",
+          "b",
+          "a"
+        ]
+      },
+      {
+        "id": "closed-trail",
+        "vertices": [
+          "x",
+          "u",
+          "y",
+          "c",
+          "d",
+          "y",
+          "v",
+          "x",
+          "b",
+          "a",
+          "x"
+        ]
+      },
+      {
+        "id": "uyxv",
+        "vertices": [
+          "u",
+          "y",
+          "x",
+          "v"
+        ]
+      }
+    ]
+  },
+  "correct": [
+    "closed-trail",
+    "uyxv"
+  ],
+  "count": 2,
+  "found_limit": 1,
+  "reason": "The closed trail of length 10 and the path u-y-x-v repeat no edge. The closed walk a,x,a,x,... repeats the edge ax."
+}

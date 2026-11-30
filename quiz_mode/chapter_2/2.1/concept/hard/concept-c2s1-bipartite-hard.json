@@ -1,0 +1,31 @@
+{
+  "id": "concept-c2s1-bipartite-hard",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Example 1.2",
+  "term": "Trees are bipartite",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A tree is ____ because it has no ____ cycle.",
+  "blanks": [
+    "bipartite",
+    "odd"
+  ],
+  "statement": "Every tree is bipartite, because a tree has no odd cycle.",
+  "choices": [
+    "digraph | matching",
+    "loop | odd",
+    "bipartite | chord",
+    "bipartite | odd"
+  ],
+  "choice_index": 3,
+  "response_prompt": "A tree is ____ because it has no ____ cycle.",
+  "response_answer": "Every tree is bipartite, because a tree has no odd cycle.",
+  "self_grade": true,
+  "cited": "Bipartite means no odd cycle, which is König's theorem from section 1.1."
+}

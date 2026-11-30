@@ -1,0 +1,31 @@
+{
+  "id": "def-4.4-isolated-hard",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 4.4",
+  "term": "Isolated vertex",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Isolated vertex: degree ____, and it is a ____ ____.",
+  "blanks": [
+    "0",
+    "trivial",
+    "component"
+  ],
+  "statement": "An isolated vertex is a vertex of degree 0. An isolated vertex forms a trivial component.",
+  "choices": [
+    "1 | cut | edge",
+    "2 | single | edge",
+    "0 | trivial | component",
+    "0 | nontrivial | path"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Isolated vertex: degree ____, and it is a ____ ____.",
+  "response_answer": "An isolated vertex is a vertex of degree 0. An isolated vertex forms a trivial component.",
+  "self_grade": true
+}

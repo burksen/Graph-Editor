@@ -1,0 +1,114 @@
+{
+  "id": "ident-c3s3-twofactor-hard",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "identification",
+  "difficulty": "hard",
+  "source": "Theorem 16.13",
+  "term": "Two-factor edge",
+  "prompt": "Two-factor edge.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": -150
+      },
+      {
+        "id": "b",
+        "x": 117,
+        "y": -94
+      },
+      {
+        "id": "c",
+        "x": 146,
+        "y": 33
+      },
+      {
+        "id": "d",
+        "x": 65,
+        "y": 135
+      },
+      {
+        "id": "e",
+        "x": -65,
+        "y": 135
+      },
+      {
+        "id": "f",
+        "x": -146,
+        "y": 33
+      },
+      {
+        "id": "g",
+        "x": -117,
+        "y": -94
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "c-d",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "d-e",
+        "u": "d",
+        "v": "e"
+      },
+      {
+        "id": "e-f",
+        "u": "e",
+        "v": "f"
+      },
+      {
+        "id": "f-g",
+        "u": "f",
+        "v": "g"
+      },
+      {
+        "id": "a-g",
+        "u": "g",
+        "v": "a"
+      },
+      {
+        "id": "a-c",
+        "u": "a",
+        "v": "c"
+      },
+      {
+        "id": "a-d",
+        "u": "a",
+        "v": "d"
+      },
+      {
+        "id": "a-e",
+        "u": "a",
+        "v": "e"
+      }
+    ]
+  },
+  "correct": [
+    "a-b",
+    "a-g",
+    "b-c",
+    "c-d",
+    "d-e",
+    "e-f",
+    "f-g"
+  ],
+  "count": 7,
+  "found_limit": 1,
+  "reason": "The outer cycle is a 2-factor. Each chord from the first vertex is not in any 2-factor."
+}

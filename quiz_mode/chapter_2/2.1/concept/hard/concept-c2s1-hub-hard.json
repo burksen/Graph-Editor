@@ -1,0 +1,30 @@
+{
+  "id": "concept-c2s1-hub-hard",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Theorem 8.1",
+  "term": "Complement hub",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ pair becomes a hub, and distances are at most ____.",
+  "blanks": [
+    "nonadjacent",
+    "3"
+  ],
+  "statement": "If the diameter is at least 3, some nonadjacent pair has no common neighbor, and in the complement that pair keeps every distance at most 3.",
+  "choices": [
+    "digraph | matching",
+    "nonadjacent | chord",
+    "loop | 3",
+    "nonadjacent | 3"
+  ],
+  "choice_index": 3,
+  "response_prompt": "A ____ pair becomes a hub, and distances are at most ____.",
+  "response_answer": "If the diameter is at least 3, some nonadjacent pair has no common neighbor, and in the complement that pair keeps every distance at most 3.",
+  "self_grade": true
+}

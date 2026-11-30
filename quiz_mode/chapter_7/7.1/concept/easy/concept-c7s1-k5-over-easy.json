@@ -1,0 +1,29 @@
+{
+  "id": "concept-c7s1-k5-over-easy",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Proposition 26.15",
+  "term": "The odd complete graph is overfull",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "K_{2n+1} is overfull: twice the number of edges is 2n times 2n plus 1, which is ____.",
+  "blanks": [
+    "greater than 2n times 2n"
+  ],
+  "statement": "K_{2n+1} is overfull: twice the number of edges is 2n times 2n plus 1, which is greater than 2n times 2n.",
+  "choices": [
+    "greater than 2n times 2n",
+    "chord",
+    "loop",
+    "digraph"
+  ],
+  "choice_index": 0,
+  "response_prompt": "K_{2n+1} is overfull: twice the number of edges is 2n times 2n plus 1, which is ____.",
+  "response_answer": "K_{2n+1} is overfull: twice the number of edges is 2n times 2n plus 1, which is greater than 2n times 2n.",
+  "self_grade": true
+}

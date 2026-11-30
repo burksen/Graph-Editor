@@ -1,0 +1,30 @@
+{
+  "id": "formula-c4s3-dual-extreme",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Corollary 19.7",
+  "term": "Weak duality",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Weak duality: ____.",
+  "blanks": [
+    "The value of a feasible flow is at most the capacity of every source/sink cut."
+  ],
+  "statement": "The value of a feasible flow is at most the capacity of every source/sink cut.",
+  "choices": [
+    "The value of a flow equals the flow entering the sink minus the flow leaving the sink.",
+    "For a feasible flow and a source/sink cut, the net flow out of the source side equals the value of the flow.",
+    "Augmenting along a path of tolerance z raises the value of the flow by z.",
+    "The value of a feasible flow is at most the capacity of every source/sink cut."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the result: Weak duality.",
+  "response_answer": "The value of a feasible flow is at most the capacity of every source/sink cut.",
+  "self_grade": true,
+  "definition_id": "def-c4s3-dual-extreme"
+}

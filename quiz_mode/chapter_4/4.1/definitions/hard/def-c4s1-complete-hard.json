@@ -1,0 +1,32 @@
+{
+  "id": "def-c4s1-complete-hard",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Example 17.3",
+  "term": "Complete connectivity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ on ____ has connectivity ____.",
+  "blanks": [
+    "complete graph",
+    "n vertices",
+    "n - 1"
+  ],
+  "statement": "The complete graph on n vertices has connectivity n - 1.",
+  "choices": [
+    "loop | n vertices | n - 1",
+    "digraph | matching | cover",
+    "complete graph | n vertices | n - 1",
+    "complete graph | n vertices | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A ____ on ____ has connectivity ____.",
+  "response_answer": "The complete graph on n vertices has connectivity n - 1.",
+  "self_grade": true,
+  "formula_id": "formula-c4s1-complete-hard"
+}

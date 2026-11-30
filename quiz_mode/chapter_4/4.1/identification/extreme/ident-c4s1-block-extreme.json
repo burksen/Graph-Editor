@@ -1,0 +1,156 @@
+{
+  "id": "ident-c4s1-block-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "identification",
+  "difficulty": "extreme",
+  "source": "Example 17.28",
+  "term": "Block vertex",
+  "prompt": ".",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": -90
+      },
+      {
+        "id": "b",
+        "x": 90,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 0,
+        "y": 90
+      },
+      {
+        "id": "d",
+        "x": -90,
+        "y": 0
+      },
+      {
+        "id": "e",
+        "x": 220,
+        "y": 0
+      },
+      {
+        "id": "f",
+        "x": 300,
+        "y": 0
+      },
+      {
+        "id": "g",
+        "x": 380,
+        "y": 0
+      },
+      {
+        "id": "h",
+        "x": 460,
+        "y": 0
+      },
+      {
+        "id": "i",
+        "x": 540,
+        "y": 0
+      },
+      {
+        "id": "j",
+        "x": 620,
+        "y": 0
+      },
+      {
+        "id": "k",
+        "x": 700,
+        "y": 0
+      },
+      {
+        "id": "m",
+        "x": 780,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "a-c",
+        "u": "a",
+        "v": "c"
+      },
+      {
+        "id": "a-d",
+        "u": "a",
+        "v": "d"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "b-d",
+        "u": "b",
+        "v": "d"
+      },
+      {
+        "id": "c-d",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "a-e",
+        "u": "a",
+        "v": "e"
+      },
+      {
+        "id": "e-f",
+        "u": "e",
+        "v": "f"
+      },
+      {
+        "id": "f-g",
+        "u": "f",
+        "v": "g"
+      },
+      {
+        "id": "g-h",
+        "u": "g",
+        "v": "h"
+      },
+      {
+        "id": "h-i",
+        "u": "h",
+        "v": "i"
+      },
+      {
+        "id": "i-j",
+        "u": "i",
+        "v": "j"
+      },
+      {
+        "id": "j-k",
+        "u": "j",
+        "v": "k"
+      },
+      {
+        "id": "k-m",
+        "u": "k",
+        "v": "m"
+      }
+    ]
+  },
+  "correct": [
+    "a",
+    "b",
+    "c",
+    "d"
+  ],
+  "count": 4,
+  "found_limit": 1,
+  "reason": "The only large block is a copy of K4, and the tail vertices lie outside it."
+}

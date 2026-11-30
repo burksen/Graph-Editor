@@ -1,0 +1,29 @@
+{
+  "id": "concept-konig-necessity-extreme",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 6.4",
+  "term": "König necessity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "König necessity: ____.",
+  "blanks": [
+    "If a graph has bipartition X, Y, every edge joins X to Y, so every walk alternates between the two sets. A closed walk then has even length, and every cycle is even."
+  ],
+  "statement": "If a graph has bipartition X, Y, every edge joins X to Y, so every walk alternates between the two sets. A closed walk then has even length, and every cycle is even.",
+  "choices": [
+    "Adjacent vertices are joined by an edge. Connected vertices are joined by a path. Adjacent vertices are connected, and connected vertices need not be adjacent.",
+    "If a graph has bipartition X, Y, every edge joins X to Y, so every walk alternates between the two sets. A closed walk then has even length, and every cycle is even.",
+    "Deleting a vertex can increase the number of components by more than 1. Deleting the center of K_{1,m} leaves m components.",
+    "The notes state that a connected bipartite graph has only one bipartition, up to swapping the two sets. The proof is Exercise 6.4 and is not written in the section."
+  ],
+  "choice_index": 1,
+  "response_prompt": "Explain: König necessity.",
+  "response_answer": "If a graph has bipartition X, Y, every edge joins X to Y, so every walk alternates between the two sets. A closed walk then has even length, and every cycle is even.",
+  "self_grade": true
+}

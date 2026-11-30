@@ -1,0 +1,31 @@
+{
+  "id": "def-c6s1-face-hard",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 23.1",
+  "term": "Face",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "faces",
+    "maximal regions",
+    "unbounded"
+  ],
+  "statement": "The faces of a plane graph are the maximal regions containing no point of the drawing, and exactly one face is unbounded.",
+  "choices": [
+    "digraph | matching | cover",
+    "faces | maximal regions | unbounded",
+    "loop | maximal regions | unbounded",
+    "faces | maximal regions | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "The faces of a plane graph are the maximal regions containing no point of the drawing, and exactly one face is unbounded.",
+  "self_grade": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "def-c7s1-classes-extreme",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 26.13",
+  "term": "Which graphs are Class 1",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Bipartite graphs and K_{2n} are Class 1. Odd cycles, K_{2n+1} and the Petersen graph are Class 2."
+  ],
+  "statement": "Bipartite graphs and K_{2n} are Class 1. Odd cycles, K_{2n+1} and the Petersen graph are Class 2.",
+  "choices": [
+    "The line graph L(G) has a vertex for each edge of G, and two of those vertices are adjacent when the edges share an endpoint.",
+    "Bipartite graphs and K_{2n} are Class 1. Odd cycles, K_{2n+1} and the Petersen graph are Class 2.",
+    "A k-edge-coloring assigns each edge a color from a set of k colors.",
+    "An edge coloring is proper when edges that share a vertex receive different colors."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Which graphs are Class 1.",
+  "response_answer": "Bipartite graphs and K_{2n} are Class 1. Odd cycles, K_{2n+1} and the Petersen graph are Class 2.",
+  "self_grade": true,
+  "formula_id": "formula-c7s1-classes-extreme"
+}

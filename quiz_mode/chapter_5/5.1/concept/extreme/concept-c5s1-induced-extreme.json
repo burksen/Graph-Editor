@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s1-induced-extreme",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 20.18",
+  "term": "Induced subgraphs",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The Szekeres-Wilf maximum can be taken over induced subgraphs, and it is at most the maximum degree, so the bound improves on one more than the maximum degree."
+  ],
+  "statement": "The Szekeres-Wilf maximum can be taken over induced subgraphs, and it is at most the maximum degree, so the bound improves on one more than the maximum degree.",
+  "choices": [
+    "Breadth-first search 2-colors a component by the parity of distance from a root, and equal parity on an edge produces an odd cycle.",
+    "For r at least 2 the join of a cycle of length 2r + 1 with a clique has chromatic number one larger than its clique number.",
+    "The Szekeres-Wilf maximum can be taken over induced subgraphs, and it is at most the maximum degree, so the bound improves on one more than the maximum degree.",
+    "The 3-critical graphs are exactly the odd cycles, and a pair of parallel edges is not critical."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Induced subgraphs.",
+  "response_answer": "The Szekeres-Wilf maximum can be taken over induced subgraphs, and it is at most the maximum degree, so the bound improves on one more than the maximum degree.",
+  "self_grade": true
+}

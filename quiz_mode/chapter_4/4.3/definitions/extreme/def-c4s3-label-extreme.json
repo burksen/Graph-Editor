@@ -1,0 +1,29 @@
+{
+  "id": "def-c4s3-label-extreme",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Algorithm 19.1",
+  "term": "Labeling sets",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Labeling sets: ____.",
+  "blanks": [
+    "Ford-Fulkerson labeling grows a reached set that starts as the source alone, and it moves a reached vertex into the searched set after scanning the edges at that vertex."
+  ],
+  "statement": "Ford-Fulkerson labeling grows a reached set that starts as the source alone, and it moves a reached vertex into the searched set after scanning the edges at that vertex.",
+  "choices": [
+    "Ford-Fulkerson labeling grows a reached set that starts as the source alone, and it moves a reached vertex into the searched set after scanning the edges at that vertex.",
+    "A flow assigns a real number to each edge of the network.",
+    "For a vertex v, f+(v) is the total flow on edges leaving v and f-(v) is the total flow on edges entering v.",
+    "A network is a loopless digraph with a nonnegative capacity on each edge, a source s, and a sink t distinct from s."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Labeling sets.",
+  "response_answer": "Ford-Fulkerson labeling grows a reached set that starts as the source alone, and it moves a reached vertex into the searched set after scanning the edges at that vertex.",
+  "self_grade": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "def-1.3.17-union-medium",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 1.3.17",
+  "term": "Disjoint union",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The disjoint union of graphs G and H with ____ vertex sets is written ____.",
+  "blanks": [
+    "disjoint",
+    "G+H"
+  ],
+  "statement": "The disjoint union of graphs G and H with disjoint vertex sets is written G+H.",
+  "choices": [
+    "equal | mG",
+    "disjoint | G+H",
+    "disjoint | G-H",
+    "shared | G join H"
+  ],
+  "choice_index": 1,
+  "response_prompt": "The disjoint union of graphs G and H with ____ vertex sets is written ____.",
+  "response_answer": "The disjoint union of graphs G and H with disjoint vertex sets is written G+H.",
+  "self_grade": true
+}

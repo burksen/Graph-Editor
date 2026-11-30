@@ -1,0 +1,31 @@
+{
+  "id": "formula-c5s3-recurrence-compute-easy",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Theorem 22.6",
+  "term": "Deletion-contraction",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Deleting an edge of the 4-cycle leaves a tree on 4 vertices, and contracting that edge ____.",
+  "blanks": [
+    "leaves K3"
+  ],
+  "statement": "Deleting an edge of the 4-cycle leaves a tree on 4 vertices, and contracting that edge leaves K3.",
+  "choices": [
+    "digraph",
+    "loop",
+    "leaves K3",
+    "chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Deleting an edge of the 4-cycle leaves a tree on 4 vertices, and contracting that edge ____.",
+  "response_answer": "Deleting an edge of the 4-cycle leaves a tree on 4 vertices, and contracting that edge leaves K3.",
+  "self_grade": true,
+  "definition_id": "def-c5s3-recurrence-easy",
+  "compute": true
+}

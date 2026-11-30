@@ -1,0 +1,109 @@
+{
+  "id": "ident-c2s1-leaf-extreme",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "identification",
+  "difficulty": "extreme",
+  "source": "Definition 1.1",
+  "term": "Leaf",
+  "prompt": ".",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 80,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 160,
+        "y": 0
+      },
+      {
+        "id": "d",
+        "x": 240,
+        "y": 0
+      },
+      {
+        "id": "e",
+        "x": 320,
+        "y": 0
+      },
+      {
+        "id": "f",
+        "x": 400,
+        "y": 0
+      },
+      {
+        "id": "g",
+        "x": 480,
+        "y": 0
+      },
+      {
+        "id": "h",
+        "x": 560,
+        "y": 0
+      },
+      {
+        "id": "i",
+        "x": 640,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "c-d",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "d-e",
+        "u": "d",
+        "v": "e"
+      },
+      {
+        "id": "e-f",
+        "u": "e",
+        "v": "f"
+      },
+      {
+        "id": "f-g",
+        "u": "f",
+        "v": "g"
+      },
+      {
+        "id": "g-h",
+        "u": "g",
+        "v": "h"
+      },
+      {
+        "id": "h-i",
+        "u": "h",
+        "v": "i"
+      }
+    ]
+  },
+  "correct": [
+    "a",
+    "i"
+  ],
+  "count": 2,
+  "found_limit": 1,
+  "reason": "The ends of a path are the only degree-1 vertices."
+}

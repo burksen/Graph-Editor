@@ -1,0 +1,31 @@
+{
+  "id": "def-1.3.2-order-hard",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 1.3.2",
+  "term": "Order",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ of G, written n(G): number of ____. An n-vertex graph has order ____.",
+  "blanks": [
+    "order",
+    "vertices",
+    "n"
+  ],
+  "statement": "The order of a graph G, written n(G), is the number of vertices of G. An n-vertex graph is a graph of order n.",
+  "choices": [
+    "size | edges | e(G)",
+    "order | vertices | n",
+    "order | edges | k",
+    "degree | neighbors | d(v)"
+  ],
+  "choice_index": 1,
+  "response_prompt": "____ of G, written n(G): number of ____. An n-vertex graph has order ____.",
+  "response_answer": "The order of a graph G, written n(G), is the number of vertices of G. An n-vertex graph is a graph of order n.",
+  "self_grade": true
+}

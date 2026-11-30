@@ -1,0 +1,29 @@
+{
+  "id": "concept-c4s3-certificate-easy",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Lemma 19.8",
+  "term": "Cut certificate",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "When labeling returns a cut, every edge leaving the reached set is saturated, every edge entering it has ____, and the capacity of the cut equals the value.",
+  "blanks": [
+    "flow 0"
+  ],
+  "statement": "When labeling returns a cut, every edge leaving the reached set is saturated, every edge entering it has flow 0, and the capacity of the cut equals the value.",
+  "choices": [
+    "loop",
+    "flow 0",
+    "digraph",
+    "chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "When labeling returns a cut, every edge leaving the reached set is saturated, every edge entering it has ____, and the capacity of the cut equals the value.",
+  "response_answer": "When labeling returns a cut, every edge leaving the reached set is saturated, every edge entering it has flow 0, and the capacity of the cut equals the value.",
+  "self_grade": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s2-neighborhood-easy",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Theorem 21.8",
+  "term": "Turan induction",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Turan's proof takes a vertex x of maximum degree and applies induction to the subgraph induced by the ____.",
+  "blanks": [
+    "neighbors of x"
+  ],
+  "statement": "Turan's proof takes a vertex x of maximum degree and applies induction to the subgraph induced by the neighbors of x.",
+  "choices": [
+    "chord",
+    "digraph",
+    "neighbors of x",
+    "loop"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Turan's proof takes a vertex x of maximum degree and applies induction to the subgraph induced by the ____.",
+  "response_answer": "Turan's proof takes a vertex x of maximum degree and applies induction to the subgraph induced by the neighbors of x.",
+  "self_grade": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "concept-c3s1-single-extreme",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Remark 13.9",
+  "term": "Positive length",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Positive length: ____.",
+  "blanks": [
+    "A single unsaturated vertex is not an augmenting path. An augmenting path has at least one edge."
+  ],
+  "statement": "A single unsaturated vertex is not an augmenting path. An augmenting path has at least one edge.",
+  "choices": [
+    "A single unsaturated vertex is not an augmenting path. An augmenting path has at least one edge.",
+    "The path on four vertices is the smallest graph with a maximal matching that is not maximum. Its middle edge is maximal of size 1, and the two end edges form a matching of size 2.",
+    "Switching along an augmenting path deletes the matching edges on the path, adds the other edges, and raises the matching size by 1.",
+    "The symmetric difference of two matchings has components that are paths or cycles of even length, and the edges alternate between the two matchings."
+  ],
+  "choice_index": 0,
+  "response_prompt": "Explain: Positive length.",
+  "response_answer": "A single unsaturated vertex is not an augmenting path. An augmenting path has at least one edge.",
+  "self_grade": true
+}

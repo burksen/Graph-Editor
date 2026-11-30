@@ -1,0 +1,114 @@
+{
+  "id": "ident-c7s2-forced-hard",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "identification",
+  "difficulty": "hard",
+  "source": "Example 27.3",
+  "term": "Degree-2 edge",
+  "prompt": "Degree-2 edge.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "k0",
+        "x": 0,
+        "y": -180
+      },
+      {
+        "id": "k1",
+        "x": 171,
+        "y": -56
+      },
+      {
+        "id": "k2",
+        "x": 106,
+        "y": 146
+      },
+      {
+        "id": "k3",
+        "x": -106,
+        "y": 146
+      },
+      {
+        "id": "k4",
+        "x": -171,
+        "y": -56
+      },
+      {
+        "id": "e",
+        "x": 0,
+        "y": -360
+      }
+    ],
+    "edges": [
+      {
+        "id": "k0-k1",
+        "u": "k0",
+        "v": "k1"
+      },
+      {
+        "id": "k0-k2",
+        "u": "k0",
+        "v": "k2"
+      },
+      {
+        "id": "k0-k3",
+        "u": "k0",
+        "v": "k3"
+      },
+      {
+        "id": "k0-k4",
+        "u": "k0",
+        "v": "k4"
+      },
+      {
+        "id": "k1-k2",
+        "u": "k1",
+        "v": "k2"
+      },
+      {
+        "id": "k1-k3",
+        "u": "k1",
+        "v": "k3"
+      },
+      {
+        "id": "k1-k4",
+        "u": "k1",
+        "v": "k4"
+      },
+      {
+        "id": "k2-k3",
+        "u": "k2",
+        "v": "k3"
+      },
+      {
+        "id": "k2-k4",
+        "u": "k2",
+        "v": "k4"
+      },
+      {
+        "id": "k3-k4",
+        "u": "k3",
+        "v": "k4"
+      },
+      {
+        "id": "e-k0",
+        "u": "k0",
+        "v": "e"
+      },
+      {
+        "id": "e-k1",
+        "u": "k1",
+        "v": "e"
+      }
+    ]
+  },
+  "correct": [
+    "e-k0",
+    "e-k1"
+  ],
+  "count": 2,
+  "found_limit": 1,
+  "reason": "The ear vertex has degree 2. Its two edges are the edges forced by that degree, except on the triangle where the third vertex also has degree 2."
+}

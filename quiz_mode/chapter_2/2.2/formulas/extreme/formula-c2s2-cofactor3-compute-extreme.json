@@ -1,0 +1,32 @@
+{
+  "id": "formula-c2s2-cofactor3-compute-extreme",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 4.6",
+  "term": "Spoiled cofactor",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Spoiled cofactor: ____.",
+  "blanks": [
+    "With the loop left in the degree, the cofactor is 3 rather than 1."
+  ],
+  "statement": "With the loop left in the degree, the cofactor is 3 rather than 1.",
+  "choices": [
+    "There are exactly 16 trees on a fixed set of 4 vertices.",
+    "With the loop left in the degree, the cofactor is 3 rather than 1.",
+    "The Prufer code of a tree on 6 vertices has length 4.",
+    "A vertex of degree 4 appears 3 times in the Prufer code."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the result: Spoiled cofactor.",
+  "response_answer": "With the loop left in the degree, the cofactor is 3 rather than 1.",
+  "self_grade": true,
+  "definition_id": "def-c2s2-cofactor3-extreme",
+  "cited": "The Matrix Tree Theorem is proved in these notes. West lists the section as optional.",
+  "compute": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "def-c4s2-fan-lemma-medium",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Theorem 18.28",
+  "term": "Fan Lemma",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A graph is k-connected exactly when it has at least ____ vertices and every vertex x has an x,U-fan of ____ whenever U has at least k vertices other than x.",
+  "blanks": [
+    "k + 1",
+    "size k"
+  ],
+  "statement": "A graph is k-connected exactly when it has at least k + 1 vertices and every vertex x has an x,U-fan of size k whenever U has at least k vertices other than x.",
+  "choices": [
+    "loop | size k",
+    "k + 1 | size k",
+    "digraph | matching",
+    "k + 1 | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A graph is k-connected exactly when it has at least ____ vertices and every vertex x has an x,U-fan of ____ whenever U has at least k vertices other than x.",
+  "response_answer": "A graph is k-connected exactly when it has at least k + 1 vertices and every vertex x has an x,U-fan of size k whenever U has at least k vertices other than x.",
+  "self_grade": true,
+  "formula_id": "formula-c4s2-fan-lemma-medium"
+}

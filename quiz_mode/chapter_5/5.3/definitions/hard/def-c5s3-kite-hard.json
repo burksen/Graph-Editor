@@ -1,0 +1,32 @@
+{
+  "id": "def-c5s3-kite-hard",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Example 22.13",
+  "term": "The kite",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "K4 minus one edge",
+    "k(k - 1)",
+    "(k - 2) squared"
+  ],
+  "statement": "The graph K4 minus one edge has chromatic polynomial k(k - 1)(k - 2) squared.",
+  "choices": [
+    "K4 minus one edge | k(k - 1) | (k - 2) squared",
+    "loop | k(k - 1) | (k - 2) squared",
+    "K4 minus one edge | k(k - 1) | chord",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "The graph K4 minus one edge has chromatic polynomial k(k - 1)(k - 2) squared.",
+  "self_grade": true,
+  "formula_id": "formula-c5s3-kite-hard"
+}

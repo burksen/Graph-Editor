@@ -1,0 +1,29 @@
+{
+  "id": "concept-adjacent-connected-extreme",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Pitfall 4.2",
+  "term": "Adjacent and connected",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Adjacent and connected: ____.",
+  "blanks": [
+    "Adjacent vertices are joined by an edge. Connected vertices are joined by a path. Adjacent vertices are connected, and connected vertices need not be adjacent."
+  ],
+  "statement": "Adjacent vertices are joined by an edge. Connected vertices are joined by a path. Adjacent vertices are connected, and connected vertices need not be adjacent.",
+  "choices": [
+    "Adjacent vertices are joined by an edge. Connected vertices are joined by a path. Adjacent vertices are connected, and connected vertices need not be adjacent.",
+    "Connection is an equivalence relation: reflexive by the u,u-path of length 0, symmetric by reversing a path, and transitive because two paths in series form a walk that contains a path by Lemma 3.1. A graph is connected when every vertex has a walk to one fixed vertex.",
+    "In strong induction, the induction step assumes P(k) for every k with 1 ≤ k < n and concludes P(n). The basis step is P(1). That assumption is the induction hypothesis, and n is the induction parameter.",
+    "Deleting a vertex can increase the number of components by more than 1. Deleting the center of K_{1,m} leaves m components."
+  ],
+  "choice_index": 0,
+  "response_prompt": "Explain: Adjacent and connected.",
+  "response_answer": "Adjacent vertices are joined by an edge. Connected vertices are joined by a path. Adjacent vertices are connected, and connected vertices need not be adjacent.",
+  "self_grade": true
+}

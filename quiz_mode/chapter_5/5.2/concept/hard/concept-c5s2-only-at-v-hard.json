@@ -1,0 +1,31 @@
+{
+  "id": "concept-c5s2-only-at-v-hard",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Proposition 21.10",
+  "term": "A private color",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "k-critical",
+    "nowhere else",
+    "neighbor of v"
+  ],
+  "statement": "In a k-critical graph, each vertex v has a proper k-coloring in which the color of v appears nowhere else and every other color appears on a neighbor of v.",
+  "choices": [
+    "k-critical | nowhere else | chord",
+    "loop | nowhere else | neighbor of v",
+    "digraph | matching | cover",
+    "k-critical | nowhere else | neighbor of v"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "In a k-critical graph, each vertex v has a proper k-coloring in which the color of v appears nowhere else and every other color appears on a neighbor of v.",
+  "self_grade": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "formula-c2s2-cayley-compute-extreme",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 2.1",
+  "term": "Cayley count",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "There are exactly 16 trees on a fixed set of 4 vertices."
+  ],
+  "statement": "There are exactly 16 trees on a fixed set of 4 vertices.",
+  "choices": [
+    "There are exactly 16 trees on a fixed set of 4 vertices.",
+    "The degrees 3, 1, 1, 1 are realized by exactly 1 tree on vertices 1 through 4.",
+    "The Prufer code of a tree on 6 vertices has length 4.",
+    "A vertex of degree 4 appears 3 times in the Prufer code."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the result: Cayley count.",
+  "response_answer": "There are exactly 16 trees on a fixed set of 4 vertices.",
+  "self_grade": true,
+  "definition_id": "def-c2s2-cayley-extreme",
+  "compute": true
+}

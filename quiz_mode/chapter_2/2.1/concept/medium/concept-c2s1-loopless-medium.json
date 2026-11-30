@@ -1,0 +1,31 @@
+{
+  "id": "concept-c2s1-loopless-medium",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Pitfall 3.2",
+  "term": "Loopless paths",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Unique paths between every pair characterize trees only among ____ graphs, because a ____ is not a path.",
+  "blanks": [
+    "loopless",
+    "loop"
+  ],
+  "statement": "Unique paths between every pair characterize trees only among loopless graphs, because a loop is not a path.",
+  "choices": [
+    "chord | loop",
+    "loopless | loop",
+    "matching | cover",
+    "loopless | digraph"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Unique paths between every pair characterize trees only among ____ graphs, because a ____ is not a path.",
+  "response_answer": "Unique paths between every pair characterize trees only among loopless graphs, because a loop is not a path.",
+  "self_grade": true,
+  "cited": "A tree with a loop added still joins distinct vertices by a unique path and is not a tree."
+}

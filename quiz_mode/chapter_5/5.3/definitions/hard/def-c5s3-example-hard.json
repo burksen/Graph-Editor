@@ -1,0 +1,32 @@
+{
+  "id": "def-c5s3-example-hard",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Example 22.16",
+  "term": "A six-vertex elimination",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "six-vertex",
+    "d values 0, 1, 1, 2, 3, 2",
+    "(k - 3)"
+  ],
+  "statement": "The six-vertex elimination example has d values 0, 1, 1, 2, 3, 2 and chromatic polynomial k(k - 1) squared (k - 2) squared (k - 3).",
+  "choices": [
+    "six-vertex | d values 0, 1, 1, 2, 3, 2 | chord",
+    "digraph | matching | cover",
+    "six-vertex | d values 0, 1, 1, 2, 3, 2 | (k - 3)",
+    "loop | d values 0, 1, 1, 2, 3, 2 | (k - 3)"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "The six-vertex elimination example has d values 0, 1, 1, 2, 3, 2 and chromatic polynomial k(k - 1) squared (k - 2) squared (k - 3).",
+  "self_grade": true,
+  "formula_id": "formula-c5s3-example-hard"
+}

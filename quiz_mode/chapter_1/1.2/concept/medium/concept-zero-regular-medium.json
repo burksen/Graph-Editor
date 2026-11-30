@@ -1,0 +1,30 @@
+{
+  "id": "concept-zero-regular-medium",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Remark S1.2",
+  "term": "Zero-regular bipartite",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "An edgeless bipartite graph may use ____ parts, and a bipartite graph has no ____.",
+  "blanks": [
+    "unbalanced",
+    "loop"
+  ],
+  "statement": "The hypothesis k > 0 cannot be dropped. The edgeless graph is 0-regular and bipartite under every partition, including unbalanced ones. A bipartite graph has no loop.",
+  "choices": [
+    "equal | loop",
+    "balanced | edge",
+    "unbalanced | loop",
+    "unbalanced | cycle"
+  ],
+  "choice_index": 2,
+  "response_prompt": "An edgeless bipartite graph may use ____ parts, and a bipartite graph has no ____.",
+  "response_answer": "The hypothesis k > 0 cannot be dropped. The edgeless graph is 0-regular and bipartite under every partition, including unbalanced ones. A bipartite graph has no loop.",
+  "self_grade": true
+}

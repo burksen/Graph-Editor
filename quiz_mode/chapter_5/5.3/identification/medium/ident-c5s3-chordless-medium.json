@@ -1,0 +1,117 @@
+{
+  "id": "ident-c5s3-chordless-medium",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Definition 22.17",
+  "term": "Chordless cycle",
+  "prompt": "Find the vertices of the unique chordless cycle of length at least 4.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "c0",
+        "x": 0,
+        "y": -120
+      },
+      {
+        "id": "c1",
+        "x": 114,
+        "y": -37
+      },
+      {
+        "id": "c2",
+        "x": 71,
+        "y": 97
+      },
+      {
+        "id": "c3",
+        "x": -71,
+        "y": 97
+      },
+      {
+        "id": "c4",
+        "x": -114,
+        "y": -37
+      },
+      {
+        "id": "t0",
+        "x": -280,
+        "y": 0
+      },
+      {
+        "id": "t1",
+        "x": -380,
+        "y": 0
+      },
+      {
+        "id": "t2",
+        "x": -480,
+        "y": 0
+      },
+      {
+        "id": "t3",
+        "x": -580,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "c0-c1",
+        "u": "c0",
+        "v": "c1"
+      },
+      {
+        "id": "c1-c2",
+        "u": "c1",
+        "v": "c2"
+      },
+      {
+        "id": "c2-c3",
+        "u": "c2",
+        "v": "c3"
+      },
+      {
+        "id": "c3-c4",
+        "u": "c3",
+        "v": "c4"
+      },
+      {
+        "id": "c0-c4",
+        "u": "c4",
+        "v": "c0"
+      },
+      {
+        "id": "c0-t0",
+        "u": "c0",
+        "v": "t0"
+      },
+      {
+        "id": "t0-t1",
+        "u": "t0",
+        "v": "t1"
+      },
+      {
+        "id": "t1-t2",
+        "u": "t1",
+        "v": "t2"
+      },
+      {
+        "id": "t2-t3",
+        "u": "t2",
+        "v": "t3"
+      }
+    ]
+  },
+  "correct": [
+    "c0",
+    "c1",
+    "c2",
+    "c3",
+    "c4"
+  ],
+  "count": 5,
+  "found_limit": 1,
+  "reason": "The attached path creates no second cycle, so the original cycle is the unique chordless cycle."
+}

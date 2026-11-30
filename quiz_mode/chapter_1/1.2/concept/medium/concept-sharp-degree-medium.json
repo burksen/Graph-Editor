@@ -1,0 +1,30 @@
+{
+  "id": "concept-sharp-degree-medium",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Example 1.3.16",
+  "term": "Sharp degree threshold",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The minimum degree of this disconnected graph is ____, so the hypothesis cannot be ____.",
+  "blanks": [
+    "floor(n/2)-1",
+    "weakened"
+  ],
+  "statement": "The disjoint union of K_floor(n/2) and K_ceil(n/2) has minimum degree floor(n/2)-1 and is disconnected. The hypothesis of Proposition 1.3.15 cannot be weakened. Floors and ceilings give one family for every n.",
+  "choices": [
+    "floor(n/2)-1 | strengthened",
+    "floor(n/2)-1 | weakened",
+    "ceil(n/2) | dropped",
+    "floor(n/2) | weakened"
+  ],
+  "choice_index": 1,
+  "response_prompt": "The minimum degree of this disconnected graph is ____, so the hypothesis cannot be ____.",
+  "response_answer": "The disjoint union of K_floor(n/2) and K_ceil(n/2) has minimum degree floor(n/2)-1 and is disconnected. The hypothesis of Proposition 1.3.15 cannot be weakened. Floors and ceilings give one family for every n.",
+  "self_grade": true
+}

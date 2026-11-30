@@ -1,0 +1,31 @@
+{
+  "id": "concept-loop-construction-medium",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Proposition 1.3.28",
+  "term": "Loop construction",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Each pair of odd values is joined by an ____, and the remaining demand is absorbed by ____.",
+  "blanks": [
+    "edge",
+    "loops"
+  ],
+  "statement": "Necessity is the degree-sum formula, so the sum of the degrees is even. Sufficiency pairs the odd values, joins each pair by an edge, and places floor(d_i/2) loops at each vertex. The loopless characterisation is Exercise 1.3.63 and is not proved here. An inductive proof is Exercise 1.3.56 and is not written here.",
+  "choices": [
+    "edge | paths",
+    "loop | edges",
+    "cycle | loops",
+    "edge | loops"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Each pair of odd values is joined by an ____, and the remaining demand is absorbed by ____.",
+  "response_answer": "Necessity is the degree-sum formula, so the sum of the degrees is even. Sufficiency pairs the odd values, joins each pair by an edge, and places floor(d_i/2) loops at each vertex. The loopless characterisation is Exercise 1.3.63 and is not proved here. An inductive proof is Exercise 1.3.56 and is not written here.",
+  "self_grade": true,
+  "cited": "The loopless characterisation is Exercise 1.3.63 and is not proved in section 1.2. An inductive proof of Proposition 1.3.28 is Exercise 1.3.56 and is not written in section 1.2."
+}

@@ -1,0 +1,30 @@
+{
+  "id": "concept-h-free-conventions-medium",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Remark S2.2",
+  "term": "H-free conventions",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "They agree when H is ____, because a complete subgraph is ____.",
+  "blanks": [
+    "complete",
+    "induced"
+  ],
+  "statement": "One reading of H-free forbids an induced copy of H. Another forbids any subgraph isomorphic to H. The two readings agree when H is complete, because a complete subgraph is induced. Triangle-free does not depend on the choice, so Theorem 1.3.23 does not use the induced convention.",
+  "choices": [
+    "empty | induced",
+    "complete | forbidden",
+    "bipartite | induced",
+    "complete | induced"
+  ],
+  "choice_index": 3,
+  "response_prompt": "They agree when H is ____, because a complete subgraph is ____.",
+  "response_answer": "One reading of H-free forbids an induced copy of H. Another forbids any subgraph isomorphic to H. The two readings agree when H is complete, because a complete subgraph is induced. Triangle-free does not depend on the choice, so Theorem 1.3.23 does not use the induced convention.",
+  "self_grade": true
+}

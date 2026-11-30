@@ -1,0 +1,31 @@
+{
+  "id": "def-c5s3-chordal-hard",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 22.17",
+  "term": "Chordal",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "length at least 4",
+    "chordless cycle",
+    "chordal"
+  ],
+  "statement": "A chordless cycle has length at least 4 and no chord, and a graph is chordal when it is simple and has no such cycle.",
+  "choices": [
+    "length at least 4 | chordless cycle | chordal",
+    "loop | chordless cycle | chordal",
+    "length at least 4 | chordless cycle | chord",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "A chordless cycle has length at least 4 and no chord, and a graph is chordal when it is simple and has no such cycle.",
+  "self_grade": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "concept-c6s1-lemma-medium",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Lemma 23.2",
+  "term": "Chords on one side",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Conflicting chords of a cycle in a plane graph do not both lie in ____, and they do not both lie in ____.",
+  "blanks": [
+    "the interior",
+    "the exterior"
+  ],
+  "statement": "Conflicting chords of a cycle in a plane graph do not both lie in the interior, and they do not both lie in the exterior.",
+  "choices": [
+    "digraph | matching",
+    "the interior | chord",
+    "the interior | the exterior",
+    "loop | the exterior"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Conflicting chords of a cycle in a plane graph do not both lie in ____, and they do not both lie in ____.",
+  "response_answer": "Conflicting chords of a cycle in a plane graph do not both lie in the interior, and they do not both lie in the exterior.",
+  "self_grade": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "concept-c3s1-single-medium",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Remark 13.9",
+  "term": "Positive length",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A single unsaturated ____ is not an augmenting path. An augmenting path has at least one ____.",
+  "blanks": [
+    "vertex",
+    "edge"
+  ],
+  "statement": "A single unsaturated vertex is not an augmenting path. An augmenting path has at least one edge.",
+  "choices": [
+    "digraph | matching",
+    "vertex | chord",
+    "vertex | edge",
+    "loop | edge"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A single unsaturated ____ is not an augmenting path. An augmenting path has at least one ____.",
+  "response_answer": "A single unsaturated vertex is not an augmenting path. An augmenting path has at least one edge.",
+  "self_grade": true
+}

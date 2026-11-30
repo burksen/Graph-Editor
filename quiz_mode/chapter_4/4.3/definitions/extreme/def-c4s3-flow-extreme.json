@@ -1,0 +1,29 @@
+{
+  "id": "def-c4s3-flow-extreme",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 19.1",
+  "term": "Flow",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Flow: ____.",
+  "blanks": [
+    "A flow assigns a real number to each edge of the network."
+  ],
+  "statement": "A flow assigns a real number to each edge of the network.",
+  "choices": [
+    "For a vertex v, f+(v) is the total flow on edges leaving v and f-(v) is the total flow on edges entering v.",
+    "A flow is feasible when the flow on each edge lies between 0 and its capacity and every vertex other than the source and the sink has flow in equal to flow out.",
+    "A flow assigns a real number to each edge of the network.",
+    "A network is a loopless digraph with a nonnegative capacity on each edge, a source s, and a sink t distinct from s."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Flow.",
+  "response_answer": "A flow assigns a real number to each edge of the network.",
+  "self_grade": true
+}

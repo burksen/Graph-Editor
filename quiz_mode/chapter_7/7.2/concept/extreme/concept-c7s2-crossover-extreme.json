@@ -1,0 +1,29 @@
+{
+  "id": "concept-c7s2-crossover-extreme",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Algorithm 27.1",
+  "term": "The crossover",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Given a spanning path from u to v and an index in both S and T, the cycle uses the edge from u to the next path vertex, jumps along the path to v, and returns along the earlier path edge to v. The path edge between those two indices is dropped."
+  ],
+  "statement": "Given a spanning path from u to v and an index in both S and T, the cycle uses the edge from u to the next path vertex, jumps along the path to v, and returns along the earlier path edge to v. The path edge between those two indices is dropped.",
+  "choices": [
+    "Three vertices of degree 2 can force all six of their edges into every Hamiltonian cycle, and three of those edges can meet one vertex. The component condition can hold and the graph can still fail to be Hamiltonian.",
+    "A Hamiltonian cycle of the Petersen graph would be a 2-factor isomorphic to a 10-cycle. Every 2-factor is two 5-cycles, by the edge-coloring argument of Lecture 26.",
+    "Deleting S from a Hamiltonian cycle leaves at most as many paths as the size of S, and every component of G minus S contains one of those paths.",
+    "Given a spanning path from u to v and an index in both S and T, the cycle uses the edge from u to the next path vertex, jumps along the path to v, and returns along the earlier path edge to v. The path edge between those two indices is dropped."
+  ],
+  "choice_index": 3,
+  "response_prompt": "Explain: The crossover.",
+  "response_answer": "Given a spanning path from u to v and an index in both S and T, the cycle uses the edge from u to the next path vertex, jumps along the path to v, and returns along the earlier path edge to v. The path edge between those two indices is dropped.",
+  "self_grade": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "concept-longest-trail-extreme",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 8.5",
+  "term": "Longest trail",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Longest trail: ____.",
+  "blanks": [
+    "In the second proof of Theorem 8.5 a longest trail is closed by Lemma 10.1. If it omitted an edge, a shortest path from that edge to the trail would end on an unused edge incident to the trail, and extending the closed trail along that edge would be longer."
+  ],
+  "statement": "In the second proof of Theorem 8.5 a longest trail is closed by Lemma 10.1. If it omitted an edge, a shortest path from that edge to the trail would end on an unused edge incident to the trail, and extending the closed trail along that edge would be longer.",
+  "choices": [
+    "K_4 has four odd vertices, so it decomposes into two trails and not one. One decomposition is the trail 1,2,3,4,1,3 together with the edge 24.",
+    "Pair the odd vertices, add an edge for each pair, take an Eulerian circuit, and delete the added edges. Those pieces are the trails in the decomposition. The even number of odd vertices is proved in section 1.2.",
+    "In the second proof of Theorem 8.5 a longest trail is closed by Lemma 10.1. If it omitted an edge, a shortest path from that edge to the trail would end on an unused edge incident to the trail, and extending the closed trail along that edge would be longer.",
+    "Both directions of Theorem 7.4 are proved by induction on k. A bipartition X,Y of the last bipartite graph makes each of X and Y induce a union of k-1 bipartite graphs, so each has at most 2^(k-1) vertices. In the other direction the edges inside two such sets are covered by k-1 bipartite graphs, and the edges between the sets form one biclique."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Longest trail.",
+  "response_answer": "In the second proof of Theorem 8.5 a longest trail is closed by Lemma 10.1. If it omitted an edge, a shortest path from that edge to the trail would end on an unused edge incident to the trail, and extending the closed trail along that edge would be longer.",
+  "self_grade": true
+}

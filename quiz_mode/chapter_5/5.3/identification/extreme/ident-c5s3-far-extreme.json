@@ -1,0 +1,131 @@
+{
+  "id": "ident-c5s3-far-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "identification",
+  "difficulty": "extreme",
+  "source": "Lemma 22.19",
+  "term": "Far simplicial",
+  "prompt": ".",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "x",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "s",
+        "x": 0,
+        "y": 140
+      },
+      {
+        "id": "a0",
+        "x": 110,
+        "y": 0
+      },
+      {
+        "id": "a1",
+        "x": 220,
+        "y": 0
+      },
+      {
+        "id": "a2",
+        "x": 330,
+        "y": 0
+      },
+      {
+        "id": "a3",
+        "x": 440,
+        "y": 0
+      },
+      {
+        "id": "a4",
+        "x": 550,
+        "y": 0
+      },
+      {
+        "id": "a5",
+        "x": 660,
+        "y": 0
+      },
+      {
+        "id": "a6",
+        "x": 770,
+        "y": 0
+      },
+      {
+        "id": "a7",
+        "x": 880,
+        "y": 0
+      },
+      {
+        "id": "a8",
+        "x": 990,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "s-x",
+        "u": "x",
+        "v": "s"
+      },
+      {
+        "id": "a0-x",
+        "u": "x",
+        "v": "a0"
+      },
+      {
+        "id": "a0-a1",
+        "u": "a0",
+        "v": "a1"
+      },
+      {
+        "id": "a1-a2",
+        "u": "a1",
+        "v": "a2"
+      },
+      {
+        "id": "a2-a3",
+        "u": "a2",
+        "v": "a3"
+      },
+      {
+        "id": "a3-a4",
+        "u": "a3",
+        "v": "a4"
+      },
+      {
+        "id": "a4-a5",
+        "u": "a4",
+        "v": "a5"
+      },
+      {
+        "id": "a5-a6",
+        "u": "a5",
+        "v": "a6"
+      },
+      {
+        "id": "a6-a7",
+        "u": "a6",
+        "v": "a7"
+      },
+      {
+        "id": "a7-a8",
+        "u": "a7",
+        "v": "a8"
+      }
+    ]
+  },
+  "correct": [
+    "a8"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "The graph is a tree, hence chordal. The end of the long arm is the unique vertex at maximum distance, and it is a leaf.",
+  "marked": [
+    "x"
+  ]
+}

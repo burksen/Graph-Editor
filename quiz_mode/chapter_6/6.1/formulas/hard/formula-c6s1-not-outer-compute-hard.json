@@ -1,0 +1,33 @@
+{
+  "id": "formula-c6s1-not-outer-compute-hard",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Proposition 23.14",
+  "term": "Planar but not outerplanar",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "K2,3",
+    "5 vertices",
+    "odd length"
+  ],
+  "statement": "K2,3 has 5 vertices, so a spanning cycle would have odd length.",
+  "choices": [
+    "K2,3 | 5 vertices | odd length",
+    "digraph | matching | cover",
+    "K2,3 | 5 vertices | chord",
+    "loop | 5 vertices | odd length"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "K2,3 has 5 vertices, so a spanning cycle would have odd length.",
+  "self_grade": true,
+  "definition_id": "def-c6s1-not-outer-hard",
+  "compute": true
+}

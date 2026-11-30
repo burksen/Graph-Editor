@@ -1,0 +1,31 @@
+{
+  "id": "concept-c4s1-minimal-hard",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Proposition 17.15",
+  "term": "Minimal disconnecting set",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ is an edge cut, but ____ can leave a set ____.",
+  "blanks": [
+    "minimal disconnecting set",
+    "one extra edge",
+    "outside that class"
+  ],
+  "statement": "Every minimal disconnecting set is an edge cut, but adding one extra edge can leave a disconnecting set outside that class.",
+  "choices": [
+    "loop | one extra edge | outside that class",
+    "minimal disconnecting set | one extra edge | chord",
+    "minimal disconnecting set | one extra edge | outside that class",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A ____ is an edge cut, but ____ can leave a set ____.",
+  "response_answer": "Every minimal disconnecting set is an edge cut, but adding one extra edge can leave a disconnecting set outside that class.",
+  "self_grade": true
+}

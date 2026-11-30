@@ -1,0 +1,32 @@
+{
+  "id": "formula-c2s2-cayley-compute-medium",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Theorem 2.1",
+  "term": "Cayley count",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "There are exactly ____ trees on a fixed set of ____ vertices.",
+  "blanks": [
+    "16",
+    "4"
+  ],
+  "statement": "There are exactly 16 trees on a fixed set of 4 vertices.",
+  "choices": [
+    "loop | 4",
+    "16 | chord",
+    "16 | 4",
+    "digraph | matching"
+  ],
+  "choice_index": 2,
+  "response_prompt": "There are exactly ____ trees on a fixed set of ____ vertices.",
+  "response_answer": "There are exactly 16 trees on a fixed set of 4 vertices.",
+  "self_grade": true,
+  "definition_id": "def-c2s2-cayley-medium",
+  "compute": true
+}

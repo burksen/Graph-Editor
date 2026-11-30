@@ -1,0 +1,32 @@
+{
+  "id": "formula-c6s1-edge-bound-compute-medium",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Theorem 23.17",
+  "term": "Planar edge bounds",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "K4 has ____, equal to 3 times 4 minus 6. A 4-cycle has 4 edges, ____.",
+  "blanks": [
+    "6 edges",
+    "equal to 2 times 4 minus 4"
+  ],
+  "statement": "K4 has 6 edges, equal to 3 times 4 minus 6. A 4-cycle has 4 edges, equal to 2 times 4 minus 4.",
+  "choices": [
+    "6 edges | chord",
+    "digraph | matching",
+    "loop | equal to 2 times 4 minus 4",
+    "6 edges | equal to 2 times 4 minus 4"
+  ],
+  "choice_index": 3,
+  "response_prompt": "K4 has ____, equal to 3 times 4 minus 6. A 4-cycle has 4 edges, ____.",
+  "response_answer": "K4 has 6 edges, equal to 3 times 4 minus 6. A 4-cycle has 4 edges, equal to 2 times 4 minus 4.",
+  "self_grade": true,
+  "definition_id": "def-c6s1-edge-bound-medium",
+  "compute": true
+}

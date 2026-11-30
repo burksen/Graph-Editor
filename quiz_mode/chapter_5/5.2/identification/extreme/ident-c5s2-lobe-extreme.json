@@ -1,0 +1,154 @@
+{
+  "id": "ident-c5s2-lobe-extreme",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "identification",
+  "difficulty": "extreme",
+  "source": "Definition 21.13",
+  "term": "S-lobe",
+  "prompt": ".",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "s",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b0",
+        "x": 140,
+        "y": 0
+      },
+      {
+        "id": "b1",
+        "x": 240,
+        "y": 0
+      },
+      {
+        "id": "b2",
+        "x": 340,
+        "y": 0
+      },
+      {
+        "id": "z0",
+        "x": 0,
+        "y": 140
+      },
+      {
+        "id": "z1",
+        "x": 0,
+        "y": 230
+      },
+      {
+        "id": "z2",
+        "x": 0,
+        "y": 320
+      },
+      {
+        "id": "z3",
+        "x": 0,
+        "y": 410
+      },
+      {
+        "id": "z4",
+        "x": 0,
+        "y": 500
+      },
+      {
+        "id": "z5",
+        "x": 0,
+        "y": 590
+      },
+      {
+        "id": "z6",
+        "x": 0,
+        "y": 680
+      },
+      {
+        "id": "z7",
+        "x": 0,
+        "y": 770
+      },
+      {
+        "id": "z8",
+        "x": 0,
+        "y": 860
+      }
+    ],
+    "edges": [
+      {
+        "id": "b0-s",
+        "u": "s",
+        "v": "b0"
+      },
+      {
+        "id": "b0-b1",
+        "u": "b0",
+        "v": "b1"
+      },
+      {
+        "id": "b1-b2",
+        "u": "b1",
+        "v": "b2"
+      },
+      {
+        "id": "s-z0",
+        "u": "s",
+        "v": "z0"
+      },
+      {
+        "id": "s-z1",
+        "u": "s",
+        "v": "z1"
+      },
+      {
+        "id": "s-z2",
+        "u": "s",
+        "v": "z2"
+      },
+      {
+        "id": "s-z3",
+        "u": "s",
+        "v": "z3"
+      },
+      {
+        "id": "s-z4",
+        "u": "s",
+        "v": "z4"
+      },
+      {
+        "id": "s-z5",
+        "u": "s",
+        "v": "z5"
+      },
+      {
+        "id": "s-z6",
+        "u": "s",
+        "v": "z6"
+      },
+      {
+        "id": "s-z7",
+        "u": "s",
+        "v": "z7"
+      },
+      {
+        "id": "s-z8",
+        "u": "s",
+        "v": "z8"
+      }
+    ]
+  },
+  "correct": [
+    "b0",
+    "b1",
+    "b2",
+    "s"
+  ],
+  "count": 4,
+  "found_limit": 1,
+  "reason": "An S-lobe is S together with one component of G - S. The path component is strictly larger than each pendant component.",
+  "marked": [
+    "s"
+  ]
+}

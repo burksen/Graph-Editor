@@ -1,0 +1,30 @@
+{
+  "id": "concept-c4s1-odd-cases-medium",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Remark 17.12",
+  "term": "Odd cases",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "West proves the even Harary case and leaves the odd case as an exercise that treats only ____, while these notes prove ____.",
+  "blanks": [
+    "even order",
+    "every parity"
+  ],
+  "statement": "West proves the even Harary case and leaves the odd case as an exercise that treats only even order, while these notes prove every parity.",
+  "choices": [
+    "even order | every parity",
+    "loop | every parity",
+    "even order | chord",
+    "digraph | matching"
+  ],
+  "choice_index": 0,
+  "response_prompt": "West proves the even Harary case and leaves the odd case as an exercise that treats only ____, while these notes prove ____.",
+  "response_answer": "West proves the even Harary case and leaves the odd case as an exercise that treats only even order, while these notes prove every parity.",
+  "self_grade": true
+}

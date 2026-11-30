@@ -1,0 +1,30 @@
+{
+  "id": "def-4.1-connected-medium",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 4.1",
+  "term": "Connected graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A graph G is ____ if it has a u,v-path for every pair of vertices; otherwise G is ____.",
+  "blanks": [
+    "connected",
+    "disconnected"
+  ],
+  "statement": "A graph G is connected if it has a u,v-path whenever u and v are vertices of G. Otherwise G is disconnected.",
+  "choices": [
+    "complete | empty",
+    "connected | disconnected",
+    "bipartite | odd",
+    "Eulerian | even"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A graph G is ____ if it has a u,v-path for every pair of vertices; otherwise G is ____.",
+  "response_answer": "A graph G is connected if it has a u,v-path whenever u and v are vertices of G. Otherwise G is disconnected.",
+  "self_grade": true
+}

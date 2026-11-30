@@ -1,0 +1,71 @@
+{
+  "id": "ident-neighbor-medium",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Definition 1.3.1",
+  "term": "Neighbor",
+  "prompt": "Neighbor of a.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "id": "b",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "d",
+        "x": 0,
+        "y": 180
+      },
+      {
+        "id": "c",
+        "x": 180,
+        "y": 0
+      },
+      {
+        "id": "e",
+        "x": 180,
+        "y": 180
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-loop",
+        "u": "a",
+        "v": "a",
+        "loop_hx": 90,
+        "loop_hy": 20
+      },
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "a-d",
+        "u": "a",
+        "v": "d"
+      },
+      {
+        "id": "c-e",
+        "u": "c",
+        "v": "e"
+      }
+    ]
+  },
+  "correct": [
+    "b",
+    "d"
+  ],
+  "count": 2,
+  "found_limit": 1,
+  "reason": "The neighbors of a are b and d. The loop does not make a a neighbor of itself, and c and e are not neighbors of a."
+}

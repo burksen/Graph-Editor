@@ -1,0 +1,32 @@
+{
+  "id": "formula-c4s2-expansion-hard",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Lemma 18.2",
+  "term": "Expansion Lemma",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "From a ____ graph, add ____, and the ____ keeps that connectivity.",
+  "blanks": [
+    "k-connected",
+    "at least k neighbors",
+    "enlarged graph"
+  ],
+  "statement": "If G is k-connected and a new vertex is given at least k neighbors in G, then the enlarged graph keeps that connectivity.",
+  "choices": [
+    "k-connected | at least k neighbors | chord",
+    "loop | at least k neighbors | enlarged graph",
+    "digraph | matching | cover",
+    "k-connected | at least k neighbors | enlarged graph"
+  ],
+  "choice_index": 3,
+  "response_prompt": "From a ____ graph, add ____, and the ____ keeps that connectivity.",
+  "response_answer": "If G is k-connected and a new vertex is given at least k neighbors in G, then the enlarged graph keeps that connectivity.",
+  "self_grade": true,
+  "definition_id": "def-c4s2-expansion-hard"
+}

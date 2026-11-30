@@ -1,0 +1,29 @@
+{
+  "id": "concept-c7s1-regularize-easy",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Theorem 26.7",
+  "term": "Regularizing a bipartite graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "König's proof first adds vertices and edges until the bipartite graph is regular of degree Delta. The two sides then have ____, because both degree sums equal Delta times that number.",
+  "blanks": [
+    "the same number of vertices"
+  ],
+  "statement": "König's proof first adds vertices and edges until the bipartite graph is regular of degree Delta. The two sides then have the same number of vertices, because both degree sums equal Delta times that number.",
+  "choices": [
+    "loop",
+    "chord",
+    "the same number of vertices",
+    "digraph"
+  ],
+  "choice_index": 2,
+  "response_prompt": "König's proof first adds vertices and edges until the bipartite graph is regular of degree Delta. The two sides then have ____, because both degree sums equal Delta times that number.",
+  "response_answer": "König's proof first adds vertices and edges until the bipartite graph is regular of degree Delta. The two sides then have the same number of vertices, because both degree sums equal Delta times that number.",
+  "self_grade": true
+}

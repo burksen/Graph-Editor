@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s1-registers-easy",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Example 20.14",
+  "term": "Register allocation",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The minimum number of registers is the chromatic number of the interval graph of the variables, and the order a through h uses ____ while one other order uses 4.",
+  "blanks": [
+    "3 colors"
+  ],
+  "statement": "The minimum number of registers is the chromatic number of the interval graph of the variables, and the order a through h uses 3 colors while one other order uses 4.",
+  "choices": [
+    "3 colors",
+    "loop",
+    "digraph",
+    "chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "The minimum number of registers is the chromatic number of the interval graph of the variables, and the order a through h uses ____ while one other order uses 4.",
+  "response_answer": "The minimum number of registers is the chromatic number of the interval graph of the variables, and the order a through h uses 3 colors while one other order uses 4.",
+  "self_grade": true
+}

@@ -1,0 +1,173 @@
+{
+  "id": "ident-biclique-edge-hard",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "identification",
+  "difficulty": "hard",
+  "source": "Theorem 1.3.23",
+  "term": "Biclique edge",
+  "prompt": "Bipartite.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 0,
+        "y": 80
+      },
+      {
+        "id": "c",
+        "x": 0,
+        "y": 160
+      },
+      {
+        "id": "d",
+        "x": 0,
+        "y": 240
+      },
+      {
+        "id": "e",
+        "x": 180,
+        "y": 0
+      },
+      {
+        "id": "f",
+        "x": 180,
+        "y": 80
+      },
+      {
+        "id": "g",
+        "x": 180,
+        "y": 160
+      },
+      {
+        "id": "h",
+        "x": 180,
+        "y": 240
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-e",
+        "u": "a",
+        "v": "e"
+      },
+      {
+        "id": "a-f",
+        "u": "a",
+        "v": "f"
+      },
+      {
+        "id": "a-g",
+        "u": "a",
+        "v": "g"
+      },
+      {
+        "id": "a-h",
+        "u": "a",
+        "v": "h"
+      },
+      {
+        "id": "b-e",
+        "u": "b",
+        "v": "e"
+      },
+      {
+        "id": "b-f",
+        "u": "b",
+        "v": "f"
+      },
+      {
+        "id": "b-g",
+        "u": "b",
+        "v": "g"
+      },
+      {
+        "id": "b-h",
+        "u": "b",
+        "v": "h"
+      },
+      {
+        "id": "c-e",
+        "u": "c",
+        "v": "e"
+      },
+      {
+        "id": "c-f",
+        "u": "c",
+        "v": "f"
+      },
+      {
+        "id": "c-g",
+        "u": "c",
+        "v": "g"
+      },
+      {
+        "id": "c-h",
+        "u": "c",
+        "v": "h"
+      },
+      {
+        "id": "d-e",
+        "u": "d",
+        "v": "e"
+      },
+      {
+        "id": "d-f",
+        "u": "d",
+        "v": "f"
+      },
+      {
+        "id": "d-g",
+        "u": "d",
+        "v": "g"
+      },
+      {
+        "id": "d-h",
+        "u": "d",
+        "v": "h"
+      },
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "a-c",
+        "u": "a",
+        "v": "c"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      }
+    ]
+  },
+  "correct": [
+    "a-e",
+    "a-f",
+    "a-g",
+    "a-h",
+    "b-e",
+    "b-f",
+    "b-g",
+    "b-h",
+    "c-e",
+    "c-f",
+    "c-g",
+    "c-h",
+    "d-e",
+    "d-f",
+    "d-g",
+    "d-h"
+  ],
+  "count": 16,
+  "found_limit": 1,
+  "reason": "K_{4,4} has the sixteen edges between the parts. The three edges ab, ac, and bc lie inside a part."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "def-c4s2-menger-medium",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Theorem 18.19",
+  "term": "Menger",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If x and y are distinct and ____, then kappa(x, y) ____.",
+  "blanks": [
+    "nonadjacent",
+    "equals lambda(x, y)"
+  ],
+  "statement": "If x and y are distinct and nonadjacent, then kappa(x, y) equals lambda(x, y).",
+  "choices": [
+    "nonadjacent | chord",
+    "digraph | matching",
+    "nonadjacent | equals lambda(x, y)",
+    "loop | equals lambda(x, y)"
+  ],
+  "choice_index": 2,
+  "response_prompt": "If x and y are distinct and ____, then kappa(x, y) ____.",
+  "response_answer": "If x and y are distinct and nonadjacent, then kappa(x, y) equals lambda(x, y).",
+  "self_grade": true,
+  "formula_id": "formula-c4s2-menger-medium"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "def-c5s2-lobe-extreme",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 21.13",
+  "term": "S-lobe",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "An S-lobe is the subgraph induced by S together with the vertices of one component of G - S."
+  ],
+  "statement": "An S-lobe is the subgraph induced by S together with the vertices of one component of G - S.",
+  "choices": [
+    "An S-lobe is the subgraph induced by S together with the vertices of one component of G - S.",
+    "A graph is triangle-free when it contains no clique of three vertices.",
+    "The Grotzsch graph is the Mycielski graph of the 5-cycle.",
+    "Mycielski's construction adds a copy ui of each vertex vi and one further vertex w, joins ui to the neighbors of vi and to w, and produces a graph on 2n + 1 vertices."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: S-lobe.",
+  "response_answer": "An S-lobe is the subgraph induced by S together with the vertices of one component of G - S.",
+  "self_grade": true
+}

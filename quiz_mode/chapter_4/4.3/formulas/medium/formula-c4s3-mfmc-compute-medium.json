@@ -1,0 +1,32 @@
+{
+  "id": "formula-c4s3-mfmc-compute-medium",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Theorem 19.10",
+  "term": "Max-flow min-cut",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "On the lecture network the ____ and the minimum cut capacity are ____.",
+  "blanks": [
+    "maximum value",
+    "both 2"
+  ],
+  "statement": "On the lecture network the maximum value and the minimum cut capacity are both 2.",
+  "choices": [
+    "loop | both 2",
+    "digraph | matching",
+    "maximum value | both 2",
+    "maximum value | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "On the lecture network the ____ and the minimum cut capacity are ____.",
+  "response_answer": "On the lecture network the maximum value and the minimum cut capacity are both 2.",
+  "self_grade": true,
+  "definition_id": "def-c4s3-mfmc-medium",
+  "compute": true
+}

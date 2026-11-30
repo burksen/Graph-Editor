@@ -1,0 +1,29 @@
+{
+  "id": "def-c5s2-edge-critical-extreme",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Remark 21.9",
+  "term": "Critical by edges",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "If a graph has no isolated vertex, then it is color-critical exactly when deleting any one edge lowers the chromatic number."
+  ],
+  "statement": "If a graph has no isolated vertex, then it is color-critical exactly when deleting any one edge lowers the chromatic number.",
+  "choices": [
+    "If a graph has no isolated vertex, then it is color-critical exactly when deleting any one edge lowers the chromatic number.",
+    "Mycielski's construction adds a copy ui of each vertex vi and one further vertex w, joins ui to the neighbors of vi and to w, and produces a graph on 2n + 1 vertices.",
+    "The Grotzsch graph is the Mycielski graph of the 5-cycle.",
+    "A graph is triangle-free when it contains no clique of three vertices."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Critical by edges.",
+  "response_answer": "If a graph has no isolated vertex, then it is color-critical exactly when deleting any one edge lowers the chromatic number.",
+  "self_grade": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "formula-c2s2-rosa-compute-extreme",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 5.7",
+  "term": "Rosa count",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A graceful tree with 3 edges decomposes the complete graph on 7 vertices into 7 copies."
+  ],
+  "statement": "A graceful tree with 3 edges decomposes the complete graph on 7 vertices into 7 copies.",
+  "choices": [
+    "A graceful tree with 3 edges decomposes the complete graph on 7 vertices into 7 copies.",
+    "The Prufer code of a tree on 6 vertices has length 4.",
+    "There are exactly 16 trees on a fixed set of 4 vertices.",
+    "A vertex of degree 4 appears 3 times in the Prufer code."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the result: Rosa count.",
+  "response_answer": "A graceful tree with 3 edges decomposes the complete graph on 7 vertices into 7 copies.",
+  "self_grade": true,
+  "definition_id": "def-c2s2-rosa-extreme",
+  "compute": true
+}

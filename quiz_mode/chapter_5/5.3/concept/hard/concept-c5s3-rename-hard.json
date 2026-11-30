@@ -1,0 +1,31 @@
+{
+  "id": "concept-c5s3-rename-hard",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Definition 22.1",
+  "term": "Renamed colorings",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "proper colorings",
+    "different names",
+    "chi(G; k)"
+  ],
+  "statement": "Two proper colorings that use different names for the same partition are counted as distinct values of chi(G; k).",
+  "choices": [
+    "digraph | matching | cover",
+    "proper colorings | different names | chi(G; k)",
+    "proper colorings | different names | chord",
+    "loop | different names | chi(G; k)"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "Two proper colorings that use different names for the same partition are counted as distinct values of chi(G; k).",
+  "self_grade": true
+}

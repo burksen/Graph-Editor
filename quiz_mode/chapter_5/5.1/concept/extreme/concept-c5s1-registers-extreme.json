@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s1-registers-extreme",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Example 20.14",
+  "term": "Register allocation",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The minimum number of registers is the chromatic number of the interval graph of the variables, and the order a through h uses 3 colors while one other order uses 4."
+  ],
+  "statement": "The minimum number of registers is the chromatic number of the interval graph of the variables, and the order a through h uses 3 colors while one other order uses 4.",
+  "choices": [
+    "Breadth-first search 2-colors a component by the parity of distance from a root, and equal parity on an edge produces an odd cycle.",
+    "The minimum number of registers is the chromatic number of the interval graph of the variables, and the order a through h uses 3 colors while one other order uses 4.",
+    "The 3-critical graphs are exactly the odd cycles, and a pair of parallel edges is not critical.",
+    "For r at least 2 the join of a cycle of length 2r + 1 with a clique has chromatic number one larger than its clique number."
+  ],
+  "choice_index": 1,
+  "response_prompt": "Explain: Register allocation.",
+  "response_answer": "The minimum number of registers is the chromatic number of the interval graph of the variables, and the order a through h uses 3 colors while one other order uses 4.",
+  "self_grade": true
+}

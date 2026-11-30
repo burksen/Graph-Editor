@@ -1,0 +1,30 @@
+{
+  "id": "def-c7s1-edge-color-medium",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 26.2",
+  "term": "Edge coloring",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ assigns each edge a color from a set of ____.",
+  "blanks": [
+    "k-edge-coloring",
+    "k colors"
+  ],
+  "statement": "A k-edge-coloring assigns each edge a color from a set of k colors.",
+  "choices": [
+    "k-edge-coloring | k colors",
+    "digraph | matching",
+    "loop | k colors",
+    "k-edge-coloring | chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "A ____ assigns each edge a color from a set of ____.",
+  "response_answer": "A k-edge-coloring assigns each edge a color from a set of k colors.",
+  "self_grade": true
+}

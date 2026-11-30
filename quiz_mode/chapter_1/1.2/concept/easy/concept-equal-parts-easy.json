@@ -1,0 +1,29 @@
+{
+  "id": "concept-equal-parts-easy",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Proposition 1.3.9",
+  "term": "Equal part sizes",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The common positive degree can be cancelled because k > ____.",
+  "blanks": [
+    "0"
+  ],
+  "statement": "Every edge of a k-regular bipartite graph has one end in each part, so the size is k times either part size. Cancel k because k > 0. The two counts use that the parts cover every vertex.",
+  "choices": [
+    "1",
+    "k",
+    "n",
+    "0"
+  ],
+  "choice_index": 3,
+  "response_prompt": "The common positive degree can be cancelled because k > ____.",
+  "response_answer": "Every edge of a k-regular bipartite graph has one end in each part, so the size is k times either part size. Cancel k because k > 0. The two counts use that the parts cover every vertex.",
+  "self_grade": true
+}

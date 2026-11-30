@@ -1,0 +1,29 @@
+{
+  "id": "def-c2s1-acyclic-easy",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 1.1",
+  "term": "Acyclic",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A graph with no cycle is ____.",
+  "blanks": [
+    "acyclic"
+  ],
+  "statement": "A graph with no cycle is acyclic.",
+  "choices": [
+    "digraph",
+    "acyclic",
+    "loop",
+    "chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A graph with no cycle is ____.",
+  "response_answer": "A graph with no cycle is acyclic.",
+  "self_grade": true
+}

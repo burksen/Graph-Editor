@@ -1,0 +1,128 @@
+{
+  "id": "ident-c2s1-bridge-hard",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "identification",
+  "difficulty": "hard",
+  "source": "Corollary 4.1",
+  "term": "Cut-edge",
+  "prompt": "Cut-edge.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "L0",
+        "x": 0,
+        "y": -110
+      },
+      {
+        "id": "L1",
+        "x": 110,
+        "y": 0
+      },
+      {
+        "id": "L2",
+        "x": 0,
+        "y": 110
+      },
+      {
+        "id": "L3",
+        "x": -110,
+        "y": 0
+      },
+      {
+        "id": "R0",
+        "x": 520,
+        "y": -110
+      },
+      {
+        "id": "R1",
+        "x": 630,
+        "y": 0
+      },
+      {
+        "id": "R2",
+        "x": 520,
+        "y": 110
+      },
+      {
+        "id": "R3",
+        "x": 410,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "L0-L1",
+        "u": "L0",
+        "v": "L1"
+      },
+      {
+        "id": "L0-L2",
+        "u": "L0",
+        "v": "L2"
+      },
+      {
+        "id": "L0-L3",
+        "u": "L0",
+        "v": "L3"
+      },
+      {
+        "id": "L1-L2",
+        "u": "L1",
+        "v": "L2"
+      },
+      {
+        "id": "L1-L3",
+        "u": "L1",
+        "v": "L3"
+      },
+      {
+        "id": "L2-L3",
+        "u": "L2",
+        "v": "L3"
+      },
+      {
+        "id": "R0-R1",
+        "u": "R0",
+        "v": "R1"
+      },
+      {
+        "id": "R0-R2",
+        "u": "R0",
+        "v": "R2"
+      },
+      {
+        "id": "R0-R3",
+        "u": "R0",
+        "v": "R3"
+      },
+      {
+        "id": "R1-R2",
+        "u": "R1",
+        "v": "R2"
+      },
+      {
+        "id": "R1-R3",
+        "u": "R1",
+        "v": "R3"
+      },
+      {
+        "id": "R2-R3",
+        "u": "R2",
+        "v": "R3"
+      },
+      {
+        "id": "bridge",
+        "u": "L0",
+        "v": "R0"
+      }
+    ]
+  },
+  "correct": [
+    "bridge"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "Two copies of K4 are joined by one bridge. Every clique edge lies on a cycle."
+}

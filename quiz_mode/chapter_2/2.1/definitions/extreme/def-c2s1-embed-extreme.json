@@ -1,0 +1,31 @@
+{
+  "id": "def-c2s1-embed-extreme",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Proposition 6.1",
+  "term": "Tree embedding",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Tree embedding: ____.",
+  "blanks": [
+    "If T is a tree with k edges and G is a simple graph with minimum degree at least k, then T is a subgraph of G."
+  ],
+  "statement": "If T is a tree with k edges and G is a simple graph with minimum degree at least k, then T is a subgraph of G.",
+  "choices": [
+    "A forest is an acyclic graph.",
+    "A graph with no cycle is acyclic.",
+    "A tree is a connected acyclic graph.",
+    "If T is a tree with k edges and G is a simple graph with minimum degree at least k, then T is a subgraph of G."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: Tree embedding.",
+  "response_answer": "If T is a tree with k edges and G is a simple graph with minimum degree at least k, then T is a subgraph of G.",
+  "self_grade": true,
+  "formula_id": "formula-c2s1-embed-extreme",
+  "cited": "Simplicity is required. The complete graph on k vertices shows that minimum degree k - 1 is not enough."
+}

@@ -1,0 +1,114 @@
+{
+  "id": "ident-c7s1-alternate-easy",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Remark 26.12",
+  "term": "Alternating edges",
+  "prompt": "Identify the edges in the two-colored component of the marked vertex.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 110,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 220,
+        "y": 0
+      },
+      {
+        "id": "d",
+        "x": 330,
+        "y": 0
+      },
+      {
+        "id": "e",
+        "x": 440,
+        "y": 0
+      },
+      {
+        "id": "x0",
+        "x": 550,
+        "y": 0
+      },
+      {
+        "id": "x1",
+        "x": 660,
+        "y": 0
+      },
+      {
+        "id": "x2",
+        "x": 770,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b",
+        "label": "red",
+        "color": "#c23b3b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c",
+        "label": "blue",
+        "color": "#2f6fdb"
+      },
+      {
+        "id": "c-d",
+        "u": "c",
+        "v": "d",
+        "label": "red",
+        "color": "#c23b3b"
+      },
+      {
+        "id": "d-e",
+        "u": "d",
+        "v": "e",
+        "label": "blue",
+        "color": "#2f6fdb"
+      },
+      {
+        "id": "x0-x1",
+        "u": "x0",
+        "v": "x1",
+        "label": "green",
+        "color": "#2f9e44"
+      },
+      {
+        "id": "x1-x2",
+        "u": "x1",
+        "v": "x2",
+        "label": "green",
+        "color": "#2f9e44"
+      }
+    ]
+  },
+  "correct": [
+    "a-b",
+    "b-c",
+    "c-d",
+    "d-e"
+  ],
+  "count": 4,
+  "found_limit": 1,
+  "reason": "The marked vertex sees red and blue. Those edges form one path, and the green edges use a third color.",
+  "marked": [
+    "b"
+  ],
+  "board": {
+    "labels": true
+  }
+}

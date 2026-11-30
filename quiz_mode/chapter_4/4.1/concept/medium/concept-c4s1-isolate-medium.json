@@ -1,0 +1,30 @@
+{
+  "id": "concept-c4s1-isolate-medium",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Proposition 17.19",
+  "term": "Isolating cut",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "For a graph on at least two vertices, the edge-connectivity is ____ exactly when no minimum edge cut ____.",
+  "blanks": [
+    "less than the minimum degree",
+    "isolates a vertex"
+  ],
+  "statement": "For a graph on at least two vertices, the edge-connectivity is less than the minimum degree exactly when no minimum edge cut isolates a vertex.",
+  "choices": [
+    "loop | isolates a vertex",
+    "less than the minimum degree | chord",
+    "digraph | matching",
+    "less than the minimum degree | isolates a vertex"
+  ],
+  "choice_index": 3,
+  "response_prompt": "For a graph on at least two vertices, the edge-connectivity is ____ exactly when no minimum edge cut ____.",
+  "response_answer": "For a graph on at least two vertices, the edge-connectivity is less than the minimum degree exactly when no minimum edge cut isolates a vertex.",
+  "self_grade": true
+}

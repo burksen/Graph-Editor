@@ -1,0 +1,31 @@
+{
+  "id": "formula-c4s3-paths-compute-easy",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Theorem 19.13",
+  "term": "Path decomposition",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The lecture flow of value 2 is the sum of ____ directed s,t-paths.",
+  "blanks": [
+    "2 unit"
+  ],
+  "statement": "The lecture flow of value 2 is the sum of 2 unit directed s,t-paths.",
+  "choices": [
+    "loop",
+    "chord",
+    "digraph",
+    "2 unit"
+  ],
+  "choice_index": 3,
+  "response_prompt": "The lecture flow of value 2 is the sum of ____ directed s,t-paths.",
+  "response_answer": "The lecture flow of value 2 is the sum of 2 unit directed s,t-paths.",
+  "self_grade": true,
+  "definition_id": "def-c4s3-paths-easy",
+  "compute": true
+}

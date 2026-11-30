@@ -1,0 +1,30 @@
+{
+  "id": "def-c3s2-rounds-extreme",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Lemma 15.18",
+  "term": "Proposal rounds",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Proposal rounds: ____.",
+  "blanks": [
+    "The Gale-Shapley algorithm stops after at most n^2 - n + 1 rounds."
+  ],
+  "statement": "The Gale-Shapley algorithm stops after at most n^2 - n + 1 rounds.",
+  "choices": [
+    "In an X, Y-bigraph the augmenting-path search starts from every unsaturated vertex of X at once and grows a set S in X and a set T in Y.",
+    "A transversal of an n by n matrix is n positions with one in each row and each column.",
+    "The Gale-Shapley algorithm stops after at most n^2 - n + 1 rounds.",
+    "The running time of an algorithm is the greatest number of steps it uses, as a function of the input size. A good algorithm has running time bounded by a polynomial."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Proposal rounds.",
+  "response_answer": "The Gale-Shapley algorithm stops after at most n^2 - n + 1 rounds.",
+  "self_grade": true,
+  "formula_id": "formula-c3s2-rounds-extreme"
+}

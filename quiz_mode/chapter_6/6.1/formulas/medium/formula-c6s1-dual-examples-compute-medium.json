@@ -1,0 +1,32 @@
+{
+  "id": "formula-c6s1-dual-examples-compute-medium",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Example 23.5",
+  "term": "Duals of small graphs",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The pendant edge of the paw is a ____, so the corresponding dual edge is ____.",
+  "blanks": [
+    "cut-edge",
+    "a loop"
+  ],
+  "statement": "The pendant edge of the paw is a cut-edge, so the corresponding dual edge is a loop.",
+  "choices": [
+    "cut-edge | chord",
+    "cut-edge | a loop",
+    "digraph | matching",
+    "loop | a loop"
+  ],
+  "choice_index": 1,
+  "response_prompt": "The pendant edge of the paw is a ____, so the corresponding dual edge is ____.",
+  "response_answer": "The pendant edge of the paw is a cut-edge, so the corresponding dual edge is a loop.",
+  "self_grade": true,
+  "definition_id": "def-c6s1-dual-examples-medium",
+  "compute": true
+}

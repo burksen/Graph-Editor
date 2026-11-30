@@ -1,0 +1,32 @@
+{
+  "id": "formula-c5s3-chordal-chi-hard",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Theorem 22.26",
+  "term": "Chordal coloring",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "Greedy coloring",
+    "chordal graph",
+    "clique number"
+  ],
+  "statement": "Greedy coloring along the reverse of a simplicial elimination ordering of a chordal graph uses exactly the clique number of colors.",
+  "choices": [
+    "Greedy coloring | chordal graph | clique number",
+    "digraph | matching | cover",
+    "loop | chordal graph | clique number",
+    "Greedy coloring | chordal graph | chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "Greedy coloring along the reverse of a simplicial elimination ordering of a chordal graph uses exactly the clique number of colors.",
+  "self_grade": true,
+  "definition_id": "def-c5s3-chordal-chi-hard"
+}

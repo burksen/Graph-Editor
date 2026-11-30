@@ -1,0 +1,29 @@
+{
+  "id": "concept-c4s3-split-extreme",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Remark 19.17",
+  "term": "Vertex splitting",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Vertex splitting: ____.",
+  "blanks": [
+    "Internally disjoint directed paths are modeled by replacing each intermediate vertex v with an edge from v- to v+ of capacity 1."
+  ],
+  "statement": "Internally disjoint directed paths are modeled by replacing each intermediate vertex v with an edge from v- to v+ of capacity 1.",
+  "choices": [
+    "A feasible flow can be maximal without being a maximum flow: the lecture flow of value 1 has that property, and another feasible flow has value 2.",
+    "The value equals the net flow out of the source side, and that quantity is at most the total capacity of the edges that enter the sink side.",
+    "Internally disjoint directed paths are modeled by replacing each intermediate vertex v with an edge from v- to v+ of capacity 1.",
+    "An augmenting path may traverse an edge backward, and the update then decreases the flow on that edge."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Vertex splitting.",
+  "response_answer": "Internally disjoint directed paths are modeled by replacing each intermediate vertex v with an edge from v- to v+ of capacity 1.",
+  "self_grade": true
+}

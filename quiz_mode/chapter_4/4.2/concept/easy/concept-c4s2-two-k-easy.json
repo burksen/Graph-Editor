@@ -1,0 +1,30 @@
+{
+  "id": "concept-c4s2-two-k-easy",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Remark 18.16",
+  "term": "Orientation degree",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If an orientation is k-edge-connected, then every nonempty proper vertex set has at least k edges leaving it and at least k edges entering it, so the underlying graph is ____.",
+  "blanks": [
+    "2k-edge-connected"
+  ],
+  "statement": "If an orientation is k-edge-connected, then every nonempty proper vertex set has at least k edges leaving it and at least k edges entering it, so the underlying graph is 2k-edge-connected.",
+  "choices": [
+    "loop",
+    "2k-edge-connected",
+    "digraph",
+    "chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "If an orientation is k-edge-connected, then every nonempty proper vertex set has at least k edges leaving it and at least k edges entering it, so the underlying graph is ____.",
+  "response_answer": "If an orientation is k-edge-connected, then every nonempty proper vertex set has at least k edges leaving it and at least k edges entering it, so the underlying graph is 2k-edge-connected.",
+  "self_grade": true,
+  "cited": "The converse is Nash-Williams' theorem. These notes cite it and do not prove it, so the converse is not asked."
+}

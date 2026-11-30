@@ -1,0 +1,30 @@
+{
+  "id": "def-c3s3-oddcomp-medium",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 16.1",
+  "term": "Odd component",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "An ____ component is a component of odd order, and ____ is the number of odd components of H.",
+  "blanks": [
+    "odd",
+    "o(H)"
+  ],
+  "statement": "An odd component is a component of odd order, and o(H) is the number of odd components of H.",
+  "choices": [
+    "odd | o(H)",
+    "odd | chord",
+    "digraph | matching",
+    "loop | o(H)"
+  ],
+  "choice_index": 0,
+  "response_prompt": "An ____ component is a component of odd order, and ____ is the number of odd components of H.",
+  "response_answer": "An odd component is a component of odd order, and o(H) is the number of odd components of H.",
+  "self_grade": true
+}

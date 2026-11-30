@@ -1,0 +1,32 @@
+{
+  "id": "formula-c2s1-embed-compute-extreme",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Proposition 6.1",
+  "term": "Tree embedding",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Tree embedding: ____.",
+  "blanks": [
+    "A tree with 3 edges is a subgraph of every simple graph of minimum degree at least 3."
+  ],
+  "statement": "A tree with 3 edges is a subgraph of every simple graph of minimum degree at least 3.",
+  "choices": [
+    "A forest on 8 vertices with 3 components has 5 edges.",
+    "A tree with 3 edges is a subgraph of every simple graph of minimum degree at least 3.",
+    "A tree on 7 vertices has at least 2 leaves.",
+    "A tree on 6 vertices has 5 edges."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the result: Tree embedding.",
+  "response_answer": "A tree with 3 edges is a subgraph of every simple graph of minimum degree at least 3.",
+  "self_grade": true,
+  "definition_id": "def-c2s1-embed-extreme",
+  "cited": "Simplicity is required. The complete graph on k vertices shows that minimum degree k - 1 is not enough.",
+  "compute": true
+}

@@ -1,0 +1,178 @@
+{
+  "id": "ident-join-cross-medium",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Example 1.3.20",
+  "term": "Cross edge",
+  "prompt": "Parts {a,b,g,h} and {c,d,e,f}.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 100,
+        "y": 0
+      },
+      {
+        "id": "g",
+        "x": 0,
+        "y": 100
+      },
+      {
+        "id": "h",
+        "x": 100,
+        "y": 100
+      },
+      {
+        "id": "c",
+        "x": 0,
+        "y": 240
+      },
+      {
+        "id": "d",
+        "x": 100,
+        "y": 240
+      },
+      {
+        "id": "e",
+        "x": 0,
+        "y": 340
+      },
+      {
+        "id": "f",
+        "x": 100,
+        "y": 340
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-c",
+        "u": "a",
+        "v": "c"
+      },
+      {
+        "id": "a-d",
+        "u": "a",
+        "v": "d"
+      },
+      {
+        "id": "a-e",
+        "u": "a",
+        "v": "e"
+      },
+      {
+        "id": "a-f",
+        "u": "a",
+        "v": "f"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "b-d",
+        "u": "b",
+        "v": "d"
+      },
+      {
+        "id": "b-e",
+        "u": "b",
+        "v": "e"
+      },
+      {
+        "id": "b-f",
+        "u": "b",
+        "v": "f"
+      },
+      {
+        "id": "c-g",
+        "u": "g",
+        "v": "c"
+      },
+      {
+        "id": "d-g",
+        "u": "g",
+        "v": "d"
+      },
+      {
+        "id": "e-g",
+        "u": "g",
+        "v": "e"
+      },
+      {
+        "id": "f-g",
+        "u": "g",
+        "v": "f"
+      },
+      {
+        "id": "c-h",
+        "u": "h",
+        "v": "c"
+      },
+      {
+        "id": "d-h",
+        "u": "h",
+        "v": "d"
+      },
+      {
+        "id": "e-h",
+        "u": "h",
+        "v": "e"
+      },
+      {
+        "id": "f-h",
+        "u": "h",
+        "v": "f"
+      },
+      {
+        "id": "a-g",
+        "u": "a",
+        "v": "g"
+      },
+      {
+        "id": "b-h",
+        "u": "b",
+        "v": "h"
+      },
+      {
+        "id": "c-e",
+        "u": "c",
+        "v": "e"
+      },
+      {
+        "id": "d-f",
+        "u": "d",
+        "v": "f"
+      }
+    ]
+  },
+  "correct": [
+    "a-c",
+    "a-d",
+    "a-e",
+    "a-f",
+    "b-c",
+    "b-d",
+    "b-e",
+    "b-f",
+    "c-g",
+    "c-h",
+    "d-g",
+    "d-h",
+    "e-g",
+    "e-h",
+    "f-g",
+    "f-h"
+  ],
+  "count": 16,
+  "found_limit": 1,
+  "reason": "The parts {a,b,g,h} and {c,d,e,f} span 16 edges. The edges ag, bh, ce, and df lie inside those parts."
+}

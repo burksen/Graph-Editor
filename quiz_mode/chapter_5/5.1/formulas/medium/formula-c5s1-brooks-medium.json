@@ -1,0 +1,31 @@
+{
+  "id": "formula-c5s1-brooks-medium",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Theorem 20.22",
+  "term": "Brooks bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A connected simple graph that is neither complete nor an ____ has chromatic number at most its ____.",
+  "blanks": [
+    "odd cycle",
+    "maximum degree"
+  ],
+  "statement": "A connected simple graph that is neither complete nor an odd cycle has chromatic number at most its maximum degree.",
+  "choices": [
+    "digraph | matching",
+    "odd cycle | chord",
+    "odd cycle | maximum degree",
+    "loop | maximum degree"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A connected simple graph that is neither complete nor an ____ has chromatic number at most its ____.",
+  "response_answer": "A connected simple graph that is neither complete nor an odd cycle has chromatic number at most its maximum degree.",
+  "self_grade": true,
+  "definition_id": "def-c5s1-brooks-medium"
+}

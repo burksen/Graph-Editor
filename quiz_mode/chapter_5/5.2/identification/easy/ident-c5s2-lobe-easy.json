@@ -1,0 +1,63 @@
+{
+  "id": "ident-c5s2-lobe-easy",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Definition 21.13",
+  "term": "S-lobe",
+  "prompt": "Identify the vertices of the largest S-lobe. The marked vertex is S.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "s",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b0",
+        "x": 140,
+        "y": 0
+      },
+      {
+        "id": "b1",
+        "x": 240,
+        "y": 0
+      },
+      {
+        "id": "z0",
+        "x": 0,
+        "y": 140
+      }
+    ],
+    "edges": [
+      {
+        "id": "b0-s",
+        "u": "s",
+        "v": "b0"
+      },
+      {
+        "id": "b0-b1",
+        "u": "b0",
+        "v": "b1"
+      },
+      {
+        "id": "s-z0",
+        "u": "s",
+        "v": "z0"
+      }
+    ]
+  },
+  "correct": [
+    "b0",
+    "b1",
+    "s"
+  ],
+  "count": 3,
+  "found_limit": 1,
+  "reason": "An S-lobe is S together with one component of G - S. The path component is strictly larger than each pendant component.",
+  "marked": [
+    "s"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "concept-toncas-extreme",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Remark 8.8",
+  "term": "TONCAS",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "TONCAS: ____.",
+  "blanks": [
+    "TONCAS means the obvious necessary conditions are also sufficient. The notes name it for Theorem 8.5 and Theorem 6.4, where necessity is the easy direction."
+  ],
+  "statement": "TONCAS means the obvious necessary conditions are also sufficient. The notes name it for Theorem 8.5 and Theorem 6.4, where necessity is the easy direction.",
+  "choices": [
+    "A graph with a nonloop edge has a maximal path with two distinct endpoints, and neither endpoint is a cut-vertex. The neighbors of an endpoint lie on the path, so they stay in one component after that endpoint is deleted.",
+    "Maximum means of largest size. Maximal means contained in no larger object of that kind. Every maximum path is maximal, and a maximal path need not have maximum length. For numbers the two words agree.",
+    "Because a maximal path does not extend, every neighbor of an endpoint lies on the path. Minimum degree at least k therefore forces a path of length at least k, and when k is at least 2 the farthest neighbor closes a cycle of length at least k+1.",
+    "TONCAS means the obvious necessary conditions are also sufficient. The notes name it for Theorem 8.5 and Theorem 6.4, where necessity is the easy direction."
+  ],
+  "choice_index": 3,
+  "response_prompt": "Explain: TONCAS.",
+  "response_answer": "TONCAS means the obvious necessary conditions are also sufficient. The notes name it for Theorem 8.5 and Theorem 6.4, where necessity is the easy direction.",
+  "self_grade": true
+}

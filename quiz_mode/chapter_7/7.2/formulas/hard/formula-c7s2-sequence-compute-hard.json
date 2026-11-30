@@ -1,0 +1,33 @@
+{
+  "id": "formula-c7s2-sequence-compute-hard",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Example 27.13",
+  "term": "The extreme sequence",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "n = 5 and i = 1",
+    "universal vertex",
+    "2 components"
+  ],
+  "statement": "For n = 5 and i = 1, deleting the one universal vertex leaves 2 components.",
+  "choices": [
+    "digraph | matching | cover",
+    "loop | universal vertex | 2 components",
+    "n = 5 and i = 1 | universal vertex | chord",
+    "n = 5 and i = 1 | universal vertex | 2 components"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "For n = 5 and i = 1, deleting the one universal vertex leaves 2 components.",
+  "self_grade": true,
+  "definition_id": "def-c7s2-sequence-hard",
+  "compute": true
+}

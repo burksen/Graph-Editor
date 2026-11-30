@@ -1,0 +1,29 @@
+{
+  "id": "concept-c2s2-oddorder-extreme",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 5.7",
+  "term": "Odd order",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Odd order: ____.",
+  "blanks": [
+    "The rotates of one difference are pairwise distinct because 2m + 1 is odd."
+  ],
+  "statement": "The rotates of one difference are pairwise distinct because 2m + 1 is odd.",
+  "choices": [
+    "For one vertex there is one tree, and Cayley's count is taken to be 1.",
+    "The rotates of one difference are pairwise distinct because 2m + 1 is odd.",
+    "On two vertices the only tree is a single edge, and the only Prufer code is the empty list.",
+    "In the inductive step for Cayley's formula, the least vertex missing from the code is a leaf, and it is joined to the first code entry."
+  ],
+  "choice_index": 1,
+  "response_prompt": "Explain: Odd order.",
+  "response_answer": "The rotates of one difference are pairwise distinct because 2m + 1 is odd.",
+  "self_grade": true
+}

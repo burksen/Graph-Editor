@@ -1,0 +1,31 @@
+{
+  "id": "concept-c5s2-move-hard",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Lemma 21.7",
+  "term": "Moving a vertex",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "complete multipartite",
+    "smaller part",
+    "increases the number of edges"
+  ],
+  "statement": "In a complete multipartite graph, moving a vertex from a part of size at least two larger than another part to the smaller part increases the number of edges.",
+  "choices": [
+    "complete multipartite | smaller part | increases the number of edges",
+    "loop | smaller part | increases the number of edges",
+    "digraph | matching | cover",
+    "complete multipartite | smaller part | chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "In a complete multipartite graph, moving a vertex from a part of size at least two larger than another part to the smaller part increases the number of edges.",
+  "self_grade": true
+}

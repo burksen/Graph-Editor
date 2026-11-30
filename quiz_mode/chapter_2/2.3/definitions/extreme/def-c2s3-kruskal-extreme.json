@@ -1,0 +1,29 @@
+{
+  "id": "def-c2s3-kruskal-extreme",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 1.1",
+  "term": "Kruskal",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Kruskal: ____.",
+  "blanks": [
+    "Kruskal's algorithm sorts edges into nondecreasing order of weight and accepts the next edge exactly when its endpoints lie in different components."
+  ],
+  "statement": "Kruskal's algorithm sorts edges into nondecreasing order of weight and accepts the next edge exactly when its endpoints lie in different components.",
+  "choices": [
+    "From the shortest-path section on, every weight is nonnegative. The distance is the least length of a path, or infinite if none exists, and the distance from a vertex to itself is 0.",
+    "Kruskal's algorithm sorts edges into nondecreasing order of weight and accepts the next edge exactly when its endpoints lie in different components.",
+    "A minimum spanning tree of a connected weighted graph is a spanning tree whose total weight is least.",
+    "Dijkstra's algorithm, on a graph or digraph with nonnegative weights, grows a set S by repeatedly adding an outside vertex of smallest tentative distance."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Kruskal.",
+  "response_answer": "Kruskal's algorithm sorts edges into nondecreasing order of weight and accepts the next edge exactly when its endpoints lie in different components.",
+  "self_grade": true
+}

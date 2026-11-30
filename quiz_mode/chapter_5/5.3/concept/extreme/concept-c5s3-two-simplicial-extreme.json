@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s3-two-simplicial-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Lemma 22.18",
+  "term": "Two simplicial vertices",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A chordal graph is complete or has two nonadjacent simplicial vertices."
+  ],
+  "statement": "A chordal graph is complete or has two nonadjacent simplicial vertices.",
+  "choices": [
+    "A polynomial is determined by its values at infinitely many integers, so the chromatic polynomial is well defined.",
+    "A chordal graph is complete or has two nonadjacent simplicial vertices.",
+    "Two proper colorings that use different names for the same partition are counted as distinct values of chi(G; k).",
+    "The chromatic number is the least k for which chi(G; k) is positive."
+  ],
+  "choice_index": 1,
+  "response_prompt": "Explain: Two simplicial vertices.",
+  "response_answer": "A chordal graph is complete or has two nonadjacent simplicial vertices.",
+  "self_grade": true
+}

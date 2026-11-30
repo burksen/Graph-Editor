@@ -1,0 +1,32 @@
+{
+  "id": "formula-c4s1-bipartite-compute-medium",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Example 17.3",
+  "term": "Bipartite connectivity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The complete bipartite graph ____ has ____, so it is 3-connected and not 4-connected.",
+  "blanks": [
+    "K3,3",
+    "connectivity 3"
+  ],
+  "statement": "The complete bipartite graph K3,3 has connectivity 3, so it is 3-connected and not 4-connected.",
+  "choices": [
+    "K3,3 | connectivity 3",
+    "K3,3 | chord",
+    "loop | connectivity 3",
+    "digraph | matching"
+  ],
+  "choice_index": 0,
+  "response_prompt": "The complete bipartite graph ____ has ____, so it is 3-connected and not 4-connected.",
+  "response_answer": "The complete bipartite graph K3,3 has connectivity 3, so it is 3-connected and not 4-connected.",
+  "self_grade": true,
+  "definition_id": "def-c4s1-bipartite-medium",
+  "compute": true
+}

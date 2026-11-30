@@ -1,0 +1,29 @@
+{
+  "id": "concept-neighborhood-easy",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Remark S1.1",
+  "term": "Degree and neighborhood",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "On a simple graph the degree equals the ____ size.",
+  "blanks": [
+    "neighborhood"
+  ],
+  "statement": "On a simple graph the degree equals the neighborhood size. A loop adds 2 to the degree and nothing to the neighborhood, and a multiple edge adds its multiplicity to the degree and one neighbor. For a simple graph, deleting a vertex removes exactly d(v) edges. A loop is one edge and two units of degree, so that count needs simplicity. Proposition 1.3.15 uses the equality of degree and neighborhood size. Proposition 1.3.11 uses the deletion count.",
+  "choices": [
+    "cycle",
+    "component",
+    "neighborhood",
+    "edge"
+  ],
+  "choice_index": 2,
+  "response_prompt": "On a simple graph the degree equals the ____ size.",
+  "response_answer": "On a simple graph the degree equals the neighborhood size. A loop adds 2 to the degree and nothing to the neighborhood, and a multiple edge adds its multiplicity to the degree and one neighbor. For a simple graph, deleting a vertex removes exactly d(v) edges. A loop is one edge and two units of degree, so that count needs simplicity. Proposition 1.3.15 uses the equality of degree and neighborhood size. Proposition 1.3.11 uses the deletion count.",
+  "self_grade": true
+}

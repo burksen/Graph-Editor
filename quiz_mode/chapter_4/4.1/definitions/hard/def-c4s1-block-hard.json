@@ -1,0 +1,31 @@
+{
+  "id": "def-c4s1-block-hard",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 17.27",
+  "term": "Block",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ is a ____ with no ____ of itself.",
+  "blanks": [
+    "block",
+    "maximal connected subgraph",
+    "cut-vertex"
+  ],
+  "statement": "A block of a graph is a maximal connected subgraph that has no cut-vertex of itself.",
+  "choices": [
+    "digraph | matching | cover",
+    "loop | maximal connected subgraph | cut-vertex",
+    "block | maximal connected subgraph | chord",
+    "block | maximal connected subgraph | cut-vertex"
+  ],
+  "choice_index": 3,
+  "response_prompt": "A ____ is a ____ with no ____ of itself.",
+  "response_answer": "A block of a graph is a maximal connected subgraph that has no cut-vertex of itself.",
+  "self_grade": true
+}

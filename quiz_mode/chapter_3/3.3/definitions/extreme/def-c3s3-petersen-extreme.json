@@ -1,0 +1,31 @@
+{
+  "id": "def-c3s3-petersen-extreme",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Corollary 16.11",
+  "term": "Petersen count",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Petersen count: ____.",
+  "blanks": [
+    "The Petersen graph is 3-regular and has no cut-edge. It has 6 perfect matchings, and any two of them share an edge."
+  ],
+  "statement": "The Petersen graph is 3-regular and has no cut-edge. It has 6 perfect matchings, and any two of them share an edge.",
+  "choices": [
+    "A factor of a graph is a spanning subgraph. A k-factor is a spanning k-regular subgraph.",
+    "A 1-factor is a spanning 1-regular subgraph, and a perfect matching is its set of edges. A loop contributes 2 to the degree, so a 1-factor contains no loop.",
+    "An odd component is a component of odd order, and o(H) is the number of odd components of H.",
+    "The Petersen graph is 3-regular and has no cut-edge. It has 6 perfect matchings, and any two of them share an edge."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: Petersen count.",
+  "response_answer": "The Petersen graph is 3-regular and has no cut-edge. It has 6 perfect matchings, and any two of them share an edge.",
+  "self_grade": true,
+  "formula_id": "formula-c3s3-petersen-extreme",
+  "cited": "The count of 6 perfect matchings, and that any two share an edge, is verified by enumeration in the notes rather than by a written counting proof."
+}

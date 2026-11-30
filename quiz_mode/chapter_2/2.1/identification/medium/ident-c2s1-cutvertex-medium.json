@@ -1,0 +1,78 @@
+{
+  "id": "ident-c2s1-cutvertex-medium",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Theorem 3.1",
+  "term": "Cut-vertex",
+  "prompt": "Find a cut-vertex.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "s",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "a",
+        "x": -220,
+        "y": -90
+      },
+      {
+        "id": "b",
+        "x": -220,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 220,
+        "y": -90
+      },
+      {
+        "id": "d",
+        "x": 220,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "a-s",
+        "u": "a",
+        "v": "s"
+      },
+      {
+        "id": "b-s",
+        "u": "b",
+        "v": "s"
+      },
+      {
+        "id": "c-d",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "c-s",
+        "u": "c",
+        "v": "s"
+      },
+      {
+        "id": "d-s",
+        "u": "d",
+        "v": "s"
+      }
+    ]
+  },
+  "correct": [
+    "s"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "Two cliques share only s. Deleting s separates them, and deleting any other vertex does not."
+}

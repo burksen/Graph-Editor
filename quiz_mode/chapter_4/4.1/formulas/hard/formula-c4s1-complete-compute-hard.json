@@ -1,0 +1,33 @@
+{
+  "id": "formula-c4s1-complete-compute-hard",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Example 17.3",
+  "term": "Complete connectivity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ on ____ has ____.",
+  "blanks": [
+    "The complete graph",
+    "5 vertices",
+    "connectivity 4"
+  ],
+  "statement": "The complete graph on 5 vertices has connectivity 4.",
+  "choices": [
+    "The complete graph | 5 vertices | connectivity 4",
+    "The complete graph | 5 vertices | chord",
+    "digraph | matching | cover",
+    "loop | 5 vertices | connectivity 4"
+  ],
+  "choice_index": 0,
+  "response_prompt": "____ on ____ has ____.",
+  "response_answer": "The complete graph on 5 vertices has connectivity 4.",
+  "self_grade": true,
+  "definition_id": "def-c4s1-complete-hard",
+  "compute": true
+}

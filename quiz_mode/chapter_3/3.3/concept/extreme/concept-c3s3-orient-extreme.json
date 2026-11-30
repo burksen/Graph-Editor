@@ -1,0 +1,30 @@
+{
+  "id": "concept-c3s3-orient-extreme",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 16.13",
+  "term": "Eulerian orientation",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Eulerian orientation: ____.",
+  "blanks": [
+    "A connected 2k-regular graph has an Eulerian circuit. Orienting the circuit makes every in-degree and every out-degree equal to k."
+  ],
+  "statement": "A connected 2k-regular graph has an Eulerian circuit. Orienting the circuit makes every in-degree and every out-degree equal to k.",
+  "choices": [
+    "Deleting loops, and all but one edge from each parallel class, changes neither the odd components of G - S nor the existence of a 1-factor.",
+    "A 1-factor certifies that one exists. A set S with more odd components in G - S than vertices certifies that none exists.",
+    "A connected 2k-regular graph has an Eulerian circuit. Orienting the circuit makes every in-degree and every out-degree equal to k.",
+    "Adding an edge does not increase o(G - S). The maximal simple graph with no 1-factor still satisfies Tutte's condition."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Eulerian orientation.",
+  "response_answer": "A connected 2k-regular graph has an Eulerian circuit. Orienting the circuit makes every in-degree and every out-degree equal to k.",
+  "self_grade": true,
+  "cited": "The Eulerian circuit is cited from section 1.1."
+}

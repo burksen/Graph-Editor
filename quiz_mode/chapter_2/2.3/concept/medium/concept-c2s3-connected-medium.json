@@ -1,0 +1,30 @@
+{
+  "id": "concept-c2s3-connected-medium",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Theorem 3.4",
+  "term": "Connected Eulerian",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ degrees yield an Eulerian circuit only when the graph is ____.",
+  "blanks": [
+    "Even",
+    "connected"
+  ],
+  "statement": "Even degrees yield an Eulerian circuit only when the graph is connected.",
+  "choices": [
+    "loop | connected",
+    "Even | connected",
+    "Even | chord",
+    "digraph | matching"
+  ],
+  "choice_index": 1,
+  "response_prompt": "____ degrees yield an Eulerian circuit only when the graph is ____.",
+  "response_answer": "Even degrees yield an Eulerian circuit only when the graph is connected.",
+  "self_grade": true
+}

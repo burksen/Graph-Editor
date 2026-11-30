@@ -1,0 +1,29 @@
+{
+  "id": "concept-c3s3-addedge-easy",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Lemma 16.3",
+  "term": "Adding an edge",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Adding an edge does not ____ o(G - S). The maximal simple graph with no 1-factor still satisfies Tutte's condition.",
+  "blanks": [
+    "increase"
+  ],
+  "statement": "Adding an edge does not increase o(G - S). The maximal simple graph with no 1-factor still satisfies Tutte's condition.",
+  "choices": [
+    "increase",
+    "chord",
+    "digraph",
+    "loop"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Adding an edge does not ____ o(G - S). The maximal simple graph with no 1-factor still satisfies Tutte's condition.",
+  "response_answer": "Adding an edge does not increase o(G - S). The maximal simple graph with no 1-factor still satisfies Tutte's condition.",
+  "self_grade": true
+}

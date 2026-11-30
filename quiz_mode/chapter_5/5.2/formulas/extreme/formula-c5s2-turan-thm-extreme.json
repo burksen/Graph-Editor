@@ -1,0 +1,30 @@
+{
+  "id": "formula-c5s2-turan-thm-extreme",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 21.8",
+  "term": "Turan theorem",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Among n-vertex simple graphs with no clique of order r + 1, the Turan graph T_n,r has the most edges."
+  ],
+  "statement": "Among n-vertex simple graphs with no clique of order r + 1, the Turan graph T_n,r has the most edges.",
+  "choices": [
+    "Every k-chromatic graph has at least k(k - 1)/2 edges, with equality for Kk plus isolated vertices.",
+    "If G is a k-chromatic triangle-free simple graph, then the Mycielski graph G' is (k + 1)-chromatic, still has no triangle, and has 2n(G) + 1 vertices.",
+    "Among n-vertex simple graphs with no clique of order r + 1, the Turan graph T_n,r has the most edges.",
+    "The Grotzsch graph has 11 vertices and 20 edges."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Turan theorem.",
+  "response_answer": "Among n-vertex simple graphs with no clique of order r + 1, the Turan graph T_n,r has the most edges.",
+  "self_grade": true,
+  "definition_id": "def-c5s2-turan-thm-extreme"
+}

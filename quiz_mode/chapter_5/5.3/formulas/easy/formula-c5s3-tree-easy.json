@@ -1,0 +1,30 @@
+{
+  "id": "formula-c5s3-tree-easy",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Proposition 22.3",
+  "term": "Trees",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A tree on n vertices, with n at least 1, has chi(T; k) = k(k - 1) to the power ____.",
+  "blanks": [
+    "n - 1"
+  ],
+  "statement": "A tree on n vertices, with n at least 1, has chi(T; k) = k(k - 1) to the power n - 1.",
+  "choices": [
+    "digraph",
+    "n - 1",
+    "chord",
+    "loop"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A tree on n vertices, with n at least 1, has chi(T; k) = k(k - 1) to the power ____.",
+  "response_answer": "A tree on n vertices, with n at least 1, has chi(T; k) = k(k - 1) to the power n - 1.",
+  "self_grade": true,
+  "definition_id": "def-c5s3-tree-easy"
+}

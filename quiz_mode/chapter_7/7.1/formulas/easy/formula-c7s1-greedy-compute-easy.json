@@ -1,0 +1,31 @@
+{
+  "id": "formula-c7s1-greedy-compute-easy",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Proposition 26.6",
+  "term": "Greedy edge coloring",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A graph of maximum degree 3 has chromatic index ____ by the greedy bound.",
+  "blanks": [
+    "at most 5"
+  ],
+  "statement": "A graph of maximum degree 3 has chromatic index at most 5 by the greedy bound.",
+  "choices": [
+    "at most 5",
+    "chord",
+    "loop",
+    "digraph"
+  ],
+  "choice_index": 0,
+  "response_prompt": "A graph of maximum degree 3 has chromatic index ____ by the greedy bound.",
+  "response_answer": "A graph of maximum degree 3 has chromatic index at most 5 by the greedy bound.",
+  "self_grade": true,
+  "definition_id": "def-c7s1-greedy-easy",
+  "compute": true
+}

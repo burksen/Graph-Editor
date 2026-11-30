@@ -1,0 +1,29 @@
+{
+  "id": "concept-edge-components-easy",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Remark 4.6",
+  "term": "Edge and components",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Adding an edge changes the number of components by 0 or by ____.",
+  "blanks": [
+    "1"
+  ],
+  "statement": "Adding an edge changes the number of components by 0 or by 1. Deleting an edge changes that number by 0 or by 1 as well.",
+  "choices": [
+    "1",
+    "2 only",
+    "the number of vertices",
+    "m, as when deleting the center of a star"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Adding an edge changes the number of components by 0 or by ____.",
+  "response_answer": "Adding an edge changes the number of components by 0 or by 1. Deleting an edge changes that number by 0 or by 1 as well.",
+  "self_grade": true
+}

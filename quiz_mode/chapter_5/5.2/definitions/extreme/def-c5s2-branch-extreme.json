@@ -1,0 +1,29 @@
+{
+  "id": "def-c5s2-branch-extreme",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 21.15",
+  "term": "Branch vertex",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The branch vertices of an H-subdivision are the vertices that correspond to the vertices of H."
+  ],
+  "statement": "The branch vertices of an H-subdivision are the vertices that correspond to the vertices of H.",
+  "choices": [
+    "Mycielski's construction adds a copy ui of each vertex vi and one further vertex w, joins ui to the neighbors of vi and to w, and produces a graph on 2n + 1 vertices.",
+    "The branch vertices of an H-subdivision are the vertices that correspond to the vertices of H.",
+    "The Grotzsch graph is the Mycielski graph of the 5-cycle.",
+    "A graph is triangle-free when it contains no clique of three vertices."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: Branch vertex.",
+  "response_answer": "The branch vertices of an H-subdivision are the vertices that correspond to the vertices of H.",
+  "self_grade": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "concept-c4s2-fan-gap-extreme",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Pitfall 18.29",
+  "term": "Fan truncation",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Fan truncation: ____.",
+  "blanks": [
+    "A fan of size k is obtained by truncating internally disjoint paths at the first vertex of U, and the fan hypothesis is not applied to a vertex that already lies in U."
+  ],
+  "statement": "A fan of size k is obtained by truncating internally disjoint paths at the first vertex of U, and the fan hypothesis is not applied to a vertex that already lies in U.",
+  "choices": [
+    "For a graph on at least 3 vertices, being 2-connected, having two internally disjoint paths between every pair, having a cycle through every pair of vertices, and having a cycle through every pair of edges are equivalent.",
+    "A fan of size k is obtained by truncating internally disjoint paths at the first vertex of U, and the fan hypothesis is not applied to a vertex that already lies in U.",
+    "If the new vertex lies in a separating set, the rest of that set separates the old graph, and if the new vertex keeps a neighbor outside the set, the set has at least k vertices.",
+    "A graph on at least 3 vertices is 2-connected exactly when every two vertices are joined by two internally disjoint paths."
+  ],
+  "choice_index": 1,
+  "response_prompt": "Explain: Fan truncation.",
+  "response_answer": "A fan of size k is obtained by truncating internally disjoint paths at the first vertex of U, and the fan hypothesis is not applied to a vertex that already lies in U.",
+  "self_grade": true
+}

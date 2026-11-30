@@ -1,0 +1,31 @@
+{
+  "id": "def-c5s3-falling-hard",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Proposition 22.3",
+  "term": "Falling factorial",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "falling factorial",
+    "k(k - 1)",
+    "k_(0) equals 1"
+  ],
+  "statement": "The falling factorial k_(r) is the product k(k - 1) through (k - r + 1), and k_(0) equals 1.",
+  "choices": [
+    "falling factorial | k(k - 1) | k_(0) equals 1",
+    "loop | k(k - 1) | k_(0) equals 1",
+    "digraph | matching | cover",
+    "falling factorial | k(k - 1) | chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "The falling factorial k_(r) is the product k(k - 1) through (k - r + 1), and k_(0) equals 1.",
+  "self_grade": true
+}

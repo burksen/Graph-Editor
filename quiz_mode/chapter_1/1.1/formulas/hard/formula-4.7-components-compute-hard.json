@@ -1,0 +1,33 @@
+{
+  "id": "formula-4.7-components-compute-hard",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Proposition 4.7",
+  "term": "Component bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ vertices and ____ edges has at least ____ components.",
+  "blanks": [
+    "6",
+    "4",
+    "2"
+  ],
+  "statement": "A graph with 6 vertices and 4 edges has at least 2 components.",
+  "choices": [
+    "4 | 6 | 2",
+    "6 | 4 | 2",
+    "6 | 2 | 4",
+    "2 | 4 | 6"
+  ],
+  "choice_index": 1,
+  "response_prompt": "____ vertices and ____ edges has at least ____ components.",
+  "response_answer": "A graph with 6 vertices and 4 edges has at least 2 components.",
+  "self_grade": true,
+  "definition_id": "def-4.7-components-hard",
+  "compute": true
+}

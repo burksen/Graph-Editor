@@ -1,0 +1,30 @@
+{
+  "id": "concept-c2s2-equal-extreme",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 4.6",
+  "term": "Equal cofactors",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Equal cofactors: ____.",
+  "blanks": [
+    "A matrix whose rows and columns all sum to 0 has equal cofactors, so every Laplacian cofactor equals the spanning-tree count."
+  ],
+  "statement": "A matrix whose rows and columns all sum to 0 has equal cofactors, so every Laplacian cofactor equals the spanning-tree count.",
+  "choices": [
+    "A matrix whose rows and columns all sum to 0 has equal cofactors, so every Laplacian cofactor equals the spanning-tree count.",
+    "On two vertices the only tree is a single edge, and the only Prufer code is the empty list.",
+    "In the inductive step for Cayley's formula, the least vertex missing from the code is a leaf, and it is joined to the first code entry.",
+    "For one vertex there is one tree, and Cayley's count is taken to be 1."
+  ],
+  "choice_index": 0,
+  "response_prompt": "Explain: Equal cofactors.",
+  "response_answer": "A matrix whose rows and columns all sum to 0 has equal cofactors, so every Laplacian cofactor equals the spanning-tree count.",
+  "self_grade": true,
+  "cited": "The Matrix Tree Theorem is proved in these notes. West lists the section as optional."
+}

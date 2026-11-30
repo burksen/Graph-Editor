@@ -1,0 +1,31 @@
+{
+  "id": "def-c4s2-global-vertex-extreme",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Theorem 18.25",
+  "term": "Global connectivity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Global connectivity: ____.",
+  "blanks": [
+    "For a simple graph, the connectivity equals the minimum of lambda(x, y) over distinct vertices x and y."
+  ],
+  "statement": "For a simple graph, the connectivity equals the minimum of lambda(x, y) over distinct vertices x and y.",
+  "choices": [
+    "For a simple graph, the connectivity equals the minimum of lambda(x, y) over distinct vertices x and y.",
+    "An ear is a maximal path whose internal vertices have degree 2 in the graph.",
+    "Subdividing an edge uv replaces that edge by a path through a new vertex w from u to v.",
+    "Two paths are internally disjoint when they share no internal vertex."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Global connectivity.",
+  "response_answer": "For a simple graph, the connectivity equals the minimum of lambda(x, y) over distinct vertices x and y.",
+  "self_grade": true,
+  "formula_id": "formula-c4s2-global-vertex-extreme",
+  "cited": "The equality can fail for a multigraph whose underlying simple graph is complete. The 3-dipole has lambda 3 and connectivity 1."
+}

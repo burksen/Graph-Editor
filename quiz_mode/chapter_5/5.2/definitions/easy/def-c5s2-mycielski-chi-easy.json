@@ -1,0 +1,30 @@
+{
+  "id": "def-c5s2-mycielski-chi-easy",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Theorem 21.2",
+  "term": "Mycielski chromatic number",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If G is a k-chromatic triangle-free simple graph, then the Mycielski graph G' is (____)-chromatic, still has no triangle, and has 2n(G) + 1 vertices.",
+  "blanks": [
+    "k + 1"
+  ],
+  "statement": "If G is a k-chromatic triangle-free simple graph, then the Mycielski graph G' is (k + 1)-chromatic, still has no triangle, and has 2n(G) + 1 vertices.",
+  "choices": [
+    "loop",
+    "digraph",
+    "chord",
+    "k + 1"
+  ],
+  "choice_index": 3,
+  "response_prompt": "If G is a k-chromatic triangle-free simple graph, then the Mycielski graph G' is (____)-chromatic, still has no triangle, and has 2n(G) + 1 vertices.",
+  "response_answer": "If G is a k-chromatic triangle-free simple graph, then the Mycielski graph G' is (k + 1)-chromatic, still has no triangle, and has 2n(G) + 1 vertices.",
+  "self_grade": true,
+  "formula_id": "formula-c5s2-mycielski-chi-easy"
+}

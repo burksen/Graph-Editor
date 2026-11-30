@@ -1,0 +1,81 @@
+{
+  "id": "ident-c2s1-part-medium",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Example 1.2",
+  "term": "Partite set",
+  "prompt": "Find that part.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "o",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "a",
+        "x": -160,
+        "y": 140
+      },
+      {
+        "id": "b",
+        "x": -80,
+        "y": 140
+      },
+      {
+        "id": "c",
+        "x": 0,
+        "y": 140
+      },
+      {
+        "id": "d",
+        "x": 80,
+        "y": 140
+      },
+      {
+        "id": "e",
+        "x": 160,
+        "y": 140
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-o",
+        "u": "o",
+        "v": "a"
+      },
+      {
+        "id": "b-o",
+        "u": "o",
+        "v": "b"
+      },
+      {
+        "id": "c-o",
+        "u": "o",
+        "v": "c"
+      },
+      {
+        "id": "d-o",
+        "u": "o",
+        "v": "d"
+      },
+      {
+        "id": "e-o",
+        "u": "o",
+        "v": "e"
+      }
+    ]
+  },
+  "correct": [
+    "o"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "A star is bipartite. The marked centre is a part by itself.",
+  "marked": [
+    "o"
+  ]
+}

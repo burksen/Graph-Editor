@@ -1,0 +1,33 @@
+{
+  "id": "formula-c5s2-k4-sub-compute-hard",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Theorem 21.16",
+  "term": "Forced K4-subdivision",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "K4",
+    "K4-subdivision",
+    "chromatic number is 4"
+  ],
+  "statement": "K4 itself is a K4-subdivision, and its chromatic number is 4.",
+  "choices": [
+    "loop | K4-subdivision | chromatic number is 4",
+    "K4 | K4-subdivision | chromatic number is 4",
+    "digraph | matching | cover",
+    "K4 | K4-subdivision | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "K4 itself is a K4-subdivision, and its chromatic number is 4.",
+  "self_grade": true,
+  "definition_id": "def-c5s2-k4-sub-hard",
+  "compute": true
+}

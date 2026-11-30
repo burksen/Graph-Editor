@@ -1,0 +1,30 @@
+{
+  "id": "concept-c5s2-merge-medium",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Proposition 21.4",
+  "term": "Merging color classes",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "In an optimal coloring of a k-chromatic graph, every pair of ____ has an edge between them, since otherwise the two classes could be ____.",
+  "blanks": [
+    "color classes",
+    "merged"
+  ],
+  "statement": "In an optimal coloring of a k-chromatic graph, every pair of color classes has an edge between them, since otherwise the two classes could be merged.",
+  "choices": [
+    "loop | merged",
+    "color classes | merged",
+    "color classes | chord",
+    "digraph | matching"
+  ],
+  "choice_index": 1,
+  "response_prompt": "In an optimal coloring of a k-chromatic graph, every pair of ____ has an edge between them, since otherwise the two classes could be ____.",
+  "response_answer": "In an optimal coloring of a k-chromatic graph, every pair of color classes has an edge between them, since otherwise the two classes could be merged.",
+  "self_grade": true
+}

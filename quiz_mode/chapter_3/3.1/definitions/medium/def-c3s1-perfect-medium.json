@@ -1,0 +1,30 @@
+{
+  "id": "def-c3s1-perfect-medium",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 13.1",
+  "term": "Perfect",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ matching saturates ____ vertex.",
+  "blanks": [
+    "perfect",
+    "every"
+  ],
+  "statement": "A perfect matching saturates every vertex.",
+  "choices": [
+    "perfect | every",
+    "digraph | matching",
+    "perfect | chord",
+    "loop | every"
+  ],
+  "choice_index": 0,
+  "response_prompt": "A ____ matching saturates ____ vertex.",
+  "response_answer": "A perfect matching saturates every vertex.",
+  "self_grade": true
+}

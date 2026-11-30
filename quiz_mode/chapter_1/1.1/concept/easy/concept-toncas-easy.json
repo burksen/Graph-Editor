@@ -1,0 +1,29 @@
+{
+  "id": "concept-toncas-easy",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Remark 8.8",
+  "term": "TONCAS",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "TONCAS means the obvious necessary conditions are also ____.",
+  "blanks": [
+    "sufficient"
+  ],
+  "statement": "TONCAS means the obvious necessary conditions are also sufficient. The notes name it for Theorem 8.5 and Theorem 6.4, where necessity is the easy direction.",
+  "choices": [
+    "sufficient",
+    "false",
+    "maximal",
+    "numerical"
+  ],
+  "choice_index": 0,
+  "response_prompt": "TONCAS means the obvious necessary conditions are also ____.",
+  "response_answer": "TONCAS means the obvious necessary conditions are also sufficient. The notes name it for Theorem 8.5 and Theorem 6.4, where necessity is the easy direction.",
+  "self_grade": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "concept-c5s1-mod-medium",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Pitfall 20.10",
+  "term": "Modular coloring",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The product coloring g(u) + h(v) ____ is proper because the two relevant colors differ by an integer from 1 to ____, not by k.",
+  "blanks": [
+    "modulo k",
+    "k - 1"
+  ],
+  "statement": "The product coloring g(u) + h(v) modulo k is proper because the two relevant colors differ by an integer from 1 to k - 1, not by k.",
+  "choices": [
+    "modulo k | chord",
+    "loop | k - 1",
+    "digraph | matching",
+    "modulo k | k - 1"
+  ],
+  "choice_index": 3,
+  "response_prompt": "The product coloring g(u) + h(v) ____ is proper because the two relevant colors differ by an integer from 1 to ____, not by k.",
+  "response_answer": "The product coloring g(u) + h(v) modulo k is proper because the two relevant colors differ by an integer from 1 to k - 1, not by k.",
+  "self_grade": true
+}

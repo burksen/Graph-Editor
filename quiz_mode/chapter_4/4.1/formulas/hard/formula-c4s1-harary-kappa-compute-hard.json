@@ -1,0 +1,33 @@
+{
+  "id": "formula-c4s1-harary-kappa-compute-hard",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Theorem 17.10",
+  "term": "Harary connectivity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The ____ ____ has ____.",
+  "blanks": [
+    "Harary graph",
+    "H4,7",
+    "connectivity 4"
+  ],
+  "statement": "The Harary graph H4,7 has connectivity 4.",
+  "choices": [
+    "Harary graph | H4,7 | connectivity 4",
+    "digraph | matching | cover",
+    "Harary graph | H4,7 | chord",
+    "loop | H4,7 | connectivity 4"
+  ],
+  "choice_index": 0,
+  "response_prompt": "The ____ ____ has ____.",
+  "response_answer": "The Harary graph H4,7 has connectivity 4.",
+  "self_grade": true,
+  "definition_id": "def-c4s1-harary-kappa-hard",
+  "compute": true
+}

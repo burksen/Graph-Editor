@@ -1,0 +1,29 @@
+{
+  "id": "def-c5s3-elimination-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 22.14",
+  "term": "Elimination ordering",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A simplicial elimination ordering deletes vertices so that each deleted vertex is simplicial in the subgraph induced by the vertices that have not yet been deleted."
+  ],
+  "statement": "A simplicial elimination ordering deletes vertices so that each deleted vertex is simplicial in the subgraph induced by the vertices that have not yet been deleted.",
+  "choices": [
+    "p_r(G) is the number of partitions of the vertex set into r nonempty independent sets.",
+    "The falling factorial k_(r) is the product k(k - 1) through (k - r + 1), and k_(0) equals 1.",
+    "For a positive integer k, chi(G; k) is the number of proper colorings of the vertices with colors from 1 through k.",
+    "A simplicial elimination ordering deletes vertices so that each deleted vertex is simplicial in the subgraph induced by the vertices that have not yet been deleted."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: Elimination ordering.",
+  "response_answer": "A simplicial elimination ordering deletes vertices so that each deleted vertex is simplicial in the subgraph induced by the vertices that have not yet been deleted.",
+  "self_grade": true
+}

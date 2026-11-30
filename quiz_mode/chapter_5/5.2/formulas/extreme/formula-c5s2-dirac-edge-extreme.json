@@ -1,0 +1,30 @@
+{
+  "id": "formula-c5s2-dirac-edge-extreme",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 21.12",
+  "term": "Dirac edge-connectivity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A k-critical graph is (k - 1)-edge-connected for each positive k."
+  ],
+  "statement": "A k-critical graph is (k - 1)-edge-connected for each positive k.",
+  "choices": [
+    "The Grotzsch graph has 11 vertices and 20 edges.",
+    "Every k-chromatic graph has at least k(k - 1)/2 edges, with equality for Kk plus isolated vertices.",
+    "If G is a k-chromatic triangle-free simple graph, then the Mycielski graph G' is (k + 1)-chromatic, still has no triangle, and has 2n(G) + 1 vertices.",
+    "A k-critical graph is (k - 1)-edge-connected for each positive k."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the result: Dirac edge-connectivity.",
+  "response_answer": "A k-critical graph is (k - 1)-edge-connected for each positive k.",
+  "self_grade": true,
+  "definition_id": "def-c5s2-dirac-edge-extreme"
+}

@@ -1,0 +1,96 @@
+{
+  "id": "ident-c4s3-backward-easy",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Example 19.9",
+  "term": "Backward edge",
+  "prompt": "Identify the edges used backward on the augmenting path.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "s",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "a",
+        "x": 200,
+        "y": -150
+      },
+      {
+        "id": "b",
+        "x": 200,
+        "y": 150
+      },
+      {
+        "id": "t",
+        "x": 420,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "sb",
+        "u": "s",
+        "v": "b",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      },
+      {
+        "id": "ab",
+        "u": "a",
+        "v": "b",
+        "directed": true,
+        "capacity": 2,
+        "flow": 1,
+        "label": "1/2"
+      },
+      {
+        "id": "at",
+        "u": "a",
+        "v": "t",
+        "directed": true,
+        "capacity": 2,
+        "flow": 0,
+        "label": "0/2"
+      },
+      {
+        "id": "sa",
+        "u": "s",
+        "v": "a",
+        "directed": true,
+        "capacity": 1,
+        "flow": 1,
+        "label": "1/1"
+      },
+      {
+        "id": "bt",
+        "u": "b",
+        "v": "t",
+        "directed": true,
+        "capacity": 1,
+        "flow": 1,
+        "label": "1/1"
+      }
+    ]
+  },
+  "correct": [
+    "ab"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "The only augmenting path is s, b, a, t, and it uses ab backward. The edge sa is saturated, and bz only balances the flow into b.",
+  "marked": [
+    "s",
+    "t"
+  ],
+  "board": {
+    "arrows": true,
+    "labels": true
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "concept-c2s1-jordan-easy",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Theorem 9.2",
+  "term": "Jordan centre",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The centre of a tree is one vertex or one ____.",
+  "blanks": [
+    "edge"
+  ],
+  "statement": "The centre of a tree is one vertex or one edge.",
+  "choices": [
+    "edge",
+    "digraph",
+    "chord",
+    "loop"
+  ],
+  "choice_index": 0,
+  "response_prompt": "The centre of a tree is one vertex or one ____.",
+  "response_answer": "The centre of a tree is one vertex or one edge.",
+  "self_grade": true
+}

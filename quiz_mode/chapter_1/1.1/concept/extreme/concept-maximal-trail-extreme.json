@@ -1,0 +1,29 @@
+{
+  "id": "concept-maximal-trail-extreme",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Lemma 10.1",
+  "term": "Maximal trail",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Maximal trail: ____.",
+  "blanks": [
+    "In an even graph every maximal trail is closed. Arriving at a vertex other than the start uses an odd number of incident edges, so even degree leaves an unused edge and the trail continues until it returns to the start."
+  ],
+  "statement": "In an even graph every maximal trail is closed. Arriving at a vertex other than the start uses an odd number of incident edges, so even degree leaves an unused edge and the trail continues until it returns to the start.",
+  "choices": [
+    "Pair the odd vertices, add an edge for each pair, take an Eulerian circuit, and delete the added edges. Those pieces are the trails in the decomposition. The even number of odd vertices is proved in section 1.2.",
+    "In the second proof of Theorem 8.5 a longest trail is closed by Lemma 10.1. If it omitted an edge, a shortest path from that edge to the trail would end on an unused edge incident to the trail, and extending the closed trail along that edge would be longer.",
+    "K_4 has four odd vertices, so it decomposes into two trails and not one. One decomposition is the trail 1,2,3,4,1,3 together with the edge 24.",
+    "In an even graph every maximal trail is closed. Arriving at a vertex other than the start uses an odd number of incident edges, so even degree leaves an unused edge and the trail continues until it returns to the start."
+  ],
+  "choice_index": 3,
+  "response_prompt": "Explain: Maximal trail.",
+  "response_answer": "In an even graph every maximal trail is closed. Arriving at a vertex other than the start uses an odd number of incident edges, so even degree leaves an unused edge and the trail continues until it returns to the start.",
+  "self_grade": true
+}

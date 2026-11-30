@@ -1,0 +1,29 @@
+{
+  "id": "def-c4s3-setflow-easy",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 19.5",
+  "term": "Flow across a set",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "For a vertex set U, f+(U) is the total flow on edges ____ and f-(U) is the total flow on edges entering U.",
+  "blanks": [
+    "leaving U"
+  ],
+  "statement": "For a vertex set U, f+(U) is the total flow on edges leaving U and f-(U) is the total flow on edges entering U.",
+  "choices": [
+    "digraph",
+    "loop",
+    "leaving U",
+    "chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "For a vertex set U, f+(U) is the total flow on edges ____ and f-(U) is the total flow on edges entering U.",
+  "response_answer": "For a vertex set U, f+(U) is the total flow on edges leaving U and f-(U) is the total flow on edges entering U.",
+  "self_grade": true
+}

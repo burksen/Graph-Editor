@@ -1,0 +1,29 @@
+{
+  "id": "concept-h-free-conventions-easy",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Remark S2.2",
+  "term": "H-free conventions",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The two readings agree when H is ____.",
+  "blanks": [
+    "complete"
+  ],
+  "statement": "One reading of H-free forbids an induced copy of H. Another forbids any subgraph isomorphic to H. The two readings agree when H is complete, because a complete subgraph is induced. Triangle-free does not depend on the choice, so Theorem 1.3.23 does not use the induced convention.",
+  "choices": [
+    "a cycle",
+    "complete",
+    "a path",
+    "bipartite"
+  ],
+  "choice_index": 1,
+  "response_prompt": "The two readings agree when H is ____.",
+  "response_answer": "One reading of H-free forbids an induced copy of H. Another forbids any subgraph isomorphic to H. The two readings agree when H is complete, because a complete subgraph is induced. Triangle-free does not depend on the choice, so Theorem 1.3.23 does not use the induced convention.",
+  "self_grade": true
+}

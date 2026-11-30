@@ -1,0 +1,29 @@
+{
+  "id": "concept-reduction-example-extreme",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Example 1.3.30",
+  "term": "Reduction example",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Reduction example: ____.",
+  "blanks": [
+    "K_2 + K_1 realizes 1, 0, 1. A new vertex joined to the vertices of degrees 1 and 0 realizes 2, 2, 1, 1. The list 3, 3, 3, 3, 3, 2, 2, 1 reduces, after reordering, through 3, 2, 2, 2, 2, 2, 1 and 2, 2, 1, 1, 1, 1 to 1, 1, 1, 1, 0. The last list is graphic, and restoring the deleted vertices realizes the original list. The realization is not unique."
+  ],
+  "statement": "K_2 + K_1 realizes 1, 0, 1. A new vertex joined to the vertices of degrees 1 and 0 realizes 2, 2, 1, 1. The list 3, 3, 3, 3, 3, 2, 2, 1 reduces, after reordering, through 3, 2, 2, 2, 2, 2, 1 and 2, 2, 1, 1, 1, 1 to 1, 1, 1, 1, 0. The last list is graphic, and restoring the deleted vertices realizes the original list. The realization is not unique.",
+  "choices": [
+    "K_2 + K_1 realizes 1, 0, 1. A new vertex joined to the vertices of degrees 1 and 0 realizes 2, 2, 1, 1. The list 3, 3, 3, 3, 3, 2, 2, 1 reduces, after reordering, through 3, 2, 2, 2, 2, 2, 1 and 2, 2, 1, 1, 1, 1 to 1, 1, 1, 1, 0. The last list is graphic, and restoring the deleted vertices realizes the original list. The realization is not unique.",
+    "Start from a vertex w of degree Delta and a set S of Delta other vertices carrying the next degrees. While a neighbor of w lies outside S, Lemma S2.5 supplies a 2-switch that puts one more vertex of S into the neighborhood and preserves every degree. Deleting w then realizes the reduced list.",
+    "For n > 1, delete d_1 = Delta and subtract 1 from the next Delta largest entries. A realization of the new list, plus a vertex joined to the vertices that came from those entries, realizes the old list. The only graphic list of length 1 is (0).",
+    "In a simple graph, if w is adjacent to z, w is not adjacent to x, and d(x) is at least d(z), then some vertex y outside {w, x, z} is adjacent to x and not to z. The count omits z, so z is not chosen as y."
+  ],
+  "choice_index": 0,
+  "response_prompt": "Explain: Reduction example.",
+  "response_answer": "K_2 + K_1 realizes 1, 0, 1. A new vertex joined to the vertices of degrees 1 and 0 realizes 2, 2, 1, 1. The list 3, 3, 3, 3, 3, 2, 2, 1 reduces, after reordering, through 3, 2, 2, 2, 2, 2, 1 and 2, 2, 1, 1, 1, 1 to 1, 1, 1, 1, 0. The last list is graphic, and restoring the deleted vertices realizes the original list. The realization is not unique.",
+  "self_grade": true
+}

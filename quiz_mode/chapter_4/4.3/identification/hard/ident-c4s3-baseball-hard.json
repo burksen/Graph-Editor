@@ -1,0 +1,144 @@
+{
+  "id": "ident-c4s3-baseball-hard",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "identification",
+  "difficulty": "hard",
+  "source": "Theorem 19.19",
+  "term": "Eliminating set",
+  "prompt": "Eliminating set.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "s",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "t",
+        "x": 520,
+        "y": 0
+      },
+      {
+        "id": "y",
+        "x": 340,
+        "y": 0
+      },
+      {
+        "id": "x1",
+        "x": 160,
+        "y": -160
+      },
+      {
+        "id": "x2",
+        "x": 160,
+        "y": -80
+      },
+      {
+        "id": "x3",
+        "x": 160,
+        "y": 0
+      },
+      {
+        "id": "n0",
+        "x": 160,
+        "y": 80
+      },
+      {
+        "id": "n1",
+        "x": 160,
+        "y": 160
+      }
+    ],
+    "edges": [
+      {
+        "id": "sx1",
+        "u": "s",
+        "v": "x1",
+        "directed": true,
+        "capacity": 1,
+        "flow": 0,
+        "label": "0/1"
+      },
+      {
+        "id": "sx2",
+        "u": "s",
+        "v": "x2",
+        "directed": true,
+        "capacity": 1,
+        "flow": 0,
+        "label": "0/1"
+      },
+      {
+        "id": "sx3",
+        "u": "s",
+        "v": "x3",
+        "directed": true,
+        "capacity": 5,
+        "flow": 0,
+        "label": "0/5"
+      },
+      {
+        "id": "sn0",
+        "u": "s",
+        "v": "n0",
+        "directed": true,
+        "capacity": 5,
+        "flow": 0,
+        "label": "0/5"
+      },
+      {
+        "id": "sn1",
+        "u": "s",
+        "v": "n1",
+        "directed": true,
+        "capacity": 5,
+        "flow": 0,
+        "label": "0/5"
+      },
+      {
+        "id": "x1y",
+        "u": "x1",
+        "v": "y",
+        "directed": true,
+        "capacity": 9,
+        "flow": 0,
+        "label": "0/9"
+      },
+      {
+        "id": "x2y",
+        "u": "x2",
+        "v": "y",
+        "directed": true,
+        "capacity": 9,
+        "flow": 0,
+        "label": "0/9"
+      },
+      {
+        "id": "yt",
+        "u": "y",
+        "v": "t",
+        "directed": true,
+        "capacity": 3,
+        "flow": 0,
+        "label": "0/3"
+      }
+    ]
+  },
+  "correct": [
+    "x1",
+    "x2"
+  ],
+  "count": 2,
+  "found_limit": 1,
+  "reason": "Two innocent teams stay outside Z.",
+  "marked": [
+    "s",
+    "t"
+  ],
+  "board": {
+    "arrows": true,
+    "labels": true
+  }
+}

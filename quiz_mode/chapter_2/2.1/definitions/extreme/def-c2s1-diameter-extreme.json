@@ -1,0 +1,29 @@
+{
+  "id": "def-c2s1-diameter-extreme",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 7.1",
+  "term": "Diameter",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Diameter: ____.",
+  "blanks": [
+    "The diameter is the greatest eccentricity."
+  ],
+  "statement": "The diameter is the greatest eccentricity.",
+  "choices": [
+    "A forest is an acyclic graph.",
+    "A graph with no cycle is acyclic.",
+    "The diameter is the greatest eccentricity.",
+    "A tree is a connected acyclic graph."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Diameter.",
+  "response_answer": "The diameter is the greatest eccentricity.",
+  "self_grade": true
+}

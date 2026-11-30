@@ -1,0 +1,88 @@
+{
+  "id": "ident-c2s2-grace-hard",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "identification",
+  "difficulty": "hard",
+  "source": "Definition 5.4",
+  "term": "Longest difference",
+  "prompt": "Longest difference.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "0",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "1",
+        "x": 80,
+        "y": 180
+      },
+      {
+        "id": "2",
+        "x": 160,
+        "y": 180
+      },
+      {
+        "id": "3",
+        "x": 240,
+        "y": 180
+      },
+      {
+        "id": "4",
+        "x": 320,
+        "y": 180
+      },
+      {
+        "id": "5",
+        "x": 400,
+        "y": 180
+      },
+      {
+        "id": "6",
+        "x": 480,
+        "y": 180
+      }
+    ],
+    "edges": [
+      {
+        "id": "0-1",
+        "u": "0",
+        "v": "1"
+      },
+      {
+        "id": "0-2",
+        "u": "0",
+        "v": "2"
+      },
+      {
+        "id": "0-3",
+        "u": "0",
+        "v": "3"
+      },
+      {
+        "id": "0-4",
+        "u": "0",
+        "v": "4"
+      },
+      {
+        "id": "0-5",
+        "u": "0",
+        "v": "5"
+      },
+      {
+        "id": "0-6",
+        "u": "0",
+        "v": "6"
+      }
+    ]
+  },
+  "correct": [
+    "0-6"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "The centre is labeled 0 and the leaves are labeled 1 through the last integer. The unique largest absolute difference is the edge to that last label."
+}

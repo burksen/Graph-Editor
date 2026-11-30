@@ -1,0 +1,29 @@
+{
+  "id": "concept-extremal-path-easy",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Proposition 9.1",
+  "term": "Extremal path",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "On a maximal path, every neighbor of an endpoint already lies on the ____.",
+  "blanks": [
+    "path"
+  ],
+  "statement": "Because a maximal path does not extend, every neighbor of an endpoint lies on the path. Minimum degree at least k therefore forces a path of length at least k, and when k is at least 2 the farthest neighbor closes a cycle of length at least k+1.",
+  "choices": [
+    "added edge",
+    "cycle",
+    "other component",
+    "path"
+  ],
+  "choice_index": 3,
+  "response_prompt": "On a maximal path, every neighbor of an endpoint already lies on the ____.",
+  "response_answer": "Because a maximal path does not extend, every neighbor of an endpoint lies on the path. Minimum degree at least k therefore forces a path of length at least k, and when k is at least 2 the farthest neighbor closes a cycle of length at least k+1.",
+  "self_grade": true
+}

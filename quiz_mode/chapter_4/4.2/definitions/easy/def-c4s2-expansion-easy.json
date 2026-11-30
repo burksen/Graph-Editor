@@ -1,0 +1,30 @@
+{
+  "id": "def-c4s2-expansion-easy",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Lemma 18.2",
+  "term": "Expansion Lemma",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If G is k-connected and a new vertex is given at least ____ in G, then the enlarged graph keeps that connectivity.",
+  "blanks": [
+    "k neighbors"
+  ],
+  "statement": "If G is k-connected and a new vertex is given at least k neighbors in G, then the enlarged graph keeps that connectivity.",
+  "choices": [
+    "k neighbors",
+    "digraph",
+    "chord",
+    "loop"
+  ],
+  "choice_index": 0,
+  "response_prompt": "If G is k-connected and a new vertex is given at least ____ in G, then the enlarged graph keeps that connectivity.",
+  "response_answer": "If G is k-connected and a new vertex is given at least k neighbors in G, then the enlarged graph keeps that connectivity.",
+  "self_grade": true,
+  "formula_id": "formula-c4s2-expansion-easy"
+}

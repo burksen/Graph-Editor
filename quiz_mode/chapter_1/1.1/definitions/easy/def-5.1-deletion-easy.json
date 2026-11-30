@@ -1,0 +1,29 @@
+{
+  "id": "def-5.1-deletion-easy",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 5.1",
+  "term": "Deletion notation",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "G-v is the graph obtained by deleting the vertex ____.",
+  "blanks": [
+    "v"
+  ],
+  "statement": "G-e is G with the edge e deleted. G-M deletes a set M of edges. G-v deletes the vertex v. G-S deletes a set S of vertices.",
+  "choices": [
+    "v",
+    "and every edge except v",
+    "of degree v",
+    "in the component v"
+  ],
+  "choice_index": 0,
+  "response_prompt": "G-v is the graph obtained by deleting the vertex ____.",
+  "response_answer": "G-e is G with the edge e deleted. G-M deletes a set M of edges. G-v deletes the vertex v. G-S deletes a set S of vertices.",
+  "self_grade": true
+}

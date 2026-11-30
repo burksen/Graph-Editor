@@ -1,0 +1,94 @@
+{
+  "id": "ident-c3s2-part-hard",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "identification",
+  "difficulty": "hard",
+  "source": "Theorem 15.2",
+  "term": "Partite set",
+  "prompt": "Partite set.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 80,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 160,
+        "y": 0
+      },
+      {
+        "id": "d",
+        "x": 240,
+        "y": 0
+      },
+      {
+        "id": "e",
+        "x": 320,
+        "y": 0
+      },
+      {
+        "id": "f",
+        "x": 400,
+        "y": 0
+      },
+      {
+        "id": "g",
+        "x": 480,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "c-d",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "d-e",
+        "u": "d",
+        "v": "e"
+      },
+      {
+        "id": "e-f",
+        "u": "e",
+        "v": "f"
+      },
+      {
+        "id": "f-g",
+        "u": "f",
+        "v": "g"
+      }
+    ]
+  },
+  "correct": [
+    "a",
+    "c",
+    "e",
+    "g"
+  ],
+  "count": 4,
+  "found_limit": 1,
+  "reason": "A path is bipartite. The marked end and every second vertex after it form its part.",
+  "marked": [
+    "a"
+  ]
+}

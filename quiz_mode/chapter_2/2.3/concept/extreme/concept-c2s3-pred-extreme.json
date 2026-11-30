@@ -1,0 +1,29 @@
+{
+  "id": "concept-c2s3-pred-extreme",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Corollary 2.8",
+  "term": "Predecessor tree",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Predecessor tree: ____.",
+  "blanks": [
+    "If every vertex is reachable from u, the predecessor edges form a spanning tree, and the tree path from u to z is a shortest u, z-path."
+  ],
+  "statement": "If every vertex is reachable from u, the predecessor edges form a spanning tree, and the tree path from u to z is a shortest u, z-path.",
+  "choices": [
+    "Each graph built by Kruskal's algorithm is a forest, because an accepted edge joins two different components and closes no cycle.",
+    "Breaking weight ties differently may return a different tree, and that tree is also a minimum spanning tree.",
+    "If the next accepted edge is missing from a minimum spanning tree, some other edge on the new cycle can replace it without raising the weight.",
+    "If every vertex is reachable from u, the predecessor edges form a spanning tree, and the tree path from u to z is a shortest u, z-path."
+  ],
+  "choice_index": 3,
+  "response_prompt": "Explain: Predecessor tree.",
+  "response_answer": "If every vertex is reachable from u, the predecessor edges form a spanning tree, and the tree path from u to z is a shortest u, z-path.",
+  "self_grade": true
+}

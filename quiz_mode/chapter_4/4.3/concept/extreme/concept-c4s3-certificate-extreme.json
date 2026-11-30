@@ -1,0 +1,29 @@
+{
+  "id": "concept-c4s3-certificate-extreme",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Lemma 19.8",
+  "term": "Cut certificate",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Cut certificate: ____.",
+  "blanks": [
+    "When labeling returns a cut, every edge leaving the reached set is saturated, every edge entering it has flow 0, and the capacity of the cut equals the value."
+  ],
+  "statement": "When labeling returns a cut, every edge leaving the reached set is saturated, every edge entering it has flow 0, and the capacity of the cut equals the value.",
+  "choices": [
+    "When labeling returns a cut, every edge leaving the reached set is saturated, every edge entering it has flow 0, and the capacity of the cut equals the value.",
+    "A feasible flow can be maximal without being a maximum flow: the lecture flow of value 1 has that property, and another feasible flow has value 2.",
+    "An augmenting path may traverse an edge backward, and the update then decreases the flow on that edge.",
+    "The value equals the net flow out of the source side, and that quantity is at most the total capacity of the edges that enter the sink side."
+  ],
+  "choice_index": 0,
+  "response_prompt": "Explain: Cut certificate.",
+  "response_answer": "When labeling returns a cut, every edge leaving the reached set is saturated, every edge entering it has flow 0, and the capacity of the cut equals the value.",
+  "self_grade": true
+}

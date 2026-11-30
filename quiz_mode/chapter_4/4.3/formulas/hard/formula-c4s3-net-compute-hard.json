@@ -1,0 +1,33 @@
+{
+  "id": "formula-c4s3-net-compute-hard",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Lemma 19.6",
+  "term": "Net flow",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Fill ____ ____ ____.",
+  "blanks": [
+    "value 1",
+    "equals 1",
+    "source side"
+  ],
+  "statement": "On the lecture flow of value 1, the net flow out of the source side of a minimum cut equals 1.",
+  "choices": [
+    "loop | equals 1 | source side",
+    "value 1 | equals 1 | chord",
+    "value 1 | equals 1 | source side",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Fill ____ ____ ____.",
+  "response_answer": "On the lecture flow of value 1, the net flow out of the source side of a minimum cut equals 1.",
+  "self_grade": true,
+  "definition_id": "def-c4s3-net-hard",
+  "compute": true
+}

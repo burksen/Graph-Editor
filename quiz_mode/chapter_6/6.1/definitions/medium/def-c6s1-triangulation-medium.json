@@ -1,0 +1,30 @@
+{
+  "id": "def-c6s1-triangulation-medium",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 23.19",
+  "term": "Triangulation",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ is a simple plane graph in which every face boundary is a ____.",
+  "blanks": [
+    "triangulation",
+    "3-cycle"
+  ],
+  "statement": "A triangulation is a simple plane graph in which every face boundary is a 3-cycle.",
+  "choices": [
+    "loop | 3-cycle",
+    "digraph | matching",
+    "triangulation | 3-cycle",
+    "triangulation | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A ____ is a simple plane graph in which every face boundary is a ____.",
+  "response_answer": "A triangulation is a simple plane graph in which every face boundary is a 3-cycle.",
+  "self_grade": true
+}

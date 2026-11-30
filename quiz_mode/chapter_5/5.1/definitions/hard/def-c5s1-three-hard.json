@@ -1,0 +1,32 @@
+{
+  "id": "def-c5s1-three-hard",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Example 20.3",
+  "term": "Three-chromatic examples",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "5-cycle",
+    "Petersen graph",
+    "chromatic number 3"
+  ],
+  "statement": "The 5-cycle and the Petersen graph both have chromatic number 3.",
+  "choices": [
+    "5-cycle | Petersen graph | chord",
+    "loop | Petersen graph | chromatic number 3",
+    "5-cycle | Petersen graph | chromatic number 3",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "The 5-cycle and the Petersen graph both have chromatic number 3.",
+  "self_grade": true,
+  "formula_id": "formula-c5s1-three-hard"
+}

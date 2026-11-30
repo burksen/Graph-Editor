@@ -1,0 +1,29 @@
+{
+  "id": "def-c4s2-lambda-extreme",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 18.17",
+  "term": "Path packing",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The path number lambda(x, y) is the maximum number of pairwise internally disjoint x,y-paths."
+  ],
+  "statement": "The path number lambda(x, y) is the maximum number of pairwise internally disjoint x,y-paths.",
+  "choices": [
+    "An ear is a maximal path whose internal vertices have degree 2 in the graph.",
+    "Two paths are internally disjoint when they share no internal vertex.",
+    "The path number lambda(x, y) is the maximum number of pairwise internally disjoint x,y-paths.",
+    "Subdividing an edge uv replaces that edge by a path through a new vertex w from u to v."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Path packing.",
+  "response_answer": "The path number lambda(x, y) is the maximum number of pairwise internally disjoint x,y-paths.",
+  "self_grade": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "formula-9.1-path-extreme",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Proposition 9.1",
+  "term": "Path length bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Path length bound: ____.",
+  "blanks": [
+    "A simple graph with minimum degree at least k has a path of length at least k."
+  ],
+  "statement": "A simple graph with minimum degree at least k has a path of length at least k.",
+  "choices": [
+    "A simple graph with minimum degree at least 3 has a cycle of length at least 4.",
+    "A simple graph with minimum degree at least 4 has a path of length at least 4.",
+    "A connected nontrivial graph with 4 odd vertices needs at least 2 trails.",
+    "A simple graph with minimum degree at least k has a path of length at least k."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the result: Path length bound.",
+  "response_answer": "A simple graph with minimum degree at least k has a path of length at least k.",
+  "self_grade": true,
+  "definition_id": "def-9.1-path-extreme"
+}

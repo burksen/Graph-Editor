@@ -1,0 +1,31 @@
+{
+  "id": "concept-edge-components-hard",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Remark 4.6",
+  "term": "Edge and components",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Add or delete one ____: the component count changes by ____ or ____.",
+  "blanks": [
+    "edge",
+    "0",
+    "1"
+  ],
+  "statement": "Adding an edge changes the number of components by 0 or by 1. Deleting an edge changes that number by 0 or by 1 as well.",
+  "choices": [
+    "vertex | 0 | m",
+    "edge | 1 | 2",
+    "cycle | 0 | k",
+    "edge | 0 | 1"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Add or delete one ____: the component count changes by ____ or ____.",
+  "response_answer": "Adding an edge changes the number of components by 0 or by 1. Deleting an edge changes that number by 0 or by 1 as well.",
+  "self_grade": true
+}

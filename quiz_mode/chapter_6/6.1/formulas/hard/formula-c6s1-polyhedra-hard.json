@@ -1,0 +1,32 @@
+{
+  "id": "formula-c6s1-polyhedra-hard",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Proposition 23.22",
+  "term": "Five regular polyhedra",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "k and l are at least 3",
+    "(k minus 2) times (l minus 2)",
+    "less than 4"
+  ],
+  "statement": "If k and l are at least 3, then (k minus 2) times (l minus 2) is less than 4, and the only solutions are (3, 3), (3, 4), (4, 3), (3, 5) and (5, 3).",
+  "choices": [
+    "loop | (k minus 2) times (l minus 2) | less than 4",
+    "digraph | matching | cover",
+    "k and l are at least 3 | (k minus 2) times (l minus 2) | less than 4",
+    "k and l are at least 3 | (k minus 2) times (l minus 2) | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "If k and l are at least 3, then (k minus 2) times (l minus 2) is less than 4, and the only solutions are (3, 3), (3, 4), (4, 3), (3, 5) and (5, 3).",
+  "self_grade": true,
+  "definition_id": "def-c6s1-polyhedra-hard"
+}

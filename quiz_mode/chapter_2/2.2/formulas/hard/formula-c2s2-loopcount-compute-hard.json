@@ -1,0 +1,33 @@
+{
+  "id": "formula-c2s2-loopcount-compute-hard",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Proposition 3.4",
+  "term": "Loop count",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "True count ____, and the failed sum is ____.",
+  "blanks": [
+    "1",
+    "2"
+  ],
+  "statement": "One vertex with one loop has 1 spanning tree, not 2.",
+  "choices": [
+    "1 | chord",
+    "1 | 2",
+    "loop | 2",
+    "digraph | matching"
+  ],
+  "choice_index": 1,
+  "response_prompt": "True count ____, and the failed sum is ____.",
+  "response_answer": "One vertex with one loop has 1 spanning tree, not 2.",
+  "self_grade": true,
+  "definition_id": "def-c2s2-loopcount-hard",
+  "cited": "Deletion-contraction is stated for an edge that is not a loop.",
+  "compute": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "concept-c2s1-shorter-hard",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Lemma 10.5",
+  "term": "Distances under edges",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Distances in G are at most distances in a ____ subgraph ____.",
+  "blanks": [
+    "spanning",
+    "H"
+  ],
+  "statement": "If H is a spanning subgraph of G, then every distance in G is at most the corresponding distance in H.",
+  "choices": [
+    "spanning | chord",
+    "loop | H",
+    "digraph | matching",
+    "spanning | H"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Distances in G are at most distances in a ____ subgraph ____.",
+  "response_answer": "If H is a spanning subgraph of G, then every distance in G is at most the corresponding distance in H.",
+  "self_grade": true
+}

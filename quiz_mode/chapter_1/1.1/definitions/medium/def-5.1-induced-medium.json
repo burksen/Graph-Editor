@@ -1,0 +1,30 @@
+{
+  "id": "def-5.1-induced-medium",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 5.1",
+  "term": "Induced subgraph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "G[T] consists of the vertices ____ and every edge of G with both endpoints in ____.",
+  "blanks": [
+    "T",
+    "T"
+  ],
+  "statement": "The subgraph induced by a vertex set T, written G[T], consists of T together with every edge of G that has both endpoints in T.",
+  "choices": [
+    "V(G) | T",
+    "of one component | a cut-edge",
+    "T | T",
+    "T | V(G)"
+  ],
+  "choice_index": 2,
+  "response_prompt": "G[T] consists of the vertices ____ and every edge of G with both endpoints in ____.",
+  "response_answer": "The subgraph induced by a vertex set T, written G[T], consists of T together with every edge of G that has both endpoints in T.",
+  "self_grade": true
+}

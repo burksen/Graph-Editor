@@ -1,0 +1,29 @@
+{
+  "id": "def-5.1-induced-extreme",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 5.1",
+  "term": "Induced subgraph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Induced subgraph: ____.",
+  "blanks": [
+    "The subgraph induced by a vertex set T, written G[T], consists of T together with every edge of G that has both endpoints in T."
+  ],
+  "statement": "The subgraph induced by a vertex set T, written G[T], consists of T together with every edge of G that has both endpoints in T.",
+  "choices": [
+    "A cut-edge is an edge whose deletion increases the number of components.",
+    "The path with one vertex and no edges is the u,u-path of length 0.",
+    "The subgraph induced by a vertex set T, written G[T], consists of T together with every edge of G that has both endpoints in T.",
+    "A trail is a walk with no repeated edge."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Induced subgraph.",
+  "response_answer": "The subgraph induced by a vertex set T, written G[T], consists of T together with every edge of G that has both endpoints in T.",
+  "self_grade": true
+}

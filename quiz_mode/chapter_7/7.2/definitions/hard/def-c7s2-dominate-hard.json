@@ -1,0 +1,31 @@
+{
+  "id": "def-c7s2-dominate-hard",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Example 27.13",
+  "term": "Termwise domination",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "degree sequence",
+    "nondecreasing order",
+    "termwise"
+  ],
+  "statement": "A degree sequence dominates another termwise when its entries, written in nondecreasing order, are at least as large in every position.",
+  "choices": [
+    "degree sequence | nondecreasing order | chord",
+    "degree sequence | nondecreasing order | termwise",
+    "loop | nondecreasing order | termwise",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "A degree sequence dominates another termwise when its entries, written in nondecreasing order, are at least as large in every position.",
+  "self_grade": true
+}

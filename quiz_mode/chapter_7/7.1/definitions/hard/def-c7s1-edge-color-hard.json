@@ -1,0 +1,31 @@
+{
+  "id": "def-c7s1-edge-color-hard",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 26.2",
+  "term": "Edge coloring",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "k-edge-coloring",
+    "each edge",
+    "k colors"
+  ],
+  "statement": "A k-edge-coloring assigns each edge a color from a set of k colors.",
+  "choices": [
+    "loop | each edge | k colors",
+    "k-edge-coloring | each edge | chord",
+    "k-edge-coloring | each edge | k colors",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "A k-edge-coloring assigns each edge a color from a set of k colors.",
+  "self_grade": true
+}

@@ -1,0 +1,111 @@
+{
+  "id": "ident-biclique-edge-medium",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Theorem 1.3.23",
+  "term": "Biclique edge",
+  "prompt": "Bipartite edge.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 0,
+        "y": 90
+      },
+      {
+        "id": "c",
+        "x": 0,
+        "y": 180
+      },
+      {
+        "id": "d",
+        "x": 140,
+        "y": 0
+      },
+      {
+        "id": "e",
+        "x": 140,
+        "y": 90
+      },
+      {
+        "id": "f",
+        "x": 140,
+        "y": 180
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-d",
+        "u": "a",
+        "v": "d"
+      },
+      {
+        "id": "a-e",
+        "u": "a",
+        "v": "e"
+      },
+      {
+        "id": "a-f",
+        "u": "a",
+        "v": "f"
+      },
+      {
+        "id": "b-d",
+        "u": "b",
+        "v": "d"
+      },
+      {
+        "id": "b-e",
+        "u": "b",
+        "v": "e"
+      },
+      {
+        "id": "b-f",
+        "u": "b",
+        "v": "f"
+      },
+      {
+        "id": "c-d",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "c-e",
+        "u": "c",
+        "v": "e"
+      },
+      {
+        "id": "c-f",
+        "u": "c",
+        "v": "f"
+      },
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      }
+    ]
+  },
+  "correct": [
+    "a-d",
+    "a-e",
+    "a-f",
+    "b-d",
+    "b-e",
+    "b-f",
+    "c-d",
+    "c-e",
+    "c-f"
+  ],
+  "count": 9,
+  "found_limit": 1,
+  "reason": "K_{3,3} has the nine edges between the parts. The edge ab lies inside a part."
+}

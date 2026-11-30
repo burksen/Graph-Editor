@@ -1,0 +1,30 @@
+{
+  "id": "def-c2s2-cayley-extreme",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Theorem 2.1",
+  "term": "Cayley count",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Cayley count: ____.",
+  "blanks": [
+    "For n at least 2, a fixed set of n vertices is the vertex set of exactly n^(n - 2) trees."
+  ],
+  "statement": "For n at least 2, a fixed set of n vertices is the vertex set of exactly n^(n - 2) trees.",
+  "choices": [
+    "The code records the neighbor of the deleted leaf, not the leaf itself.",
+    "The Prufer code of a tree on n at least 2 labeled vertices is the list of n - 2 neighbors recorded by repeatedly deleting the least remaining leaf.",
+    "For n at least 2, a fixed set of n vertices is the vertex set of exactly n^(n - 2) trees.",
+    "The leaves are exactly the vertices that do not appear in the Prufer code."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Cayley count.",
+  "response_answer": "For n at least 2, a fixed set of n vertices is the vertex set of exactly n^(n - 2) trees.",
+  "self_grade": true,
+  "formula_id": "formula-c2s2-cayley-extreme"
+}

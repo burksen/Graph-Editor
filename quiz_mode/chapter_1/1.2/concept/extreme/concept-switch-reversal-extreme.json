@@ -1,0 +1,29 @@
+{
+  "id": "concept-switch-reversal-extreme",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Definition 1.3.32",
+  "term": "Switch reversal",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Switch reversal: ____.",
+  "blanks": [
+    "A 2-switch preserves every degree, and it is reversible by a 2-switch on the same four vertices. The swap in the proof of Theorem 1.3.31 is a 2-switch on the edges wz and xy."
+  ],
+  "statement": "A 2-switch preserves every degree, and it is reversible by a 2-switch on the same four vertices. The swap in the proof of Theorem 1.3.31 is a 2-switch on the edges wz and xy.",
+  "choices": [
+    "In the 12-edge bipartite subgraph of Example 1.3.20, each vertex has 2 neighbors in its own part and 3 in the other, so moving one vertex gains 2 edges and loses 3. Another bipartition keeps 16 edges. A local move can stop short of the maximum.",
+    "A 2-switch preserves every degree, and it is reversible by a 2-switch on the same four vertices. The swap in the proof of Theorem 1.3.31 is a 2-switch on the edges wz and xy.",
+    "A bipartite subgraph with the most edges cannot contain a vertex with fewer than half its edges inside it, because moving that vertex would add an edge. Finiteness replaces the iteration. The extremal proof and the algorithmic proof are the same switching argument.",
+    "From any bipartition, keep the cross edges. If a vertex has fewer than half its edges in that bipartite subgraph, move it to the other part. Each move raises the number of cross edges, so the process stops, and the degree sum then gives at least half the edges. Looplessness gives every edge a second endpoint."
+  ],
+  "choice_index": 1,
+  "response_prompt": "Explain: Switch reversal.",
+  "response_answer": "A 2-switch preserves every degree, and it is reversible by a 2-switch on the same four vertices. The swap in the proof of Theorem 1.3.31 is a 2-switch on the edges wz and xy.",
+  "self_grade": true
+}

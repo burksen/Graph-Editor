@@ -1,0 +1,30 @@
+{
+  "id": "def-c3s2-reject-extreme",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Lemma 15.18",
+  "term": "Rejections",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Rejections: ____.",
+  "blanks": [
+    "At most n(n - 1) rejections occur in the Gale-Shapley algorithm."
+  ],
+  "statement": "At most n(n - 1) rejections occur in the Gale-Shapley algorithm.",
+  "choices": [
+    "The running time of an algorithm is the greatest number of steps it uses, as a function of the input size. A good algorithm has running time bounded by a polynomial.",
+    "In an X, Y-bigraph the augmenting-path search starts from every unsaturated vertex of X at once and grows a set S in X and a set T in Y.",
+    "A transversal of an n by n matrix is n positions with one in each row and each column.",
+    "At most n(n - 1) rejections occur in the Gale-Shapley algorithm."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: Rejections.",
+  "response_answer": "At most n(n - 1) rejections occur in the Gale-Shapley algorithm.",
+  "self_grade": true,
+  "formula_id": "formula-c3s2-reject-extreme"
+}

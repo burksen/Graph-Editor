@@ -1,0 +1,31 @@
+{
+  "id": "formula-1.3.3-degree-sum-medium",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Proposition 1.3.3",
+  "term": "Degree sum",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The sum of all vertex ____ of a graph G equals ____.",
+  "blanks": [
+    "degrees",
+    "2e(G)"
+  ],
+  "statement": "The sum of all vertex degrees of a graph G equals 2e(G).",
+  "choices": [
+    "degrees | e(G)",
+    "degrees | 2e(G)",
+    "neighbors | n(G)",
+    "edges | 2n(G)"
+  ],
+  "choice_index": 1,
+  "response_prompt": "The sum of all vertex ____ of a graph G equals ____.",
+  "response_answer": "The sum of all vertex degrees of a graph G equals 2e(G).",
+  "self_grade": true,
+  "definition_id": "def-1.3.3-degree-sum-medium"
+}

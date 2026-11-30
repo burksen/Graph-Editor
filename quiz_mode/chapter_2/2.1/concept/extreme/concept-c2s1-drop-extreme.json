@@ -1,0 +1,29 @@
+{
+  "id": "concept-c2s1-drop-extreme",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Theorem 9.2",
+  "term": "Eccentricity drop",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Eccentricity drop: ____.",
+  "blanks": [
+    "Deleting all leaves of a tree on at least three vertices drops the eccentricity of every remaining vertex by 1."
+  ],
+  "statement": "Deleting all leaves of a tree on at least three vertices drops the eccentricity of every remaining vertex by 1.",
+  "choices": [
+    "For an n-vertex graph, any two of the properties connected, acyclic, and n - 1 edges imply the third.",
+    "Deleting a leaf from an n-vertex tree produces a tree with n - 1 vertices.",
+    "Deleting all leaves of a tree on at least three vertices drops the eccentricity of every remaining vertex by 1.",
+    "In an acyclic graph, the two endpoints of a maximal nontrivial path are leaves."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Eccentricity drop.",
+  "response_answer": "Deleting all leaves of a tree on at least three vertices drops the eccentricity of every remaining vertex by 1.",
+  "self_grade": true
+}

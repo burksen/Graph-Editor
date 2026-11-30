@@ -1,0 +1,88 @@
+{
+  "id": "ident-biclique-edge-easy",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Theorem 1.3.23",
+  "term": "Biclique edge",
+  "prompt": "Identify an edge of K_{2,3}.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "p",
+        "x": 0,
+        "y": 40
+      },
+      {
+        "id": "q",
+        "x": 0,
+        "y": 140
+      },
+      {
+        "id": "r",
+        "x": 120,
+        "y": 0
+      },
+      {
+        "id": "s",
+        "x": 120,
+        "y": 90
+      },
+      {
+        "id": "t",
+        "x": 120,
+        "y": 180
+      }
+    ],
+    "edges": [
+      {
+        "id": "p-r",
+        "u": "p",
+        "v": "r"
+      },
+      {
+        "id": "p-s",
+        "u": "p",
+        "v": "s"
+      },
+      {
+        "id": "p-t",
+        "u": "p",
+        "v": "t"
+      },
+      {
+        "id": "q-r",
+        "u": "q",
+        "v": "r"
+      },
+      {
+        "id": "q-s",
+        "u": "q",
+        "v": "s"
+      },
+      {
+        "id": "q-t",
+        "u": "q",
+        "v": "t"
+      },
+      {
+        "id": "r-s",
+        "u": "r",
+        "v": "s"
+      }
+    ]
+  },
+  "correct": [
+    "p-r",
+    "p-s",
+    "p-t",
+    "q-r",
+    "q-s",
+    "q-t"
+  ],
+  "count": 6,
+  "found_limit": 1,
+  "reason": "K_{2,3} has the six edges between the parts. The edge rs lies inside a part."
+}

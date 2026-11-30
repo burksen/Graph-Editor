@@ -1,0 +1,29 @@
+{
+  "id": "def-c3s2-hungarian-extreme",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 15.10",
+  "term": "Hungarian",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Hungarian: ____.",
+  "blanks": [
+    "On the complete bipartite graph with rational weights, the Hungarian algorithm starts from the row-maximum labels and adjusts the labels until the equality subgraph has a perfect matching."
+  ],
+  "statement": "On the complete bipartite graph with rational weights, the Hungarian algorithm starts from the row-maximum labels and adjusts the labels until the equality subgraph has a perfect matching.",
+  "choices": [
+    "On the complete bipartite graph with rational weights, the Hungarian algorithm starts from the row-maximum labels and adjusts the labels until the equality subgraph has a perfect matching.",
+    "In an X, Y-bigraph the augmenting-path search starts from every unsaturated vertex of X at once and grows a set S in X and a set T in Y.",
+    "The running time of an algorithm is the greatest number of steps it uses, as a function of the input size. A good algorithm has running time bounded by a polynomial.",
+    "A transversal of an n by n matrix is n positions with one in each row and each column."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Hungarian.",
+  "response_answer": "On the complete bipartite graph with rational weights, the Hungarian algorithm starts from the row-maximum labels and adjusts the labels until the equality subgraph has a perfect matching.",
+  "self_grade": true
+}

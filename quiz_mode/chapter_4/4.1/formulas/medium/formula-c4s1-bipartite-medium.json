@@ -1,0 +1,31 @@
+{
+  "id": "formula-c4s1-bipartite-medium",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Example 17.3",
+  "term": "Bipartite connectivity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The ____ graph with part sizes m and n has connectivity equal to the ____.",
+  "blanks": [
+    "complete bipartite",
+    "minimum of m and n"
+  ],
+  "statement": "The complete bipartite graph with part sizes m and n has connectivity equal to the minimum of m and n.",
+  "choices": [
+    "loop | minimum of m and n",
+    "digraph | matching",
+    "complete bipartite | minimum of m and n",
+    "complete bipartite | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "The ____ graph with part sizes m and n has connectivity equal to the ____.",
+  "response_answer": "The complete bipartite graph with part sizes m and n has connectivity equal to the minimum of m and n.",
+  "self_grade": true,
+  "definition_id": "def-c4s1-bipartite-medium"
+}

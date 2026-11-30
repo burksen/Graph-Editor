@@ -1,0 +1,70 @@
+{
+  "id": "ident-odd-cycle-easy",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "identification",
+  "difficulty": "easy",
+  "source": "Theorem 6.4",
+  "term": "Odd cycle",
+  "prompt": "Identify an edge of an odd cycle.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 80,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 40,
+        "y": 70
+      },
+      {
+        "id": "p",
+        "x": 200,
+        "y": 0
+      },
+      {
+        "id": "q",
+        "x": 280,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "ab",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "bc",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "ac",
+        "u": "a",
+        "v": "c"
+      },
+      {
+        "id": "pq",
+        "u": "p",
+        "v": "q"
+      }
+    ]
+  },
+  "correct": [
+    "ab",
+    "bc",
+    "ac"
+  ],
+  "count": 3,
+  "found_limit": 1,
+  "reason": "The triangle is an odd cycle. The disjoint edge pq lies on no cycle."
+}

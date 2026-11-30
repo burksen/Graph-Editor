@@ -1,0 +1,29 @@
+{
+  "id": "concept-c2s3-dup-easy",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Lemma 3.2",
+  "term": "Duplicate once",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Some shortest postman tour duplicates every edge at most ____ when the weights are nonnegative.",
+  "blanks": [
+    "once"
+  ],
+  "statement": "Some shortest postman tour duplicates every edge at most once when the weights are nonnegative.",
+  "choices": [
+    "chord",
+    "digraph",
+    "once",
+    "loop"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Some shortest postman tour duplicates every edge at most ____ when the weights are nonnegative.",
+  "response_answer": "Some shortest postman tour duplicates every edge at most once when the weights are nonnegative.",
+  "self_grade": true
+}

@@ -1,0 +1,33 @@
+{
+  "id": "formula-c6s1-euler-compute-hard",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Theorem 23.16",
+  "term": "Euler's formula",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "3 vertices",
+    "3 edges",
+    "2 faces"
+  ],
+  "statement": "A triangle has 3 vertices, 3 edges and 2 faces, and 3 minus 3 plus 2 equals 2.",
+  "choices": [
+    "digraph | matching | cover",
+    "3 vertices | 3 edges | 2 faces",
+    "loop | 3 edges | 2 faces",
+    "3 vertices | 3 edges | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "A triangle has 3 vertices, 3 edges and 2 faces, and 3 minus 3 plus 2 equals 2.",
+  "self_grade": true,
+  "definition_id": "def-c6s1-euler-hard",
+  "compute": true
+}

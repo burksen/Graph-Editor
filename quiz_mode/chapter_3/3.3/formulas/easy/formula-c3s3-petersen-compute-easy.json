@@ -1,0 +1,32 @@
+{
+  "id": "formula-c3s3-petersen-compute-easy",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Corollary 16.11",
+  "term": "Petersen count",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The Petersen graph has ____ perfect matchings.",
+  "blanks": [
+    "6"
+  ],
+  "statement": "The Petersen graph has 6 perfect matchings.",
+  "choices": [
+    "chord",
+    "6",
+    "digraph",
+    "loop"
+  ],
+  "choice_index": 1,
+  "response_prompt": "The Petersen graph has ____ perfect matchings.",
+  "response_answer": "The Petersen graph has 6 perfect matchings.",
+  "self_grade": true,
+  "definition_id": "def-c3s3-petersen-easy",
+  "cited": "The count of 6 perfect matchings, and that any two share an edge, is verified by enumeration in the notes rather than by a written counting proof.",
+  "compute": true
+}

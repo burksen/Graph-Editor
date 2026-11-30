@@ -1,0 +1,31 @@
+{
+  "id": "formula-c2s1-forest-size-compute-extreme",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Theorem 3.1",
+  "term": "Forest size",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Forest size: ____.",
+  "blanks": [
+    "A forest on 8 vertices with 3 components has 5 edges."
+  ],
+  "statement": "A forest on 8 vertices with 3 components has 5 edges.",
+  "choices": [
+    "A tree on 6 vertices has 5 edges.",
+    "A forest on 8 vertices with 3 components has 5 edges.",
+    "A tree with 3 edges is a subgraph of every simple graph of minimum degree at least 3.",
+    "A tree on 7 vertices has at least 2 leaves."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the result: Forest size.",
+  "response_answer": "A forest on 8 vertices with 3 components has 5 edges.",
+  "self_grade": true,
+  "definition_id": "def-c2s1-forest-size-extreme",
+  "compute": true
+}

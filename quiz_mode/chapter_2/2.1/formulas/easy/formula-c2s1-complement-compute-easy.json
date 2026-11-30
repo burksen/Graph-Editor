@@ -1,0 +1,31 @@
+{
+  "id": "formula-c2s1-complement-compute-easy",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "formula",
+  "difficulty": "easy",
+  "source": "Theorem 8.1",
+  "term": "Complement diameter",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A simple graph of diameter at least ____ has complement diameter at most 3.",
+  "blanks": [
+    "3"
+  ],
+  "statement": "A simple graph of diameter at least 3 has complement diameter at most 3.",
+  "choices": [
+    "digraph",
+    "3",
+    "loop",
+    "chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "A simple graph of diameter at least ____ has complement diameter at most 3.",
+  "response_answer": "A simple graph of diameter at least 3 has complement diameter at most 3.",
+  "self_grade": true,
+  "definition_id": "def-c2s1-complement-easy",
+  "compute": true
+}

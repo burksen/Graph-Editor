@@ -1,0 +1,29 @@
+{
+  "id": "concept-c3s2-path-extreme",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Lemma 15.1",
+  "term": "Returned path",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Returned path: ____.",
+  "blanks": [
+    "A path returned by the augmenting-path search is an augmenting path for the current matching."
+  ],
+  "statement": "A path returned by the augmenting-path search is an augmenting path for the current matching.",
+  "choices": [
+    "The repeated search proves the Konig-Egervary theorem, because it stops with a matching and a cover of equal size.",
+    "If the search returns no path, the set it returns is a vertex cover of the same size as the current matching.",
+    "Start from any matching and repeat the search. At most one more search than the matching number is used, and the final matching is maximum.",
+    "A path returned by the augmenting-path search is an augmenting path for the current matching."
+  ],
+  "choice_index": 3,
+  "response_prompt": "Explain: Returned path.",
+  "response_answer": "A path returned by the augmenting-path search is an augmenting path for the current matching.",
+  "self_grade": true
+}

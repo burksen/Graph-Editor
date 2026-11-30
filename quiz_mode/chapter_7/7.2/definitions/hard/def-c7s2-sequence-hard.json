@@ -1,0 +1,32 @@
+{
+  "id": "def-c7s2-sequence-hard",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Example 27.13",
+  "term": "The extreme sequence",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "Chvátal's condition fails at i",
+    "G_{n,i}",
+    "i plus 1 components"
+  ],
+  "statement": "If Chvátal's condition fails at i, the termwise largest such degree sequence is realized only by G_{n,i}. Deleting the clique of i universal vertices leaves i plus 1 components.",
+  "choices": [
+    "Chvátal's condition fails at i | G_{n,i} | chord",
+    "loop | G_{n,i} | i plus 1 components",
+    "digraph | matching | cover",
+    "Chvátal's condition fails at i | G_{n,i} | i plus 1 components"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "If Chvátal's condition fails at i, the termwise largest such degree sequence is realized only by G_{n,i}. Deleting the clique of i universal vertices leaves i plus 1 components.",
+  "self_grade": true,
+  "formula_id": "formula-c7s2-sequence-hard"
+}

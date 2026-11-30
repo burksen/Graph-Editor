@@ -1,0 +1,30 @@
+{
+  "id": "def-c5s3-example-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Example 22.16",
+  "term": "A six-vertex elimination",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The six-vertex elimination example has d values 0, 1, 1, 2, 3, 2 and chromatic polynomial k(k - 1) squared (k - 2) squared (k - 3)."
+  ],
+  "statement": "The six-vertex elimination example has d values 0, 1, 1, 2, 3, 2 and chromatic polynomial k(k - 1) squared (k - 2) squared (k - 3).",
+  "choices": [
+    "For a positive integer k, chi(G; k) is the number of proper colorings of the vertices with colors from 1 through k.",
+    "The six-vertex elimination example has d values 0, 1, 1, 2, 3, 2 and chromatic polynomial k(k - 1) squared (k - 2) squared (k - 3).",
+    "The falling factorial k_(r) is the product k(k - 1) through (k - r + 1), and k_(0) equals 1.",
+    "p_r(G) is the number of partitions of the vertex set into r nonempty independent sets."
+  ],
+  "choice_index": 1,
+  "response_prompt": "State the definition of: A six-vertex elimination.",
+  "response_answer": "The six-vertex elimination example has d values 0, 1, 1, 2, 3, 2 and chromatic polynomial k(k - 1) squared (k - 2) squared (k - 3).",
+  "self_grade": true,
+  "formula_id": "formula-c5s3-example-extreme"
+}

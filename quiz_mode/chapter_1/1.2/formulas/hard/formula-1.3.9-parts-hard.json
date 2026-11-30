@@ -1,0 +1,32 @@
+{
+  "id": "formula-1.3.9-parts-hard",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Proposition 1.3.9",
+  "term": "Equal parts",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ > 0: a k-regular ____ graph has equally many vertices in each ____.",
+  "blanks": [
+    "k",
+    "bipartite",
+    "part"
+  ],
+  "statement": "If k > 0, then a k-regular bipartite graph has the same number of vertices in each part.",
+  "choices": [
+    "n | bipartite | component",
+    "k | connected | color",
+    "k | bipartite | part",
+    "0 | regular | part"
+  ],
+  "choice_index": 2,
+  "response_prompt": "____ > 0: a k-regular ____ graph has equally many vertices in each ____.",
+  "response_answer": "If k > 0, then a k-regular bipartite graph has the same number of vertices in each part.",
+  "self_grade": true,
+  "definition_id": "def-1.3.9-parts-hard"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "concept-c6s1-where-medium",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Definition 23.1",
+  "term": "Where a point lies",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A point that is ____ lies in ____. Exactly one face is unbounded, and that face is the outer face.",
+  "blanks": [
+    "not on the drawing",
+    "exactly one face"
+  ],
+  "statement": "A point that is not on the drawing lies in exactly one face. Exactly one face is unbounded, and that face is the outer face.",
+  "choices": [
+    "loop | exactly one face",
+    "not on the drawing | chord",
+    "not on the drawing | exactly one face",
+    "digraph | matching"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A point that is ____ lies in ____. Exactly one face is unbounded, and that face is the outer face.",
+  "response_answer": "A point that is not on the drawing lies in exactly one face. Exactly one face is unbounded, and that face is the outer face.",
+  "self_grade": true
+}

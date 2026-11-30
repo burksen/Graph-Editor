@@ -1,0 +1,83 @@
+{
+  "id": "ident-c3s1-max-medium",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Corollary 13.21",
+  "term": "Maximum degree",
+  "prompt": "Find a maximum-degree vertex.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "k0",
+        "x": 0,
+        "y": -130
+      },
+      {
+        "id": "k1",
+        "x": 130,
+        "y": 0
+      },
+      {
+        "id": "k2",
+        "x": 0,
+        "y": 130
+      },
+      {
+        "id": "k3",
+        "x": -130,
+        "y": 0
+      },
+      {
+        "id": "leaf",
+        "x": 340,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "k0-k1",
+        "u": "k0",
+        "v": "k1"
+      },
+      {
+        "id": "k0-k2",
+        "u": "k0",
+        "v": "k2"
+      },
+      {
+        "id": "k0-k3",
+        "u": "k0",
+        "v": "k3"
+      },
+      {
+        "id": "k1-k2",
+        "u": "k1",
+        "v": "k2"
+      },
+      {
+        "id": "k1-k3",
+        "u": "k1",
+        "v": "k3"
+      },
+      {
+        "id": "k2-k3",
+        "u": "k2",
+        "v": "k3"
+      },
+      {
+        "id": "pendant",
+        "u": "k0",
+        "v": "leaf"
+      }
+    ]
+  },
+  "correct": [
+    "k0"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "The clique vertex that holds the pendant has degree one larger than the other clique vertices."
+}

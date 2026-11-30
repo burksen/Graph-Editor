@@ -1,0 +1,31 @@
+{
+  "id": "def-c6s1-maximal-plane-hard",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 23.19",
+  "term": "Maximal plane graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "maximal plane graph",
+    "no edge can be added",
+    "multiple edge"
+  ],
+  "statement": "A maximal plane graph is a simple plane graph to which no edge can be added in the drawing without a crossing or a multiple edge.",
+  "choices": [
+    "loop | no edge can be added | multiple edge",
+    "maximal plane graph | no edge can be added | multiple edge",
+    "maximal plane graph | no edge can be added | chord",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "A maximal plane graph is a simple plane graph to which no edge can be added in the drawing without a crossing or a multiple edge.",
+  "self_grade": true
+}

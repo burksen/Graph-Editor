@@ -1,0 +1,29 @@
+{
+  "id": "def-c2s1-wiener-extreme",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 10.1",
+  "term": "Wiener index",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Wiener index: ____.",
+  "blanks": [
+    "The Wiener index D(G) is the sum of the distances d(u, v) over all unordered pairs of distinct vertices. Each pair is counted once."
+  ],
+  "statement": "The Wiener index D(G) is the sum of the distances d(u, v) over all unordered pairs of distinct vertices. Each pair is counted once.",
+  "choices": [
+    "A tree is a connected acyclic graph.",
+    "A graph with no cycle is acyclic.",
+    "A forest is an acyclic graph.",
+    "The Wiener index D(G) is the sum of the distances d(u, v) over all unordered pairs of distinct vertices. Each pair is counted once."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: Wiener index.",
+  "response_answer": "The Wiener index D(G) is the sum of the distances d(u, v) over all unordered pairs of distinct vertices. Each pair is counted once.",
+  "self_grade": true
+}

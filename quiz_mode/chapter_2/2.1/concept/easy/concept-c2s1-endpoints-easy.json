@@ -1,0 +1,29 @@
+{
+  "id": "concept-c2s1-endpoints-easy",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Lemma 2.1",
+  "term": "Path endpoints",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "In an acyclic graph, the two endpoints of a maximal nontrivial path are ____.",
+  "blanks": [
+    "leaves"
+  ],
+  "statement": "In an acyclic graph, the two endpoints of a maximal nontrivial path are leaves.",
+  "choices": [
+    "leaves",
+    "chord",
+    "digraph",
+    "loop"
+  ],
+  "choice_index": 0,
+  "response_prompt": "In an acyclic graph, the two endpoints of a maximal nontrivial path are ____.",
+  "response_answer": "In an acyclic graph, the two endpoints of a maximal nontrivial path are leaves.",
+  "self_grade": true
+}

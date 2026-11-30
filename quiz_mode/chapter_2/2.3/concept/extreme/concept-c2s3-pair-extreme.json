@@ -1,0 +1,29 @@
+{
+  "id": "concept-c2s3-pair-extreme",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Lemma 3.3",
+  "term": "Odd pairing",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Odd pairing: ____.",
+  "blanks": [
+    "A multigraph with 2k odd vertices contains k pairwise edge-disjoint paths that pair those vertices."
+  ],
+  "statement": "A multigraph with 2k odd vertices contains k pairwise edge-disjoint paths that pair those vertices.",
+  "choices": [
+    "Breaking weight ties differently may return a different tree, and that tree is also a minimum spanning tree.",
+    "If the next accepted edge is missing from a minimum spanning tree, some other edge on the new cycle can replace it without raising the weight.",
+    "A multigraph with 2k odd vertices contains k pairwise edge-disjoint paths that pair those vertices.",
+    "Each graph built by Kruskal's algorithm is a forest, because an accepted edge joins two different components and closes no cycle."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Odd pairing.",
+  "response_answer": "A multigraph with 2k odd vertices contains k pairwise edge-disjoint paths that pair those vertices.",
+  "self_grade": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "concept-c4s2-fan-gap-easy",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Pitfall 18.29",
+  "term": "Fan truncation",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A fan of size k is obtained by truncating internally disjoint paths at the ____, and the fan hypothesis is not applied to a vertex that already lies in U.",
+  "blanks": [
+    "first vertex of U"
+  ],
+  "statement": "A fan of size k is obtained by truncating internally disjoint paths at the first vertex of U, and the fan hypothesis is not applied to a vertex that already lies in U.",
+  "choices": [
+    "first vertex of U",
+    "digraph",
+    "loop",
+    "chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "A fan of size k is obtained by truncating internally disjoint paths at the ____, and the fan hypothesis is not applied to a vertex that already lies in U.",
+  "response_answer": "A fan of size k is obtained by truncating internally disjoint paths at the first vertex of U, and the fan hypothesis is not applied to a vertex that already lies in U.",
+  "self_grade": true
+}

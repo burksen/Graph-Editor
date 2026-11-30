@@ -1,0 +1,33 @@
+{
+  "id": "formula-1.3.9-parts-compute-hard",
+  "section": "1.2",
+  "lecture": 1,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Proposition 1.3.9",
+  "term": "Equal parts",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____-regular bipartite: ____ vertices in one part and ____ in the other.",
+  "blanks": [
+    "3",
+    "4",
+    "4"
+  ],
+  "statement": "A 3-regular bipartite graph with 4 vertices in one part has 4 vertices in the other part.",
+  "choices": [
+    "3 | 4 | 2",
+    "3 | 5 | 5",
+    "2 | 4 | 4",
+    "3 | 4 | 4"
+  ],
+  "choice_index": 3,
+  "response_prompt": "____-regular bipartite: ____ vertices in one part and ____ in the other.",
+  "response_answer": "A 3-regular bipartite graph with 4 vertices in one part has 4 vertices in the other part.",
+  "self_grade": true,
+  "definition_id": "def-1.3.9-parts-hard",
+  "compute": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "concept-c2s3-subpath-extreme",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Lemma 2.2",
+  "term": "Shortest subpath",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Shortest subpath: ____.",
+  "blanks": [
+    "If P is a shortest u, z-path and v lies on P, then the u, v-portion of P is a shortest u, v-path."
+  ],
+  "statement": "If P is a shortest u, z-path and v lies on P, then the u, v-portion of P is a shortest u, v-path.",
+  "choices": [
+    "Each graph built by Kruskal's algorithm is a forest, because an accepted edge joins two different components and closes no cycle.",
+    "If P is a shortest u, z-path and v lies on P, then the u, v-portion of P is a shortest u, v-path.",
+    "Breaking weight ties differently may return a different tree, and that tree is also a minimum spanning tree.",
+    "If the next accepted edge is missing from a minimum spanning tree, some other edge on the new cycle can replace it without raising the weight."
+  ],
+  "choice_index": 1,
+  "response_prompt": "Explain: Shortest subpath.",
+  "response_answer": "If P is a shortest u, z-path and v lies on P, then the u, v-portion of P is a shortest u, v-path.",
+  "self_grade": true
+}

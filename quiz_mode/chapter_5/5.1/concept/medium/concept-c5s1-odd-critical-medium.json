@@ -1,0 +1,30 @@
+{
+  "id": "concept-c5s1-odd-critical-medium",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Example 20.4",
+  "term": "Odd cycles are critical",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The ____ graphs are exactly the odd cycles, and a pair of ____ is not critical.",
+  "blanks": [
+    "3-critical",
+    "parallel edges"
+  ],
+  "statement": "The 3-critical graphs are exactly the odd cycles, and a pair of parallel edges is not critical.",
+  "choices": [
+    "3-critical | parallel edges",
+    "loop | parallel edges",
+    "digraph | matching",
+    "3-critical | chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "The ____ graphs are exactly the odd cycles, and a pair of ____ is not critical.",
+  "response_answer": "The 3-critical graphs are exactly the odd cycles, and a pair of parallel edges is not critical.",
+  "self_grade": true
+}

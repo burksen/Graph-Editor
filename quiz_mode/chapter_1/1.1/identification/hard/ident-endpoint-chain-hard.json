@@ -1,0 +1,91 @@
+{
+  "id": "ident-endpoint-chain-hard",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "identification",
+  "difficulty": "hard",
+  "source": "Proposition 9.2",
+  "term": "Maximal-path endpoint",
+  "prompt": "Endpoint.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a0",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b0",
+        "x": 60,
+        "y": 0
+      },
+      {
+        "id": "c0",
+        "x": 30,
+        "y": 80
+      },
+      {
+        "id": "a1",
+        "x": 140,
+        "y": 0
+      },
+      {
+        "id": "b1",
+        "x": 200,
+        "y": 0
+      },
+      {
+        "id": "c1",
+        "x": 170,
+        "y": 80
+      }
+    ],
+    "edges": [
+      {
+        "id": "a0b0",
+        "u": "a0",
+        "v": "b0"
+      },
+      {
+        "id": "b0c0",
+        "u": "b0",
+        "v": "c0"
+      },
+      {
+        "id": "a0c0",
+        "u": "a0",
+        "v": "c0"
+      },
+      {
+        "id": "a1b1",
+        "u": "a1",
+        "v": "b1"
+      },
+      {
+        "id": "b1c1",
+        "u": "b1",
+        "v": "c1"
+      },
+      {
+        "id": "a1c1",
+        "u": "a1",
+        "v": "c1"
+      },
+      {
+        "id": "bridge1",
+        "u": "b0",
+        "v": "a1"
+      }
+    ]
+  },
+  "correct": [
+    "a0",
+    "b1",
+    "c0",
+    "c1"
+  ],
+  "count": 4,
+  "found_limit": 1,
+  "reason": "The maximal-path endpoints are a0, b1, c0, c1. The bridge ends are not among them."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "def-c5s3-elimination-hard",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 22.14",
+  "term": "Elimination ordering",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "simplicial elimination ordering",
+    "simplicial",
+    "not yet been deleted"
+  ],
+  "statement": "A simplicial elimination ordering deletes vertices so that each deleted vertex is simplicial in the subgraph induced by the vertices that have not yet been deleted.",
+  "choices": [
+    "digraph | matching | cover",
+    "simplicial elimination ordering | simplicial | not yet been deleted",
+    "simplicial elimination ordering | simplicial | chord",
+    "loop | simplicial | not yet been deleted"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "A simplicial elimination ordering deletes vertices so that each deleted vertex is simplicial in the subgraph induced by the vertices that have not yet been deleted.",
+  "self_grade": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "concept-loop-construction-extreme",
+  "section": "1.2",
+  "lecture": 2,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Proposition 1.3.28",
+  "term": "Loop construction",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Loop construction: ____.",
+  "blanks": [
+    "Necessity is the degree-sum formula, so the sum of the degrees is even. Sufficiency pairs the odd values, joins each pair by an edge, and places floor(d_i/2) loops at each vertex. The loopless characterisation is Exercise 1.3.63 and is not proved here. An inductive proof is Exercise 1.3.56 and is not written here."
+  ],
+  "statement": "Necessity is the degree-sum formula, so the sum of the degrees is even. Sufficiency pairs the odd values, joins each pair by an edge, and places floor(d_i/2) loops at each vertex. The loopless characterisation is Exercise 1.3.63 and is not proved here. An inductive proof is Exercise 1.3.56 and is not written here.",
+  "choices": [
+    "K_2 + K_1 realizes 1, 0, 1. A new vertex joined to the vertices of degrees 1 and 0 realizes 2, 2, 1, 1. The list 3, 3, 3, 3, 3, 2, 2, 1 reduces, after reordering, through 3, 2, 2, 2, 2, 2, 1 and 2, 2, 1, 1, 1, 1 to 1, 1, 1, 1, 0. The last list is graphic, and restoring the deleted vertices realizes the original list. The realization is not unique.",
+    "For n > 1, delete d_1 = Delta and subtract 1 from the next Delta largest entries. A realization of the new list, plus a vertex joined to the vertices that came from those entries, realizes the old list. The only graphic list of length 1 is (0).",
+    "Necessity is the degree-sum formula, so the sum of the degrees is even. Sufficiency pairs the odd values, joins each pair by an edge, and places floor(d_i/2) loops at each vertex. The loopless characterisation is Exercise 1.3.63 and is not proved here. An inductive proof is Exercise 1.3.56 and is not written here.",
+    "Start from a vertex w of degree Delta and a set S of Delta other vertices carrying the next degrees. While a neighbor of w lies outside S, Lemma S2.5 supplies a 2-switch that puts one more vertex of S into the neighborhood and preserves every degree. Deleting w then realizes the reduced list."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Loop construction.",
+  "response_answer": "Necessity is the degree-sum formula, so the sum of the degrees is even. Sufficiency pairs the odd values, joins each pair by an edge, and places floor(d_i/2) loops at each vertex. The loopless characterisation is Exercise 1.3.63 and is not proved here. An inductive proof is Exercise 1.3.56 and is not written here.",
+  "self_grade": true,
+  "cited": "The loopless characterisation is Exercise 1.3.63 and is not proved in section 1.2. An inductive proof of Proposition 1.3.28 is Exercise 1.3.56 and is not written in section 1.2."
+}

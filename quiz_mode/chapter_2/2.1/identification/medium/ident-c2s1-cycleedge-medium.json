@@ -1,0 +1,75 @@
+{
+  "id": "ident-c2s1-cycleedge-medium",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Corollary 4.1",
+  "term": "Non-bridge edge",
+  "prompt": "Find a cycle edge.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "b",
+        "x": 80,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 160,
+        "y": 0
+      },
+      {
+        "id": "d",
+        "x": 240,
+        "y": 0
+      },
+      {
+        "id": "e",
+        "x": 320,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "a-c",
+        "u": "c",
+        "v": "a"
+      },
+      {
+        "id": "c-d",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "d-e",
+        "u": "d",
+        "v": "e"
+      }
+    ]
+  },
+  "correct": [
+    "a-b",
+    "a-c",
+    "b-c"
+  ],
+  "count": 3,
+  "found_limit": 1,
+  "reason": "The three triangle edges lie on a cycle. Every edge of the tail is a bridge."
+}

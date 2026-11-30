@@ -1,0 +1,32 @@
+{
+  "id": "def-c7s1-round-chi-hard",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Proposition 26.5",
+  "term": "Coloring the even complete graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "chromatic index",
+    "K_{2n}",
+    "2n minus 1"
+  ],
+  "statement": "The chromatic index of K_{2n} is 2n minus 1.",
+  "choices": [
+    "loop | K_{2n} | 2n minus 1",
+    "digraph | matching | cover",
+    "chromatic index | K_{2n} | chord",
+    "chromatic index | K_{2n} | 2n minus 1"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "The chromatic index of K_{2n} is 2n minus 1.",
+  "self_grade": true,
+  "formula_id": "formula-c7s1-round-chi-hard"
+}

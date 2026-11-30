@@ -1,0 +1,32 @@
+{
+  "id": "def-c4s1-order-hard",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Remark 17.2",
+  "term": "Order bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "kappa is ____, and ____ vertices force ____.",
+  "blanks": [
+    "n(G) - 1",
+    "nonadjacent",
+    "n(G) - 2"
+  ],
+  "statement": "The connectivity kappa(G) is at most n(G) - 1, and if two vertices are nonadjacent then kappa(G) is at most n(G) - 2.",
+  "choices": [
+    "loop | nonadjacent | n(G) - 2",
+    "n(G) - 1 | nonadjacent | chord",
+    "n(G) - 1 | nonadjacent | n(G) - 2",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 2,
+  "response_prompt": "kappa is ____, and ____ vertices force ____.",
+  "response_answer": "The connectivity kappa(G) is at most n(G) - 1, and if two vertices are nonadjacent then kappa(G) is at most n(G) - 2.",
+  "self_grade": true,
+  "formula_id": "formula-c4s1-order-hard"
+}

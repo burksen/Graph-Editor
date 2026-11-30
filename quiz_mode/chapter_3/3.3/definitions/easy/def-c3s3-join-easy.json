@@ -1,0 +1,29 @@
+{
+  "id": "def-c3s3-join-easy",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 16.8",
+  "term": "Join",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The ____ of two simple graphs is formed from their disjoint union by adding every edge with one end in each graph.",
+  "blanks": [
+    "join"
+  ],
+  "statement": "The join of two simple graphs is formed from their disjoint union by adding every edge with one end in each graph.",
+  "choices": [
+    "digraph",
+    "loop",
+    "chord",
+    "join"
+  ],
+  "choice_index": 3,
+  "response_prompt": "The ____ of two simple graphs is formed from their disjoint union by adding every edge with one end in each graph.",
+  "response_answer": "The join of two simple graphs is formed from their disjoint union by adding every edge with one end in each graph.",
+  "self_grade": true
+}

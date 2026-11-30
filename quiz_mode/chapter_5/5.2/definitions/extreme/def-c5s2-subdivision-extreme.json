@@ -1,0 +1,29 @@
+{
+  "id": "def-c5s2-subdivision-extreme",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 21.15",
+  "term": "Subdivision of a graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "An H-subdivision is obtained by replacing the edges of H with pairwise internally disjoint paths."
+  ],
+  "statement": "An H-subdivision is obtained by replacing the edges of H with pairwise internally disjoint paths.",
+  "choices": [
+    "Mycielski's construction adds a copy ui of each vertex vi and one further vertex w, joins ui to the neighbors of vi and to w, and produces a graph on 2n + 1 vertices.",
+    "A graph is triangle-free when it contains no clique of three vertices.",
+    "The Grotzsch graph is the Mycielski graph of the 5-cycle.",
+    "An H-subdivision is obtained by replacing the edges of H with pairwise internally disjoint paths."
+  ],
+  "choice_index": 3,
+  "response_prompt": "State the definition of: Subdivision of a graph.",
+  "response_answer": "An H-subdivision is obtained by replacing the edges of H with pairwise internally disjoint paths.",
+  "self_grade": true
+}

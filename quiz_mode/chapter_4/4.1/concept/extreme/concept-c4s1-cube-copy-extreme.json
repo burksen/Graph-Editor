@@ -1,0 +1,29 @@
+{
+  "id": "concept-c4s1-cube-copy-extreme",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Example 17.4",
+  "term": "Cube copies",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Cube copies: ____.",
+  "blanks": [
+    "For k at least 2 the cube is two copies of the previous cube joined by a perfect matching, and every separating set has at least k vertices."
+  ],
+  "statement": "For k at least 2 the cube is two copies of the previous cube joined by a perfect matching, and every separating set has at least k vertices.",
+  "choices": [
+    "In a complete bipartite graph, deleting the smaller part leaves an independent set, and every disconnecting vertex set contains one entire part.",
+    "The neighbors of a minimum-degree vertex form a set whose deletion disconnects the graph or leaves one vertex, but two disjoint copies of K_m have minimum degree m - 1 and connectivity 0.",
+    "For k at least 2 the cube is two copies of the previous cube joined by a perfect matching, and every separating set has at least k vertices.",
+    "The empty set shows that the connectivity of K1 is 0, and multiple edges never change the connectivity."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Cube copies.",
+  "response_answer": "For k at least 2 the cube is two copies of the previous cube joined by a perfect matching, and every separating set has at least k vertices.",
+  "self_grade": true
+}

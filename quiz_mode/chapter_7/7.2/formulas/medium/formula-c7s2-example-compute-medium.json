@@ -1,0 +1,32 @@
+{
+  "id": "formula-c7s2-example-compute-medium",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Example 27.3",
+  "term": "The condition is not sufficient",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Deleting the ____ of that bipartite example leaves ____.",
+  "blanks": [
+    "two vertices a and b",
+    "three components"
+  ],
+  "statement": "Deleting the two vertices a and b of that bipartite example leaves three components.",
+  "choices": [
+    "loop | three components",
+    "digraph | matching",
+    "two vertices a and b | chord",
+    "two vertices a and b | three components"
+  ],
+  "choice_index": 3,
+  "response_prompt": "Deleting the ____ of that bipartite example leaves ____.",
+  "response_answer": "Deleting the two vertices a and b of that bipartite example leaves three components.",
+  "self_grade": true,
+  "definition_id": "def-c7s2-example-medium",
+  "compute": true
+}

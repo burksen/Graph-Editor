@@ -1,0 +1,32 @@
+{
+  "id": "formula-c7s1-fat-chi-compute-medium",
+  "section": "7.1",
+  "lecture": 26,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Example 26.3",
+  "term": "Chromatic index of a fat triangle",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "F_1 is a triangle, with ____ and ____.",
+  "blanks": [
+    "chromatic index 3",
+    "maximum degree 2"
+  ],
+  "statement": "F_1 is a triangle, with chromatic index 3 and maximum degree 2.",
+  "choices": [
+    "digraph | matching",
+    "chromatic index 3 | chord",
+    "loop | maximum degree 2",
+    "chromatic index 3 | maximum degree 2"
+  ],
+  "choice_index": 3,
+  "response_prompt": "F_1 is a triangle, with ____ and ____.",
+  "response_answer": "F_1 is a triangle, with chromatic index 3 and maximum degree 2.",
+  "self_grade": true,
+  "definition_id": "def-c7s1-fat-chi-medium",
+  "compute": true
+}

@@ -1,0 +1,29 @@
+{
+  "id": "def-c5s2-branch-easy",
+  "section": "5.2",
+  "lecture": 21,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 21.15",
+  "term": "Branch vertex",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The ____ of an H-subdivision are the vertices that correspond to the vertices of H.",
+  "blanks": [
+    "branch vertices"
+  ],
+  "statement": "The branch vertices of an H-subdivision are the vertices that correspond to the vertices of H.",
+  "choices": [
+    "loop",
+    "chord",
+    "digraph",
+    "branch vertices"
+  ],
+  "choice_index": 3,
+  "response_prompt": "The ____ of an H-subdivision are the vertices that correspond to the vertices of H.",
+  "response_answer": "The branch vertices of an H-subdivision are the vertices that correspond to the vertices of H.",
+  "self_grade": true
+}

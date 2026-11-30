@@ -1,0 +1,29 @@
+{
+  "id": "def-c3s2-transversal-easy",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 15.8",
+  "term": "Transversal",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A transversal of an n by n matrix is n positions with one in each row and each ____.",
+  "blanks": [
+    "column"
+  ],
+  "statement": "A transversal of an n by n matrix is n positions with one in each row and each column.",
+  "choices": [
+    "chord",
+    "loop",
+    "column",
+    "digraph"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A transversal of an n by n matrix is n positions with one in each row and each ____.",
+  "response_answer": "A transversal of an n by n matrix is n positions with one in each row and each column.",
+  "self_grade": true
+}

@@ -1,0 +1,30 @@
+{
+  "id": "concept-c2s2-one-medium",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "concept",
+  "difficulty": "medium",
+  "source": "Theorem 2.1",
+  "term": "One vertex",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "For ____ vertex there is one tree, and Cayley's count is taken to be ____.",
+  "blanks": [
+    "one",
+    "1"
+  ],
+  "statement": "For one vertex there is one tree, and Cayley's count is taken to be 1.",
+  "choices": [
+    "digraph | matching",
+    "loop | 1",
+    "one | 1",
+    "one | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "For ____ vertex there is one tree, and Cayley's count is taken to be ____.",
+  "response_answer": "For one vertex there is one tree, and Cayley's count is taken to be 1.",
+  "self_grade": true
+}

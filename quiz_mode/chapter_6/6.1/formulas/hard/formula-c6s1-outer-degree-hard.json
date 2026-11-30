@@ -1,0 +1,32 @@
+{
+  "id": "formula-c6s1-outer-degree-hard",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Proposition 23.15",
+  "term": "Outerplanar degree",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "simple outerplanar graph",
+    "at least 4 vertices",
+    "degree at most 2"
+  ],
+  "statement": "Every simple outerplanar graph has a vertex of degree at most 2, and a connected one with at least 4 vertices has two nonadjacent vertices of that same degree.",
+  "choices": [
+    "simple outerplanar graph | at least 4 vertices | chord",
+    "digraph | matching | cover",
+    "simple outerplanar graph | at least 4 vertices | degree at most 2",
+    "loop | at least 4 vertices | degree at most 2"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "Every simple outerplanar graph has a vertex of degree at most 2, and a connected one with at least 4 vertices has two nonadjacent vertices of that same degree.",
+  "self_grade": true,
+  "definition_id": "def-c6s1-outer-degree-hard"
+}

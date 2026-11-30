@@ -1,0 +1,31 @@
+{
+  "id": "concept-c3s1-loops-hard",
+  "section": "3.1",
+  "lecture": 13,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Pitfall 13.35",
+  "term": "Gallai and loops",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "The identity survives ____. A one-vertex ____ is not a star.",
+  "blanks": [
+    "loops",
+    "loop"
+  ],
+  "statement": "Gallai's identity still holds when loops are present, but the star decomposition used for the loopless case does not apply to a component that is a single loop.",
+  "choices": [
+    "matching | cover",
+    "loops | loop",
+    "chord | loop",
+    "loops | digraph"
+  ],
+  "choice_index": 1,
+  "response_prompt": "The identity survives ____. A one-vertex ____ is not a star.",
+  "response_answer": "Gallai's identity still holds when loops are present, but the star decomposition used for the loopless case does not apply to a component that is a single loop.",
+  "self_grade": true,
+  "cited": "West's proof is stated for every graph without isolated vertices but fails when a loop is the only edge at a vertex. The notes supply a separate reduction."
+}

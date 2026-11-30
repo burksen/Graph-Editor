@@ -1,0 +1,29 @@
+{
+  "id": "def-8.1-eulerian-circuit-extreme",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 8.1",
+  "term": "Eulerian circuit",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Eulerian circuit: ____.",
+  "blanks": [
+    "An Eulerian circuit is a circuit containing all the edges."
+  ],
+  "statement": "An Eulerian circuit is a circuit containing all the edges.",
+  "choices": [
+    "An Eulerian circuit is a circuit containing all the edges.",
+    "The union of graphs G1, ..., Gk is the graph whose vertex set is the union of their vertex sets and whose edge set is the union of their edge sets.",
+    "A vertex is odd or even according to the parity of its degree.",
+    "A loop contributes 2 to the degree of its vertex."
+  ],
+  "choice_index": 0,
+  "response_prompt": "State the definition of: Eulerian circuit.",
+  "response_answer": "An Eulerian circuit is a circuit containing all the edges.",
+  "self_grade": true
+}

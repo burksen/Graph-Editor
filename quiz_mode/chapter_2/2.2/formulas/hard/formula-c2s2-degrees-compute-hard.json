@@ -1,0 +1,32 @@
+{
+  "id": "formula-c2s2-degrees-compute-hard",
+  "section": "2.2",
+  "lecture": 11,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Corollary 2.4",
+  "term": "Degree count",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Degrees ____: ____ tree.",
+  "blanks": [
+    "3, 1, 1, 1",
+    "1"
+  ],
+  "statement": "The degrees 3, 1, 1, 1 are realized by exactly 1 tree on vertices 1 through 4.",
+  "choices": [
+    "loop | 1",
+    "digraph | matching",
+    "3, 1, 1, 1 | 1",
+    "3, 1, 1, 1 | chord"
+  ],
+  "choice_index": 2,
+  "response_prompt": "Degrees ____: ____ tree.",
+  "response_answer": "The degrees 3, 1, 1, 1 are realized by exactly 1 tree on vertices 1 through 4.",
+  "self_grade": true,
+  "definition_id": "def-c2s2-degrees-hard",
+  "compute": true
+}

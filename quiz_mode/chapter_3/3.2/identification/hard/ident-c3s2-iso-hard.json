@@ -1,0 +1,103 @@
+{
+  "id": "ident-c3s2-iso-hard",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "identification",
+  "difficulty": "hard",
+  "source": "Lemma 15.1",
+  "term": "Isolated vertex",
+  "prompt": "Isolated vertex.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "k0",
+        "x": 0,
+        "y": -130
+      },
+      {
+        "id": "k1",
+        "x": 124,
+        "y": -40
+      },
+      {
+        "id": "k2",
+        "x": 76,
+        "y": 105
+      },
+      {
+        "id": "k3",
+        "x": -76,
+        "y": 105
+      },
+      {
+        "id": "k4",
+        "x": -124,
+        "y": -40
+      },
+      {
+        "id": "z",
+        "x": 360,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "k0-k1",
+        "u": "k0",
+        "v": "k1"
+      },
+      {
+        "id": "k0-k2",
+        "u": "k0",
+        "v": "k2"
+      },
+      {
+        "id": "k0-k3",
+        "u": "k0",
+        "v": "k3"
+      },
+      {
+        "id": "k0-k4",
+        "u": "k0",
+        "v": "k4"
+      },
+      {
+        "id": "k1-k2",
+        "u": "k1",
+        "v": "k2"
+      },
+      {
+        "id": "k1-k3",
+        "u": "k1",
+        "v": "k3"
+      },
+      {
+        "id": "k1-k4",
+        "u": "k1",
+        "v": "k4"
+      },
+      {
+        "id": "k2-k3",
+        "u": "k2",
+        "v": "k3"
+      },
+      {
+        "id": "k2-k4",
+        "u": "k2",
+        "v": "k4"
+      },
+      {
+        "id": "k3-k4",
+        "u": "k3",
+        "v": "k4"
+      }
+    ]
+  },
+  "correct": [
+    "z"
+  ],
+  "count": 1,
+  "found_limit": 1,
+  "reason": "An isolated vertex lies on no edge, so every maximum matching misses it. Every vertex of a clique edge lies in some maximum matching."
+}

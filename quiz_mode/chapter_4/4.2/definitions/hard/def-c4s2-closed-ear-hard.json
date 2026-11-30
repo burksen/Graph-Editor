@@ -1,0 +1,31 @@
+{
+  "id": "def-c4s2-closed-ear-hard",
+  "section": "4.2",
+  "lecture": 18,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 18.10",
+  "term": "Closed ear",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ is a ____ sharing ____ with the graph already built.",
+  "blanks": [
+    "closed ear",
+    "cycle",
+    "exactly one vertex"
+  ],
+  "statement": "A closed ear is a cycle that shares exactly one vertex with the graph already built.",
+  "choices": [
+    "closed ear | cycle | chord",
+    "digraph | matching | cover",
+    "closed ear | cycle | exactly one vertex",
+    "loop | cycle | exactly one vertex"
+  ],
+  "choice_index": 2,
+  "response_prompt": "A ____ is a ____ sharing ____ with the graph already built.",
+  "response_answer": "A closed ear is a cycle that shares exactly one vertex with the graph already built.",
+  "self_grade": true
+}

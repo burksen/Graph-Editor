@@ -1,0 +1,31 @@
+{
+  "id": "def-c5s1-orientation-hard",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Theorem 20.19",
+  "term": "Orientation",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "orientation",
+    "loopless graph",
+    "one direction"
+  ],
+  "statement": "An orientation of a loopless graph assigns one direction to each edge.",
+  "choices": [
+    "orientation | loopless graph | one direction",
+    "digraph | matching | cover",
+    "orientation | loopless graph | chord",
+    "loop | loopless graph | one direction"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "An orientation of a loopless graph assigns one direction to each edge.",
+  "self_grade": true
+}

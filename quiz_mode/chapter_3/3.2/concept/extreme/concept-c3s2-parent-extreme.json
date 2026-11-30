@@ -1,0 +1,29 @@
+{
+  "id": "concept-c3s2-parent-extreme",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Pitfall 15.3",
+  "term": "Parent is fixed",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Parent is fixed: ____.",
+  "blanks": [
+    "A neighbor is recorded once, along an edge that is not the matching edge, and that record is never replaced."
+  ],
+  "statement": "A neighbor is recorded once, along an edge that is not the matching edge, and that record is never replaced.",
+  "choices": [
+    "Start from any matching and repeat the search. At most one more search than the matching number is used, and the final matching is maximum.",
+    "A path returned by the augmenting-path search is an augmenting path for the current matching.",
+    "A neighbor is recorded once, along an edge that is not the matching edge, and that record is never replaced.",
+    "If the search returns no path, the set it returns is a vertex cover of the same size as the current matching."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Parent is fixed.",
+  "response_answer": "A neighbor is recorded once, along an edge that is not the matching edge, and that record is never replaced.",
+  "self_grade": true
+}

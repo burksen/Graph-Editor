@@ -1,0 +1,30 @@
+{
+  "id": "def-8.1-even-medium",
+  "section": "1.1",
+  "lecture": 4,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 8.1",
+  "term": "Even graph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "An ____ graph is one in which every vertex ____ is even.",
+  "blanks": [
+    "even",
+    "degree"
+  ],
+  "statement": "An even graph is a graph in which every vertex degree is even.",
+  "choices": [
+    "regular | neighbor",
+    "even | degree",
+    "odd | component",
+    "connected | path"
+  ],
+  "choice_index": 1,
+  "response_prompt": "An ____ graph is one in which every vertex ____ is even.",
+  "response_answer": "An even graph is a graph in which every vertex degree is even.",
+  "self_grade": true
+}

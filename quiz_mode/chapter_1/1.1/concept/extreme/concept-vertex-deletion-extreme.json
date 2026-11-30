@@ -1,0 +1,29 @@
+{
+  "id": "concept-vertex-deletion-extreme",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Pitfall 4.8",
+  "term": "Vertex deletion",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Vertex deletion: ____.",
+  "blanks": [
+    "Deleting a vertex can increase the number of components by more than 1. Deleting the center of K_{1,m} leaves m components."
+  ],
+  "statement": "Deleting a vertex can increase the number of components by more than 1. Deleting the center of K_{1,m} leaves m components.",
+  "choices": [
+    "If an edge appears exactly once in a closed walk, the walk contains a cycle through that edge: delete that use, apply Lemma 3.1 to the remaining walk between its endpoints, and put the edge back. A closed even walk need not contain a cycle.",
+    "If a component has no odd cycle, fix u and let f(v) be the length of a shortest u,v-path. The even values of f and the odd values of f form independent sets. An edge inside one of them would give an odd closed walk, and Lemma 6.1 would turn that walk into an odd cycle.",
+    "Deleting a vertex can increase the number of components by more than 1. Deleting the center of K_{1,m} leaves m components.",
+    "These notes do not prove that strong induction and ordinary induction are equivalent. Ordinary induction uses only P(n-1). Strong induction may use several earlier cases."
+  ],
+  "choice_index": 2,
+  "response_prompt": "Explain: Vertex deletion.",
+  "response_answer": "Deleting a vertex can increase the number of components by more than 1. Deleting the center of K_{1,m} leaves m components.",
+  "self_grade": true
+}

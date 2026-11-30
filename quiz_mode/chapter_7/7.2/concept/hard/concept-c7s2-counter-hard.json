@@ -1,0 +1,31 @@
+{
+  "id": "concept-c7s2-counter-hard",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Theorem 27.6",
+  "term": "From Ore to Dirac",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "minimum degree",
+    "maximal counterexample",
+    "Ore's lemma"
+  ],
+  "statement": "A non-Hamiltonian graph of minimum degree at least n over 2 can be edged up to a maximal counterexample. That graph is not complete, and some nonadjacent pair has degree sum at least n, so Ore's lemma applies.",
+  "choices": [
+    "digraph | matching | cover",
+    "minimum degree | maximal counterexample | Ore's lemma",
+    "minimum degree | maximal counterexample | chord",
+    "loop | maximal counterexample | Ore's lemma"
+  ],
+  "choice_index": 1,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "A non-Hamiltonian graph of minimum degree at least n over 2 can be edged up to a maximal counterexample. That graph is not complete, and some nonadjacent pair has degree sum at least n, so Ore's lemma applies.",
+  "self_grade": true
+}

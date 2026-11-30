@@ -1,0 +1,32 @@
+{
+  "id": "formula-c3s2-dual-compute-medium",
+  "section": "3.2",
+  "lecture": 15,
+  "type": "formula",
+  "difficulty": "medium",
+  "source": "Lemma 15.9",
+  "term": "Weighted duality",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "If a perfect matching has weight ____ and a cover has cost ____, both are optimal.",
+  "blanks": [
+    "9",
+    "9"
+  ],
+  "statement": "If a perfect matching has weight 9 and a cover has cost 9, both are optimal.",
+  "choices": [
+    "digraph | matching",
+    "9 | 9",
+    "loop | 9",
+    "9 | chord"
+  ],
+  "choice_index": 1,
+  "response_prompt": "If a perfect matching has weight ____ and a cover has cost ____, both are optimal.",
+  "response_answer": "If a perfect matching has weight 9 and a cover has cost 9, both are optimal.",
+  "self_grade": true,
+  "definition_id": "def-c3s2-dual-medium",
+  "compute": true
+}

@@ -1,0 +1,124 @@
+{
+  "id": "ident-c7s2-ore-hard",
+  "section": "7.2",
+  "lecture": 27,
+  "type": "identification",
+  "difficulty": "hard",
+  "source": "Lemma 27.7",
+  "term": "Ore pair",
+  "prompt": "Ore pair.",
+  "target": "vertex",
+  "graph": {
+    "vertices": [
+      {
+        "id": "k0",
+        "x": 0,
+        "y": -200
+      },
+      {
+        "id": "k1",
+        "x": 173,
+        "y": -100
+      },
+      {
+        "id": "k2",
+        "x": 173,
+        "y": 100
+      },
+      {
+        "id": "k3",
+        "x": 0,
+        "y": 200
+      },
+      {
+        "id": "k4",
+        "x": -173,
+        "y": 100
+      },
+      {
+        "id": "k5",
+        "x": -173,
+        "y": -100
+      }
+    ],
+    "edges": [
+      {
+        "id": "k0-k2",
+        "u": "k0",
+        "v": "k2"
+      },
+      {
+        "id": "k0-k3",
+        "u": "k0",
+        "v": "k3"
+      },
+      {
+        "id": "k0-k4",
+        "u": "k0",
+        "v": "k4"
+      },
+      {
+        "id": "k0-k5",
+        "u": "k0",
+        "v": "k5"
+      },
+      {
+        "id": "k1-k2",
+        "u": "k1",
+        "v": "k2"
+      },
+      {
+        "id": "k1-k3",
+        "u": "k1",
+        "v": "k3"
+      },
+      {
+        "id": "k1-k4",
+        "u": "k1",
+        "v": "k4"
+      },
+      {
+        "id": "k1-k5",
+        "u": "k1",
+        "v": "k5"
+      },
+      {
+        "id": "k2-k3",
+        "u": "k2",
+        "v": "k3"
+      },
+      {
+        "id": "k2-k4",
+        "u": "k2",
+        "v": "k4"
+      },
+      {
+        "id": "k2-k5",
+        "u": "k2",
+        "v": "k5"
+      },
+      {
+        "id": "k3-k4",
+        "u": "k3",
+        "v": "k4"
+      },
+      {
+        "id": "k3-k5",
+        "u": "k3",
+        "v": "k5"
+      },
+      {
+        "id": "k4-k5",
+        "u": "k4",
+        "v": "k5"
+      }
+    ]
+  },
+  "correct": [
+    "k0",
+    "k1"
+  ],
+  "count": 2,
+  "found_limit": 1,
+  "reason": "The graph is a complete graph minus one edge. That missing edge joins the only pair to which Ore's hypothesis applies."
+}

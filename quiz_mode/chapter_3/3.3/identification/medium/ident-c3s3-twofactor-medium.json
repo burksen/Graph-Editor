@@ -1,0 +1,71 @@
+{
+  "id": "ident-c3s3-twofactor-medium",
+  "section": "3.3",
+  "lecture": 16,
+  "type": "identification",
+  "difficulty": "medium",
+  "source": "Theorem 16.13",
+  "term": "Two-factor edge",
+  "prompt": "Find a 2-factor edge.",
+  "target": "edge",
+  "graph": {
+    "vertices": [
+      {
+        "id": "a",
+        "x": 0,
+        "y": -150
+      },
+      {
+        "id": "b",
+        "x": 150,
+        "y": 0
+      },
+      {
+        "id": "c",
+        "x": 0,
+        "y": 150
+      },
+      {
+        "id": "d",
+        "x": -150,
+        "y": 0
+      }
+    ],
+    "edges": [
+      {
+        "id": "a-b",
+        "u": "a",
+        "v": "b"
+      },
+      {
+        "id": "b-c",
+        "u": "b",
+        "v": "c"
+      },
+      {
+        "id": "c-d",
+        "u": "c",
+        "v": "d"
+      },
+      {
+        "id": "a-d",
+        "u": "d",
+        "v": "a"
+      },
+      {
+        "id": "a-c",
+        "u": "a",
+        "v": "c"
+      }
+    ]
+  },
+  "correct": [
+    "a-b",
+    "a-d",
+    "b-c",
+    "c-d"
+  ],
+  "count": 4,
+  "found_limit": 1,
+  "reason": "The outer cycle is a 2-factor. Each chord from the first vertex is not in any 2-factor."
+}

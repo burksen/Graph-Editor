@@ -1,0 +1,29 @@
+{
+  "id": "def-c6s1-region-extreme",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 23.1",
+  "term": "Region",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A region is an open set that contains a polygonal curve between any two of its points."
+  ],
+  "statement": "A region is an open set that contains a polygonal curve between any two of its points.",
+  "choices": [
+    "A drawing assigns distinct points to the vertices and a polygonal curve to each edge.",
+    "A curve is the image of a continuous map from the unit interval into the plane. A polygonal curve is made of finitely many line segments.",
+    "A region is an open set that contains a polygonal curve between any two of its points.",
+    "A crossing is a point common to two edges that is not a common endpoint."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Region.",
+  "response_answer": "A region is an open set that contains a polygonal curve between any two of its points.",
+  "self_grade": true
+}

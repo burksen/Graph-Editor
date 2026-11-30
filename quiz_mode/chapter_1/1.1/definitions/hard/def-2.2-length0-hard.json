@@ -1,0 +1,32 @@
+{
+  "id": "def-2.2-length0-hard",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Convention 2.2",
+  "term": "Path of length 0",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ vertex, no ____: the ____ of length ____.",
+  "blanks": [
+    "One",
+    "edges",
+    "u,u-path",
+    "0"
+  ],
+  "statement": "The path with one vertex and no edges is the u,u-path of length 0.",
+  "choices": [
+    "No | edges | trail | 1",
+    "One | vertices | cycle | 0",
+    "One | edges | u,u-path | 0",
+    "Two | vertices | u,v-path | 1"
+  ],
+  "choice_index": 2,
+  "response_prompt": "____ vertex, no ____: the ____ of length ____.",
+  "response_answer": "The path with one vertex and no edges is the u,u-path of length 0.",
+  "self_grade": true
+}

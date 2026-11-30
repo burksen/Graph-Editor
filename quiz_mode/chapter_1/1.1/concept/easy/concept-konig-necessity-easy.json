@@ -1,0 +1,29 @@
+{
+  "id": "concept-konig-necessity-easy",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "concept",
+  "difficulty": "easy",
+  "source": "Theorem 6.4",
+  "term": "König necessity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "In a bipartite graph, every walk alternates between the two ____.",
+  "blanks": [
+    "sets"
+  ],
+  "statement": "If a graph has bipartition X, Y, every edge joins X to Y, so every walk alternates between the two sets. A closed walk then has even length, and every cycle is even.",
+  "choices": [
+    "cut-vertices",
+    "components",
+    "odd cycles",
+    "sets"
+  ],
+  "choice_index": 3,
+  "response_prompt": "In a bipartite graph, every walk alternates between the two ____.",
+  "response_answer": "If a graph has bipartition X, Y, every edge joins X to Y, so every walk alternates between the two sets. A closed walk then has even length, and every cycle is even.",
+  "self_grade": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "formula-c6s1-sum-compute-extreme",
+  "section": "6.1",
+  "lecture": 23,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Proposition 23.8",
+  "term": "Sum of face lengths",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The paw has face lengths 3 and 5, and those lengths sum to 8."
+  ],
+  "statement": "The paw has face lengths 3 and 5, and those lengths sum to 8.",
+  "choices": [
+    "At most two of the five chords of K5 can lie inside a spanning cycle, and at most two can lie outside.",
+    "Those two embeddings have 8 edges, so twice the number of edges is 16.",
+    "The paw has face lengths 3 and 5, and those lengths sum to 8.",
+    "The pendant edge of the paw is a cut-edge, so the corresponding dual edge is a loop."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Sum of face lengths.",
+  "response_answer": "The paw has face lengths 3 and 5, and those lengths sum to 8.",
+  "self_grade": true,
+  "definition_id": "def-c6s1-sum-extreme",
+  "compute": true
+}

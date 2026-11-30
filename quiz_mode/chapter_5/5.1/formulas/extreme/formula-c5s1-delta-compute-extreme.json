@@ -1,0 +1,31 @@
+{
+  "id": "formula-c5s1-delta-compute-extreme",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Proposition 20.11",
+  "term": "Degree plus one",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A 3-regular loopless graph has chromatic number at most 4."
+  ],
+  "statement": "A 3-regular loopless graph has chromatic number at most 4.",
+  "choices": [
+    "Each of the 5-cycle and the Petersen graph has an odd cycle, and each has a proper coloring with 3 colors.",
+    "A second edge parallel to the single edge of K2 keeps the chromatic number at 2, so that multigraph is not 2-critical.",
+    "A 3-regular loopless graph has chromatic number at most 4.",
+    "The complete graph K4 meets both bounds with chromatic number 4, clique number 4, and independence number 1."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Degree plus one.",
+  "response_answer": "A 3-regular loopless graph has chromatic number at most 4.",
+  "self_grade": true,
+  "definition_id": "def-c5s1-delta-extreme",
+  "compute": true
+}

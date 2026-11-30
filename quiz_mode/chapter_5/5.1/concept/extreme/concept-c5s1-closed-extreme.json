@@ -1,0 +1,29 @@
+{
+  "id": "concept-c5s1-closed-extreme",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Remark 20.16",
+  "term": "Closed intervals",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "The left-endpoint proof that an interval graph has equal chromatic and clique numbers uses closed intervals."
+  ],
+  "statement": "The left-endpoint proof that an interval graph has equal chromatic and clique numbers uses closed intervals.",
+  "choices": [
+    "For r at least 2 the join of a cycle of length 2r + 1 with a clique has chromatic number one larger than its clique number.",
+    "The 3-critical graphs are exactly the odd cycles, and a pair of parallel edges is not critical.",
+    "Breadth-first search 2-colors a component by the parity of distance from a root, and equal parity on an edge produces an odd cycle.",
+    "The left-endpoint proof that an interval graph has equal chromatic and clique numbers uses closed intervals."
+  ],
+  "choice_index": 3,
+  "response_prompt": "Explain: Closed intervals.",
+  "response_answer": "The left-endpoint proof that an interval graph has equal chromatic and clique numbers uses closed intervals.",
+  "self_grade": true
+}

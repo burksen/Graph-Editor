@@ -1,0 +1,33 @@
+{
+  "id": "formula-c5s1-brooks-compute-hard",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "formula",
+  "difficulty": "hard",
+  "source": "Theorem 20.22",
+  "term": "Brooks bound",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Recall ____ ____ ____.",
+  "blanks": [
+    "Petersen graph",
+    "3-regular",
+    "at most 3"
+  ],
+  "statement": "The Petersen graph is connected, simple, and 3-regular, and it is neither complete nor an odd cycle, so its chromatic number is at most 3.",
+  "choices": [
+    "Petersen graph | 3-regular | at most 3",
+    "Petersen graph | 3-regular | chord",
+    "loop | 3-regular | at most 3",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Recall ____ ____ ____.",
+  "response_answer": "The Petersen graph is connected, simple, and 3-regular, and it is neither complete nor an odd cycle, so its chromatic number is at most 3.",
+  "self_grade": true,
+  "definition_id": "def-c5s1-brooks-hard",
+  "compute": true
+}

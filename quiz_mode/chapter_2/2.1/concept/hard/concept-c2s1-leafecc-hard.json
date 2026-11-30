@@ -1,0 +1,30 @@
+{
+  "id": "concept-c2s1-leafecc-hard",
+  "section": "2.1",
+  "lecture": 10,
+  "type": "concept",
+  "difficulty": "hard",
+  "source": "Theorem 9.2",
+  "term": "Leaf eccentricity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "A ____ has ____ eccentricity than its neighbor.",
+  "blanks": [
+    "leaf",
+    "greater"
+  ],
+  "statement": "In a tree with at least three vertices, a leaf has greater eccentricity than its neighbor.",
+  "choices": [
+    "leaf | greater",
+    "loop | greater",
+    "digraph | matching",
+    "leaf | chord"
+  ],
+  "choice_index": 0,
+  "response_prompt": "A ____ has ____ eccentricity than its neighbor.",
+  "response_answer": "In a tree with at least three vertices, a leaf has greater eccentricity than its neighbor.",
+  "self_grade": true
+}

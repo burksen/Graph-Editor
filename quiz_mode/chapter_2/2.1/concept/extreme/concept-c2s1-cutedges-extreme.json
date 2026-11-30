@@ -1,0 +1,30 @@
+{
+  "id": "concept-c2s1-cutedges-extreme",
+  "section": "2.1",
+  "lecture": 9,
+  "type": "concept",
+  "difficulty": "extreme",
+  "source": "Corollary 4.1",
+  "term": "Tree edges",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Tree edges: ____.",
+  "blanks": [
+    "Every edge of a tree is a cut-edge."
+  ],
+  "statement": "Every edge of a tree is a cut-edge.",
+  "choices": [
+    "Every edge of a tree is a cut-edge.",
+    "Deleting a leaf from an n-vertex tree produces a tree with n - 1 vertices.",
+    "In an acyclic graph, the two endpoints of a maximal nontrivial path are leaves.",
+    "For an n-vertex graph, any two of the properties connected, acyclic, and n - 1 edges imply the third."
+  ],
+  "choice_index": 0,
+  "response_prompt": "Explain: Tree edges.",
+  "response_answer": "Every edge of a tree is a cut-edge.",
+  "self_grade": true,
+  "cited": "This uses the section 1.1 fact that an edge is a cut-edge exactly when it lies on no cycle."
+}

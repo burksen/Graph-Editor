@@ -1,0 +1,29 @@
+{
+  "id": "def-c5s1-greedy-extreme",
+  "section": "5.1",
+  "lecture": 20,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Algorithm 20.2",
+  "term": "Greedy coloring",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "Greedy coloring along an ordering gives each vertex the least positive integer that is not a color of an earlier neighbor."
+  ],
+  "statement": "Greedy coloring along an ordering gives each vertex the least positive integer that is not a color of an earlier neighbor.",
+  "choices": [
+    "A coloring is proper when adjacent vertices receive different colors.",
+    "A k-coloring is a map from the vertices to a set of k colors, and the vertices of one color form a color class.",
+    "Greedy coloring along an ordering gives each vertex the least positive integer that is not a color of an earlier neighbor.",
+    "A graph is k-colorable when it has a proper k-coloring, and the chromatic number chi(G) is the least such k."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Greedy coloring.",
+  "response_answer": "Greedy coloring along an ordering gives each vertex the least positive integer that is not a color of an earlier neighbor.",
+  "self_grade": true
+}

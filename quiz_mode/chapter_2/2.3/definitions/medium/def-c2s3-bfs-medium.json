@@ -1,0 +1,30 @@
+{
+  "id": "def-c2s3-bfs-medium",
+  "section": "2.3",
+  "lecture": 13,
+  "type": "definition",
+  "difficulty": "medium",
+  "source": "Definition 2.1",
+  "term": "Breadth-first search",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "Breadth-first search on an unweighted graph starts with a ____ holding only the source and records each newly seen neighbor at distance ____ more than the vertex being scanned.",
+  "blanks": [
+    "queue",
+    "one"
+  ],
+  "statement": "Breadth-first search on an unweighted graph starts with a queue holding only the source and records each newly seen neighbor at distance one more than the vertex being scanned.",
+  "choices": [
+    "queue | one",
+    "queue | chord",
+    "loop | one",
+    "digraph | matching"
+  ],
+  "choice_index": 0,
+  "response_prompt": "Breadth-first search on an unweighted graph starts with a ____ holding only the source and records each newly seen neighbor at distance ____ more than the vertex being scanned.",
+  "response_answer": "Breadth-first search on an unweighted graph starts with a queue holding only the source and records each newly seen neighbor at distance one more than the vertex being scanned.",
+  "self_grade": true
+}

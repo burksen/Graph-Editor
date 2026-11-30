@@ -1,0 +1,29 @@
+{
+  "id": "def-c5s3-simplicial-extreme",
+  "section": "5.3",
+  "lecture": 22,
+  "type": "definition",
+  "difficulty": "extreme",
+  "source": "Definition 22.14",
+  "term": "Simplicial vertex",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "A vertex is simplicial when its neighborhood is a clique."
+  ],
+  "statement": "A vertex is simplicial when its neighborhood is a clique.",
+  "choices": [
+    "p_r(G) is the number of partitions of the vertex set into r nonempty independent sets.",
+    "The falling factorial k_(r) is the product k(k - 1) through (k - r + 1), and k_(0) equals 1.",
+    "A vertex is simplicial when its neighborhood is a clique.",
+    "For a positive integer k, chi(G; k) is the number of proper colorings of the vertices with colors from 1 through k."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the definition of: Simplicial vertex.",
+  "response_answer": "A vertex is simplicial when its neighborhood is a clique.",
+  "self_grade": true
+}

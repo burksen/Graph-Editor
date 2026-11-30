@@ -1,0 +1,31 @@
+{
+  "id": "def-c4s1-edge-connectivity-hard",
+  "section": "4.1",
+  "lecture": 17,
+  "type": "definition",
+  "difficulty": "hard",
+  "source": "Definition 17.14",
+  "term": "Edge-connectivity",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____ is required before ____ is the minimum size of a ____.",
+  "blanks": [
+    "at least two vertices",
+    "kappa'(G)",
+    "disconnecting set"
+  ],
+  "statement": "When the graph has at least two vertices, the edge-connectivity kappa'(G) is the minimum size of a disconnecting set.",
+  "choices": [
+    "loop | kappa'(G) | disconnecting set",
+    "at least two vertices | kappa'(G) | chord",
+    "at least two vertices | kappa'(G) | disconnecting set",
+    "digraph | matching | cover"
+  ],
+  "choice_index": 2,
+  "response_prompt": "____ is required before ____ is the minimum size of a ____.",
+  "response_answer": "When the graph has at least two vertices, the edge-connectivity kappa'(G) is the minimum size of a disconnecting set.",
+  "self_grade": true
+}

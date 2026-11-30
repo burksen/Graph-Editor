@@ -1,0 +1,31 @@
+{
+  "id": "formula-c4s3-cut-example-compute-extreme",
+  "section": "4.3",
+  "lecture": 19,
+  "type": "formula",
+  "difficulty": "extreme",
+  "source": "Example 19.9",
+  "term": "Lecture cut",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "____.",
+  "blanks": [
+    "That lecture cut has capacity 2, equal to the value of the larger lecture flow."
+  ],
+  "statement": "That lecture cut has capacity 2, equal to the value of the larger lecture flow.",
+  "choices": [
+    "Augmenting the lecture flow of value 1 along a path of tolerance 1 produces a flow of value 2.",
+    "On the lecture flow of value 1, the net flow out of the source side of a minimum cut equals 1.",
+    "That lecture cut has capacity 2, equal to the value of the larger lecture flow.",
+    "In the lecture flow of value 1, the sink has 1 unit entering and 0 units leaving."
+  ],
+  "choice_index": 2,
+  "response_prompt": "State the result: Lecture cut.",
+  "response_answer": "That lecture cut has capacity 2, equal to the value of the larger lecture flow.",
+  "self_grade": true,
+  "definition_id": "def-c4s3-cut-example-extreme",
+  "compute": true
+}

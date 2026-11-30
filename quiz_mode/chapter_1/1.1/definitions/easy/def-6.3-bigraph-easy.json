@@ -1,0 +1,29 @@
+{
+  "id": "def-6.3-bigraph-easy",
+  "section": "1.1",
+  "lecture": 3,
+  "type": "definition",
+  "difficulty": "easy",
+  "source": "Definition 6.3",
+  "term": "X,Y-bigraph",
+  "styles": [
+    "blank",
+    "choice",
+    "response"
+  ],
+  "prompt": "An X,Y-bigraph is a bipartite graph with bipartition ____.",
+  "blanks": [
+    "X, Y"
+  ],
+  "statement": "An X,Y-bigraph is a bipartite graph with bipartition X, Y. The sets of a bipartition are the partite sets.",
+  "choices": [
+    "its set of odd cycles",
+    "X, Y",
+    "a single component",
+    "one partite set"
+  ],
+  "choice_index": 1,
+  "response_prompt": "An X,Y-bigraph is a bipartite graph with bipartition ____.",
+  "response_answer": "An X,Y-bigraph is a bipartite graph with bipartition X, Y. The sets of a bipartition are the partite sets.",
+  "self_grade": true
+}
