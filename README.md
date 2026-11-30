@@ -2,6 +2,32 @@
 
 A desktop program for drawing a graph and asking questions about it. Vertices and edges go on a board. Analyze reports the usual invariants. Common graphs can be imported instead of drawn by hand. Learn mode and Quiz mode follow West, Introduction to Graph Theory, chapters 1–7, with visual proofs and a large set of practice questions.
 
+## Download and run
+
+The repository is public. On the GitHub page, Code then Download ZIP works with no account. git clone works the same way. The ZIP unpacks to a folder named Graph-Editor-main.
+
+Python 3.10 or newer, with Tk, is required. The python.org installers for macOS and Windows include Tk. Linux package names, Homebrew Tk, and conda are under Requirements and Install.
+
+From the unpacked folder, or from the clone:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python3 -m pip install -r requirements.txt
+python3 graph_editor_25.py
+```
+
+On Windows, in a command prompt:
+
+```bash
+py -3 -m venv .venv
+.venv\Scripts\activate
+py -3 -m pip install -r requirements.txt
+py -3 graph_editor_25.py
+```
+
+requirements.txt installs PyMuPDF and NetworkX. Drawing and Analyze run without them. PyMuPDF is only needed to show the lecture PDFs in Learn mode. Without it, the notes pane shows an install message and the program keeps running. NetworkX is only for the quiz-bank checker. If Tk is missing, the program says so and stops.
+
 ## Requirements
 
 Python 3.10 or newer, with Tk. Tk is not a pip package. It comes with the python.org installers on macOS and Windows, and with the `python3-tk` package on Linux. In conda, the `tk` package supplies it.
